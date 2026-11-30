@@ -36,7 +36,7 @@ The blog posts are short (400 to 600 words), in English and French, in `site/gui
 - [x] When your friends in Dubai leave: starting again
 - [x] Single in Dubai and looking for friends, not dates
 - [x] Social anxiety in a new city: small steps that help
-- [ ] Saying yes to invitations without burning out
+- [x] Saying yes to invitations without burning out
 - [ ] Following up after meeting someone: a simple message that works
 - [ ] Building a routine that brings the same faces back
 - [ ] Lonely on your birthday abroad: what to do
