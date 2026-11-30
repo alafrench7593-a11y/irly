@@ -2313,4 +2313,164 @@ export const POSTS = [
       { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-yes-invitations-no-burnout',
+    path: 'blog/say-yes-invitations-without-burning-out/',
+    city: 'Dubai',
+    published: '2026-11-30',
+    title: 'Saying Yes to Invitations Without Burning Out | IRLY',
+    description: 'Saying yes to every invitation fills the calendar without bringing you closer to anyone. How to choose your yeses, keep them small, and say no kindly.',
+    h1: 'Saying yes to invitations without burning out',
+    lead: 'Say yes to the plans that bring the same people back, set the number of outings you can manage before the invitations arrive, and decline the rest with a short, warm answer. Saying yes to everything fills a calendar; it does not, by itself, make friends.',
+    sections: [
+      {
+        h2: 'Why “say yes to everything” stops working',
+        html: `<p>In the first weeks in a new city, “say yes to everything” is good advice. You know nobody, every door is worth opening, and momentum matters more than choice.</p>
+<p>After a while the same rule turns against you. The calendar fills with one-off evenings: a leaving party for someone you met once, drinks with a team you will not see again, a brunch for twelve where you spoke to two people. You come home tired, and no closer to anyone than you were a month before. The effort is real. It is spread too thin to turn into friendship.</p>`,
+      },
+      {
+        h2: 'Decide what a yes is for',
+        html: `<p>Not all invitations do the same job. Before answering, sort the plan:</p>
+<ul>
+<li><strong>It brings back people you already like.</strong> This is the yes that builds friendship. Protect it first.</li>
+<li><strong>It opens a new door:</strong> a group, a sport or a neighbourhood you have not tried. Worth a yes now and then, mostly when the group meets regularly.</li>
+<li><strong>It is an obligation,</strong> at work or in the family. Go, stay a reasonable time, and do not count it as your social life.</li>
+<li><strong>It is a large one-off with strangers.</strong> Fun sometimes, and the first one to drop in a full week.</li>
+</ul>
+<p>Friendship comes mostly from repetition, as explained in <a href="../how-often-see-someone-become-friend/">how often you need to see someone before they become a friend</a>. Two evenings with the same four people usually do more than four evenings with forty.</p>`,
+      },
+      {
+        h2: 'Set your limit before the invitations arrive',
+        html: `<p>Decided in the moment, the answer is nearly always yes, because the invitation is in front of you and the tiredness is not. So decide earlier, on a calm day.</p>
+<ul>
+<li><strong>Pick a number of outings a week</strong> that you could keep up for three months, not for three days.</li>
+<li><strong>Keep one evening and half a weekend day free</strong> on purpose, and treat them as booked.</li>
+<li><strong>Fix the recurring plan first</strong> (the weekly class, the run, the group you like), then see what room is left.</li>
+<li><strong>Leave one open slot</strong> for the invitation you did not see coming.</li>
+</ul>
+<p>The right number is personal, and it changes with work, heat and sleep. If you recharge alone, <a href="../introvert-make-friends-dubai/">making friends in Dubai as an introvert</a> goes further on budgeting energy across the week.</p>`,
+      },
+      {
+        h2: 'Make the yes smaller',
+        html: `<p>A yes does not have to mean the whole evening. A smaller yes is easier to give and easier to keep.</p>
+<ul>
+<li><strong>Say how long you are coming for when you accept:</strong> “I can come from seven to eight thirty.” Most hosts would rather know, and you will not spend the evening working out how to leave.</li>
+<li><strong>Join one part:</strong> the coffee after the hike, the first hour of the birthday, the match and not the dinner.</li>
+<li><strong>Prefer plans with a clear end:</strong> a class, a game, a morning walk.</li>
+</ul>
+<p>It also helps to know what you are saying yes to. A group that posts its plans in advance lets you judge before you commit. IRLY is one option among others: an app to meet people who share your interests and do things together in real life, not a dating app. Members create activities with a date, a time and a neighbourhood, and choose how many people can come. If you have to pull out, leaving the activity frees your spot. It is free, on the App Store for iPhone and in the browser; the Android app is coming soon. The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> list other formats with a start and an end.</p>`,
+      },
+      {
+        h2: 'Say no without closing the door',
+        html: `<p>One no rarely ends the invitations. Silence, a string of last-minute cancellations or a run of bare noes is more likely to. A quick, friendly no usually keeps you on the list.</p>
+<ul>
+<li>“I can’t this week, but I would love to come to the next one.”</li>
+<li>“Not Thursday. Are you free for a coffee on Saturday morning?”</li>
+<li>“I am keeping this weekend quiet. Have a great time, and tell me how it went.”</li>
+</ul>
+<p>Answer soon, skip the invented excuse, and now and then be the one who suggests the plan. If declining feels frightening rather than merely awkward, <a href="../social-anxiety-new-city-small-steps/">social anxiety in a new city: small steps that help</a> may be closer to what you are going through.</p>`,
+      },
+      {
+        h2: 'Signs you are overdoing it',
+        html: `<p>Watch for dreading plans you chose yourself, cancelling at the last minute more and more often, feeling irritable in company you usually enjoy, or sleeping badly before a full weekend. Those are signs to take a quiet week, keep only the recurring plan, and start again with a lower number. A quiet week costs less than a month of cancelling.</p>
+<p>If the tiredness or a low mood lasts for weeks even when you rest, or if you no longer want to see anyone at all, talk to a doctor or a mental health professional; it is a normal step. If what weighs on you is loneliness more than tiredness, read <a href="../../dubai/lonely/">lonely in Dubai: what actually helps</a>. For the wider method, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'How many outings a week do I need to make friends?', a: 'There is no right number. What counts is seeing the same people again. One recurring activity and one other plan a week is a reasonable place to start; adjust from there.' },
+      { q: 'Is it rude to cancel at the last minute?', a: 'It happens to everyone. Say so as early as you can, apologise once, and offer another date. If it becomes a habit, the fix is to accept fewer plans, not to apologise better.' },
+      { q: 'What if I get very few invitations?', a: 'Then cutting back is not the priority yet. The rule of the first weeks still applies: say yes to most things, and look for one activity that comes back every week. Start sorting once the calendar tires you.' },
+      { q: 'I feel guilty resting when I have no friends yet. Is that normal?', a: 'Yes, it is an understandable feeling when you are still building a circle. Rest is what lets you turn up well to the plans that matter. A quiet evening is not a step back.' },
+    ],
+    cta: { title: 'One plan you want to go back to', body: 'Join a community around what you like and pick the activity that fits your week, in real life.', label: 'Join a community' },
+    related: [
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'Making friends in Dubai as an introvert', path: 'blog/introvert-make-friends-dubai/' },
+      { label: 'How often to see someone before they become a friend', path: 'blog/how-often-see-someone-become-friend/' },
+      { label: 'Social anxiety in a new city: small steps that help', path: 'blog/social-anxiety-new-city-small-steps/' },
+      { label: 'Meet new people in Dubai: 15 group activities', path: 'dubai/group-activities/' },
+      { label: 'Lonely in Dubai: what actually helps', path: 'dubai/lonely/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-yes-invitations-no-burnout',
+    path: 'fr/blog/dire-oui-aux-invitations-sans-s-epuiser/',
+    city: 'Dubaï',
+    published: '2026-11-30',
+    title: 'Dire oui aux invitations sans s’épuiser | IRLY',
+    description: 'Dire oui à toutes les invitations fatigue sans rapprocher de personne. Comment choisir tes oui, les garder petits, et dire non avec gentillesse.',
+    h1: 'Dire oui aux invitations sans s’épuiser',
+    lead: 'Dis oui aux plans qui font revenir les mêmes personnes, fixe le nombre de sorties que tu peux tenir avant que les invitations arrivent, et décline le reste par une réponse courte et chaleureuse. Dire oui à tout remplit un agenda ; à lui seul, cela ne crée pas d’amitiés.',
+    sections: [
+      {
+        h2: 'Pourquoi « dire oui à tout » finit par ne plus marcher',
+        html: `<p>Les premières semaines dans une nouvelle ville, « dis oui à tout » est un bon conseil. Tu ne connais personne, chaque porte mérite d’être poussée, et l’élan compte plus que le choix.</p>
+<p>Au bout d’un moment, la même règle se retourne contre toi. L’agenda se remplit de soirées sans lendemain : le pot de départ de quelqu’un que tu as croisé une fois, un verre avec une équipe que tu ne reverras pas, un brunch à douze où tu as parlé à deux personnes. Tu rentres fatigué, et pas plus proche de qui que ce soit qu’un mois plus tôt. L’effort est réel. Il est trop dispersé pour devenir de l’amitié.</p>`,
+      },
+      {
+        h2: 'Décide à quoi sert un oui',
+        html: `<p>Toutes les invitations ne font pas le même travail. Avant de répondre, range le plan dans une case :</p>
+<ul>
+<li><strong>Il fait revenir des gens que tu apprécies déjà.</strong> C’est le oui qui construit une amitié. Protège-le en premier.</li>
+<li><strong>Il ouvre une nouvelle porte :</strong> un groupe, un sport ou un quartier que tu n’as pas essayé. Il mérite un oui de temps en temps, surtout si le groupe se retrouve régulièrement.</li>
+<li><strong>C’est une obligation,</strong> professionnelle ou familiale. Vas-y, reste un temps raisonnable, et ne la compte pas dans ta vie sociale.</li>
+<li><strong>C’est un grand événement ponctuel avec des inconnus.</strong> Agréable parfois, et le premier à sauter quand la semaine est pleine.</li>
+</ul>
+<p>L’amitié vient surtout de la répétition, comme l’explique <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois il faut se voir avant de devenir amis</a>. Deux soirées avec les quatre mêmes personnes font en général plus que quatre soirées avec quarante.</p>`,
+      },
+      {
+        h2: 'Fixe ta limite avant que les invitations arrivent',
+        html: `<p>Décidée sur le moment, la réponse est presque toujours oui : l’invitation est sous tes yeux, la fatigue ne l’est pas. Décide donc avant, un jour calme.</p>
+<ul>
+<li><strong>Choisis un nombre de sorties par semaine</strong> que tu pourrais tenir trois mois, pas trois jours.</li>
+<li><strong>Garde exprès une soirée et une demi-journée de week-end libres,</strong> et considère-les comme prises.</li>
+<li><strong>Place d’abord le plan régulier</strong> (le cours hebdomadaire, la sortie running, le groupe que tu aimes), puis regarde la place qui reste.</li>
+<li><strong>Laisse un créneau ouvert</strong> pour l’invitation que tu n’avais pas vue venir.</li>
+</ul>
+<p>Le bon nombre est personnel, et il change avec le travail, la chaleur et le sommeil. Si tu te ressources seul, <a href="../introverti-se-faire-des-amis-dubai/">se faire des amis à Dubaï quand on est introverti</a> va plus loin sur la façon de répartir ton énergie dans la semaine.</p>`,
+      },
+      {
+        h2: 'Rends le oui plus petit',
+        html: `<p>Un oui ne veut pas forcément dire toute la soirée. Un petit oui est plus facile à donner, et plus facile à tenir.</p>
+<ul>
+<li><strong>Annonce ta durée en acceptant :</strong> « Je peux venir de 19 h à 20 h 30. » La plupart des hôtes préfèrent le savoir, et tu ne passeras pas la soirée à chercher comment partir.</li>
+<li><strong>Participe à une partie seulement :</strong> le café après la randonnée, la première heure de l’anniversaire, le match sans le dîner.</li>
+<li><strong>Préfère les plans qui ont une fin nette :</strong> un cours, une partie, une balade le matin.</li>
+</ul>
+<p>Savoir à quoi tu dis oui aide aussi. Un groupe qui annonce ses plans à l’avance te laisse juger avant de t’engager. IRLY est une option parmi d’autres : une application pour rencontrer des personnes qui partagent tes centres d’intérêt et faire des choses ensemble dans la vraie vie, pas une application de rencontres amoureuses. Les membres y créent des activités avec une date, une heure et un quartier, et choisissent combien de personnes peuvent venir. Si tu dois te désister, quitter l’activité libère ta place. Elle est gratuite, disponible sur l’App Store pour iPhone et dans le navigateur ; l’application Android arrive bientôt. Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> donnent d’autres formats avec un début et une fin.</p>`,
+      },
+      {
+        h2: 'Dis non sans fermer la porte',
+        html: `<p>Un non met rarement fin aux invitations. Le silence, une série d’annulations de dernière minute ou des « non » secs à répétition y parviennent plus sûrement. Un non rapide et amical te garde le plus souvent sur la liste.</p>
+<ul>
+<li>« Je ne peux pas cette semaine, mais je viendrai avec plaisir à la prochaine. »</li>
+<li>« Pas jeudi. Tu es libre pour un café samedi matin ? »</li>
+<li>« Je me garde un week-end tranquille. Amusez-vous bien, et raconte-moi. »</li>
+</ul>
+<p>Réponds vite, épargne-toi l’excuse inventée, et sois de temps en temps la personne qui propose le plan. Si refuser te fait peur plutôt que de simplement te gêner, <a href="../anxiete-sociale-nouvelle-ville-petits-pas/">anxiété sociale dans une nouvelle ville : les petits pas qui aident</a> est peut-être plus proche de ce que tu vis.</p>`,
+      },
+      {
+        h2: 'Les signes que tu en fais trop',
+        html: `<p>Repère ces signaux : appréhender des plans que tu as toi-même choisis, annuler au dernier moment de plus en plus souvent, être irritable avec des gens que tu apprécies d’habitude, mal dormir avant un week-end chargé. Ils invitent à prendre une semaine calme, à ne garder que le plan régulier, puis à repartir avec un nombre plus bas. Une semaine calme coûte moins cher qu’un mois d’annulations.</p>
+<p>Si la fatigue ou un moral bas durent des semaines même quand tu te reposes, ou si tu n’as plus envie de voir personne, parles-en à un médecin ou à un professionnel de santé mentale ; c’est une démarche normale. Si c’est la solitude qui pèse plus que la fatigue, lis <a href="../../dubai/solitude/">se sentir seul à Dubaï</a>. Pour la méthode d’ensemble, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Combien de sorties par semaine faut-il pour se faire des amis ?', a: 'Il n’y a pas de bon chiffre. Ce qui compte, c’est de revoir les mêmes personnes. Une activité régulière et un autre plan par semaine sont une base raisonnable ; ajuste à partir de là.' },
+      { q: 'Est-ce impoli d’annuler au dernier moment ?', a: 'Cela arrive à tout le monde. Préviens le plus tôt possible, excuse-toi une fois, et propose une autre date. Si cela devient une habitude, la solution est d’accepter moins de plans, pas de mieux s’excuser.' },
+      { q: 'Et si je reçois très peu d’invitations ?', a: 'Alors réduire n’est pas encore la priorité. La règle des premières semaines reste valable : dis oui à presque tout, et cherche une activité qui revient chaque semaine. Commence à trier quand l’agenda te fatigue.' },
+      { q: 'Je culpabilise de me reposer alors que je n’ai pas encore d’amis. Est-ce normal ?', a: 'Oui, c’est une réaction compréhensible quand on est encore en train de se faire un cercle. Le repos est ce qui te permet d’être vraiment présent aux plans qui comptent. Une soirée calme n’est pas un pas en arrière.' },
+    ],
+    cta: { title: 'Un plan où tu as envie de revenir', body: 'Rejoins une communauté autour de ce que tu aimes et choisis l’activité qui tient dans ta semaine, en vrai.', label: 'Rejoindre une communauté' },
+    related: [
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Se faire des amis à Dubaï quand on est introverti', path: 'fr/blog/introverti-se-faire-des-amis-dubai/' },
+      { label: 'Combien de fois se voir avant de devenir amis', path: 'fr/blog/combien-de-fois-se-voir-pour-devenir-amis/' },
+      { label: 'Anxiété sociale dans une nouvelle ville : les petits pas qui aident', path: 'fr/blog/anxiete-sociale-nouvelle-ville-petits-pas/' },
+      { label: '15 activités de groupe pour rencontrer du monde à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+      { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
+    ],
+  },
 ];
