@@ -652,7 +652,7 @@ export const POSTS = [
 <li><strong>Notice the habits of the place.</strong> Some groups stay for a coffee, stretch together or have a group chat. Joining what already exists is easier than inventing it.</li>
 <li><strong>Stand in roughly the same spot.</strong> You end up next to the same neighbours, and they become familiar sooner.</li>
 </ul>
-<p>How much repetition it takes is covered in <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a>.</p>`,
+<p>Why repetition matters is covered in <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a>.</p>`,
       },
       {
         h2: 'Use the minutes before and after',
@@ -683,18 +683,18 @@ export const POSTS = [
         html: `<p>Sometimes weeks pass and nothing moves. The reasons are often practical rather than personal.</p>
 <ul>
 <li><strong>You both rush off.</strong> Once a week, pick the session that comes before a free hour rather than before work.</li>
-<li><strong>They already come with friends.</strong> Talk to the group, not only to one person, and say yes when the group goes for a coffee.</li>
+<li><strong>They already come with friends.</strong> Talk to the group, not only to one person, and say yes when they invite you along for a coffee.</li>
 <li><strong>You never get past small talk.</strong> One slightly more personal question changes the level: what brought them to Dubai, what they do at the weekend. <a href="../what-to-say-start-conversation-activity/">What to say to start a conversation at an activity</a> has more.</li>
-<li><strong>Starting a conversation feels frightening rather than awkward.</strong> Take smaller steps; <a href="../social-anxiety-new-city-small-steps/">social anxiety in a new city</a> describes them.</li>
+<li><strong>Starting a conversation feels frightening rather than awkward.</strong> Take smaller steps; <a href="../social-anxiety-new-city-small-steps/">social anxiety in a new city</a> describes them. If the fear is there most of the time or holds you back in daily life, talk to a doctor or a mental health professional.</li>
 </ul>
 <p>And if a session stays silent whatever you do, it may simply be the wrong setting: some classes are for training and nothing else. A club or a community built around meeting people gives more openings.</p>`,
       },
     ],
     faq: [
-      { q: 'How long should I wait before suggesting a plan?', a: 'There is no fixed time. Once you know each other’s names and have had a few real exchanges, a coffee after the session is a reasonable thing to suggest.' },
-      { q: 'Is it odd to ask for someone’s number at the gym?', a: 'Not when it comes with a plan: “Shall I send you the details for Saturday?” You can also offer yours, or point to the group chat, so the other person chooses.' },
-      { q: 'What if they think I am flirting?', a: 'Keep the first plans in a group, in the daytime and tied to the activity, and say plainly that you are building a circle of friends. The setting removes most of the doubt.' },
-      { q: 'What happens if I change gym or the class stops?', a: 'The link survives only if it already lives outside the activity. Swap numbers and make one plan elsewhere before the timetable changes.' },
+      { q: 'Does this work in a big gym with no classes?', a: 'It is harder, because nothing brings the same people together. Train at the same times, in the same area, and add one class or small-group session a week: that is where regulars get to know each other.' },
+      { q: 'Is it odd to ask for someone’s number at the gym?', a: 'Not when it comes with a plan: “Shall I send you the details for Saturday?” You can also offer yours, or point to the group chat, so the other person chooses. If they hesitate, leave it there.' },
+      { q: 'What if they think I am flirting?', a: 'Keep the first plans in a group, in the daytime and tied to the activity, and say plainly that you are looking for friends. If the other person still seems uneasy, step back and leave the next move to them.' },
+      { q: 'What happens if I change gym or the class stops?', a: 'The link rarely survives unless it already exists outside the activity. Swap numbers and make one plan elsewhere before you leave or the class ends.' },
     ],
     cta: { title: 'Want more familiar faces?', body: 'Find a regular activity where the same people come back each week, in real life.', label: 'Find an activity' },
     related: [
@@ -714,17 +714,17 @@ export const POSTS = [
     published: '2026-11-07',
     updated: '2026-12-01',
     title: 'Salle de sport ou cours : d’une connaissance à un ami | IRLY',
-    description: 'Tu croises les mêmes têtes à la salle ou en cours chaque semaine ? Comment passer du bonjour au prénom, puis à un premier plan, sans gêne pour personne.',
+    description: 'Tu croises les mêmes têtes à la salle de sport chaque semaine ? Comment s’y faire des amis : du bonjour au prénom, puis à un premier plan, sans gêne.',
     h1: 'Salle de sport ou cours : faire d’une connaissance un ami',
     lead: 'Si tu vois déjà quelqu’un chaque semaine à la salle ou en cours, le plus dur est fait. Pour en faire un ami, retiens son prénom, profite des quelques minutes avant et après la séance pour discuter, puis propose un petit plan lié à l’activité avant d’aller plus loin.',
     sections: [
       {
         h2: 'Passe du signe de tête au prénom',
-        html: `<p>Beaucoup de ces amitiés bloquent au même endroit : on se reconnaît, on se sourit, et c’est tout. Le premier pas, c’est simplement d’apprendre son prénom et de donner le tien. Un bon moment : juste après une séance difficile pour tout le monde. « Elle était dure, celle-là. Moi, c’est Alex, au fait. » Utilise son prénom la fois suivante. Ça paraît anodin, mais un visage familier devient une personne que tu connais. Certains viennent seulement pour se concentrer sur leur entraînement : si quelqu’un garde ses écouteurs et répond en deux mots, respecte ce choix et tente ta chance avec quelqu’un d’autre.</p>`,
+        html: `<p>Beaucoup de ces amitiés bloquent au même endroit : on se reconnaît, on se sourit, et c’est tout. Le premier pas, c’est simplement d’apprendre son prénom et de donner le tien. Un bon moment : juste après une séance difficile pour tout le monde. « Elle était dure, celle-là. Moi, c’est Alex, au fait. » Utilise son prénom la fois suivante. Ça paraît anodin, mais un visage familier devient une personne que tu connais. Certains viennent seulement pour se concentrer sur leur entraînement : si quelqu’un garde ses écouteurs et répond en deux mots, respecte ce choix et essaie avec quelqu’un d’autre.</p>`,
       },
       {
         h2: 'Choisis la séance qui facilite les choses',
-        html: `<p>À la salle, l’amitié est surtout une affaire d’horaires. On ne fait pas connaissance avec des gens qu’on croise une fois par mois.</p>
+        html: `<p>Se faire des amis à la salle de sport est surtout une affaire d’horaires. On ne fait pas connaissance avec des gens qu’on croise une fois par mois.</p>
 <ul>
 <li><strong>Garde la même séance chaque semaine.</strong> Un cours à heure fixe a ses habitués ; un horaire différent chaque semaine, ce sont des visages différents chaque semaine.</li>
 <li><strong>Préfère les formats où l’on interagit :</strong> exercices à deux, jeux d’équipe, entraînement en petit groupe, sortie de course à pied où l’on se regroupe à la fin. Une rangée de tapis de course offre moins d’ouvertures qu’un cours.</li>
@@ -751,7 +751,7 @@ export const POSTS = [
 <li>essayer ensemble un autre cours, une séance plus longue ou une sortie le week-end ;</li>
 <li>aller à un événement lié à l’activité, comme un match à regarder ou un atelier pour débutants.</li>
 </ul>
-<p>Garde une formulation ouverte, facile à refuser : « On va prendre un café après à quelques-uns, tu viens ? » Inviter deux ou trois personnes du groupe est souvent plus détendu qu’un plan en tête-à-tête. Échange ton numéro ou rejoins le groupe de discussion s’il y en a un, pour que le prochain plan ne dépende pas du hasard.</p>`,
+<p>Garde une formulation ouverte, facile à refuser : « On va prendre un café après à quelques-uns, tu viens ? » Inviter deux ou trois personnes du groupe est souvent plus détendu qu’un plan en tête-à-tête. Échangez vos numéros ou rejoins le groupe de discussion s’il y en a un, pour que le prochain plan ne dépende pas du hasard.</p>`,
       },
       {
         h2: 'Lis les signaux, puis sors du cadre de l’activité',
@@ -762,18 +762,18 @@ export const POSTS = [
         html: `<p>Parfois les semaines passent et rien ne bouge. Les raisons sont souvent pratiques plutôt que personnelles.</p>
 <ul>
 <li><strong>Vous repartez tous les deux en courant.</strong> Une fois par semaine, choisis la séance qui précède une heure libre plutôt que le travail.</li>
-<li><strong>La personne vient déjà avec des amis.</strong> Parle au groupe, pas seulement à elle, et dis oui quand le groupe va prendre un café.</li>
+<li><strong>La personne vient déjà avec des amis.</strong> Parle au groupe, pas seulement à elle, et dis oui quand le groupe te propose un café.</li>
 <li><strong>Vous n’allez jamais plus loin que les banalités.</strong> Une question un peu plus personnelle change le niveau : ce qui l’a amenée à Dubaï, ce qu’elle fait le week-end. <a href="../quoi-dire-pour-lancer-une-conversation-activite/">Quoi dire pour lancer une conversation pendant une activité</a> en propose d’autres.</li>
-<li><strong>Engager la conversation te fait peur plutôt que de simplement te gêner.</strong> Avance par plus petites étapes ; <a href="../anxiete-sociale-nouvelle-ville-petits-pas/">anxiété sociale dans une nouvelle ville</a> les décrit.</li>
+<li><strong>Engager la conversation te fait peur, au-delà de la simple gêne.</strong> Avance par plus petites étapes ; <a href="../anxiete-sociale-nouvelle-ville-petits-pas/">anxiété sociale dans une nouvelle ville</a> les décrit. Si cette peur est là la plupart du temps ou te freine au quotidien, parles-en à un médecin ou à un professionnel de santé mentale.</li>
 </ul>
 <p>Et si une séance reste silencieuse quoi que tu fasses, ce n’est peut-être pas le bon cadre : certains cours servent à s’entraîner, rien d’autre. Un club ou une communauté pensés pour se rencontrer offrent plus d’ouvertures.</p>`,
       },
     ],
     faq: [
-      { q: 'Combien de temps attendre avant de proposer un plan ?', a: 'Il n’y a pas de délai fixe. Une fois que vous connaissez vos prénoms et que vous avez eu quelques vrais échanges, proposer un café après la séance est raisonnable.' },
-      { q: 'Est-ce bizarre de demander un numéro à la salle ?', a: 'Pas quand cela accompagne un plan : « Je t’envoie les infos pour samedi ? » Tu peux aussi donner le tien, ou indiquer le groupe de discussion, pour que l’autre choisisse.' },
-      { q: 'Et si la personne croit que je la drague ?', a: 'Garde les premiers plans à plusieurs, en journée et liés à l’activité, et dis simplement que tu te construis un cercle d’amis. Le cadre lève l’essentiel du doute.' },
-      { q: 'Que se passe-t-il si je change de salle ou si le cours s’arrête ?', a: 'Le lien ne tient que s’il existe déjà en dehors de l’activité. Échangez vos numéros et faites un plan ailleurs avant que les horaires changent.' },
+      { q: 'Est-ce que ça marche dans une grande salle sans cours ?', a: 'C’est plus difficile, car rien ne réunit les mêmes personnes. Entraîne-toi aux mêmes horaires, dans la même zone, et ajoute un cours ou une séance en petit groupe par semaine : c’est là que les habitués font connaissance.' },
+      { q: 'Est-ce bizarre de demander un numéro à la salle ?', a: 'Pas quand cela accompagne un plan : « Je t’envoie les infos pour samedi ? » Tu peux aussi donner le tien, ou indiquer le groupe de discussion, pour que l’autre choisisse. Si la personne hésite, n’insiste pas.' },
+      { q: 'Et si la personne croit que je la drague ?', a: 'Garde les premiers plans à plusieurs, en journée et liés à l’activité, et dis simplement que tu cherches à te faire des amis. Si la personne semble quand même mal à l’aise, prends du recul et laisse-la revenir vers toi.' },
+      { q: 'Que se passe-t-il si je change de salle ou si le cours s’arrête ?', a: 'Le lien tient rarement s’il n’existe pas déjà en dehors de l’activité. Échangez vos numéros et faites un plan ailleurs avant ton départ ou la fin du cours.' },
     ],
     cta: { title: 'Envie de plus de visages familiers ?', body: 'Trouve une activité régulière où les mêmes personnes reviennent chaque semaine, en vrai.', label: 'Trouver une activité' },
     related: [
