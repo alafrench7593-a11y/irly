@@ -1373,7 +1373,7 @@ export const POSTS = [
       },
       {
         h2: 'Leave on a good note',
-        html: `<p>A conversation that ends well is easier to restart. Close it simply: “Nice talking to you, I’m Lina by the way. See you next week?” Saying your name and mentioning the next session gives you both an easy opening next time. If you clicked, you can suggest something small right away, like a coffee after the next session. Keep first plans in public places and share your number when you feel ready. For more on going alone, read <a href="../../dubai/going-out-alone/">going out alone in Dubai</a>, and for what comes after a few good chats, <a href="../gym-class-acquaintance-to-friend/">how to turn a class acquaintance into a friend</a>. If social situations make you anxious most of the time, talking to a mental health professional can help; it is a normal step. <a href="../social-anxiety-new-city-small-steps/">Social anxiety in a new city</a> gives small steps to take alongside that support.</p>`,
+        html: `<p>A conversation that ends well is easier to restart. Close it simply: “Nice talking to you, I’m Lina by the way. See you next week?” Saying your name and mentioning the next session gives you both an easy opening next time. If you clicked, you can suggest something small right away, like a coffee after the next session; <a href="../follow-up-message-after-meeting-someone/">following up after meeting someone</a> covers the message to send afterwards. Keep first plans in public places and share your number when you feel ready. For more on going alone, read <a href="../../dubai/going-out-alone/">going out alone in Dubai</a>, and for what comes after a few good chats, <a href="../gym-class-acquaintance-to-friend/">how to turn a class acquaintance into a friend</a>. If social situations make you anxious most of the time, talking to a mental health professional can help; it is a normal step. <a href="../social-anxiety-new-city-small-steps/">Social anxiety in a new city</a> gives small steps to take alongside that support.</p>`,
       },
     ],
     cta: { title: 'Want an easy place to start?', body: 'Join a small activity where conversation comes naturally, with people who want to meet too, in real life.', label: 'Find an activity' },
@@ -1418,7 +1418,7 @@ export const POSTS = [
       },
       {
         h2: 'Termine sur une bonne note',
-        html: `<p>Une conversation qui finit bien est plus facile à reprendre. Conclus simplement : « Ravie d’avoir discuté avec toi, moi c’est Lina, au fait. À la semaine prochaine ? » Donner ton prénom et évoquer la prochaine séance vous donne à tous les deux une façon simple de reprendre la conversation la prochaine fois. Si le courant est passé, tu peux proposer tout de suite quelque chose de simple, comme un café après la prochaine séance. Garde les premiers rendez-vous dans des lieux publics et donne ton numéro quand tu te sens prêt. Si tu y vas seul, lis notre guide <a href="../../dubai/sortir-seul/">sortir seul à Dubaï</a> et, pour la suite après quelques bonnes discussions, <a href="../connaissance-sport-cours-devenir-ami/">comment faire d’une connaissance de cours un ami</a>. Si les situations sociales t’angoissent la plupart du temps, en parler à un professionnel de santé mentale peut aider : c’est une démarche normale. <a href="../anxiete-sociale-nouvelle-ville-petits-pas/">Anxiété sociale dans une nouvelle ville</a> propose des petits pas à faire en parallèle de cet accompagnement.</p>`,
+        html: `<p>Une conversation qui finit bien est plus facile à reprendre. Conclus simplement : « Ravie d’avoir discuté avec toi, moi c’est Lina, au fait. À la semaine prochaine ? » Donner ton prénom et évoquer la prochaine séance vous donne à tous les deux une façon simple de reprendre la conversation la prochaine fois. Si le courant est passé, tu peux proposer tout de suite quelque chose de simple, comme un café après la prochaine séance ; <a href="../message-apres-rencontre-relancer/">relancer quelqu’un après une rencontre</a> détaille le message à envoyer ensuite. Garde les premiers rendez-vous dans des lieux publics et donne ton numéro quand tu te sens prêt. Si tu y vas seul, lis notre guide <a href="../../dubai/sortir-seul/">sortir seul à Dubaï</a> et, pour la suite après quelques bonnes discussions, <a href="../connaissance-sport-cours-devenir-ami/">comment faire d’une connaissance de cours un ami</a>. Si les situations sociales t’angoissent la plupart du temps, en parler à un professionnel de santé mentale peut aider : c’est une démarche normale. <a href="../anxiete-sociale-nouvelle-ville-petits-pas/">Anxiété sociale dans une nouvelle ville</a> propose des petits pas à faire en parallèle de cet accompagnement.</p>`,
       },
     ],
     cta: { title: 'Envie d’un endroit facile pour commencer ?', body: 'Rejoins une petite activité où la conversation vient naturellement, avec des gens qui veulent aussi se rencontrer, en vrai.', label: 'Trouver une activité' },
@@ -2529,6 +2529,154 @@ export const POSTS = [
       { label: 'Anxiété sociale dans une nouvelle ville : les petits pas qui aident', path: 'fr/blog/anxiete-sociale-nouvelle-ville-petits-pas/' },
       { label: '15 activités de groupe pour rencontrer du monde à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
       { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
+    ],
+  },
+  {
+    lang: 'en',
+    pair: 'blog-follow-up-after-meeting',
+    path: 'blog/follow-up-message-after-meeting-someone/',
+    city: 'Dubai',
+    published: '2026-12-02',
+    title: 'Follow-Up Message After Meeting Someone: What to Send | IRLY',
+    description: 'You met someone you got on with. What to write, when to send it, how to suggest a second plan, and what to do if there is no answer.',
+    h1: 'Following up after meeting someone: a simple message that works',
+    lead: 'Send a short message within a day or two: say where you met, mention one thing from your conversation, and suggest one concrete plan that is easy to decline. That is all a follow-up needs, and it is what turns a good chat into a second meeting.',
+    sections: [
+      {
+        h2: 'Why the second message matters more than the first chat',
+        html: `<p>A good conversation at a class, a dinner or a meetup feels like the start of something. Left alone, it usually is not. Each of you goes back to a full week, each half-waits for the other, and three weeks later it would feel odd to write.</p>
+<p>The follow-up has one job: to make a second meeting possible while the first is still fresh. It does not have to be clever. It has to exist. Friendship is built on meeting again, as <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a> explains, and the message is simply how the second time gets on the calendar.</p>`,
+      },
+      {
+        h2: 'When to send it',
+        html: `<p>The same evening or the next day is easiest: the person remembers you, and your message reads as friendly, not as a surprise. There is no rule beyond that. If a week has gone by, write anyway and name the context: “We met at the Saturday run, I was the one asking about your trip to Oman.”</p>
+<p>What makes a follow-up awkward is rarely the timing. It is a message that asks nothing (“Nice to meet you!”) and leaves the other person with nothing to answer.</p>`,
+      },
+      {
+        h2: 'What to put in it: three short parts',
+        html: `<ul>
+<li><strong>Where you met.</strong> One clause is enough, and it saves the other person from guessing who is writing.</li>
+<li><strong>One detail from the conversation.</strong> The book they recommended, the neighbourhood they are moving to, the race they are training for. It shows you listened.</li>
+<li><strong>One concrete suggestion.</strong> A day, a place, an activity. “We should do something sometime” is polite and leads nowhere.</li>
+</ul>
+<p>Some examples to adapt:</p>
+<ul>
+<li>“Hi Sara, it’s Tom from the padel session. I looked up the café you mentioned. Coffee there on Saturday morning?”</li>
+<li>“Good to meet you last night. A few of us are doing the beach walk on Friday at 7pm. Want to join?”</li>
+<li>“I found the podcast you told me about, you were right. Are you going to next week’s class?”</li>
+</ul>
+<p>If starting the conversation was the hard part, <a href="../what-to-say-start-conversation-activity/">what to say to start a conversation at an activity</a> covers the step before this one.</p>`,
+      },
+      {
+        h2: 'Make the plan easy to say yes to',
+        html: `<p>The smaller the plan, the easier the yes. Someone who met you once is not yet deciding whether to be your friend; they are deciding whether an hour on Saturday sounds pleasant.</p>
+<ul>
+<li><strong>Keep it short and in the daytime:</strong> a coffee, a walk, the next session of the same activity.</li>
+<li><strong>Offer a group option</strong> when you can. “A few of us are going” takes the pressure off both of you.</li>
+<li><strong>Give a way out.</strong> “No worries if this week is full” makes it easier to answer honestly, whatever the answer is.</li>
+<li><strong>Meet in a public place</strong> the first few times, as with anyone new.</li>
+</ul>
+<p>The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> give formats that suit a second meeting, and <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a> covers the case where you already see each other every week.</p>`,
+      },
+      {
+        h2: 'If there is no answer',
+        html: `<p>Wait about a week, then send one lighter message: “Doing the same walk this Friday if you fancy it.” After that, stop, and do not try another channel. Two messages are an invitation; a third starts to feel like pressure, and nobody owes a reply to someone they met once.</p>
+<p>Silence can be about the other person’s week and not about you. You cannot know, so do not try to work it out. Stay friendly when you see them at the activity, and put your effort into the people who do answer. If the reply is a kind no, a short “No problem, see you at the next one” keeps things easy for both of you.</p>`,
+      },
+      {
+        h2: 'When you met through a group or an app',
+        html: `<p>A group makes following up simpler, because you do not need a phone number. A line in the group’s chat does the job: “Thanks for yesterday, same time next week?” It reaches everyone who came, and the people who want to see each other again say so.</p>
+<p>IRLY is one option among others built this way: an app to meet people who share your interests and do things together in real life, not a dating app. Joining an open community puts you in its chat, and members create activities with a date, a time and a neighbourhood, so proposing the next plan is one message away. It is free, on the App Store for iPhone and in the browser; the Android app is coming soon. A club’s or a class’s own group chat can play the same role. For the whole method, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is it too forward to message first?', a: 'No. Someone has to write first. A short message with a small plan that is easy to decline is an invitation, not pressure.' },
+      { q: 'What if I have forgotten their name?', a: 'Check the group chat, or ask the organiser. Failing that, say so lightly: “I am terrible with names, remind me of yours?” It is rarely taken badly.' },
+      { q: 'Should I follow up with everyone I spoke to?', a: 'No. Choose the one or two people you would really like to see again. A few follow-ups you mean are worth more than ten you send out of duty.' },
+      { q: 'How do I follow up if we did not swap numbers?', a: 'Go back to the same activity, or write in the group’s chat. You can also ask the organiser to pass on your message; do not ask them for someone’s number.' },
+    ],
+    cta: { title: 'Somewhere to suggest the next plan', body: 'Join a community around what you like and meet the same people again, in real life.', label: 'Join a community' },
+    related: [
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'What to say to start a conversation at an activity', path: 'blog/what-to-say-start-conversation-activity/' },
+      { label: 'From gym or class acquaintance to friend', path: 'blog/gym-class-acquaintance-to-friend/' },
+      { label: 'How often to see someone before they become a friend', path: 'blog/how-often-see-someone-become-friend/' },
+      { label: 'Saying yes to invitations without burning out', path: 'blog/say-yes-invitations-without-burning-out/' },
+      { label: 'Meet new people in Dubai: 15 group activities', path: 'dubai/group-activities/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-follow-up-after-meeting',
+    path: 'fr/blog/message-apres-rencontre-relancer/',
+    city: 'Dubaï',
+    published: '2026-12-02',
+    title: 'Relancer quelqu’un après une rencontre : quel message | IRLY',
+    description: 'Tu as rencontré quelqu’un avec qui le courant est passé. Quoi écrire, quand l’envoyer, comment proposer un second plan, et que faire sans réponse.',
+    h1: 'Relancer quelqu’un après une rencontre amicale : un message simple qui marche',
+    lead: 'Envoie un message court d’ici un jour ou deux : rappelle où vous vous êtes rencontrés, cite une chose de votre conversation, et propose un plan concret, facile à refuser. Une relance n’a besoin de rien d’autre, et c’est elle qui transforme une bonne discussion en deuxième rencontre.',
+    sections: [
+      {
+        h2: 'Pourquoi le deuxième message compte plus que la première discussion',
+        html: `<p>Une bonne conversation à un cours, un dîner ou une rencontre de groupe donne l’impression d’un début. Laissée telle quelle, elle n’en est en général pas un. Chacun retourne à une semaine chargée, chacun attend un peu l’autre, et trois semaines plus tard, écrire paraîtrait étrange.</p>
+<p>La relance a une seule mission : rendre possible une deuxième rencontre tant que la première est encore fraîche. Elle n’a pas besoin d’être brillante. Elle a besoin d’exister. L’amitié se construit en se revoyant, comme l’explique <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>, et le message est simplement ce qui inscrit la deuxième fois dans l’agenda.</p>`,
+      },
+      {
+        h2: 'Quand l’envoyer',
+        html: `<p>Le soir même ou le lendemain, c’est le plus simple : la personne se souvient de toi, et ton message se lit comme un geste sympathique, pas comme une surprise. Il n’y a pas d’autre règle. Si une semaine a passé, écris quand même en rappelant le contexte : « On s’est croisés à la sortie running de samedi, c’est moi qui te posais des questions sur ton voyage à Oman. »</p>
+<p>Ce qui rend une relance gênante, c’est rarement le moment. C’est un message qui ne demande rien (« Ravi de t’avoir rencontré ! ») et ne laisse à l’autre rien à répondre.</p>`,
+      },
+      {
+        h2: 'Quoi y mettre : trois parties courtes',
+        html: `<ul>
+<li><strong>Où vous vous êtes rencontrés.</strong> Quelques mots suffisent, et l’autre n’a pas à deviner qui lui écrit.</li>
+<li><strong>Un détail de la conversation.</strong> Le livre conseillé, le quartier où la personne emménage, la course qu’elle prépare. Cela montre que tu as écouté.</li>
+<li><strong>Une proposition concrète.</strong> Un jour, un lieu, une activité. « Il faudrait qu’on se fasse un truc un de ces jours » est poli et ne mène nulle part.</li>
+</ul>
+<p>Quelques exemples à adapter :</p>
+<ul>
+<li>« Salut Sara, c’est Tom, du padel. J’ai regardé le café dont tu parlais. On y prend un café samedi matin ? »</li>
+<li>« Content de t’avoir rencontrée hier soir. On est quelques-uns à faire la balade sur la plage vendredi à 19 h. Tu viens ? »</li>
+<li>« J’ai écouté le podcast que tu m’as conseillé, tu avais raison. Tu viens au cours la semaine prochaine ? »</li>
+</ul>
+<p>Si c’est d’engager la conversation qui était difficile, <a href="../quoi-dire-pour-lancer-une-conversation-activite/">quoi dire pour lancer une conversation pendant une activité</a> traite l’étape d’avant.</p>`,
+      },
+      {
+        h2: 'Rends le plan facile à accepter',
+        html: `<p>Plus le plan est petit, plus le oui est facile. Quelqu’un qui t’a vu une fois ne décide pas encore s’il veut être ton ami ; il décide si une heure samedi lui paraît agréable.</p>
+<ul>
+<li><strong>Fais court et en journée :</strong> un café, une balade, la prochaine séance de la même activité.</li>
+<li><strong>Propose une option à plusieurs</strong> quand c’est possible. « On y va à quelques-uns » enlève de la pression des deux côtés.</li>
+<li><strong>Laisse une porte de sortie.</strong> « Pas de souci si ta semaine est pleine » aide à répondre franchement, quelle que soit la réponse.</li>
+<li><strong>Retrouvez-vous dans un lieu public</strong> les premières fois, comme avec toute personne nouvelle.</li>
+</ul>
+<p>Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> donnent des formats adaptés à une deuxième rencontre, et <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> traite le cas où vous vous voyez déjà chaque semaine.</p>`,
+      },
+      {
+        h2: 'Si tu n’as pas de réponse',
+        html: `<p>Attends une semaine environ, puis envoie un seul message, plus léger : « Je refais la même balade vendredi si ça te dit. » Ensuite, arrête, sans essayer un autre canal. Deux messages sont une invitation ; un troisième commence à peser, et personne ne doit de réponse à quelqu’un qu’il a croisé une fois.</p>
+<p>Le silence peut tenir à la semaine de l’autre et pas à toi. Tu ne peux pas le savoir : inutile de chercher à l’interpréter. Reste chaleureux quand vous vous croisez à l’activité, et consacre ton énergie à celles et ceux qui répondent. Si la réponse est un non aimable, un bref « Pas de problème, à la prochaine » garde les choses simples pour vous deux.</p>`,
+      },
+      {
+        h2: 'Si vous vous êtes rencontrés par un groupe ou une application',
+        html: `<p>Un groupe simplifie la relance, parce que tu n’as pas besoin d’un numéro. Une ligne dans la discussion du groupe suffit : « Merci pour hier, même heure la semaine prochaine ? » Elle touche tous ceux qui étaient là, et ceux qui ont envie de se revoir le disent.</p>
+<p>IRLY est une option parmi d’autres construite ainsi : une application pour rencontrer des personnes qui partagent tes centres d’intérêt et faire des choses ensemble dans la vraie vie, pas une application de rencontres amoureuses. Rejoindre une communauté ouverte te place dans son chat, et les membres créent des activités avec une date, une heure et un quartier : proposer le prochain plan tient en un message. Elle est gratuite, disponible sur l’App Store pour iPhone et dans le navigateur ; l’application Android arrive bientôt. Le groupe de discussion d’un club ou d’un cours peut jouer le même rôle. Pour la méthode complète, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Est-ce trop direct d’écrire en premier ?', a: 'Non. Il faut bien que quelqu’un écrive en premier. Un message court, avec un plan modeste et facile à refuser, est une invitation, pas une pression.' },
+      { q: 'Et si j’ai oublié son prénom ?', a: 'Regarde la discussion du groupe, ou demande à l’organisateur. À défaut, dis-le avec légèreté : « Je suis nul avec les prénoms, tu me rappelles le tien ? » C’est rarement mal pris.' },
+      { q: 'Faut-il relancer toutes les personnes à qui j’ai parlé ?', a: 'Non. Choisis une ou deux personnes que tu as vraiment envie de revoir. Quelques relances sincères valent mieux que dix envoyées par devoir.' },
+      { q: 'Comment relancer si nous n’avons pas échangé nos numéros ?', a: 'Retourne à la même activité, ou écris dans la discussion du groupe. Tu peux aussi demander à l’organisateur de transmettre ton message ; ne lui demande pas le numéro de quelqu’un.' },
+    ],
+    cta: { title: 'Un endroit où proposer le prochain plan', body: 'Rejoins une communauté autour de ce que tu aimes et retrouve les mêmes personnes, en vrai.', label: 'Rejoindre une communauté' },
+    related: [
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Quoi dire pour lancer une conversation pendant une activité', path: 'fr/blog/quoi-dire-pour-lancer-une-conversation-activite/' },
+      { label: 'Salle de sport ou cours : faire d’une connaissance un ami', path: 'fr/blog/connaissance-sport-cours-devenir-ami/' },
+      { label: 'Combien de fois se voir avant de devenir amis', path: 'fr/blog/combien-de-fois-se-voir-pour-devenir-amis/' },
+      { label: 'Dire oui aux invitations sans s’épuiser', path: 'fr/blog/dire-oui-aux-invitations-sans-s-epuiser/' },
+      { label: '15 activités de groupe pour rencontrer du monde à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
     ],
   },
 ];
