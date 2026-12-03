@@ -12,7 +12,7 @@ import { Rail } from '@/components/cards/Blocks';
 import { ActivityTile, Carousel, fromEvent, fromSession, gridTile, HighlightCard, IdeaCard, PersonBubble, type Happening } from '@/components/cards/HomeCards';
 import { CommunityCard, PlaceCard } from '@/components/cards/ThingCards';
 import { useFrame } from '@/components/layout/AppFrame';
-import { Column, Content, contentWidth, WIDE_MIN } from '@/components/layout/wide';
+import { Column, columnsFor, Content, contentWidth, WIDE_MIN } from '@/components/layout/wide';
 import { HomeHeader } from '@/components/navigation/Headers';
 import { useTabBarSpace } from '@/components/navigation/TabBar';
 import { Chip, SectionHeader } from '@/components/ui/Controls';
@@ -34,7 +34,8 @@ import { HomeHero } from '@/features/home/HomeHero';
 import { HomeBackdrop } from '@/features/home/HomeBackdrop';
 import { GirlPortals } from '@/features/home/Portals';
 import { ExploreDoors } from '@/features/home/Explore';
-import { DiscoverCategories } from '@/features/home/HomeActivities';
+import { SpaceCards } from '@/features/home/SpaceCards';
+import { HomeFeed } from '@/features/home/HomeFeed';
 import { TodayStrip } from '@/features/engage/EngageUI';
 import { LiveStrip, useLiveFaces } from '@/features/live/LiveStrip';
 import { hasBackend } from '@/lib/supabase';
@@ -64,8 +65,9 @@ import { useGirlEntry } from '@/features/profile/girlEntry';
 
 /**
  * Home answers one question: "I just arrived. What can I do, and who can I
- * do it with?" It opens on the city itself (an immersive photo and the
- * question), then who is live, today's real plans, the one thing happening now, people, and a
+ * do it with?" It opens on the city itself (an immersive photo and a
+ * greeting), one door per space (IRLY Girl for women, Activities, Community,
+ * Networking), the news feed, then who is live, today's real plans, the one thing happening now, people, and a
  * rhythm of compositions (a big card, faces, rails, a grid of doors) so the
  * page never reads as a list of identical rows. What fits this moment of
  * the day leads; every category stays one tap away at the end.
@@ -273,12 +275,8 @@ export default function Home() {
           </ScrollReveal>
         ) : null;
       case 'categories':
-        // Every kind of plan, on its photo, right under the header (girls' plans counted in IRLY Girl).
-        return (
-          <ScrollReveal scrollY={scrollY} style={styles.section}>
-            <DiscoverCategories cityId={cityId} />
-          </ScrollReveal>
-        );
+        // Every kind of plan now sits behind one card, « IRLY Activities » (features/home/SpaceCards), which opens All categories.
+        return null;
       case 'featured':
         return featured ? (
           <ScrollReveal scrollY={scrollY} style={styles.section}>
@@ -512,6 +510,8 @@ export default function Home() {
             onHeight={setHeroMeasured}
             scrollY={scrollY}
             live={lives.length}
+            name={profile.name}
+            woman={profile.gender === 'woman'}
             onDestination={() => setSheet(true)}
             onLive={() => router.push('/live')}
           />
@@ -521,10 +521,21 @@ export default function Home() {
         <Content width={contentW}>
           <View style={wide ? styles.columns : undefined}>
             <Column width={mainW}>
+              {/* What IRLY is for, one door per space; then (after the search and who is live) the news feed; then everything else. */}
+              <Animated.View style={[styles.firstSection, arriveStyle]}>
+                <SpaceCards light={city.light} width={mainW} />
+              </Animated.View>
               {(wide ? shown : shown.slice(0, mounted))
                 .filter((key) => !wide || (!SIDE_SECTIONS.has(key) && key !== 'footer'))
                 .map((key) => (
-                  <Fragment key={key}>{section(key)}</Fragment>
+                  <Fragment key={key}>
+                    {section(key)}
+                    {key === 'search' ? (
+                      <View style={styles.feed}>
+                        <HomeFeed cityId={cityId} columns={wide ? columnsFor(mainW, 300, 14, 2) : 1} />
+                      </View>
+                    ) : null}
+                  </Fragment>
                 ))}
             </Column>
             {wide ? (
@@ -553,6 +564,7 @@ export default function Home() {
 const styles = StyleSheet.create({
   root: { flex: 1 },
   firstSection: { marginTop: space[3] },
+  feed: { marginTop: space[4] },
   section: { marginTop: space[9] },
   rows: { paddingHorizontal: space.gutter, gap: 10 },
   mine: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: radius.xl, borderWidth: StyleSheet.hairlineWidth * 2 },
