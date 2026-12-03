@@ -1,4 +1,4 @@
-import { t as tx, a11y } from '@/i18n';
+import { t as tx } from '@/i18n';
 import { memo } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Animated, {
@@ -44,6 +44,9 @@ type Props = {
   scrollY: SharedValue<number>;
   /** People live around you right now. */
   live: number;
+  /** The member's name on this phone (shown as written, never translated), and whether her profile is a woman's. */
+  name: string;
+  woman: boolean;
   onDestination: () => void;
   onLive: () => void;
 };
@@ -52,13 +55,14 @@ const WORD_STEP = 70;
 
 /**
  * The Home opens on the city itself (the fixed HomeBackdrop behind the
- * whole page: at night, the city at night) and the one question of the app.
+ * whole page: at night, the city at night) and a greeting: the member's
+ * first name, where she is, and in one sentence what IRLY is for her.
  *
- * Motion: the question arrives word by word, then the destination and the
+ * Motion: the greeting arrives word by word, then the destination and the
  * live line. Scrolling lifts and fades the words. Transforms and opacity
  * only; with Reduce Motion everything is simply there.
  */
-export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeight, scrollY, live, onDestination, onLive }: Props) {
+export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeight, scrollY, live, name, woman, onDestination, onLive }: Props) {
   const t = useTheme();
   const introDone = useIntro((s) => s.done);
   const reduced = useReducedMotion();
@@ -68,8 +72,13 @@ export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeigh
     transform: [{ translateY: interpolate(scrollY.value, [0, height * 0.42], [0, -28], Extrapolation.CLAMP) }],
   }));
 
-  const question = tx("What's happening around you?");
+  // The greeting: her first name, then what IRLY is for her (a woman's profile also has IRLY Girl).
+  const first = name.trim().split(/\s+/)[0];
+  const question = first ? tx('Hi {name}', { name: first }) : tx('Welcome to IRLY');
   const parts = question.split(' ');
+  const line = woman
+    ? tx('Meet new friends, discover IRLY Girl, plan your outings, join communities and grow your network.')
+    : tx('Meet new people, plan your activities, grow your network and connect with the expats of your city.');
   const after = 160 + parts.length * WORD_STEP;
 
   // The words sit right under the header (no empty band above them) and the hero is as tall as they are.
@@ -96,7 +105,7 @@ export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeigh
                 </Glass>
               </PressableScale>
             </Animated.View>
-            <View style={styles.title} accessible accessibilityRole="header" accessibilityLabel={a11y(question)}>
+            <View style={styles.title} accessible accessibilityRole="header" accessibilityLabel={question}>
               {parts.map((w, i) => (
                 <Animated.View
                   key={`${w}-${i}`}
@@ -109,6 +118,11 @@ export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeigh
                 </Animated.View>
               ))}
             </View>
+            <Animated.View entering={reduced || !introDone ? undefined : FadeIn.duration(motion.slow).delay(after)}>
+              <Text variant="body" tone="secondary" raw style={styles.line} testID="home-intro">
+                {line}
+              </Text>
+            </Animated.View>
             {live ? (
               <Animated.View entering={reduced || !introDone ? undefined : FadeIn.duration(motion.slow).delay(after + 120)} style={{ alignSelf: 'flex-start' }}>
                 <PressableScale haptic="select" scaleTo={0.97} onPress={onLive} style={styles.live} accessibilityLabel={tx('{n} people live right now. Open IRL', { n: live })}>
@@ -132,5 +146,6 @@ const styles = StyleSheet.create({
   hidden: { opacity: 0 },
   meta: { flexDirection: 'row', alignItems: 'center', gap: 6, height: 32, paddingHorizontal: 12, borderRadius: 16 },
   title: { flexDirection: 'row', flexWrap: 'wrap', maxWidth: 360 },
+  line: { maxWidth: 420 },
   live: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 4 },
 });
