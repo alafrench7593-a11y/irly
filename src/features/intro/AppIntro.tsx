@@ -10,6 +10,8 @@ import { useStore } from '@/state/store';
 import { useIntro } from './introStore';
 
 let played = false;
+// How long after the fade should have ended the curtain is taken away whatever happened.
+const CURTAIN_GRACE_MS = 400;
 
 /**
  * Entering IRLY. On every launch of a member's app: black, the dot
@@ -35,19 +37,23 @@ export function AppIntro() {
       return;
     }
     logo.set(withSpring(1, spring.cinematic));
+    const lifting = motion.emphasized + 120;
+    let removal: ReturnType<typeof setTimeout> | undefined;
     const t = setTimeout(() => {
       played = true;
       haptic('tap');
       // The Home starts its own entrance under the lifting curtain.
       finish();
-      lift.set(withTiming(1, { duration: motion.emphasized + 120, easing: ease.enter }));
-      curtain.set(
-        withTiming(0, { duration: motion.emphasized + 120, easing: ease.standard }, (fin) => {
-          if (fin) scheduleOnRN(setShow, false);
-        }),
-      );
+      lift.set(withTiming(1, { duration: lifting, easing: ease.enter }));
+      // Removed when the fade ends, finished or not: an interrupted fade left the black curtain on the screen.
+      curtain.set(withTiming(0, { duration: lifting, easing: ease.standard }, () => scheduleOnRN(setShow, false)));
+      // And by the clock: an animation that never runs (the app launched while not on screen) calls nothing back.
+      removal = setTimeout(() => setShow(false), lifting + CURTAIN_GRACE_MS);
     }, 1050);
-    return () => clearTimeout(t);
+    return () => {
+      clearTimeout(t);
+      clearTimeout(removal);
+    };
   }, [show, finish, curtain, logo, lift]);
 
   const curtainStyle = useAnimatedStyle(() => ({ opacity: curtain.value }));
