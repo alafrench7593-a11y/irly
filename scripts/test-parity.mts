@@ -45,7 +45,12 @@ for (const id of HOME_SECTIONS) check(home.includes(`case '${id}':`), `Home rend
 const gone = ['MomsView', 'GirlMessages', 'GirlModes', 'MatchCard', 'GirlMovingCard', 'GirlFeed', 'GirlPlans', 'KindRail'];
 for (const name of gone) check(!new RegExp(`\\b${name}\\b`).test(home), `Home has no Girl-only block ${name}`);
 const discoverGrid = (home.match(/<DiscoverCategories\b/g) ?? []).length;
-check(discoverGrid === 1, `one <DiscoverCategories> in the Home source (${discoverGrid})`);
+// Owner, 2026-12-03: the categories are no longer laid out on the Home; they sit behind the one « IRLY Activities » card, which opens All categories.
+check(discoverGrid === 0, `no <DiscoverCategories> grid on the Home (${discoverGrid})`);
+const cards = read('src/features/home/SpaceCards.tsx');
+check(/id: 'activities'[^\n]*route: '\/categories'/.test(cards), '« IRLY Activities » opens All categories');
+check(home.includes('<SpaceCards') && home.includes('<HomeFeed'), 'the Home shows the space cards and the news feed');
+check(/woman && !inGirl \? <Door card=\{GIRL\}/.test(cards), 'the IRLY Girl card is shown to women only');
 check(!/<ActivitiesByCategory\b/.test(home), 'no <ActivitiesByCategory> in the Home source');
 check(!/Find something to do|FindSomethingToDo/.test(home), 'no « Find something to do » block in the Home source');
 check((home.match(/<MemberActivities\b/g) ?? []).length === 1, 'one <MemberActivities> in the Home source');
