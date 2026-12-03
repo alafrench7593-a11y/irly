@@ -805,10 +805,10 @@ export const POSTS = [
         h2: 'Start from the week you already have',
         html: `<p>You do not need to add a second life to make friends. Many openings are already in your week; they only need one more step.</p>
 <ul>
-<li><strong>Work.</strong> A lunch with one colleague, then a plan outside the office. <a href="../make-friends-at-work-dubai/">Making friends at work in Dubai</a> covers how to do it without mixing everything.</li>
+<li><strong>Work.</strong> A lunch with one colleague, then a plan outside the office. <a href="../make-friends-at-work-dubai/">Making friends at work in Dubai</a> covers how to do it without blurring work and friendship.</li>
 <li><strong>The class or gym you already go to.</strong> Keeping the same session each week puts the same faces in front of you; <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a> gives the next steps.</li>
 <li><strong>Where you live.</strong> The building, the compound, the dog walk, the school gate if you have children: people you pass every day and have never spoken to.</li>
-<li><strong>Something you used to do.</strong> A sport or a hobby you dropped when work took over is a quick way back into a group.</li>
+<li><strong>Something you used to do.</strong> A sport or a hobby you dropped when work took over is an easy way back into a group.</li>
 </ul>
 <p>Pick one of these as your anchor and give it a couple of months before judging it.</p>`,
       },
@@ -827,24 +827,24 @@ export const POSTS = [
       },
       {
         h2: 'When your lives move at different speeds',
-        html: `<p>In your 30s, friends stop living the same week. One has a newborn, another travels for work, a third has just arrived and is free every evening. Friendships survive this when the plan adapts.</p>
+        html: `<p>In your 30s, friends often stop living the same week. One has a newborn, another travels for work, a third has just arrived and is free every evening. Friendships cope better when the plan adapts.</p>
 <ul>
-<li><strong>If they have young children and you do not:</strong> offer a breakfast, a walk with the pram or a visit at their place, and accept that the reply may take a day.</li>
-<li><strong>If you are the one with children:</strong> say what works (“Saturday before ten is easy for me”) rather than declining three times in a row.</li>
-<li><strong>If you are single among couples:</strong> suggest plans in a group, or one-to-one in the daytime, so nobody has to bring or leave a partner.</li>
-<li><strong>If they cancel often:</strong> it is often the calendar, not you. Keep the door open with a lighter plan, and keep building other circles alongside.</li>
+<li><strong>If they have young children and you do not:</strong> offer a breakfast, a walk with the pram or a visit to their place, and accept that the reply may take a day.</li>
+<li><strong>If you are the one with children:</strong> when you have to say no, add what does work (“Saturday before ten is easy for me”).</li>
+<li><strong>If you are single among couples:</strong> you do not have to wait for plans made for pairs. Invite one of them for a coffee or a class, and say you are happy to join group plans as you are.</li>
+<li><strong>If they cancel often:</strong> do not read it as a verdict on you; a full week is reason enough. Keep the door open with a lighter plan, and keep building other circles alongside.</li>
 </ul>
 <p>A short message a day or two after a good meeting keeps things moving; <a href="../follow-up-message-after-meeting-someone/">following up after meeting someone</a> shows what to write.</p>`,
       },
       {
         h2: 'Mix ages and life stages',
-        html: `<p>You do not need friends who are exactly your age or in exactly your situation. Single or in a couple, with or without children, a few years younger or older: shared interests matter more than matching lives. A mixed circle also means someone is free on the evenings when others are not. If it feels slow, that is normal; friendships take a few months of regular plans at any age. For more, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a> and, if quiet days weigh on you, <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>.</p>`,
+        html: `<p>You do not need friends who are exactly your age or in exactly your situation. Single or in a couple, with or without children, a few years younger or older: shared interests matter more than matching lives. A mixed circle also means someone is free on the evenings when others are not. If it feels slow, that is normal at any age: closeness comes from regular plans over time, not from one good evening. For more, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a> and, if quiet days weigh on you, <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>. If that weight is there most days, talking to a doctor or a mental health professional is a normal step.</p>`,
       },
     ],
     faq: [
-      { q: 'Is it harder to make friends in your 30s?', a: 'It takes more planning, not more luck. There is less unstructured time than at 20, so friendships need a fixed slot. People are no less open to them.' },
+      { q: 'Is it harder to make friends in your 30s?', a: 'It takes more planning, not more luck. There is less unstructured time than at 20, so friendships need a fixed slot. Many people are still open to new friends.' },
       { q: 'I work long hours. Where do I find the time?', a: 'Protect one slot a week as you would a meeting: an early session, a lunch, a Saturday morning. One plan you keep every week does more than three you cancel.' },
-      { q: 'My friends all have children and I do not, or the reverse. What can I do?', a: 'Keep them with plans that fit their week, and add one circle built around an interest, where life stage matters less.' },
+      { q: 'I have lived in Dubai for years and my circle has shrunk. Is it too late?', a: 'No. Say it as plainly as a newcomer would: “most of my friends have moved away and I am rebuilding”. Then start with one regular plan.' },
       { q: 'How long before I have a real circle?', a: 'There is no fixed time. With one regular plan a week, count in months rather than weeks; familiar faces come sooner than close friends.' },
     ],
     cta: { title: 'Busy week, little free time?', body: 'Find a regular activity that fits your schedule, with people who want to meet too, in real life.', label: 'Find my people' },
@@ -875,14 +875,14 @@ export const POSTS = [
       },
       {
         h2: 'Pars de la semaine que tu as déjà',
-        html: `<p>Pas besoin d’ajouter une deuxième vie pour te faire des amis. Beaucoup d’ouvertures sont déjà dans ta semaine ; il leur manque juste une étape.</p>
+        html: `<p>Pas besoin d’ajouter une deuxième vie pour te faire des amis. Beaucoup d’occasions sont déjà dans ta semaine ; il ne leur manque qu’un pas de plus.</p>
 <ul>
 <li><strong>Le travail.</strong> Un déjeuner avec un collègue, puis un plan en dehors du bureau. <a href="../amis-au-travail-dubai/">Se faire des amis au travail à Dubaï</a> explique comment faire sans tout mélanger.</li>
-<li><strong>Le cours ou la salle où tu vas déjà.</strong> Garder la même séance chaque semaine met les mêmes visages devant toi ; <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> donne la suite.</li>
+<li><strong>Le cours ou la salle où tu vas déjà.</strong> Garder la même séance chaque semaine te fait recroiser les mêmes visages ; <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> explique la suite.</li>
 <li><strong>Là où tu habites.</strong> L’immeuble, la résidence, la promenade du chien, la sortie de l’école si tu as des enfants : des gens que tu croises tous les jours sans leur avoir jamais parlé.</li>
-<li><strong>Quelque chose que tu faisais avant.</strong> Un sport ou un loisir abandonné quand le travail a pris le dessus est un moyen rapide de retrouver un groupe.</li>
+<li><strong>Quelque chose que tu faisais avant.</strong> Un sport ou un loisir abandonné quand le travail a pris le dessus est un moyen simple de retrouver un groupe.</li>
 </ul>
-<p>Choisis l’un d’eux comme point d’ancrage et laisse-lui deux ou trois mois avant de le juger.</p>`,
+<p>Choisis-en un comme point d’ancrage et laisse-lui un ou deux mois avant de le juger.</p>`,
       },
       {
         h2: 'Choisis des plans compatibles avec une vie chargée',
@@ -899,24 +899,24 @@ export const POSTS = [
       },
       {
         h2: 'Quand vos vies n’avancent pas au même rythme',
-        html: `<p>Dans la trentaine, les amis cessent de vivre la même semaine. L’un a un nouveau-né, l’autre voyage pour son travail, un troisième vient d’arriver et est libre tous les soirs. Les amitiés tiennent quand le plan s’adapte.</p>
+        html: `<p>Dans la trentaine, tes amis n’ont souvent plus la même semaine que toi. L’un a un nouveau-né, l’autre voyage pour son travail, un troisième vient d’arriver et est libre tous les soirs. Les amitiés tiennent mieux quand le plan s’adapte.</p>
 <ul>
 <li><strong>Si la personne a de jeunes enfants et pas toi :</strong> propose un petit-déjeuner, une balade avec la poussette ou une visite chez elle, et accepte que la réponse mette un jour à venir.</li>
-<li><strong>Si c’est toi qui as des enfants :</strong> dis ce qui marche (« le samedi avant dix heures, c’est facile pour moi ») plutôt que de refuser trois fois de suite.</li>
-<li><strong>Si tu es célibataire au milieu de couples :</strong> propose des plans à plusieurs, ou à deux en journée, pour que personne n’ait à amener ou à laisser son conjoint.</li>
-<li><strong>Si la personne annule souvent :</strong> c’est souvent l’agenda, pas toi. Laisse la porte ouverte avec un plan plus léger, et continue de construire d’autres cercles à côté.</li>
+<li><strong>Si c’est toi qui as des enfants :</strong> quand tu dois dire non, ajoute ce qui marche (« le samedi avant dix heures, c’est facile pour moi »).</li>
+<li><strong>Si tu es célibataire au milieu de couples :</strong> pas besoin d’attendre des plans pensés pour deux. Invite l’un d’eux pour un café ou un cours, et dis que tu viens volontiers aux plans de groupe tel(le) que tu es.</li>
+<li><strong>Si la personne annule souvent :</strong> n’y vois pas un jugement sur toi ; une semaine pleine suffit à l’expliquer. Laisse la porte ouverte avec un plan plus léger, et continue de construire d’autres cercles à côté.</li>
 </ul>
 <p>Un message court un jour ou deux après une bonne rencontre entretient l’élan ; <a href="../message-apres-rencontre-relancer/">relancer quelqu’un après une rencontre</a> montre quoi écrire.</p>`,
       },
       {
         h2: 'Mélange les âges et les étapes de vie',
-        html: `<p>Pas besoin d’amis qui ont exactement ton âge ou vivent exactement ta situation. Célibataire ou en couple, avec ou sans enfants, quelques années de plus ou de moins : les centres d’intérêt communs comptent plus que des vies identiques. Un cercle varié, c’est aussi quelqu’un de disponible les soirs où les autres ne le sont pas. Si ça te paraît lent, c’est normal : à tout âge, une amitié demande quelques mois de plans réguliers. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> et, si les journées calmes te pèsent, <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>.</p>`,
+        html: `<p>Pas besoin d’amis qui ont exactement ton âge ou vivent exactement ta situation. Célibataire ou en couple, avec ou sans enfants, quelques années de plus ou de moins : les centres d’intérêt communs comptent plus que des vies identiques. Un cercle varié, c’est aussi quelqu’un de disponible les soirs où les autres ne le sont pas. Si ça te paraît lent, c’est normal à tout âge : la proximité vient de plans réguliers dans la durée, pas d’une seule bonne soirée. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> et, si les journées calmes te pèsent, <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>. Si ce poids est là presque tous les jours, en parler à un médecin ou à un professionnel de santé mentale est une démarche normale.</p>`,
       },
     ],
     faq: [
-      { q: 'Est-il plus difficile de se faire des amis à 30 ans ?', a: 'Cela demande plus d’organisation, pas plus de chance. On a moins de temps libre non prévu qu’à 20 ans, donc une amitié a besoin d’un créneau fixe. Les gens n’y sont pas moins ouverts.' },
+      { q: 'Est-ce plus difficile de se faire des amis à 30 ans ?', a: 'Ça demande plus d’organisation, pas plus de chance. On a moins de temps libre improvisé qu’à 20 ans, donc une amitié a besoin d’un créneau fixe. Beaucoup de gens restent ouverts à de nouvelles amitiés.' },
       { q: 'Je travaille beaucoup. Où trouver le temps ?', a: 'Protège un créneau par semaine comme tu protégerais une réunion : une séance tôt le matin, un déjeuner, un samedi matin. Un plan tenu chaque semaine fait plus que trois plans annulés.' },
-      { q: 'Tous mes amis ont des enfants et pas moi, ou l’inverse. Que faire ?', a: 'Garde-les avec des plans adaptés à leur semaine, et ajoute un cercle construit autour d’un centre d’intérêt, où l’étape de vie compte moins.' },
+      { q: 'Je vis à Dubaï depuis des années et mon cercle s’est réduit. Est-ce trop tard ?', a: 'Non. Dis-le aussi simplement qu’un nouvel arrivant : « la plupart de mes amis sont partis et je reconstruis ». Puis commence par un plan régulier.' },
       { q: 'Combien de temps avant d’avoir un vrai cercle ?', a: 'Il n’y a pas de délai fixe. Avec un plan régulier par semaine, compte en mois plutôt qu’en semaines ; les visages familiers viennent plus vite que les amis proches.' },
     ],
     cta: { title: 'Semaine chargée, peu de temps libre ?', body: 'Trouve une activité régulière qui colle à ton emploi du temps, avec des gens qui veulent aussi se rencontrer, en vrai.', label: 'Trouver mes gens' },
