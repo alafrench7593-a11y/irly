@@ -8,6 +8,7 @@ import * as SecureStore from 'expo-secure-store';
 import { useEffect, useRef, useState } from 'react';
 import { AppState, Platform } from 'react-native';
 import { useAccount, useAuthStatus } from '@/features/auth/account';
+import { useIntro } from '@/features/intro/introStore';
 import { openNotification, readNotification } from '@/features/notifications/open';
 import { dateLocale, useLang, type Lang } from '@/i18n';
 import { supabase } from '@/lib/supabase';
@@ -329,6 +330,9 @@ export async function askPushInContext(lang: Lang = dateLocale() === 'fr-FR' ? '
   await registerPush(lang, true).catch(() => undefined);
 }
 
+// The longest a tapped notification waits for the app to be on screen with its entrance played.
+const TAP_WAIT_MAX_MS = 3000;
+
 /** A phone notification tapped, waiting to be opened: its screen, and the notification it tells (when the server says). */
 type Tapped = { url: string | null; id: string | null };
 
@@ -437,12 +441,32 @@ export function usePush() {
     return () => sub.remove();
   }, []);
 
-  // Opened once the stored session is known (a cold start reads it first): the latest tap wins.
+  // The app is on screen (a tap is heard while it is still coming back from the background).
+  const [active, setActive] = useState(() => AppState.currentState === 'active');
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (s) => setActive(s === 'active'));
+    return () => sub.remove();
+  }, []);
+  const introDone = useIntro((s) => s.done);
+  const overdue = useRef(false);
+
+  // Opened once the stored session is known (a cold start reads it first), the app is on screen and
+  // its entrance has played: a page pushed before that opened under the black curtain or on a
+  // screen still in the background, and stayed black. The latest tap wins.
   useEffect(() => {
     if (!taps || auth === 'unknown') return;
+    if (!(active && introDone) && !overdue.current) {
+      // Never held for good: after a few seconds it opens anyway.
+      const timer = setTimeout(() => {
+        overdue.current = true;
+        setTaps((n) => n + 1);
+      }, TAP_WAIT_MAX_MS);
+      return () => clearTimeout(timer);
+    }
+    overdue.current = false;
     const next = waiting.current.splice(0).pop();
     // Signed out: a tap on a notification of the account that left opens nothing (its pages are private).
     if (auth !== 'in') return;
     if (next) void openTapped(next, uid).catch(() => router.push((next.url ?? '/notifications') as never));
-  }, [taps, auth, uid]);
+  }, [taps, auth, uid, active, introDone]);
 }
