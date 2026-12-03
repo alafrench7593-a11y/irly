@@ -66,8 +66,8 @@ import { useGirlEntry } from '@/features/profile/girlEntry';
 /**
  * Home answers one question: "I just arrived. What can I do, and who can I
  * do it with?" It opens on the city itself (an immersive photo and a
- * greeting), one door per space (IRLY Girl for women, Activities, Community,
- * Networking), the news feed, then who is live, today's real plans, the one thing happening now, people, and a
+ * greeting), who is live and the news feed, one door per space (IRLY Girl
+ * for women, Activities, Community, Networking), then who is live, today's real plans, the one thing happening now, people, and a
  * rhythm of compositions (a big card, faces, rails, a grid of doors) so the
  * page never reads as a list of identical rows. What fits this moment of
  * the day leads; every category stays one tap away at the end.
@@ -512,6 +512,7 @@ export default function Home() {
             live={lives.length}
             name={profile.name}
             woman={profile.gender === 'woman'}
+            visiting={profile.types.includes('tourist')}
             onDestination={() => setSheet(true)}
             onLive={() => router.push('/live')}
           />
@@ -521,19 +522,23 @@ export default function Home() {
         <Content width={contentW}>
           <View style={wide ? styles.columns : undefined}>
             <Column width={mainW}>
-              {/* What IRLY is for, one door per space; then (after the search and who is live) the news feed; then everything else. */}
-              <Animated.View style={[styles.firstSection, arriveStyle]}>
-                <SpaceCards light={city.light} width={mainW} />
-              </Animated.View>
+              {/* The search and who is live, the news feed right under them, then one door per space, then everything else. */}
               {(wide ? shown : shown.slice(0, mounted))
                 .filter((key) => !wide || (!SIDE_SECTIONS.has(key) && key !== 'footer'))
                 .map((key) => (
                   <Fragment key={key}>
-                    {section(key)}
+                    {/* Members' plans sit right under the feed (owner's rule, 3 Dec 2026), not at their old place. */}
+                    {key === 'members' && shown.includes('search') ? null : section(key)}
                     {key === 'search' ? (
-                      <View style={styles.feed}>
-                        <HomeFeed cityId={cityId} columns={wide ? columnsFor(mainW, 300, 14, 2) : 1} />
-                      </View>
+                      <>
+                        <View style={styles.feed}>
+                          <HomeFeed cityId={cityId} columns={wide ? columnsFor(mainW, 300, 14, 2) : 1} />
+                        </View>
+                        {shown.includes('members') ? section('members') : null}
+                        <View style={styles.spaces}>
+                          <SpaceCards light={city.light} width={mainW} />
+                        </View>
+                      </>
                     ) : null}
                   </Fragment>
                 ))}
@@ -565,6 +570,7 @@ const styles = StyleSheet.create({
   root: { flex: 1 },
   firstSection: { marginTop: space[3] },
   feed: { marginTop: space[4] },
+  spaces: { marginTop: space[6] },
   section: { marginTop: space[9] },
   rows: { paddingHorizontal: space.gutter, gap: 10 },
   mine: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: radius.xl, borderWidth: StyleSheet.hairlineWidth * 2 },

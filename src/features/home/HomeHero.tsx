@@ -47,6 +47,8 @@ type Props = {
   /** The member's name on this phone (shown as written, never translated), and whether her profile is a woman's. */
   name: string;
   woman: boolean;
+  /** She or he said « Tourist » at sign-up: here for a short stay. */
+  visiting: boolean;
   onDestination: () => void;
   onLive: () => void;
 };
@@ -62,7 +64,7 @@ const WORD_STEP = 70;
  * live line. Scrolling lifts and fades the words. Transforms and opacity
  * only; with Reduce Motion everything is simply there.
  */
-export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeight, scrollY, live, name, woman, onDestination, onLive }: Props) {
+export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeight, scrollY, live, name, woman, visiting, onDestination, onLive }: Props) {
   const t = useTheme();
   const introDone = useIntro((s) => s.done);
   const reduced = useReducedMotion();
@@ -76,7 +78,12 @@ export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeigh
   const first = name.trim().split(/\s+/)[0];
   const question = first ? tx('Hi {name}', { name: first }) : tx('Welcome to IRLY');
   const parts = question.split(' ');
-  const line = woman
+  // A visitor (« Tourist » at sign-up) reads what IRLY does for a short stay; everyone else, for life here.
+  const line = visiting
+    ? woman
+      ? tx('Here for a few days? See what is on this week, join an outing, discover IRLY Girl and meet people who live in {city}.', { city: city.name })
+      : tx('Here for a few days? See what is on this week, join an outing and meet people who live in {city}.', { city: city.name })
+    : woman
     ? tx('Meet new friends, discover IRLY Girl, plan your outings, join communities and grow your network.')
     : tx('Meet new people, plan your activities, grow your network and connect with the expats of your city.');
   const after = 160 + parts.length * WORD_STEP;

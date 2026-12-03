@@ -199,11 +199,15 @@ async function main() {
   });
   await sql(`update public.profiles set city_id = 'bali' where id = '${uid}'`);
   await setCity('bali', 'bali');
-  // Match IRLY is not open yet (src/lib/features.ts): the bar button (« Soon » while it is
-  // closed) must lead to its coming-soon page, which says so, not to a list of people.
-  await check('Match IRLY in the bar opens its coming-soon page', '/', ['Match IRLY is not open yet', 'Tell me when it opens'], async () => {
-    await page.getByRole('button', { name: /^(Match IRLY|Match IRLY is coming soon|Soon: IRLY Match, coming soon)$/ }).first().click();
+  // Match IRLY is not open yet (src/lib/features.ts): its disc is hidden from the bar
+  // (owner's rule, 3 Dec 2026) and /match itself still says it is coming soon, not a list of people.
+  await check('Match IRLY is hidden from the bar while it is closed', '/', ['Live Bali'], async () => {
+    // The bar is drawn with Home's content: wait for it, then look for the disc.
+    await page.getByText('Live Bali', { exact: false }).filter({ visible: true }).first().waitFor({ timeout: 15000 });
+    const discs = await page.getByRole('button', { name: /^(Match IRLY|Match IRLY is coming soon|Soon: IRLY Match, coming soon)$/ }).count();
+    if (discs) throw new Error(`the Match IRLY disc is still in the bar (${discs})`);
   });
+  await check('/match shows its coming-soon page', '/match', ['Match IRLY is not open yet', 'Tell me when it opens']);
   await check('Home shows Live Bali', '/', ['Live Bali']);
   // Speed: Home's first content, from a full page load (the bundle, the session, the first reads).
   await verifyHomeSpeed();
