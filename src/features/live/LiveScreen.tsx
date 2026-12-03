@@ -338,7 +338,7 @@ function FriendsLiveNow({ stacked = false }: { stacked?: boolean }) {
  * community post here IS the community's: same likes, comments, removal).
  */
 /** On the Home, the feed arrives a few posts at a time (« Show more » draws the next ones). */
-const HOME_FIRST = 4;
+const HOME_FIRST = 3;
 const HOME_STEP = 4;
 
 /**

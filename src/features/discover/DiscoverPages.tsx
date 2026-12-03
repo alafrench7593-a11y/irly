@@ -128,8 +128,11 @@ export function PeoplePage({ cityId, scrollY, top, bottom }: PageProps) {
   // Match IRLY, or IRLY Match in IRLY Girl (each says « coming soon » itself while closed).
   const matchOpen = inGirl ? FEATURES.girlMatch : FEATURES.matchIrly;
   const matchHref = (intent: Intent) => (inGirl ? '/girl/match' : `/match?intent=${intent}`);
+  // Owner's rule, 3 Dec 2026: while Match IRLY is closed, its doors are hidden here (IRLY Girl keeps its own).
+  const hideMatch = !matchOpen && !inGirl;
   return (
     <PageScroll scrollY={scrollY} top={top} bottom={bottom}>
+      {hideMatch ? null : (
       <ScrollReveal scrollY={scrollY} style={styles.first}>
         <View style={{ paddingHorizontal: space.gutter }}>
           <PressableScale
@@ -157,7 +160,9 @@ export function PeoplePage({ cityId, scrollY, top, bottom }: PageProps) {
           </PressableScale>
         </View>
       </ScrollReveal>
+      )}
 
+      {hideMatch ? null : (
       <ScrollReveal scrollY={scrollY} style={styles.section}>
         <SectionHeader overline={matchOpen ? 'Who do you want to meet?' : inGirl ? 'IRLY Match · Coming soon' : 'Match IRLY · Coming soon'} title="Find your people" />
         <View style={styles.grid}>
@@ -186,8 +191,9 @@ export function PeoplePage({ cityId, scrollY, top, bottom }: PageProps) {
           })}
         </View>
       </ScrollReveal>
+      )}
 
-      <ScrollReveal scrollY={scrollY} style={styles.section}>
+      <ScrollReveal scrollY={scrollY} style={hideMatch ? styles.first : styles.section}>
         {/* "See all" is Match IRLY (IRLY Match in IRLY Girl): only once it is open (src/lib/features.ts). */}
         <SectionHeader
           overline="Best matches"

@@ -35,7 +35,10 @@ const TABS: Record<string, { label: string; icon: IconName }> = {
  * left of every tab root, Settings at its top right.
  * Creating (activity, event, post, live, community) starts from Create on Home.
  */
-const SLOTS = ['index', 'discover', 'live', 'match', 'network', 'profile'] as const;
+const ALL_SLOTS = ['index', 'discover', 'live', 'match', 'network', 'profile'] as const;
+// Owner's rule, 3 Dec 2026: while Match IRLY is closed (src/lib/features.ts) its disc is
+// not shown at all; the other slots share the bar. /match and its links stay as they are.
+const SLOTS = ALL_SLOTS.filter((slot) => slot !== 'match' || FEATURES.matchIrly);
 const MATCH_AT = SLOTS.indexOf('match');
 
 /** Where each slot sits: the same width for every slot, so the icons are evenly spaced. */
@@ -174,6 +177,7 @@ function FloatingBar({ state, navigation }: BottomTabBarProps) {
             );
           })}
         </Glass>
+        {MATCH_AT >= 0 ? (
         <View style={[styles.irlSlot, { left: frames[MATCH_AT].x, width: frames[MATCH_AT].w }]} pointerEvents="box-none">
           <MatchButton
             width={frames[MATCH_AT].w}
@@ -183,6 +187,7 @@ function FloatingBar({ state, navigation }: BottomTabBarProps) {
             }}
           />
         </View>
+        ) : null}
       </View>
     </>
   );

@@ -1892,6 +1892,8 @@ export const fr: Record<string, string> = {
   'Just arrived': 'Tout juste arrivée',
   'Living in Bali': 'Vit à Bali',
   'Visiting': 'De passage',
+  'Here for a few days? See what is on this week, join an outing, discover IRLY Girl and meet people who live in {city}.': 'De passage quelques jours ? Regarde ce qui se passe cette semaine, rejoins une sortie, découvre IRLY Girl et rencontre des personnes qui vivent à {city}.',
+  'Here for a few days? See what is on this week, join an outing and meet people who live in {city}.': 'De passage quelques jours ? Regarde ce qui se passe cette semaine, rejoins une sortie et rencontre des personnes qui vivent à {city}.',
   'friends': 'des amies',
   'activities': 'activités',
   'travel companions': 'des compagnes de voyage',
