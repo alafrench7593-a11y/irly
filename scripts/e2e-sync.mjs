@@ -719,8 +719,10 @@ async function main() {
   // ───────── Friends = mutual follows, end to end, default settings (no shortcut): Wes and Xan are new ─────────
   // Since 2026-11-06 there is no friend request: following each other makes two members
   // friends (migration 20261110500000), an unfollow by either ends it. Two real browsers:
-  // Uma (page) follows Wes (wesPage); nobody's "who can message me" is changed.
+  // Uma (page) follows Wes (wesPage). Wes chose « friends only » for her messages: since
+  // 20261204000000_irly_open_messages the default lets every member write, so the follow-back path is hers by choice.
   const wes = await createWoman('Wes');
+  await sql(`insert into public.safety_settings (user_id, who_can_message) values ('${wes.id}', 'friends') on conflict (user_id) do update set who_can_message = 'friends'`);
   const xan = await createWoman('Xan');
   const xanSb = createClient(URL_, KEY, { auth: { persistSession: false, autoRefreshToken: false } });
   must(await xanSb.auth.signInWithPassword({ email: xan.email, password: PASSWORD }));
@@ -730,7 +732,7 @@ async function main() {
   await step('Wes\'s profile: Follow, no Add friend; Message disabled and it says how (follow each other)', async () => {
     await page.goto(`${BASE}/person/${wes.id}`);
     await page.getByRole('button', { name: 'Follow', exact: true }).waitFor({ timeout: 20000 });
-    await visible(page, 'Follow each other to send Wes a message.');
+    await visible(page, 'Wes only accepts messages from friends. Follow each other to write.');
     const addFriend = await page.getByRole('button', { name: /Add friend|Accept friend/ }).count();
     return addFriend === 0 && (await page.getByRole('button', { name: 'Message', exact: true }).isDisabled());
   });
@@ -753,7 +755,7 @@ async function main() {
   await step('… still "You follow" for Uma after a reload (from the server); Message still waits for a follow back', async () => {
     await page.reload();
     await page.getByRole('button', { name: 'You follow', exact: true }).waitFor({ timeout: 20000 });
-    await visible(page, 'Follow each other to send Wes a message.');
+    await visible(page, 'Wes only accepts messages from friends. Follow each other to write.');
     return page.getByRole('button', { name: 'Message', exact: true }).isDisabled();
   });
   await step('Wes follows back from Uma\'s profile → friends on the server; Uma is told; Uma\'s open profile of Wes lets her write, no reload', async () => {

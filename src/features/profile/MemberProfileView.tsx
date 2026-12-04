@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { AdminBadge } from '@/features/admin/StaffBadge';
 import { useRef, useState } from 'react';
-import { ActivityIndicator, Share, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, Image, Share, StyleSheet, View } from 'react-native';
 import Animated, { FadeIn, FadeInDown, useAnimatedScrollHandler, useReducedMotion, useSharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ProfileColumns, useProfileSplit } from '@/components/layout/ProfileColumns';
@@ -23,7 +23,8 @@ import { blockUser } from '@/features/moderation/moderation';
 import { openReport } from '@/features/moderation/reportStore';
 import { useSignedLinks } from '@/features/server/media';
 import { PostMedia } from '@/features/posts/PostMedia';
-import { useVerified } from '@/features/verify/verify';
+import { addProfilePhotos, MAX_PHOTOS, removeProfilePhoto, useVerified } from '@/features/verify/verify';
+import { openPhoto } from '@/features/photo/photoViewer';
 import { BadgesRow } from '@/features/engage/EngageUI';
 import { removePost } from '@/features/posts/posts';
 import { confirm } from '@/lib/confirm';
@@ -48,12 +49,14 @@ import { useStore } from '@/state/store';
 import { MyRecap } from './MyRecap';
 import {
   inSpace,
+  myPhotoPaths,
   openDirect,
   setFollow,
   useMemberActivities,
   useMemberLives,
   useMemberPosts,
   useMemberProfile,
+  useProfilePhotos,
   type MemberCommunity,
   type MemberProfile,
   type ProfileActivity,
@@ -97,6 +100,7 @@ export function MemberProfileView({ userId, own = false }: { userId: string; own
   const onScroll = useAnimatedScrollHandler((e) => {
     scrollY.set(e.contentOffset.y);
   });
+  const faceRef = useRef<View>(null);
   const back = () => (router.canGoBack() ? router.back() : router.replace('/messages'));
   const onBack = own ? undefined : back;
 
@@ -218,7 +222,14 @@ export function MemberProfileView({ userId, own = false }: { userId: string; own
           side={
             <View style={styles.identity}>
               <Animated.View entering={reduced ? undefined : enter.pop(0)} style={[styles.ring, { borderColor: t.c.bg, boxShadow: t.shadow.float }]}>
-                <Avatar name={p.firstName} hue={hueOf(p.id)} size={96} photo={photo} userId={p.id} verified={verified} />
+                {/* A real picture opens full screen; an IRLY avatar or initials have nothing bigger to show. */}
+                {photo && /^https?:/.test(photo) ? (
+                  <PressableScale ref={faceRef} haptic="select" scaleTo={0.96} onPress={() => openWhole(photo, faceRef)} accessibilityRole="imagebutton" accessibilityLabel={tx('View {name}’s photo full screen', { name: p.firstName })} testID="profile-face">
+                    <Avatar name={p.firstName} hue={hueOf(p.id)} size={96} photo={photo} userId={p.id} verified={verified} />
+                  </PressableScale>
+                ) : (
+                  <Avatar name={p.firstName} hue={hueOf(p.id)} size={96} photo={photo} userId={p.id} verified={verified} />
+                )}
               </Animated.View>
               <Animated.View entering={reduced ? undefined : enter.rise(1)} style={{ alignItems: 'center', gap: 2 }}>
                 <Text variant="displayL" align="center" raw>
@@ -275,6 +286,8 @@ export function MemberProfileView({ userId, own = false }: { userId: string; own
                   {tr('Speaks {langs}', { langs: languageList(p.languages, true) })}
                 </Text>
               ) : null}
+
+              {p.visible ? <ProfilePhotos userId={p.id} main={p.photo} own={p.isMe} verified={verified} firstName={p.firstName} /> : null}
 
               <Animated.View entering={reduced ? undefined : enter.rise(2)} style={[styles.counts, { borderColor: t.c.line }]}>
                 <Count n={p.followers} label="Followers" onPress={lists('followers')} />
@@ -402,6 +415,87 @@ export function MemberProfileView({ userId, own = false }: { userId: string; own
   );
 }
 
+/* ───────── Photos ───────── */
+
+/** Opens a picture full screen at its own proportions (nothing cropped), out of the frame it sits in. */
+function openWhole(uri: string, ref: React.RefObject<View | null>) {
+  Image.getSize(
+    uri,
+    (w, h) => openPhoto(w && h ? { uri, ratio: w / h } : { uri }, ref),
+    () => openPhoto({ uri }, ref),
+  );
+}
+
+const TILE = 76;
+
+/**
+ * The photos a member added to their profile, after the main picture: each
+ * opens full screen. On your own profile: add photos of you (six in all)
+ * and remove one. The server decides who reads them (whoever may see the
+ * whole profile) and the files follow the same rule.
+ */
+function ProfilePhotos({ userId, main, own, verified, firstName }: { userId: string; main: string | null; own: boolean; verified: boolean; firstName: string }) {
+  const t = useTheme();
+  const { paths } = useProfilePhotos(userId);
+  const more = paths.filter((x) => x !== main);
+  const links = useSignedLinks('profile-photos', more);
+  const [busy, setBusy] = useState(false);
+  const room = own && paths.length < MAX_PHOTOS;
+  if (!more.length && !own) return null;
+
+  const run = async (work: () => Promise<void>, done?: string) => {
+    if (busy) return;
+    setBusy(true);
+    try {
+      await work();
+      if (done) toast(done, 'check', 'brand');
+    } catch (e) {
+      toast(e instanceof Error ? e.message : 'Try again', 'x', 'live');
+    } finally {
+      setBusy(false);
+    }
+  };
+  const pick = () => run(async () => addProfilePhotos(await myPhotoPaths()));
+  // A verified profile: a photo nobody reviewed takes the badge off until IRLY has checked it (server rule), so say it first.
+  const add = () => (verified ? confirm('A new photo is checked by IRLY again: your verified badge comes back once it is reviewed. Add photos?', pick, 'Add photos') : pick());
+  const remove = (path: string) => confirm('Remove this photo from your profile?', () => run(async () => removeProfilePhoto(await myPhotoPaths(), path), 'Photo removed'), 'Remove');
+
+  return (
+    <View style={styles.photos} testID="profile-photos">
+      {more.map((path, i) => (
+        <PhotoTile key={path} uri={links[path]} label={tx('Photo {n} of {name}. Opens full screen', { n: i + 2, name: firstName })} onRemove={own ? () => remove(path) : undefined} />
+      ))}
+      {room ? (
+        <PressableScale haptic="select" scaleTo={0.95} onPress={add} disabled={busy} style={[styles.photoTile, styles.photoAdd, { borderColor: t.c.lineStrong }]} accessibilityRole="button" accessibilityLabel={tx('Add photos of you')} testID="profile-photos-add">
+          {busy ? <ActivityIndicator color={t.c.textSecondary} /> : <Icon name="plus" size={22} color={t.c.textSecondary} />}
+        </PressableScale>
+      ) : null}
+      {own && !more.length ? (
+        <Text variant="caption" tone="tertiary" style={{ alignSelf: 'center', maxWidth: 200 }}>
+          Add photos of you: members see them on your profile.
+        </Text>
+      ) : null}
+    </View>
+  );
+}
+
+function PhotoTile({ uri, label, onRemove }: { uri: string | undefined; label: string; onRemove?: () => void }) {
+  const t = useTheme();
+  const ref = useRef<View>(null);
+  return (
+    <View>
+      <PressableScale ref={ref} haptic="select" scaleTo={0.95} disabled={!uri} onPress={() => uri && openWhole(uri, ref)} style={[styles.photoTile, { backgroundColor: t.c.overlay }]} accessibilityRole="imagebutton" accessibilityLabel={label} testID="profile-photo">
+        {uri ? <Photo visual={{ photo: 'meeting', uri }} light="dubai" width={240} style={StyleSheet.absoluteFill} /> : null}
+      </PressableScale>
+      {onRemove ? (
+        <PressableScale haptic="select" onPress={onRemove} hitSlop={8} style={[styles.photoRemove, { backgroundColor: t.c.bg, borderColor: t.c.line }]} accessibilityRole="button" accessibilityLabel={tx('Remove this photo')}>
+          <Icon name="x" size={12} color={t.c.text} />
+        </PressableScale>
+      ) : null}
+    </View>
+  );
+}
+
 /* ───────── Follow and message (someone else's profile) ───────── */
 
 /**
@@ -430,7 +524,8 @@ function Actions({ p, busy, onFollow, onMessage }: { p: MemberProfile; busy: str
       </View>
       {!p.canMessage ? (
         <Text variant="caption" tone="tertiary" align="center">
-          {mutual ? tx('{name} does not accept private messages right now.', { name: p.firstName }) : tx('Follow each other to send {name} a message.', { name: p.firstName })}
+          {/* Members write to each other without being friends; « friends only » is a choice she made in Settings. */}
+          {mutual ? tx('{name} does not accept private messages right now.', { name: p.firstName }) : tx('{name} only accepts messages from friends. Follow each other to write.', { name: p.firstName })}
         </Text>
       ) : null}
     </View>
@@ -827,6 +922,10 @@ const styles = StyleSheet.create({
   ring: { borderWidth: 4, borderRadius: 56 },
   chooseHandle: { paddingVertical: 2, paddingHorizontal: 8 },
   bio: { maxWidth: 520, marginTop: 2 },
+  photos: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 8, alignSelf: 'stretch', marginTop: 4 },
+  photoTile: { width: TILE, height: TILE, borderRadius: radius.md, overflow: 'hidden' },
+  photoAdd: { borderWidth: 1.5, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center' },
+  photoRemove: { position: 'absolute', top: -6, right: -6, width: 24, height: 24, borderRadius: 12, borderWidth: StyleSheet.hairlineWidth, alignItems: 'center', justifyContent: 'center' },
   place: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   counts: { flexDirection: 'row', alignItems: 'center', alignSelf: 'stretch', justifyContent: 'space-around', marginTop: 6, paddingVertical: 10, borderTopWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
   count: { alignItems: 'center', minWidth: 80, paddingVertical: 2 },

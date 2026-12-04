@@ -30,6 +30,13 @@ type Safety = {
 };
 /** Appearing on the map (IRLY, IRLY Girl): off until the member turns it on. Read apart, so an older server never blocks the page. */
 type MapVisibility = { map_visible: boolean; map_visible_girl: boolean };
+/** Who may start a private conversation with me. Read apart, like the map rows. An old « matches » reads as « friends ». */
+type WhoMessages = 'everyone' | 'friends' | 'nobody';
+const WHO_MESSAGES: { id: WhoMessages; label: string }[] = [
+  { id: 'everyone', label: 'Everyone' },
+  { id: 'friends', label: 'Friends only' },
+  { id: 'nobody', label: 'Nobody' },
+];
 const DEFAULTS: Safety = { profile_visibility: 'everyone', irl_visibility: 'friends', activity_visibility: 'everyone', location_precision: 'area', show_active: false };
 
 const GROUPS: { label: string; kinds: string[] }[] = [
@@ -75,6 +82,7 @@ function SettingsScreen() {
   const uid = account?.userId;
   const [safety, setSafety] = useState<Safety>(DEFAULTS);
   const [mapVis, setMapVis] = useState<MapVisibility | null>(null);
+  const [who, setWho] = useState<WhoMessages | null>(null);
   const girlSpace = useAppSpace() === 'girl';
   const [muted, setMuted] = useState<string[]>([]);
   const [push, setPush] = useState(true);
@@ -94,7 +102,10 @@ function SettingsScreen() {
     // Without these columns (server not updated yet) the map rows are simply not shown.
     const m = await supabase.from('safety_settings').select('map_visible, map_visible_girl').eq('user_id', uid).maybeSingle();
     const map: MapVisibility | null = m.error ? null : { map_visible: Boolean(m.data?.map_visible), map_visible_girl: Boolean(m.data?.map_visible_girl) };
-    return { map, safety: { ...DEFAULTS, ...(s.data ?? {}) } as Safety, muted: (n.data?.muted_kinds as string[]) ?? [], push: (n.data?.push_enabled as boolean | undefined) ?? true, previews: (n.data?.push_previews as boolean | undefined) ?? true };
+    const w = await supabase.from('safety_settings').select('who_can_message').eq('user_id', uid).maybeSingle();
+    const stored = w.data?.who_can_message as string | undefined;
+    const who: WhoMessages | null = w.error ? null : stored === 'nobody' ? 'nobody' : stored === 'friends' || stored === 'matches' ? 'friends' : 'everyone';
+    return { map, who, safety: { ...DEFAULTS, ...(s.data ?? {}) } as Safety, muted: (n.data?.muted_kinds as string[]) ?? [], push: (n.data?.push_enabled as boolean | undefined) ?? true, previews: (n.data?.push_previews as boolean | undefined) ?? true };
   }, [uid]);
 
   const [failed, setFailed] = useState(false);
@@ -114,6 +125,7 @@ function SettingsScreen() {
         mutedNow.current = r.muted;
         setSafety(r.safety);
         setMapVis(r.map);
+        setWho(r.who);
         setMuted(r.muted);
         setPush(r.push);
         setPreviews(r.previews);
@@ -188,6 +200,17 @@ function SettingsScreen() {
     });
   };
 
+  const saveWho = (v: WhoMessages) => {
+    if (!supabase || !uid || notReady() || who === null) return;
+    setWho(v);
+    enqueue(async () => {
+      const res = await supabase!.from('safety_settings').upsert({ user_id: uid, who_can_message: v, updated_at: new Date().toISOString() });
+      // « Message » on this member's profile follows on the other members' screens at their next read.
+      if (!res.error) changed('people');
+      return res;
+    });
+  };
+
   // Push on this account's phones; turning it on also asks this phone's permission.
   const togglePush = (on: boolean) => {
     if (!supabase || !uid || notReady()) return;
@@ -246,6 +269,19 @@ function SettingsScreen() {
           {staff ? <Button label="IRLY back office" icon="shield" variant="ghost" full onPress={() => router.push('/admin')} /> : null}
         </Animated.View>
         <Audience index={1} label="Who can find my profile" value={safety.profile_visibility} onChange={(v) => saveSafety({ profile_visibility: v })} />
+        {who ? (
+          <Animated.View entering={enter.rise(1, 60)} style={{ gap: 8 }}>
+            <Text variant="label">Who can send me a private message</Text>
+            <View style={styles.wrap}>
+              {WHO_MESSAGES.map((a) => (
+                <Chip key={a.id} size="sm" label={a.label} selected={who === a.id} onPress={() => saveWho(a.id)} />
+              ))}
+            </View>
+            <Text variant="caption" tone="secondary">
+              Members you blocked can never write to you. A conversation you already answered stays open.
+            </Text>
+          </Animated.View>
+        ) : null}
         <Audience index={2} label="Who sees my IRL moments by default" value={safety.irl_visibility} onChange={(v) => saveSafety({ irl_visibility: v })} />
         <Audience index={3} label="Who sees which activities I join" value={safety.activity_visibility} onChange={(v) => saveSafety({ activity_visibility: v })} />
         <Animated.View entering={enter.rise(4, 60)} style={{ gap: 8 }}>

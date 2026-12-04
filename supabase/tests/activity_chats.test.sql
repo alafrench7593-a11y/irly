@@ -329,7 +329,10 @@ select pg_temp.as_user('c0ac0000-0000-0000-0000-0000000000a1');
 select pg_temp.check(not (select can_message_host from public.activity_cards(array['c0ac0000-0000-0000-0000-0000000000b4'::uuid])), 'organiser: no « contact the organiser » to herself');
 select pg_temp.as_user('c0ac0000-0000-0000-0000-0000000000a3');
 select pg_temp.check((select can_message_host from public.activity_cards(array['c0ac0000-0000-0000-0000-0000000000b4'::uuid])), 'her friend Sara may message her');
+-- Sara chose « friends » (the default is open to every member since 20261204000000_irly_open_messages).
+insert into public.safety_settings (user_id, who_can_message) values (auth.uid(), 'friends')
+  on conflict (user_id) do update set who_can_message = 'friends';
 select pg_temp.as_user('c0ac0000-0000-0000-0000-0000000000a5');
 select pg_temp.check(not (select can_message_host from public.activity_cards(array['c0ac0000-0000-0000-0000-0000000000b2'::uuid])),
-  'Yara (no friendship, no match): may not message Sara, the button is hidden');
+  'Yara (no friendship, no match): may not message friends-only Sara, the button is hidden');
 select pg_temp.check(pg_temp.fails($$select public.open_direct('c0ac0000-0000-0000-0000-0000000000a3')$$) = '42501', 'and the server refuses it the same way');

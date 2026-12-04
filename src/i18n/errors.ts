@@ -256,6 +256,7 @@ export const SERVER_ERRORS: Record<string, string> = {
   'this community no longer exists': 'This community no longer exists',
   'this name is reserved for an IRLY community': 'This name is reserved for an IRLY community. Choose another one',
   'this member does not accept new messages from you': 'This member does not accept new messages from you',
+  'too many new conversations today': 'You started many new conversations today. Try again tomorrow.',
   'this member is not available': 'This member is not available',
   'this notification token belongs to another app install': GENERIC,
   'this profile is not verified': 'This profile is not verified',
