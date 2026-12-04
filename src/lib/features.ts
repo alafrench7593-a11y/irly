@@ -18,10 +18,17 @@
  * sections, your matches). While it is off, IRLY Girl shows « IRLY Match,
  * coming soon » in its place; plans, communities and posts stay open.
  * A build can open it with EXPO_PUBLIC_GIRL_MATCH=on.
+ *
+ * `homeGames`: the IRLY Games row on the Home. `homeExplore`: the « Explore
+ * IRLY » doors on the Home. While off, the Home leaves the section out;
+ * the pages behind (/games, help, news, spaces) are untouched and their
+ * links still open. EXPO_PUBLIC_HOME_GAMES=on / EXPO_PUBLIC_HOME_EXPLORE=on.
  */
 export const FEATURES = {
   matchIrly: process.env.EXPO_PUBLIC_MATCH_IRLY === 'on',
   girlMatch: process.env.EXPO_PUBLIC_GIRL_MATCH === 'on',
+  homeGames: process.env.EXPO_PUBLIC_HOME_GAMES === 'on',
+  homeExplore: process.env.EXPO_PUBLIC_HOME_EXPLORE === 'on',
 } as const;
 
 export type FeatureId = keyof typeof FEATURES;
