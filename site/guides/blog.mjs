@@ -2737,4 +2737,158 @@ export const POSTS = [
       { label: '15 activités de groupe pour rencontrer du monde à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-routine-same-faces',
+    path: 'blog/weekly-routine-see-same-people-again/',
+    city: 'Dubai',
+    published: '2026-12-04',
+    title: 'A Weekly Routine to Make Friends: See the Same Faces | IRLY',
+    description: 'How to build a weekly routine that brings the same people back: which slots to choose, where regulars form, how to act like one, and what to change.',
+    h1: 'Building a routine that brings the same faces back',
+    lead: 'Choose one or two fixed slots in your week, same place and same time, and keep them for a couple of months. In a new city, friendships come less from meeting many people than from seeing the same few again and again, and a routine is what makes that happen without having to organise it each time.',
+    sections: [
+      {
+        h2: 'Why the same faces matter more than new ones',
+        html: `<p>A full calendar of one-off events gives you plenty of first conversations and very few second ones. Each time, you start again from “So, how long have you been here?” A routine reverses that. The third time you see someone at the same Tuesday class, you no longer need an opening line; you already have last week to talk about.</p>
+<p>Familiarity does a lot of the work for you. People relax around a face they recognise, and a nod becomes a hello, then a chat, without anyone deciding it. That is why <a href="../how-often-see-someone-become-friend/">how often you see someone</a> counts for more than how well the first meeting went.</p>`,
+      },
+      {
+        h2: 'Choose slots you can actually keep',
+        html: `<p>The best slot is the one you will still be attending in two months. Before you pick an activity, look at your week as it really is.</p>
+<ul>
+<li><strong>Same day, same time.</strong> A slot that moves each week brings a different crowd each week. Regulars form around fixed hours.</li>
+<li><strong>Close to home or work.</strong> A long drive is the first thing you will drop on a tired evening. Twenty minutes away is worth more than a better activity across town.</li>
+<li><strong>A time your energy allows.</strong> If you are flat after work, take a weekend morning. If weekends fill up, take a weekday lunch.</li>
+<li><strong>A cost you can repeat.</strong> You pay for a routine every week. Something free or cheap that you keep beats a premium class you stop after a month.</li>
+</ul>
+<p>One slot kept is a good start; two is plenty. If you are tempted to fill every evening, <a href="../say-yes-invitations-without-burning-out/">saying yes to invitations without burning out</a> explains why fewer, steadier plans work better.</p>`,
+      },
+      {
+        h2: 'Where regulars form',
+        html: `<p>Not every activity produces familiar faces. Look for formats where the same people have a reason to come back.</p>
+<ul>
+<li><strong>A weekly class with the same teacher:</strong> a language course, a dance class, a climbing or yoga session at a fixed hour.</li>
+<li><strong>A club with a set meeting time:</strong> the <a href="../../dubai/running-clubs/">running clubs in Dubai</a> are a good example, because most groups leave at the same hour every week.</li>
+<li><strong>A team or a league,</strong> where people commit for a season.</li>
+<li><strong>An ordinary place at an ordinary hour:</strong> the same café on Saturday morning, the same gym session, the same desk day at a co-working space. Staff and other regulars start to recognise you sooner than you expect.</li>
+</ul>
+<p>Large drop-in events, where the crowd changes completely from one date to the next, are fine for an evening out but poor at this. The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> list formats that repeat. If nothing near you fits, <a href="../start-small-group-weekly-walk-book-club/">starting a small weekly group</a> is a routine you set yourself.</p>`,
+      },
+      {
+        h2: 'Act like a regular from the second week',
+        html: `<p>Showing up is most of it. A few small habits do the rest.</p>
+<ul>
+<li><strong>Arrive ten minutes early and leave ten minutes late.</strong> Conversations happen at the edges of an activity, not in the middle of it.</li>
+<li><strong>Learn one name each time</strong> and use it the following week. Write it down if you need to.</li>
+<li><strong>Say when you will be back.</strong> “See you next Tuesday” tells people you are part of the group, and gives them something to answer.</li>
+<li><strong>Greet the organiser or the teacher.</strong> They know everyone, and they tend to introduce the people they see often.</li>
+</ul>
+<p>If the first words are the hard part, <a href="../what-to-say-start-conversation-activity/">what to say to start a conversation at an activity</a> gives lines that work in a class or a club.</p>`,
+      },
+      {
+        h2: 'If it has not worked after a couple of months',
+        html: `<p>Give a slot six to eight sessions before you judge it. If you have attended that often and still recognise nobody, the principle is not wrong; the slot is. Check three things: do the same people actually come back, is there any moment to talk before or after, and is the group small enough for faces to stand out? Change the day, the group or the format, and keep the habit of going weekly.</p>
+<p>Some weeks will break the pattern: travel, shift work, the summer months when many people are away. A fortnightly slot you keep is still a routine. Tell the group when you will be absent and when you are back, so that a gap does not read as leaving.</p>
+<p>If the idea of going back each week brings dread more than ordinary nerves, <a href="../social-anxiety-new-city-small-steps/">social anxiety in a new city</a> suggests smaller steps, and a doctor or a mental health professional can help; asking is a normal step.</p>`,
+      },
+      {
+        h2: 'From familiar face to a plan outside the routine',
+        html: `<p>A routine gives you acquaintances. A friendship usually needs one step outside it: a coffee after the session, a message during the week. Once you have chatted with someone three or four times, suggest something small and close to what you already do together. <a href="../gym-class-acquaintance-to-friend/">From gym or class acquaintance to friend</a> covers that step, and <a href="../follow-up-message-after-meeting-someone/">following up after meeting someone</a> gives the message to send.</p>
+<p>IRLY is one option among others for finding a recurring plan: an app to meet people who share your interests and do things together in real life, not a dating app. You join communities around what you like, each with its own chat, and members create activities with a date, a time and a neighbourhood. It is free, on the App Store for iPhone and in the browser; the Android app is coming soon. A sports club, a class or a neighbourhood group can do the same job. For the wider method, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'How long does it take for a routine to pay off?', a: 'It varies with the group and with how often it meets. Expect several weeks before faces become familiar, and longer before a familiar face becomes a plan outside the activity.' },
+      { q: 'Is one activity a week enough?', a: 'Yes, if you keep it. One slot attended every week does more than three attended now and then. Add a second only when the first has become automatic.' },
+      { q: 'My schedule changes every week. Can I still have a routine?', a: 'Choose a group that meets several times a week and go to whichever session you can, or keep a fortnightly slot. The point is to come back to the same group, even if the day varies.' },
+      { q: 'Does going to the same café or gym alone really help?', a: 'It can. It will not produce friends by itself, but being recognised by staff and other regulars makes a place feel like yours, and small exchanges there are good practice for the rest.' },
+    ],
+    cta: { title: 'A plan that comes back every week', body: 'Join a community around what you like and meet the same people again, in real life.', label: 'Join a community' },
+    related: [
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'How often to see someone before they become a friend', path: 'blog/how-often-see-someone-become-friend/' },
+      { label: 'From gym or class acquaintance to friend', path: 'blog/gym-class-acquaintance-to-friend/' },
+      { label: 'Starting a small weekly group: a walk or a book club', path: 'blog/start-small-group-weekly-walk-book-club/' },
+      { label: 'Saying yes to invitations without burning out', path: 'blog/say-yes-invitations-without-burning-out/' },
+      { label: '15 group activities to meet people in Dubai', path: 'dubai/group-activities/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-routine-same-faces',
+    path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/',
+    city: 'Dubaï',
+    published: '2026-12-04',
+    title: 'Routine pour se faire des amis : revoir les mêmes têtes | IRLY',
+    description: 'Comment construire une routine hebdomadaire qui te fait revoir les mêmes personnes : quels créneaux choisir, où naissent les habitués, quoi changer.',
+    h1: 'Construire une routine qui te fait revoir les mêmes visages',
+    lead: 'Choisis un ou deux créneaux fixes dans ta semaine, même lieu et même heure, et tiens-les pendant deux mois environ. Dans une nouvelle ville, les amitiés viennent moins du nombre de personnes rencontrées que du fait de recroiser les mêmes, encore et encore, et une routine s’en charge sans que tu aies à tout organiser à chaque fois.',
+    sections: [
+      {
+        h2: 'Pourquoi les mêmes visages comptent plus que les nouveaux',
+        html: `<p>Un agenda rempli d’événements ponctuels donne beaucoup de premières conversations et très peu de deuxièmes. À chaque fois, tu repars de « Et toi, tu es là depuis combien de temps ? » Une routine inverse la logique. La troisième fois que tu croises quelqu’un au même cours du mardi, plus besoin de phrase d’accroche : vous avez déjà la semaine dernière en commun.</p>
+<p>La familiarité fait une bonne partie du travail à ta place. On se détend face à un visage qu’on reconnaît ; un signe de tête devient un bonjour, puis une discussion, sans que personne l’ait décidé. C’est pour cela que <a href="../combien-de-fois-se-voir-pour-devenir-amis/">le nombre de fois où l’on se voit</a> pèse plus que la qualité de la première rencontre.</p>`,
+      },
+      {
+        h2: 'Choisis des créneaux que tu peux vraiment tenir',
+        html: `<p>Le bon créneau est celui où tu iras encore dans deux mois. Avant de choisir une activité, regarde ta semaine telle qu’elle est.</p>
+<ul>
+<li><strong>Même jour, même heure.</strong> Un créneau qui bouge chaque semaine attire un public différent chaque semaine. Les habitués se forment autour d’horaires fixes.</li>
+<li><strong>Près de chez toi ou du travail.</strong> Un long trajet est la première chose que tu abandonneras un soir de fatigue. Vingt minutes de route valent mieux qu’une meilleure activité à l’autre bout de la ville.</li>
+<li><strong>Une heure compatible avec ton énergie.</strong> Si tu es à plat après le travail, prends un matin de week-end. Si tes week-ends se remplissent, prends un déjeuner en semaine.</li>
+<li><strong>Un coût que tu peux répéter.</strong> Une routine se paie chaque semaine. Une activité gratuite ou peu chère que tu gardes vaut mieux qu’un cours haut de gamme arrêté au bout d’un mois.</li>
+</ul>
+<p>Un créneau tenu est un bon début ; deux suffisent largement. Si tu es tenté de remplir toutes tes soirées, <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans s’épuiser</a> explique pourquoi des plans moins nombreux et plus réguliers marchent mieux.</p>`,
+      },
+      {
+        h2: 'Là où naissent les habitués',
+        html: `<p>Toutes les activités ne produisent pas des visages familiers. Cherche les formats où les mêmes personnes ont une raison de revenir.</p>
+<ul>
+<li><strong>Un cours hebdomadaire avec le même professeur :</strong> un cours de langue, de danse, une séance d’escalade ou de yoga à heure fixe.</li>
+<li><strong>Un club avec un rendez-vous fixe :</strong> les <a href="../../dubai/clubs-de-running/">clubs de running à Dubaï</a> en sont un bon exemple, puisque la plupart des groupes partent à la même heure chaque semaine.</li>
+<li><strong>Une équipe ou un championnat,</strong> où l’on s’engage pour une saison.</li>
+<li><strong>Un lieu ordinaire à une heure ordinaire :</strong> le même café le samedi matin, la même séance à la salle, le même jour dans un espace de coworking. Le personnel et les autres habitués te reconnaissent plus vite que tu ne le penses.</li>
+</ul>
+<p>Les grands événements ouverts, où le public change entièrement d’une date à l’autre, conviennent pour une soirée mais pas pour cela. Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> recensent des formats qui se répètent. Si rien ne convient près de chez toi, <a href="../creer-un-petit-groupe-balade-club-lecture/">créer un petit groupe hebdomadaire</a> est une routine que tu fixes toi-même.</p>`,
+      },
+      {
+        h2: 'Comporte-toi en habitué dès la deuxième semaine',
+        html: `<p>Venir, c’est l’essentiel. Quelques petites habitudes font le reste.</p>
+<ul>
+<li><strong>Arrive dix minutes avant et pars dix minutes après.</strong> Les conversations ont lieu en marge de l’activité, pas en plein milieu.</li>
+<li><strong>Retiens un prénom à chaque fois</strong> et utilise-le la semaine suivante. Note-le si besoin.</li>
+<li><strong>Dis quand tu reviens.</strong> « À mardi prochain » montre que tu fais partie du groupe, et donne aux autres quelque chose à répondre.</li>
+<li><strong>Salue l’organisateur ou le professeur.</strong> Ils connaissent tout le monde et présentent volontiers ceux qu’ils voient souvent.</li>
+</ul>
+<p>Si ce sont les premiers mots qui coincent, <a href="../quoi-dire-pour-lancer-une-conversation-activite/">quoi dire pour lancer une conversation pendant une activité</a> donne des phrases qui marchent dans un cours ou un club.</p>`,
+      },
+      {
+        h2: 'Si cela n’a rien donné au bout de deux mois',
+        html: `<p>Laisse six à huit séances à un créneau avant de le juger. Si tu es venu aussi souvent et que tu ne reconnais toujours personne, ce n’est pas le principe qui est en cause, c’est le créneau. Vérifie trois choses : les mêmes personnes reviennent-elles vraiment, y a-t-il un moment pour parler avant ou après, et le groupe est-il assez petit pour qu’on y repère des visages ? Change de jour, de groupe ou de format, et garde l’habitude d’y aller chaque semaine.</p>
+<p>Certaines semaines casseront le rythme : les déplacements, les horaires décalés, les mois d’été où beaucoup de monde s’absente. Un créneau tenu une semaine sur deux reste une routine. Préviens le groupe quand tu seras absent et quand tu reviens, pour qu’une absence ne passe pas pour un départ.</p>
+<p>Si l’idée d’y retourner chaque semaine t’angoisse au-delà du simple trac, <a href="../anxiete-sociale-nouvelle-ville-petits-pas/">anxiété sociale dans une nouvelle ville</a> propose des pas plus petits, et un médecin ou un professionnel de santé mentale peut t’aider ; c’est une démarche normale.</p>`,
+      },
+      {
+        h2: 'Du visage familier au plan en dehors de la routine',
+        html: `<p>Une routine te donne des connaissances. Une amitié demande le plus souvent un pas en dehors : un café après la séance, un message dans la semaine. Quand tu as discuté trois ou quatre fois avec quelqu’un, propose quelque chose de simple, proche de ce que vous faites déjà ensemble. <a href="../connaissance-sport-cours-devenir-ami/">Faire d’une connaissance de sport ou de cours un ami</a> détaille ce pas, et <a href="../message-apres-rencontre-relancer/">relancer quelqu’un après une rencontre</a> donne le message à envoyer.</p>
+<p>IRLY est une option parmi d’autres pour trouver un plan qui revient : une application pour rencontrer des personnes qui partagent tes centres d’intérêt et faire des choses ensemble dans la vraie vie, pas une application de rencontres amoureuses. Tu rejoins des communautés autour de ce que tu aimes, chacune avec son chat, et les membres créent des activités avec une date, une heure et un quartier. Elle est gratuite, sur l’App Store pour iPhone et dans le navigateur ; l’application Android arrive bientôt. Un club de sport, un cours ou un groupe de quartier peuvent jouer le même rôle. Pour la méthode complète, lis <a href="../../dubai/se-faire-des-amis/">comment se faire des amis à Dubaï</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Au bout de combien de temps une routine porte-t-elle ses fruits ?', a: 'Cela dépend du groupe et de la fréquence des rendez-vous. Compte plusieurs semaines avant que les visages deviennent familiers, et davantage avant qu’un visage familier devienne un plan en dehors de l’activité.' },
+      { q: 'Une seule activité par semaine, est-ce suffisant ?', a: 'Oui, si tu la tiens. Un créneau suivi chaque semaine fait plus que trois suivis de temps en temps. N’en ajoute un deuxième que lorsque le premier est devenu automatique.' },
+      { q: 'Mon emploi du temps change chaque semaine. Puis-je quand même avoir une routine ?', a: 'Choisis un groupe qui se réunit plusieurs fois par semaine et va à celle qui t’arrange, ou garde un créneau une semaine sur deux. L’important est de revenir dans le même groupe, même si le jour varie.' },
+      { q: 'Aller seul dans le même café ou la même salle, est-ce vraiment utile ?', a: 'Cela peut l’être. Cela ne suffit pas à créer des amitiés, mais être reconnu par le personnel et les autres habitués fait d’un lieu un endroit à toi, et ces petits échanges sont un bon entraînement pour le reste.' },
+    ],
+    cta: { title: 'Un plan qui revient chaque semaine', body: 'Rejoins une communauté autour de ce que tu aimes et retrouve les mêmes personnes, en vrai.', label: 'Rejoindre une communauté' },
+    related: [
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Combien de fois se voir avant de devenir amis', path: 'fr/blog/combien-de-fois-se-voir-pour-devenir-amis/' },
+      { label: 'Salle de sport ou cours : faire d’une connaissance un ami', path: 'fr/blog/connaissance-sport-cours-devenir-ami/' },
+      { label: 'Créer un petit groupe : balade hebdomadaire ou club de lecture', path: 'fr/blog/creer-un-petit-groupe-balade-club-lecture/' },
+      { label: 'Dire oui aux invitations sans s’épuiser', path: 'fr/blog/dire-oui-aux-invitations-sans-s-epuiser/' },
+      { label: '15 activités de groupe pour rencontrer du monde à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+    ],
+  },
 ];
