@@ -364,14 +364,14 @@ export default function Home() {
         ) : null;
       case 'games':
         // The way into IRLY Games: one quiet row, no game promoted on the Home (features/games/HomeGames).
-        return <HomeGames />;
+        return FEATURES.homeGames ? <HomeGames /> : null;
       case 'explore':
-        return (
+        return FEATURES.homeExplore ? (
           <ScrollReveal scrollY={scrollY} style={styles.section}>
             <SectionHeader {...head('explore', 'Explore IRLY', 'Help, news and spaces')} />
             <ExploreDoors />
           </ScrollReveal>
-        );
+        ) : null;
       case 'portals':
         // IRLY: the doors into IRLY Girl and IRLY Mom Community (women). IRLY Girl, same doors: back to IRLY, and IRLY Mom Community.
         return inGirl || girl ? (
