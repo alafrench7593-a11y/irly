@@ -3,7 +3,7 @@ import { NotFound } from '@/components/layout/NotFound';
 import { DEMO } from '@/config/app';
 import { dateLocale, t as tx, a11y } from '@/i18n';
 import { createContext, memo, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, Platform, ScrollView, StyleSheet, TextInput, View } from 'react-native';
+import { ActivityIndicator, Platform, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import Animated, {
   FadeInDown,
   useAnimatedStyle,
@@ -28,6 +28,7 @@ import { GlassLayer } from '@/components/ui/GlassLayer';
 import { Ambient } from '@/components/visual/Ambient';
 import { enter } from '@/motion/enter';
 import { useKeyboardHeight } from '@/motion/keyboard';
+import { KeyboardLift } from '@/motion/KeyboardLift';
 import { Icon } from '@/components/ui/Icon';
 import { Text } from '@/components/ui/Text';
 import { findCommunity, findPerson } from '@/data/repo';
@@ -66,21 +67,16 @@ import { chatCommunity, openActivityFromMessage } from '@/features/messages/toAc
  * Where the chat is drawn. A page of its own (phones, `/messages/[id]`):
  * back and leaving go back. A pane next to the list (wide screens): no back,
  * and leaving the chat (blocked, archived, deleted, group left) empties the pane.
- * `keyboardOffset`: how far below the top of the screen the view starts (the
- * community Chat tab sits under the page header and the tabs). The keyboard
- * avoider measures its frame from its parent, not from the screen: without
- * this it lifted the composer by that much too little and the keyboard
- * covered it.
  */
-type Place = { pane: boolean; leave: () => void; keyboardOffset: number };
-const PlaceContext = createContext<Place>({ pane: false, leave: () => {}, keyboardOffset: 0 });
+type Place = { pane: boolean; leave: () => void };
+const PlaceContext = createContext<Place>({ pane: false, leave: () => {} });
 
 /**
  * One conversation: realtime messages, text and photos, replies, reactions,
  * delete, report and block. The same view serves the page and the pane, so
  * both behave alike.
  */
-export function ConversationView({ id, draft, pane = false, keyboardOffset = 0 }: { id: string; draft?: string; pane?: boolean; keyboardOffset?: number }) {
+export function ConversationView({ id, draft, pane = false }: { id: string; draft?: string; pane?: boolean }) {
   const router = useRouter();
   const status = useAuthStatus();
   const leave = useCallback(() => {
@@ -89,7 +85,7 @@ export function ConversationView({ id, draft, pane = false, keyboardOffset = 0 }
     if (router.canGoBack()) router.back();
     else router.replace('/messages');
   }, [id, pane, router]);
-  const place = useMemo(() => ({ pane, leave, keyboardOffset }), [pane, leave, keyboardOffset]);
+  const place = useMemo(() => ({ pane, leave }), [pane, leave]);
   // Server conversations (signed in) have UUIDs; the rest live on the device.
   let body;
   if (isServerId(id) && status === 'out') body = <SignedOut />;
@@ -165,7 +161,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const t = useTheme();
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { leave, keyboardOffset } = useContext(PlaceContext);
+  const { leave } = useContext(PlaceContext);
   const thread = useServerThread(id);
   const now = useNow();
   // `draft`: a first message prepared elsewhere (Introduce myself): editable, never sent by itself.
@@ -478,7 +474,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   return (
     <View style={[styles.root, { backgroundColor: t.c.bg }]}>
       <Ambient variant="quiet" />
-      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'web' ? undefined : 'padding'} keyboardVerticalOffset={keyboardOffset}>
+      <KeyboardLift style={styles.root}>
         <ScrollView
           ref={scrollRef}
           contentContainerStyle={{ paddingTop: insets.top + layout.headerHeight + 24 + (ownActivity ? BANNER : 0) + (pinsShown ? PIN_BANNER : 0), paddingBottom: 24, paddingHorizontal: space.gutter, gap: 8 }}
@@ -612,7 +608,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
           </View>
           <SendButton ready={Boolean(text.trim())} onPress={send} />
         </Glass>
-      </KeyboardAvoidingView>
+      </KeyboardLift>
       <View style={[styles.header, { paddingTop: insets.top + 6 }]}>
         <Glass style={StyleSheet.absoluteFill} border={false} intensity={60} />
         <View style={styles.headerRow}>
@@ -1227,7 +1223,6 @@ function Thread({ id }: { id: string }) {
   const t = useTheme();
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { keyboardOffset } = useContext(PlaceContext);
   const cityId = useCityId();
   const conversation = resolveConversation(id, cityId);
   const sent = useStore((s) => s.sent);
@@ -1311,7 +1306,7 @@ function Thread({ id }: { id: string }) {
   return (
     <View style={[styles.root, { backgroundColor: t.c.bg }]}>
       <Ambient variant="quiet" />
-      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'web' ? undefined : 'padding'} keyboardVerticalOffset={keyboardOffset}>
+      <KeyboardLift style={styles.root}>
         <ScrollView
           ref={scrollRef}
           contentContainerStyle={{ paddingTop: insets.top + layout.headerHeight + 24, paddingBottom: 24, paddingHorizontal: space.gutter, gap: 8 }}
@@ -1419,7 +1414,7 @@ function Thread({ id }: { id: string }) {
           </View>
           <SendButton ready={Boolean(text.trim())} onPress={send} />
         </Glass>
-      </KeyboardAvoidingView>
+      </KeyboardLift>
 
       <View style={[styles.header, { paddingTop: insets.top + 6 }]}>
         <Glass style={StyleSheet.absoluteFill} border={false} intensity={60} />
