@@ -295,7 +295,12 @@ select pg_temp.as_admin();
 select pg_temp.check((select count(*) from public.notifications where kind = 'COMMENT') = 1, 'muted kinds are not delivered');
 select pg_temp.as_user('00000000-0000-0000-0000-00000000000c');
 select pg_temp.check(public.open_direct('00000000-0000-0000-0000-00000000000d') = public.open_direct('00000000-0000-0000-0000-00000000000d'), 'one direct chat per pair');
-select pg_temp.expect_denied($$select public.open_direct('00000000-0000-0000-0000-00000000000a')$$, 'no private message to a stranger');
+-- Since 20261204000000_irly_open_messages a stranger may write by default (owner's rule); a member who chose « friends » is still closed to strangers.
+select pg_temp.as_admin();
+insert into public.safety_settings (user_id, who_can_message) values ('00000000-0000-0000-0000-00000000000a', 'friends')
+  on conflict (user_id) do update set who_can_message = 'friends';
+select pg_temp.as_user('00000000-0000-0000-0000-00000000000c');
+select pg_temp.expect_denied($$select public.open_direct('00000000-0000-0000-0000-00000000000a')$$, 'no private message to a stranger of a friends-only member');
 select public.share_to_chat(public.open_direct('00000000-0000-0000-0000-00000000000d'), 'place', 'kite-beach', 'Kite Beach');
 select pg_temp.check((select count(*) from public.messages where kind = 'share') = 1, 'share arrives in the chat');
 
@@ -1169,11 +1174,14 @@ insert into public.profiles (id, first_name, birthdate, gender, city_id) values 
 select pg_temp.as_user('00000000-0000-0000-0000-000000000010');
 insert into public.profiles (id, first_name, birthdate, gender, city_id) values ('00000000-0000-0000-0000-000000000010', 'Gus', '1991-01-01', 'man', 'dubai');
 
--- Strangers cannot open a private chat by default (friends and matches only).
+-- Fay chose « friends »: strangers cannot open a private chat with her (the default is open since 20261204000000_irly_open_messages).
+select pg_temp.as_user('00000000-0000-0000-0000-00000000000f');
+insert into public.safety_settings (user_id, who_can_message) values (auth.uid(), 'friends')
+  on conflict (user_id) do update set who_can_message = 'friends';
 select pg_temp.as_user('00000000-0000-0000-0000-00000000000e');
 select pg_temp.check((select friend_status from public.public_profile('00000000-0000-0000-0000-00000000000f')) = 'none', 'profile: no friendship yet');
-select pg_temp.check(not (select can_message from public.public_profile('00000000-0000-0000-0000-00000000000f')), 'profile: a stranger cannot be messaged by default');
-select pg_temp.expect_denied($$select public.open_direct('00000000-0000-0000-0000-00000000000f')$$, 'no private chat with a stranger by default');
+select pg_temp.check(not (select can_message from public.public_profile('00000000-0000-0000-0000-00000000000f')), 'profile: a stranger cannot message a friends-only member');
+select pg_temp.expect_denied($$select public.open_direct('00000000-0000-0000-0000-00000000000f')$$, 'no private chat with a friends-only member for a stranger');
 select pg_temp.expect_denied($$select public.add_friend('00000000-0000-0000-0000-00000000000e')$$, 'cannot befriend yourself');
 select pg_temp.expect_denied($$select public.add_friend('00000000-0000-0000-0000-0000000000ff')$$, 'cannot befriend a member who does not exist');
 

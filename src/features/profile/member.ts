@@ -295,10 +295,42 @@ export function useFollowList(userId: string, which: 'followers' | 'following') 
 /** Opens (or reuses) the private chat with a member; the server checks they accept it. */
 export async function openDirect(userId: string): Promise<string> {
   const { data, error } = await sb().rpc('open_direct', { p_user: userId });
+  if (error && /too many new conversations/i.test(error.message)) throw new Error('You started many new conversations today. Try again tomorrow.');
   if (error) throw new Error(/not accept/i.test(error.message) ? 'This member does not accept new messages from you' : error.message);
   // No inbox reload here: an existing chat has not changed, and a new one arrives
   // through the membership signal (it reloaded every inbox on screen while the chat opened).
   return data as string;
+}
+
+/* ───────── The photos of a profile ───────── */
+
+/**
+ * The photos a member added to their profile (main picture first, IRLY
+ * avatars left out), for whoever may see the whole profile: the server
+ * decides (`profile_photos`). A server that does not know the call yet
+ * simply shows none.
+ */
+export function useProfilePhotos(userId: string, enabled = true): { paths: string[]; reload: () => void } {
+  const uid = useAccount()?.userId;
+  const [state, setState] = useState<{ for: string; paths: string[] }>({ for: '', paths: [] });
+  const key = `${uid ?? ''}|${userId}`;
+  const load = useCallback(() => {
+    if (!supabase || !uid || !enabled) return;
+    supabase.rpc('profile_photos', { p_user: userId }).then(
+      ({ data, error }) => setState({ for: key, paths: error ? [] : ((data as string[] | null) ?? []).filter(Boolean) }),
+      () => undefined,
+    );
+  }, [uid, userId, enabled, key]);
+  useEffect(load, [load]);
+  useRefreshOn(['people'], load);
+  return { paths: state.for === key ? state.paths : [], reload: load };
+}
+
+/** Every entry of your own profile's photos, avatar included (what a change must be written from). */
+export async function myPhotoPaths(): Promise<string[]> {
+  const { data, error } = await sb().rpc('my_profile');
+  if (error) throw new Error(friendlyError(error.message));
+  return ((((data as { photo_paths: string[] | null }[] | null) ?? [])[0]?.photo_paths ?? []) as string[]).filter(Boolean);
 }
 
 /* ───────── Profile tabs: posts, lives, activities (server, as the viewer may see them) ───────── */

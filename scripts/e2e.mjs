@@ -253,7 +253,13 @@ try {
     must(await C.sb.rpc('share_to_chat', { p_conversation: conv, p_type: 'activity', p_id: actId, p_title: 'E2E Padel Canggu' }));
     return must(await A.sb.from('messages').select('kind').eq('conversation_id', conv)).some((m) => m.kind === 'share');
   });
-  await step('no private message to a stranger', () => denied(C.sb.rpc('open_direct', { p_user: B.id })));
+  // Since 20261204000000_irly_open_messages a stranger may write by default; « friends only » is a member's choice.
+  await step('no private message from a stranger to a member who chose friends only', async () => {
+    must(await B.sb.from('safety_settings').upsert({ user_id: B.id, who_can_message: 'friends' }));
+    const refused = await denied(C.sb.rpc('open_direct', { p_user: B.id }));
+    must(await B.sb.from('safety_settings').upsert({ user_id: B.id, who_can_message: 'everyone' }));
+    return refused;
+  });
   await step('Carl saves Echo Beach; saves stay private', async () => {
     must(await C.sb.rpc('toggle_save', { p_type: 'place', p_id: 'echo-beach' }));
     const mine = must(await C.sb.from('saves').select('target_id'));
