@@ -162,6 +162,7 @@ await sql('Functions called through the API, by total time', `select substring(q
 await sql('Scheduled jobs', `select jobname, schedule, active from cron.job order by jobname`, 40);
 await sql('Scheduled jobs, last 24 hours', `select j.jobname, count(*) as runs, count(*) filter (where d.status <> 'succeeded') as not_succeeded, round(avg(extract(epoch from d.end_time - d.start_time))::numeric * 1000) as avg_ms, round(max(extract(epoch from d.end_time - d.start_time))::numeric * 1000) as max_ms from cron.job_run_details d join cron.job j on j.jobid = d.jobid where d.start_time > now() - interval '24 hours' group by 1 order by avg_ms desc nulls last`, 40);
 await sql('Size of the scheduled jobs history', `select count(*) as rows, pg_size_pretty(pg_total_relation_size('cron.job_run_details')) as size, min(start_time)::date as oldest from cron.job_run_details`);
+await sql('Jobs that failed inside the minute tick, last 7 days', `select job, count(*) as failures, max(at) as last, left(max(error), 120) as last_error from private.tick_failures group by 1 order by 2 desc`, 20);
 
 /* ───────── Realtime ───────── */
 await sql('Tables sent to Realtime', `select schemaname || '.' || tablename as table_name from pg_publication_tables where pubname = 'supabase_realtime' order by 1`, 60);
