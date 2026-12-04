@@ -38,7 +38,7 @@ The blog posts are short (400 to 600 words), in English and French, in `site/gui
 - [x] Social anxiety in a new city: small steps that help
 - [x] Saying yes to invitations without burning out
 - [x] Following up after meeting someone: a simple message that works
-- [ ] Building a routine that brings the same faces back
+- [x] Building a routine that brings the same faces back
 - [ ] Lonely on your birthday abroad: what to do
 - [ ] Meeting neighbours in your building or community
 - [ ] Volunteering as a way to meet people
