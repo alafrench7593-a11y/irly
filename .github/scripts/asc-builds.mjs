@@ -121,3 +121,37 @@ else {
     }
   }
 }
+
+// The build each App Store version carries (read only): « none » on a version
+// being prepared is why App Store Connect has nothing to submit. ATTACH_BUILD=<n>
+// (the build number, e.g. 33) selects that build on the version being
+// prepared whose version string is the build's own. It submits nothing: the
+// version stays in « Prepare for Submission » until someone sends it for review.
+const attach = (process.env.ATTACH_BUILD || '').trim();
+if (!versions.error) {
+  console.log('\nBuild selected on each App Store version:');
+  for (const v of versions.data) {
+    const b = await get(`/v1/appStoreVersions/${v.id}/build`);
+    const state = v.attributes.appStoreState ?? v.attributes.appVersionState ?? '?';
+    console.log(`  ${v.attributes.versionString} · ${state} · build: ${b.error ?? (b.data ? `${b.data.attributes.version} (encryption declared: ${b.data.attributes.usesNonExemptEncryption ?? 'not answered'})` : 'none')}`);
+    if (!attach || !/PREPARE_FOR_SUBMISSION|DEVELOPER_REJECTED|REJECTED|METADATA_REJECTED/.test(state)) continue;
+    const found = await get(`/v1/builds?filter[app]=${APP}&filter[version]=${encodeURIComponent(attach)}&filter[preReleaseVersion.version]=${encodeURIComponent(v.attributes.versionString)}&limit=1`);
+    const build = found.data?.[0];
+    if (!build) {
+      console.log(`    attach ${attach}: no build ${attach} in version ${v.attributes.versionString}${found.error ? ` (${found.error})` : ''}`);
+      continue;
+    }
+    if (build.attributes.processingState !== 'VALID' || build.attributes.expired) {
+      console.log(`    attach ${attach}: not attached, the build is ${build.attributes.processingState}${build.attributes.expired ? ', expired' : ''}`);
+      continue;
+    }
+    console.log(`    build ${attach}: minimum iOS ${build.attributes.minOsVersion ?? '?'} · encryption declared: ${build.attributes.usesNonExemptEncryption ?? 'not answered'}`);
+    const r = await fetch(`https://api.appstoreconnect.apple.com/v1/appStoreVersions/${v.id}/relationships/build`, {
+      method: 'PATCH',
+      headers: { Authorization: `Bearer ${jwt}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ data: { type: 'builds', id: build.id } }),
+    });
+    const j = r.ok ? {} : await r.json().catch(() => ({}));
+    console.log(`    attach ${attach}: ${r.ok ? 'done, the version now carries this build (nothing submitted)' : `${r.status} ${JSON.stringify(j.errors?.[0]?.detail ?? j).slice(0, 300)}`}`);
+  }
+}
