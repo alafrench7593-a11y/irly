@@ -13,6 +13,7 @@ import { useGirlEntry } from '@/features/profile/girlEntry';
 import { tourNode, useTour, useTourStage, type TourStage } from '@/features/tour/tourStore';
 import { t as tx } from '@/i18n';
 import { track } from '@/lib/analytics';
+import { FEATURES } from '@/lib/features';
 import { enter } from '@/motion/enter';
 import { haptic } from '@/motion/haptics';
 import { PressableScale } from '@/motion/PressableScale';
@@ -59,7 +60,8 @@ function useSteps(): Step[] {
       { id: 'activities', target: 'activities', overline: 'Everything to do', title: 'Join or create an activity', body: 'Sport, restaurants, beach clubs, weekends: join a plan or propose yours in a minute.' },
       { id: 'community', target: 'community', overline: 'Your people', title: 'Join a community', body: 'Groups by city, passion or life stage. Their chat and their outings open as soon as you join.' },
       { id: 'networking', target: 'networking', overline: 'Business', title: 'Grow your professional network', body: 'Entrepreneurs, pros and business events around you.' },
-      { id: 'post', target: 'feed', overline: 'News feed', title: 'Post in the news feed', body: 'A question, an outing, a moment: what you post is seen by your city for 24 hours.' },
+      // The news feed is on the Home only while its flag is on (lib/features); else it lives in the Live tab.
+      ...(FEATURES.homeFeed ? [{ id: 'post', target: 'feed', overline: 'News feed', title: 'Post in the news feed', body: 'A question, an outing, a moment: what you post is seen by your city for 24 hours.' }] : []),
       { id: 'people', target: 'discover', fixed: true, overline: 'No follow needed', title: 'Discover profiles and write to them', body: 'Discover lists the people of your city. Open a profile and send a private message straight away, without following first.' },
       { id: 'around', target: 'live', overline: 'Right now', title: 'People and activities around you', body: 'Who is out at this moment, and what you can join today.' },
       { id: 'action', overline: 'Your turn', title: 'Don’t stay a spectator.', body: 'Your next encounter starts now.' },
@@ -216,7 +218,8 @@ function Overlay({ stage }: { stage: TourStage }) {
     if (id === 'join') router.push('/categories');
     else if (id === 'create') openCreate(null);
     else if (id === 'people') router.push('/discover');
-    else if (id === 'post') useTourStage.getState().askPost();
+    else if (id === 'post' && FEATURES.homeFeed) useTourStage.getState().askPost();
+    else if (id === 'post') router.push('/live');
     else router.push('/communities');
   };
 
