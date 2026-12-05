@@ -12,6 +12,7 @@ import type { PhotoKey } from '@/data/photos';
 import { GIRL_DOOR } from '@/features/girl/doors';
 import { girl } from '@/features/girl/theme';
 import { useGirlEntry } from '@/features/profile/girlEntry';
+import { tourTarget } from '@/features/tour/tourStore';
 import { t as tx } from '@/i18n';
 import { enter } from '@/motion/enter';
 import { PressableScale } from '@/motion/PressableScale';
@@ -67,7 +68,7 @@ function Door({ card, light, width, height, index }: { card: Card; light: LightI
     toast('Back to IRLY', 'globe', 'brand');
   };
   return (
-    <Animated.View entering={reduced ? undefined : enter.rise(index)}>
+    <Animated.View ref={tourTarget(card.id === 'mixte' ? 'girl' : card.id)} collapsable={false} entering={reduced ? undefined : enter.rise(index)}>
       <PressableScale haptic="select" scaleTo={0.98} onPress={open} accessibilityRole="button" accessibilityLabel={`${tx(card.title)}. ${tx(card.line)}`} testID={`home-space-${card.id}`}>
         <Photo visual={{ photo: card.photo }} light={light} scrim="strong" style={[styles.card, { width, minHeight: height }]} width={wide ? 900 : 600} recyclingKey={`home-space-${card.id}`} pinned>
           {/* IRLY Girl wears its own rose over the photograph. */}

@@ -27,6 +27,7 @@ import { DestinationTransition } from '@/features/destination/DestinationTransit
 import { RegionChangeSheet } from '@/features/region/RegionChangeSheet';
 import { HeroHost } from '@/features/hero/HeroHost';
 import { AppIntro } from '@/features/intro/AppIntro';
+import { DiscoveryTour } from '@/features/tour/DiscoveryTour';
 import { FlightHost } from '@/features/flight/FlightHost';
 import { PhotoViewerHost } from '@/features/photo/PhotoViewerHost';
 import { DemoBadge } from '@/features/demo/DemoBadge';
@@ -209,6 +210,7 @@ function App() {
       <GirlSpaceGuard />
       <DestinationTransition />
       <RegionChangeSheet />
+      <DiscoveryTour />
       <AppIntro />
       <ToastHost />
       <OfflineBar />

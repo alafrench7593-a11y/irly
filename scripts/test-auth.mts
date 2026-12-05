@@ -123,6 +123,7 @@ const wipeBody = wipe.slice(wipe.indexOf('export function wipeLocal'));
 const KEPT: Record<string, string> = {
   'irly-lang': 'the language chosen for the app on this phone',
   'irly-last-photo': 'which catalog library photo was drawn last (no personal data)',
+  'irly-tour': 'whether this phone was already shown the guided tour of the Home, and the step it stopped at (nothing about the person; wiping it would start the tour again at every sign-in)',
 };
 // How wipe.ts clears each persisted key (a store name, or its own reset helper).
 const WIPED_BY: Record<string, RegExp> = {
