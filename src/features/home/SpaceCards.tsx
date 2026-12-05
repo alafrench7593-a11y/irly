@@ -3,6 +3,7 @@ import { memo } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Animated, { useReducedMotion } from 'react-native-reanimated';
 import { Glass } from '@/components/ui/Glass';
+import { toast } from '@/components/ui/Toast';
 import { Icon, type IconName } from '@/components/ui/Icon';
 import { Text } from '@/components/ui/Text';
 import { Photo } from '@/components/visual/Photo';
@@ -14,13 +15,15 @@ import { useGirlEntry } from '@/features/profile/girlEntry';
 import { t as tx } from '@/i18n';
 import { enter } from '@/motion/enter';
 import { PressableScale } from '@/motion/PressableScale';
-import { useAppSpace } from '@/state/appSpace';
+import { setAppSpace, useAppSpace } from '@/state/appSpace';
 import { radius, space } from '@/theme/tokens';
 
-type Card = { id: string; title: string; overline: string; line: string; photo: PhotoKey; icon: IconName; route: string; girl?: boolean };
+/** `route`: the page the door opens. No route: the door back to IRLY (Mixte), which is the space switch itself (features/girl/doors). */
+type Card = { id: string; title: string; overline: string; line: string; photo: PhotoKey; icon: IconName; route?: string; girl?: boolean };
 
 /** IRLY's own photographs (data/photos, OWN): women out together, a padel game, friends at a table, a meeting. */
 const GIRL: Card = { id: 'girl', title: 'IRLY Girl', overline: 'Women only', line: 'Friends, outings and a network between women.', photo: 'girlsOut', icon: 'sparkles', route: GIRL_DOOR, girl: true };
+const MIXTE: Card = { id: 'mixte', title: 'IRLY Mixte', overline: 'Everyone', line: 'The same app, for everyone. Come back to IRLY Girl anytime.', photo: 'beachMix', icon: 'globe' };
 const ACTIVITIES: Card = { id: 'activities', title: 'IRLY Activities', overline: 'Everything to do', line: 'Sport, restaurants, beach clubs, shopping, weekends. Join or plan one.', photo: 'padelMix', icon: 'calendar', route: '/categories' };
 const COMMUNITY: Card = { id: 'community', title: 'IRLY Community', overline: 'Your people', line: 'Find and join your communities.', photo: 'dinnerMix', icon: 'users', route: '/communities' };
 const NETWORKING: Card = { id: 'networking', title: 'IRLY Networking', overline: 'Business', line: 'Entrepreneurs, pros and business events.', photo: 'meetingMix', icon: 'briefcase', route: '/network' };
@@ -29,18 +32,20 @@ const NETWORKING: Card = { id: 'networking', title: 'IRLY Networking', overline:
  * What IRLY is for, right under the greeting: one door per space, each on a
  * real photograph. IRLY Girl first, for women only (the same rule as every
  * other IRLY Girl door: features/profile/girlEntry; the server decides at the
- * door, /girl); then every activity behind one card, the communities behind
- * one, and IRLY Networking. Each opens the page that already exists.
+ * door, /girl); inside IRLY Girl that place is the door back to IRLY Mixte.
+ * Then every activity behind one card, the communities behind one, and IRLY
+ * Networking. Each opens the page that already exists.
  */
 export const SpaceCards = memo(function SpaceCards({ light, width }: { light: LightId; width: number }) {
   const woman = useGirlEntry();
-  // Already in IRLY Girl: its own door would lead nowhere.
+  // Already in IRLY Girl: its own door would lead nowhere, the way back to IRLY Mixte takes its place.
   const inGirl = useAppSpace() === 'girl';
   const half = (width - space.gutter * 2 - GAP) / 2;
   const full = width - space.gutter * 2;
   return (
     <View style={styles.root}>
       {woman && !inGirl ? <Door card={GIRL} light={light} width={full} height={156} index={0} /> : null}
+      {inGirl ? <Door card={MIXTE} light={light} width={full} height={156} index={0} /> : null}
       <Door card={ACTIVITIES} light={light} width={full} height={156} index={1} />
       <View style={styles.pair}>
         <Door card={COMMUNITY} light={light} width={half} height={188} index={2} />
@@ -56,9 +61,14 @@ function Door({ card, light, width, height, index }: { card: Card; light: LightI
   const router = useRouter();
   const reduced = useReducedMotion();
   const wide = width > 260;
+  const open = () => {
+    if (card.route) return router.push(card.route as never);
+    setAppSpace('mixte');
+    toast('Back to IRLY', 'globe', 'brand');
+  };
   return (
     <Animated.View entering={reduced ? undefined : enter.rise(index)}>
-      <PressableScale haptic="select" scaleTo={0.98} onPress={() => router.push(card.route as never)} accessibilityRole="button" accessibilityLabel={`${tx(card.title)}. ${tx(card.line)}`} testID={`home-space-${card.id}`}>
+      <PressableScale haptic="select" scaleTo={0.98} onPress={open} accessibilityRole="button" accessibilityLabel={`${tx(card.title)}. ${tx(card.line)}`} testID={`home-space-${card.id}`}>
         <Photo visual={{ photo: card.photo }} light={light} scrim="strong" style={[styles.card, { width, minHeight: height }]} width={wide ? 900 : 600} recyclingKey={`home-space-${card.id}`} pinned>
           {/* IRLY Girl wears its own rose over the photograph. */}
           {card.girl ? <View style={[StyleSheet.absoluteFill, { backgroundColor: girl.rose, opacity: 0.18 }]} pointerEvents="none" /> : null}

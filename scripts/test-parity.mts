@@ -51,6 +51,7 @@ const cards = read('src/features/home/SpaceCards.tsx');
 check(/id: 'activities'[^\n]*route: '\/categories'/.test(cards), '« IRLY Activities » opens All categories');
 check(home.includes('<SpaceCards') && home.includes('<HomeFeed'), 'the Home shows the space cards and the news feed');
 check(/woman && !inGirl \? <Door card=\{GIRL\}/.test(cards), 'the IRLY Girl card is shown to women only');
+check(/inGirl \? <Door card=\{MIXTE\}/.test(cards), 'inside IRLY Girl the same place is the door back to IRLY Mixte');
 check(!/<ActivitiesByCategory\b/.test(home), 'no <ActivitiesByCategory> in the Home source');
 check(!/Find something to do|FindSomethingToDo/.test(home), 'no « Find something to do » block in the Home source');
 check((home.match(/<MemberActivities\b/g) ?? []).length === 1, 'one <MemberActivities> in the Home source');

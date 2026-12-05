@@ -18,6 +18,7 @@ import type { PhotoKey } from '@/data/photos';
 import type { City, CityId } from '@/data/types';
 import { useIntro } from '@/features/intro/introStore';
 import { cityHour, localClock } from '@/lib/time';
+import { FEATURES } from '@/lib/features';
 import { PressableScale } from '@/motion/PressableScale';
 import { motion } from '@/motion/tokens';
 import { space, type } from '@/theme/tokens';
@@ -125,11 +126,14 @@ export const HomeHero = memo(function HomeHero({ city, now, top, height, onHeigh
                 </Animated.View>
               ))}
             </View>
-            <Animated.View entering={reduced || !introDone ? undefined : FadeIn.duration(motion.slow).delay(after)}>
-              <Text variant="body" tone="secondary" raw style={styles.line} testID="home-intro">
-                {line}
-              </Text>
-            </Animated.View>
+            {/* The general sentence is switched off (lib/features, homeIntro); a visitor still reads theirs. */}
+            {visiting || FEATURES.homeIntro ? (
+              <Animated.View entering={reduced || !introDone ? undefined : FadeIn.duration(motion.slow).delay(after)}>
+                <Text variant="body" tone="secondary" raw style={styles.line} testID="home-intro">
+                  {line}
+                </Text>
+              </Animated.View>
+            ) : null}
             {live ? (
               <Animated.View entering={reduced || !introDone ? undefined : FadeIn.duration(motion.slow).delay(after + 120)} style={{ alignSelf: 'flex-start' }}>
                 <PressableScale haptic="select" scaleTo={0.97} onPress={onLive} style={styles.live} accessibilityLabel={tx('{n} people live right now. Open IRL', { n: live })}>

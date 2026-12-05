@@ -23,12 +23,20 @@
  * IRLY » doors on the Home. While off, the Home leaves the section out;
  * the pages behind (/games, help, news, spaces) are untouched and their
  * links still open. EXPO_PUBLIC_HOME_GAMES=on / EXPO_PUBLIC_HOME_EXPLORE=on.
+ *
+ * `homeIntro`: the sentence under the greeting that says what IRLY is for
+ * (a visitor's own sentence, « Here for a few days? », is not concerned).
+ * `homeSearch`: the search bar on the Home (/search itself stays, and the
+ * Discover tab still searches). EXPO_PUBLIC_HOME_INTRO=on /
+ * EXPO_PUBLIC_HOME_SEARCH=on.
  */
 export const FEATURES = {
   matchIrly: process.env.EXPO_PUBLIC_MATCH_IRLY === 'on',
   girlMatch: process.env.EXPO_PUBLIC_GIRL_MATCH === 'on',
   homeGames: process.env.EXPO_PUBLIC_HOME_GAMES === 'on',
   homeExplore: process.env.EXPO_PUBLIC_HOME_EXPLORE === 'on',
+  homeIntro: process.env.EXPO_PUBLIC_HOME_INTRO === 'on',
+  homeSearch: process.env.EXPO_PUBLIC_HOME_SEARCH === 'on',
 } as const;
 
 export type FeatureId = keyof typeof FEATURES;
