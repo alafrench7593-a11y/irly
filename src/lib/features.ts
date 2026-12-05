@@ -29,6 +29,11 @@
  * `homeSearch`: the search bar on the Home (/search itself stays, and the
  * Discover tab still searches). EXPO_PUBLIC_HOME_INTRO=on /
  * EXPO_PUBLIC_HOME_SEARCH=on.
+ *
+ * `homeFeed`: the news feed and its composer on the Home. While off the
+ * Home leaves them out; the same feed and composer stay in the Live tab
+ * (/live), and the tour of the Home skips its « post » step.
+ * EXPO_PUBLIC_HOME_FEED=on.
  */
 export const FEATURES = {
   matchIrly: process.env.EXPO_PUBLIC_MATCH_IRLY === 'on',
@@ -37,6 +42,7 @@ export const FEATURES = {
   homeExplore: process.env.EXPO_PUBLIC_HOME_EXPLORE === 'on',
   homeIntro: process.env.EXPO_PUBLIC_HOME_INTRO === 'on',
   homeSearch: process.env.EXPO_PUBLIC_HOME_SEARCH === 'on',
+  homeFeed: process.env.EXPO_PUBLIC_HOME_FEED === 'on',
 } as const;
 
 export type FeatureId = keyof typeof FEATURES;

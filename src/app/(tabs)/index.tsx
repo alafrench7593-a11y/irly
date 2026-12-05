@@ -539,9 +539,11 @@ export default function Home() {
                     {key === 'members' && shown.includes('search') ? null : section(key)}
                     {key === 'search' ? (
                       <>
-                        <View style={styles.feed}>
-                          <HomeFeed cityId={cityId} columns={wide ? columnsFor(mainW, 300, 14, 2) : 1} />
-                        </View>
+                        {FEATURES.homeFeed ? (
+                          <View style={styles.feed}>
+                            <HomeFeed cityId={cityId} columns={wide ? columnsFor(mainW, 300, 14, 2) : 1} />
+                          </View>
+                        ) : null}
                         {shown.includes('members') ? section('members') : null}
                         <View style={styles.spaces}>
                           <SpaceCards light={city.light} width={mainW} />
