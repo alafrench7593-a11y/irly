@@ -43,6 +43,7 @@ import { isHappeningNow } from '@/lib/time';
 import { FEATURES } from '@/lib/features';
 import { useNow } from '@/lib/useNow';
 import { useIntro } from '@/features/intro/introStore';
+import { tourTarget, useTourOnHome } from '@/features/tour/tourStore';
 import { ScrollReveal } from '@/motion/ScrollReveal';
 import { enter } from '@/motion/enter';
 import { spring } from '@/motion/tokens';
@@ -150,6 +151,9 @@ export default function Home() {
   const inGirl = homeSpace === 'girl';
   // Another space is another Home: it opens at its top, not where the space's door was tapped.
   const scrollRef = useAnimatedRef<Animated.ScrollView>();
+  // « Discover IRLY » (features/tour): the visit runs over this page, once it has settled and nothing else is about to open.
+  const tourStage = useMemo(() => ({ y: () => scrollY.get(), scrollTo: (y: number, animated: boolean) => scrollRef.current?.scrollTo({ y, animated }) }), [scrollY, scrollRef]);
+  useTourOnHome(introDone && (!account || communityIntroSeen), tourStage);
   useEffect(() => {
     scrollRef.current?.scrollTo({ y: 0, animated: false });
   }, [homeSpace, scrollRef]);
@@ -260,7 +264,9 @@ export default function Home() {
                 </Glass>
               </PressableScale>
             ) : null}
-            <LiveStrip />
+            <View ref={tourTarget('live')} collapsable={false}>
+              <LiveStrip />
+            </View>
           </Animated.View>
         );
       case 'news':

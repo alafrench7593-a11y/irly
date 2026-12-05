@@ -1,3 +1,4 @@
+import { tourTarget } from '@/features/tour/tourStore';
 import type { BottomTabBarProps } from 'expo-router/js-tabs';
 import { useRouter } from 'expo-router';
 import { t as tx } from '@/i18n';
@@ -342,7 +343,8 @@ const TabItem = memo(function TabItem({
       accessibilityState={{ selected: focused }}
       accessibilityLabel={label}
     >
-      <Animated.View style={iconStyle}>
+      {/* Discover is what the visit of the Home lights for « Discover profiles » (features/tour). */}
+      <Animated.View ref={icon === 'compass' ? tourTarget('discover') : undefined} collapsable={false} style={iconStyle}>
         <Icon name={icon} size={22} color={color} strokeWidth={focused ? 2.1 : 1.75} />
         {badge ? (
           <View style={[styles.badge, { backgroundColor: t.c.live, borderColor: t.c.surface }]}>

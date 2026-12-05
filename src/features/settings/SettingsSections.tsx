@@ -20,6 +20,7 @@ import { setAppSpace, useAppSpace } from '@/state/appSpace';
 import { useCityId, useStore } from '@/state/store';
 import { radius, space } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
+import { useTour } from '@/features/tour/tourStore';
 import { GlassLayer } from '@/components/ui/GlassLayer';
 
 /**
@@ -207,6 +208,17 @@ export function SettingsSections() {
         <SettingLink icon="sparkles" label="Assistant" value="Ask or speak" onPress={() => router.push('/assistant')} />
         <Divider inset={16} />
         <SettingLink icon="orbit" label="What is IRLY?" value="Five scenes, 15 seconds" onPress={() => router.push('/story')} />
+        <Divider inset={16} />
+        {/* The visit of the Home again (features/tour): it starts by itself only once. */}
+        <SettingLink
+          icon="compass"
+          label="Discover IRLY"
+          value="The guided tour of the Home"
+          onPress={() => {
+            useTour.getState().start('settings');
+            router.navigate('/(tabs)');
+          }}
+        />
         {DEMO ? (
           <>
             <Divider inset={16} />

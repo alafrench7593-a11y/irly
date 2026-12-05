@@ -1,10 +1,11 @@
-import { memo, useState } from 'react';
+import { memo, useEffect, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { Chip, SectionHeader } from '@/components/ui/Controls';
 import { useRouter } from 'expo-router';
 import type { CityId } from '@/data/types';
 import { Composer, GoLiveCard, ServerFeed } from '@/features/live/LiveScreen';
 import type { IconName } from '@/components/ui/Icon';
+import { tourTarget, useTourStage } from '@/features/tour/tourStore';
 import { space } from '@/theme/tokens';
 
 /** What the member is about to write: only the words waiting in the field change. */
@@ -23,10 +24,21 @@ const STARTERS: { label: string; icon: IconName; placeholder: string }[] = [
 export const HomeFeed = memo(function HomeFeed({ cityId, columns = 1 }: { cityId: CityId; columns?: number }) {
   const router = useRouter();
   const [composer, setComposer] = useState<null | { mode: 'now' | 'post'; placeholder?: string }>(null);
+  // The visit's last step, « Post an introduction »: the same composer, with the words to start from.
+  const postAsked = useTourStage((s) => s.postAsked);
+  const answered = useRef(postAsked);
+  useEffect(() => {
+    if (postAsked === answered.current) return;
+    answered.current = postAsked;
+    setComposer({ mode: 'now', placeholder: 'Introduce yourself: where you come from, what you like…' });
+  }, [postAsked]);
   return (
     <View>
       <SectionHeader overline="Last 24 hours" title="News feed" action="Live" onAction={() => router.push('/live')} />
-      <GoLiveCard prompt="What's new?" overline="Share with your city" onText={() => setComposer({ mode: 'now' })} onPhoto={() => setComposer({ mode: 'post' })} />
+      {/* What the visit of the Home lights for « Post in the news feed » (features/tour). */}
+      <View ref={tourTarget('feed')} collapsable={false}>
+        <GoLiveCard prompt="What's new?" overline="Share with your city" onText={() => setComposer({ mode: 'now' })} onPhoto={() => setComposer({ mode: 'post' })} />
+      </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} keyboardShouldPersistTaps="handled" contentContainerStyle={styles.starters}>
         {STARTERS.map((s) => (
           <Chip key={s.label} size="sm" label={s.label} icon={s.icon} onPress={() => setComposer({ mode: 'now', placeholder: s.placeholder })} />
