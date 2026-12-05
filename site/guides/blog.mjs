@@ -652,7 +652,7 @@ export const POSTS = [
 <li><strong>Notice the habits of the place.</strong> Some groups stay for a coffee, stretch together or have a group chat. Joining what already exists is easier than inventing it.</li>
 <li><strong>Stand in roughly the same spot.</strong> You end up next to the same neighbours, and they become familiar sooner.</li>
 </ul>
-<p>Why repetition matters is covered in <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a>.</p>`,
+<p>Why repetition matters is covered in <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a>. To pick slots you will still be keeping in two months, see <a href="../weekly-routine-see-same-people-again/">building a routine that brings the same faces back</a>.</p>`,
       },
       {
         h2: 'Use the minutes before and after',
@@ -731,7 +731,7 @@ export const POSTS = [
 <li><strong>Repère les habitudes du lieu.</strong> Certains groupes restent prendre un café, s’étirent ensemble ou ont un groupe de discussion. Rejoindre ce qui existe est plus simple que de l’inventer.</li>
 <li><strong>Mets-toi à peu près au même endroit.</strong> Tu retrouves les mêmes voisins, et ils deviennent familiers plus vite.</li>
 </ul>
-<p>La part de la répétition est détaillée dans <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>.</p>`,
+<p>La part de la répétition est détaillée dans <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>. Pour choisir des créneaux que tu tiendras encore dans deux mois, lis <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">construire une routine qui te fait revoir les mêmes visages</a>.</p>`,
       },
       {
         h2: 'Profite des minutes avant et après',
@@ -810,7 +810,7 @@ export const POSTS = [
 <li><strong>Where you live.</strong> The building, the compound, the dog walk, the school gate if you have children: people you pass every day and have never spoken to.</li>
 <li><strong>Something you used to do.</strong> A sport or a hobby you dropped when work took over is an easy way back into a group.</li>
 </ul>
-<p>Pick one of these as your anchor and give it a couple of months before judging it.</p>`,
+<p>Pick one of these as your anchor and give it a couple of months before judging it. <a href="../weekly-routine-see-same-people-again/">A routine that brings the same faces back</a> explains how to turn it into a fixed slot.</p>`,
       },
       {
         h2: 'Choose plans that fit a busy life',
@@ -819,7 +819,7 @@ export const POSTS = [
 <li><strong>Mornings and daytime:</strong> they often suit people who work long hours or keep evenings for family.</li>
 <li><strong>Plans that welcome partners or children,</strong> if that is your situation or theirs: a walk, a picnic, a meetup in a park.</li>
 </ul>
-<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas to start with.</p>`,
+<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas to start with. When the calendar fills faster than your energy, <a href="../say-yes-invitations-without-burning-out/">saying yes to invitations without burning out</a> helps you choose.</p>`,
       },
       {
         h2: 'Say clearly that you are looking for friends',
@@ -882,7 +882,7 @@ export const POSTS = [
 <li><strong>Là où tu habites.</strong> L’immeuble, la résidence, la promenade du chien, la sortie de l’école si tu as des enfants : des gens que tu croises tous les jours sans leur avoir jamais parlé.</li>
 <li><strong>Quelque chose que tu faisais avant.</strong> Un sport ou un loisir abandonné quand le travail a pris le dessus est un moyen simple de retrouver un groupe.</li>
 </ul>
-<p>Choisis-en un comme point d’ancrage et laisse-lui un ou deux mois avant de le juger.</p>`,
+<p>Choisis-en un comme point d’ancrage et laisse-lui un ou deux mois avant de le juger. <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">Une routine qui te fait revoir les mêmes visages</a> explique comment en faire un créneau fixe.</p>`,
       },
       {
         h2: 'Choisis des plans compatibles avec une vie chargée',
@@ -891,7 +891,7 @@ export const POSTS = [
 <li><strong>Le matin et en journée :</strong> ces horaires conviennent souvent à ceux qui travaillent tard ou gardent leurs soirées pour la famille.</li>
 <li><strong>Des plans ouverts aux conjoints ou aux enfants,</strong> si c’est ta situation ou la leur : une balade, un pique-nique, une rencontre dans un parc.</li>
 </ul>
-<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées pour commencer.</p>`,
+<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées pour commencer. Quand l’agenda se remplit plus vite que ton énergie, <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans s’épuiser</a> t’aide à choisir.</p>`,
       },
       {
         h2: 'Dis clairement que tu cherches des amis',
@@ -1502,7 +1502,7 @@ export const POSTS = [
     sections: [
       {
         h2: 'Why regular beats intense',
-        html: `<p>Friendship grows from repeated time together. Each meeting adds a little: a shared joke, a story you both remember, the feeling that this person shows up. One great dinner can make you feel close for an evening, but if a month passes before the next one, you almost start again. Seeing someone often, even briefly, keeps the thread alive. This is why school, university and shared flats produce friends so easily: the rhythm is built in. As an adult in a new city, you have to build that rhythm yourself.</p>`,
+        html: `<p>Friendship grows from repeated time together. Each meeting adds a little: a shared joke, a story you both remember, the feeling that this person shows up. One great dinner can make you feel close for an evening, but if a month passes before the next one, you almost start again. Seeing someone often, even briefly, keeps the thread alive. This is why school, university and shared flats produce friends so easily: the rhythm is built in. As an adult in a new city, you have to build that rhythm yourself. <a href="../weekly-routine-see-same-people-again/">A weekly routine that brings the same faces back</a> shows how to set it up.</p>`,
       },
       {
         h2: 'A rhythm you can actually keep',
@@ -1548,7 +1548,7 @@ export const POSTS = [
     sections: [
       {
         h2: 'Pourquoi la régularité compte plus que l’intensité',
-        html: `<p>L’amitié se construit avec du temps passé ensemble, répété. Chaque rencontre ajoute un peu : une blague partagée, une histoire dont vous vous souvenez tous les deux, le sentiment qu’on peut compter sur cette personne. Un super dîner peut vous rapprocher le temps d’une soirée, mais si un mois passe avant le suivant, vous repartez presque de zéro. Se voir souvent, même brièvement, entretient le lien. C’est pour ça que l’école, les études ou la colocation créent si facilement des amis : le rythme est déjà là. Adulte dans une nouvelle ville, c’est à toi de le construire.</p>`,
+        html: `<p>L’amitié se construit avec du temps passé ensemble, répété. Chaque rencontre ajoute un peu : une blague partagée, une histoire dont vous vous souvenez tous les deux, le sentiment qu’on peut compter sur cette personne. Un super dîner peut vous rapprocher le temps d’une soirée, mais si un mois passe avant le suivant, vous repartez presque de zéro. Se voir souvent, même brièvement, entretient le lien. C’est pour ça que l’école, les études ou la colocation créent si facilement des amis : le rythme est déjà là. Adulte dans une nouvelle ville, c’est à toi de le construire. <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">Une routine hebdomadaire qui te fait revoir les mêmes visages</a> montre comment t’y prendre.</p>`,
       },
       {
         h2: 'Un rythme que tu peux vraiment tenir',
