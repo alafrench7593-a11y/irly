@@ -249,15 +249,17 @@ export default function Home() {
       case 'search':
         return (
           <Animated.View style={[styles.firstSection, arriveStyle]}>
-            <PressableScale haptic="select" scaleTo={0.98} onPress={() => router.push('/search')} accessibilityRole="search" accessibilityLabel={tx('Search everything')} style={styles.searchWrap}>
-              <Glass level="thick" lifted style={styles.search}>
-                <Icon name="search" size={18} color={t.c.textSecondary} />
-                <Text variant="body" tone="secondary" numberOfLines={1} raw style={{ flex: 1 }}>
-                  {tx('Search {city}: padel, rooftop, visa…', { city: city.name })}
-                </Text>
-                <Icon name="sliders" size={16} color={t.c.textSecondary} />
-              </Glass>
-            </PressableScale>
+            {FEATURES.homeSearch ? (
+              <PressableScale haptic="select" scaleTo={0.98} onPress={() => router.push('/search')} accessibilityRole="search" accessibilityLabel={tx('Search everything')} style={styles.searchWrap}>
+                <Glass level="thick" lifted style={styles.search}>
+                  <Icon name="search" size={18} color={t.c.textSecondary} />
+                  <Text variant="body" tone="secondary" numberOfLines={1} raw style={{ flex: 1 }}>
+                    {tx('Search {city}: padel, rooftop, visa…', { city: city.name })}
+                  </Text>
+                  <Icon name="sliders" size={16} color={t.c.textSecondary} />
+                </Glass>
+              </PressableScale>
+            ) : null}
             <LiveStrip />
           </Animated.View>
         );
