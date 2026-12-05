@@ -176,6 +176,7 @@ await sql('Policies per table', `select schemaname || '.' || tablename as table_
 
 /* ───────── Volumes (counts only) ───────── */
 await sql('Storage by bucket', `select bucket_id, count(*) as files, pg_size_pretty(sum(coalesce((metadata ->> 'size')::bigint, 0))) as size from storage.objects group by 1 order by sum(coalesce((metadata ->> 'size')::bigint, 0)) desc`);
+await sql('Accounts created recently (counts only)', `select (select count(*) from auth.users where created_at > now() - interval '1 hour') as last_hour, (select count(*) from auth.users where created_at > now() - interval '24 hours') as last_24_hours, (select count(*) from auth.users where email like '%@irly.test') as test_accounts`);
 await sql('Accounts and activity (counts only)', `select (select count(*) from auth.users) as accounts, (select count(*) from auth.users where last_sign_in_at > now() - interval '7 days') as signed_in_last_7_days, (select count(*) from auth.sessions) as sessions, (select count(*) from public.game_rooms) as game_rooms, (select count(*) from public.game_rooms where status = 'playing') as games_playing, (select count(*) from public.game_presence where seen_at > now() - interval '5 minutes') as in_games_last_5_min`);
 await sql('Extensions', `select extname, extversion from pg_extension order by 1`, 60);
 console.log('\nEnd of the reading. Nothing was written.');
