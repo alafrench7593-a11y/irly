@@ -127,14 +127,34 @@ else {
 // (the build number, e.g. 33) selects that build on the version being
 // prepared whose version string is the build's own. It submits nothing: the
 // version stays in « Prepare for Submission » until someone sends it for review.
+/** The states in which a version can still be changed (a refused binary included). */
+const EDITABLE = /PREPARE_FOR_SUBMISSION|DEVELOPER_REJECTED|REJECTED|METADATA_REJECTED|INVALID_BINARY/;
 const attach = (process.env.ATTACH_BUILD || '').trim();
+// RENAME_VERSION=<old>><new> (e.g. 3.0.0>3.0.1) changes the version string of
+// the version being prepared: Apple refuses a binary whose version is not
+// higher than the approved one (ITMS-90062), so the entry follows the new build.
+const [renameFrom, renameTo] = (process.env.RENAME_VERSION || '').split('>').map((x) => x.trim());
+if (!versions.error && renameFrom && renameTo) {
+  for (const v of versions.data) {
+    const state = v.attributes.appStoreState ?? v.attributes.appVersionState ?? '?';
+    if (v.attributes.versionString !== renameFrom || !EDITABLE.test(state)) continue;
+    const r = await fetch(`https://api.appstoreconnect.apple.com/v1/appStoreVersions/${v.id}`, {
+      method: 'PATCH',
+      headers: { Authorization: `Bearer ${jwt}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ data: { type: 'appStoreVersions', id: v.id, attributes: { versionString: renameTo } } }),
+    });
+    const j = r.ok ? {} : await r.json().catch(() => ({}));
+    console.log(`\nRename ${renameFrom} (${state}) to ${renameTo}: ${r.ok ? 'done (nothing submitted)' : `${r.status} ${JSON.stringify(j.errors?.[0]?.detail ?? j).slice(0, 300)}`}`);
+    if (r.ok) v.attributes.versionString = renameTo;
+  }
+}
 if (!versions.error) {
   console.log('\nBuild selected on each App Store version:');
   for (const v of versions.data) {
     const b = await get(`/v1/appStoreVersions/${v.id}/build`);
     const state = v.attributes.appStoreState ?? v.attributes.appVersionState ?? '?';
     console.log(`  ${v.attributes.versionString} · ${state} · build: ${b.error ?? (b.data ? `${b.data.attributes.version} (encryption declared: ${b.data.attributes.usesNonExemptEncryption ?? 'not answered'})` : 'none')}`);
-    if (!attach || !/PREPARE_FOR_SUBMISSION|DEVELOPER_REJECTED|REJECTED|METADATA_REJECTED/.test(state)) continue;
+    if (!attach || !EDITABLE.test(state)) continue;
     const found = await get(`/v1/builds?filter[app]=${APP}&filter[version]=${encodeURIComponent(attach)}&filter[preReleaseVersion.version]=${encodeURIComponent(v.attributes.versionString)}&limit=1`);
     const build = found.data?.[0];
     if (!build) {
