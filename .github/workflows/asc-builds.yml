@@ -28,6 +28,10 @@ on:
         description: Select this build number (e.g. 33) on the App Store version being prepared. Submits nothing.
         type: string
         default: ''
+      rename_version:
+        description: Rename the App Store version being prepared, written old>new (e.g. 3.0.0>3.0.1). Submits nothing.
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -56,3 +60,4 @@ jobs:
           CANCEL_INVITE_EMAIL: ${{ inputs.cancel_invite_email }}
           REMOVE_ROUTING_COVERAGE: ${{ inputs.remove_routing_coverage && '1' || '0' }}
           ATTACH_BUILD: ${{ inputs.attach_build }}
+          RENAME_VERSION: ${{ inputs.rename_version }}
