@@ -1,0 +1,31 @@
+name: Clean-up (one-off, 2026-12-05)
+
+# Removes the …@irly.test accounts the end-to-end tests left in production.
+# Manual only, from main; a dry run unless DELETE is typed. See
+# docs/OPERATIONS.md (« Running a production clean-up »): this file is
+# removed once it has run.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Type DELETE to delete (anything else is a dry run)
+        default: dry-run
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/cleanup-test-accounts.mjs
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          APPLY: ${{ inputs.apply == 'DELETE' && '1' || '0' }}
+          CONFIRM_PROD_DELETE: ${{ inputs.apply == 'DELETE' && 'yes-i-am-sure' || '' }}
