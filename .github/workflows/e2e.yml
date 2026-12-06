@@ -3,25 +3,16 @@ name: E2E
 # Walks every user journey against the live IRLY Supabase project with
 # throwaway accounts (deleted at the end), then loads the web app in a real
 # browser signed in as a test member. Needs SUPABASE_ACCESS_TOKEN.
-# Runs against production only from main (push, manual run, or after main's
+# Runs against production only from main (once a day, manual run, or after main's
 # Database deploy); a manual run on another branch does nothing.
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/e2e.mjs'
-      - 'scripts/e2e-ui.mjs'
-      - 'scripts/e2e-sync.mjs'
-      - 'scripts/e2e-girl.mjs'
-      - 'scripts/e2e-activities.mjs'
-      - 'scripts/e2e-cms.mjs'
-      - 'scripts/e2e-games.mjs'
-      - 'scripts/e2e-werewolf.mjs'
-      - 'scripts/check-routes.mjs'
-      - 'src/**'
-      - '.github/workflows/e2e.yml'
+  # Once a day, at the quietest hour (04:37 in Dubai). Not on every merge any more: each run signs up
+  # throwaway accounts and plays whole journeys on the live database, and on merge days several runs
+  # in a row left members with « IRLY did not answer in time ».
+  schedule:
+    - cron: '37 0 * * *'
   workflow_run:
     workflows: [Database]
     types: [completed]
