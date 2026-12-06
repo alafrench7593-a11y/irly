@@ -49,7 +49,7 @@ import { allMessages, cannedReply, localChatUniverse, resolveConversation, sende
 import { haptic } from '@/motion/haptics';
 import { useNow } from '@/lib/useNow';
 import { PressableScale } from '@/motion/PressableScale';
-import { duration, spring } from '@/motion/tokens';
+import { spring } from '@/motion/tokens';
 import { useCityId, useStore } from '@/state/store';
 import type { Message } from '@/data/types';
 import { font, layout, radius, space } from '@/theme/tokens';
@@ -254,29 +254,41 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   // Photos to send: picked, previewed, then sent (or cancelled).
   const [attach, setAttach] = useState(false);
   const [preview, setPreview] = useState<string[]>([]);
+  // One sheet for the whole way: the choice, then the preview. The camera and the photo library
+  // open over it and it stays put while they come and go. Closing one sheet and opening another
+  // while the system screen was arriving or leaving left iOS with a window it never showed:
+  // nothing after the photo, or a screen that took no touch until the app was quit.
+  const [preparing, setPreparing] = useState(false);
+  const choosing = useRef(false);
   const choose = async (from: 'library' | 'camera') => {
+    if (choosing.current) return;
+    choosing.current = true;
+    setPreparing(true);
     try {
-      if (Platform.OS !== 'web') {
-        // The sheet leaves first. The camera or the photo library opened over a sheet still on
-        // screen (and the preview opened while that sheet was closing) left iOS with a window it
-        // could not show: a black screen until the app was quit. Same order as the profile photo.
-        setAttach(false);
-        await new Promise((r) => setTimeout(r, duration.base + 60));
-      }
       let picked: string[] | null;
       if (from === 'camera') {
         const one = await takeChatPhoto();
         picked = one ? [one] : null;
       } else picked = await pickChatPhotos();
-      setAttach(false);
-      if (!picked || !picked.length) return;
-      // The system screen finishes leaving before the preview sheet comes.
-      if (Platform.OS !== 'web') await new Promise((r) => setTimeout(r, 350));
-      setPreview(picked);
+      // Cancelled: back on the choice, the sheet has not moved. Closed meanwhile: the photo is dropped.
+      if (picked?.length && choosing.current) {
+        setPreview(picked);
+        setAttach(false);
+      }
     } catch (e) {
+      // The system screen (if one opened) has left before the sheet goes.
+      if (Platform.OS !== 'web') await new Promise((r) => setTimeout(r, 600));
       setAttach(false);
       toast(e instanceof Error ? e.message : 'Could not open your photos', 'x', 'live');
+    } finally {
+      choosing.current = false;
+      setPreparing(false);
     }
+  };
+  const closePhotos = () => {
+    choosing.current = false;
+    setAttach(false);
+    setPreview([]);
   };
   // The preview empties at once, so a second tap finds nothing to send; another batch picked
   // while this one uploads is sent too.
@@ -724,22 +736,28 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
           </View>
         </Sheet>
       ) : null}
-      <Sheet visible={attach} onClose={() => setAttach(false)} title="Send a photo" subtitle={tx('Everyone in this chat will see it')}>
-        <View style={{ paddingHorizontal: space.gutter, gap: 10 }}>
-          <Button label="Choose from my photos" icon="image" full onPress={() => choose('library')} />
-          {Platform.OS !== 'web' ? <Button label="Take a photo" icon="camera" variant="secondary" full onPress={() => choose('camera')} /> : null}
-        </View>
-      </Sheet>
-      <Sheet visible={preview.length > 0} onClose={() => setPreview([])} title={preview.length > 1 ? tx('{n} photos', { n: preview.length }) : tx('Photo')} subtitle={tx('Check it before sending')}>
-        <View style={{ paddingHorizontal: space.gutter, gap: 12 }}>
-          <ScrollView keyboardShouldPersistTaps="handled" horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
-            {preview.map((u) => (
-              <Image key={u} source={{ uri: u }} style={styles.previewPhoto} contentFit="cover" accessibilityLabel={tx('Photo')} />
-            ))}
-          </ScrollView>
-          <Button label={preview.length > 1 ? tx('Send {n} photos', { n: preview.length }) : tx('Send the photo')} icon="send" full onPress={sendPreview} />
-          <Button label="Cancel" variant="secondary" full onPress={() => setPreview([])} />
-        </View>
+      <Sheet
+        visible={attach || preview.length > 0}
+        onClose={closePhotos}
+        title={preview.length > 1 ? tx('{n} photos', { n: preview.length }) : preview.length ? tx('Photo') : 'Send a photo'}
+        subtitle={preview.length ? tx('Check it before sending') : tx('Everyone in this chat will see it')}
+      >
+        {preview.length ? (
+          <View style={{ paddingHorizontal: space.gutter, gap: 12 }}>
+            <ScrollView keyboardShouldPersistTaps="handled" horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
+              {preview.map((u) => (
+                <Image key={u} source={{ uri: u }} style={styles.previewPhoto} contentFit="cover" accessibilityLabel={tx('Photo')} />
+              ))}
+            </ScrollView>
+            <Button label={preview.length > 1 ? tx('Send {n} photos', { n: preview.length }) : tx('Send the photo')} icon="send" full onPress={sendPreview} />
+            <Button label="Cancel" variant="secondary" full onPress={closePhotos} />
+          </View>
+        ) : (
+          <View style={{ paddingHorizontal: space.gutter, gap: 10 }}>
+            <Button label="Choose from my photos" icon="image" full disabled={preparing} onPress={() => choose('library')} />
+            {Platform.OS !== 'web' ? <Button label="Take a photo" icon="camera" variant="secondary" full disabled={preparing} onPress={() => choose('camera')} /> : null}
+          </View>
+        )}
       </Sheet>
       <ChatInfo
         visible={info}
