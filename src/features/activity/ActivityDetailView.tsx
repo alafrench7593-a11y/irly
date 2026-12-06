@@ -47,7 +47,6 @@ import { useBusy } from '@/lib/useBusy';
 import { GlassLayer } from '@/components/ui/GlassLayer';
 import { Ambient } from '@/components/visual/Ambient';
 import { enter } from '@/motion/enter';
-import { ActivityPeople } from './ActivityPeople';
 
 // The activity's own city time, wherever the phone is: « Saturday 25 October, 19:30 – 21:30 », the end marked when it is the next day.
 const when = (startsAt: number, endsAt: number | null, cityId: string) => {
@@ -292,17 +291,7 @@ function ActivityDetail({ id, pane = false, onClose }: { id: string; pane?: bool
           <Fact index={1} icon="pin" text={`${a.placeName ? `${a.placeName} · ` : ''}${city ? areaName(city, a.areaId) : a.areaId}`} />
           <Fact index={2} icon="users" text={`${a.going}${a.capacity ? ` / ${a.capacity}` : ''} ${tx('going')}${full ? ` · ${tx('Full')}` : ''}`} />
           <Fact index={3} icon="banknote" text={a.priceMinor ? `${a.currency} ${formatAmount(a.priceMinor / 100)}` : tx('Free')} />
-          {a.creatorName ? (
-            // The host's profile, one tap away.
-            <PressableScale haptic="select" onPress={() => router.push(`/person/${a.creatorId}`)} style={styles.fact} accessibilityRole="button" accessibilityLabel={tx('Open {name}’s profile', { name: a.creatorName })} testID="activity-host">
-              <Icon name="user" size={18} color={t.c.textSecondary} />
-              <Text variant="body" style={{ flex: 1 }} numberOfLines={1}>
-                {tx('Hosted by {name}', { name: a.creatorName })}
-              </Text>
-              <Icon name="chevronRight" size={16} color={t.c.textSecondary} />
-            </PressableScale>
-          ) : null}
-          <ActivityPeople activityId={a.id} stamp={a} />
+          {a.creatorName ? <Fact index={4} icon="user" text={tx('Hosted by {name}', { name: a.creatorName })} /> : null}
           {a.communityId && card?.communityName ? (
             // Its origin community (one activity, shown there too): one tap back to it.
             <PressableScale haptic="select" onPress={() => router.push(`/c/${a.communityId}`)} style={styles.fact} accessibilityLabel={tx('Open {title}', { title: card.communityName })}>
