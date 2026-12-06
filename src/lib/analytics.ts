@@ -55,6 +55,26 @@ export function track(name: string, props: Props = {}): void {
   if (!timer) timer = setTimeout(flush, 4000);
 }
 
+/**
+ * One event sent at once, not with the next batch: for a crash report, which must leave
+ * before the app ends (or before it crashes again, seconds after the next launch).
+ * Resolves true once the server has it.
+ */
+export async function trackNow(name: string, props: Props = {}): Promise<boolean> {
+  if (!supabase || !/^[A-Z][A-Z_]{2,39}$/.test(name)) return false;
+  const clean: Props = {};
+  for (const [k, v] of Object.entries(props)) if (!BLOCKED.test(k) && v !== undefined) clean[k] = typeof v === 'string' ? v.slice(0, 80) : v;
+  const row = { user_id: currentUid, name, props: clean, platform: PLATFORM, created_at: new Date().toISOString() };
+  try {
+    const { error } = await supabase.from('analytics_events').insert([row]);
+    if (!error) return true;
+    const again = await supabase.from('analytics_events').insert([{ ...row, user_id: null }]);
+    return !again.error;
+  } catch {
+    return false;
+  }
+}
+
 async function flush() {
   timer = null;
   if (!supabase || !queue.length) return;

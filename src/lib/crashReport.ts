@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import Constants from 'expo-constants';
 import * as Updates from 'expo-updates';
 import { Platform } from 'react-native';
-import { track } from '@/lib/analytics';
+import { track, trackNow } from '@/lib/analytics';
 import { scrubDetail, scrubRoute } from '@/lib/crashScrub';
 
 /**
@@ -63,9 +63,10 @@ async function sendPending(): Promise<void> {
   try {
     const raw = await AsyncStorage.getItem(PENDING);
     if (!raw) return;
-    await AsyncStorage.removeItem(PENDING);
     const r = JSON.parse(raw) as Partial<Report>;
-    track('JS_ERROR', { kind: r.kind, detail: r.detail, screen: r.screen, fatal: true, app: r.app, ota: r.ota, late: true });
+    // Sent at once, and only forgotten once the server has it: an app that crashes again seconds
+    // after its launch used to lose the report with the batch that never left.
+    if (await trackNow('JS_ERROR', { kind: r.kind, detail: r.detail, screen: r.screen, fatal: true, app: r.app, ota: r.ota, late: true })) await AsyncStorage.removeItem(PENDING);
   } catch {
     // Unreadable storage: that report is lost, the app goes on.
   }
@@ -96,7 +97,14 @@ export function installCrashReporting(): void {
       previous(error, isFatal);
       return;
     }
-    // The previous handler ends the app: the report is written first (at most 0.8 s).
-    void keepForNextLaunch(error).finally(() => previous(error, isFatal));
+    // A fatal error used to end the app here. Members on 3.0.1 report the app closing right after
+    // sign-in, at every launch, and no report ever arrived. Until its cause is known the app stays
+    // open and the error is written on the phone and sent at once (still recorded as fatal).
+    if (sent >= MAX_PER_SESSION) return;
+    sent += 1;
+    void keepForNextLaunch(error)
+      .then(() => trackNow('JS_ERROR', { ...describe(error, true), kept: true }))
+      .then((ok) => (ok ? AsyncStorage.removeItem(PENDING) : undefined))
+      .catch(() => undefined);
   });
 }
