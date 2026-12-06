@@ -1,6 +1,7 @@
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import type { View } from 'react-native';
+import { Platform } from 'react-native';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import { storageName } from '@/config/app';
@@ -105,7 +106,8 @@ export function useTourOnHome(ready: boolean, stage: TourStage): void {
     }, [ready, hydrated, stage]),
   );
   useEffect(() => {
-    if (!ready || !hydrated || status !== 'new' || automated) return;
+    // Not by itself on a phone while the closing reported on 3.0.1 is found (Settings › Discover IRLY still opens it).
+    if (!ready || !hydrated || status !== 'new' || automated || Platform.OS !== 'web') return;
     // After the Home's own entrance.
     const timer = setTimeout(() => {
       if (useTour.getState().status === 'new') useTour.getState().start('auto');

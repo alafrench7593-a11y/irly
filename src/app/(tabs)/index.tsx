@@ -44,6 +44,7 @@ import { FEATURES } from '@/lib/features';
 import { useNow } from '@/lib/useNow';
 import { useIntro } from '@/features/intro/introStore';
 import { tourTarget, useTourOnHome } from '@/features/tour/tourStore';
+import { crumb } from '@/lib/breadcrumbs';
 import { ScrollReveal } from '@/motion/ScrollReveal';
 import { enter } from '@/motion/enter';
 import { spring } from '@/motion/tokens';
@@ -154,6 +155,14 @@ export default function Home() {
   // « Discover IRLY » (features/tour): the visit runs over this page, once it has settled and nothing else is about to open.
   const tourStage = useMemo(() => ({ y: () => scrollY.get(), scrollTo: (y: number, animated: boolean) => scrollRef.current?.scrollTo({ y, animated }) }), [scrollY, scrollRef]);
   useTourOnHome(introDone && (!account || communityIntroSeen), tourStage);
+  // Launch breadcrumbs (lib/breadcrumbs): the Home is on screen, then still alive a few seconds later.
+  useEffect(() => {
+    crumb('CRUMB_HOME', { signedIn: Boolean(account), introSeen: Boolean(communityIntroSeen) });
+    const timers = [1, 2, 3, 5, 8, 13].map((n) => setTimeout(() => crumb('CRUMB_ALIVE', { after: n }), n * 1000));
+    return () => timers.forEach(clearTimeout);
+    // Once per Home mount.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   useEffect(() => {
     scrollRef.current?.scrollTo({ y: 0, animated: false });
   }, [homeSpace, scrollRef]);
