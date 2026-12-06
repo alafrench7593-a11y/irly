@@ -10,6 +10,6 @@ import { Glass } from './Glass';
  * edge and sheen following its corner radius. In IRLY Girl, `variant`
  * picks the role of the pane (card, chip, field, bar, sheet, plum).
  */
-export const GlassLayer = memo(function GlassLayer({ radius, level = 'regular', variant, still }: { radius?: number; level?: GlassLevel; variant?: GirlGlassVariant; still?: boolean }) {
-  return <Glass level={level} variant={variant} still={still} style={[StyleSheet.absoluteFill, radius != null ? { borderRadius: radius } : null]} />;
+export const GlassLayer = memo(function GlassLayer({ radius, level = 'regular', variant }: { radius?: number; level?: GlassLevel; variant?: GirlGlassVariant }) {
+  return <Glass level={level} variant={variant} style={[StyleSheet.absoluteFill, radius != null ? { borderRadius: radius } : null]} />;
 });

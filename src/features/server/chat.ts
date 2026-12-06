@@ -345,11 +345,7 @@ export function useServerInbox(): { conversations: Conversation[]; refresh: () =
   const rows: InboxRow[] = mine ? store.rows : NONE;
 
   const refresh = useCallback(() => {
-    if (!uid) return;
-    // The cache was emptied while this account stayed signed in (clearChatCache): the inbox is this
-    // account's again before the read, or its answer would be dropped and the list would stay empty.
-    if (useInboxStore.getState().uid !== uid) useInboxStore.setState({ uid, rows: [], for: '', error: null });
-    refreshInbox(uid);
+    if (uid) refreshInbox(uid);
   }, [uid]);
 
   useEffect(() => {
@@ -640,8 +636,6 @@ export function useServerThread(conversationId: string): ServerThread {
   // « Try again » after a load that failed: the whole read starts over.
   const [again, setAgain] = useState(0);
   const reload = useCallback(() => {
-    // Asked again: also after « You are no longer in this chat », or the loader would never end.
-    setGone(false);
     setError(null);
     setLoading(true);
     setAgain((n) => n + 1);
@@ -715,21 +709,13 @@ export function useServerThread(conversationId: string): ServerThread {
         sb.rpc('mark_conversation_read', { p_conversation: conversationId })
           .then(
             ({ error: e }) => {
-              if (e) {
-                // Not recorded (a slow or unreachable server): still owed, the next read asks again.
-                owedRead.current = true;
-                unseen.current = true;
-                return;
-              }
+              if (e) return;
               // Read here: the inbox shows it at once, and the echo of my own membership row
               // (which reloaded the inbox, this chat's photo, title and members) changes nothing more.
               markedReadHere(uid, conversationId);
               if (fresh) expectEcho('conversation_members', (row) => row.conversation_id === conversationId && row.user_id === uid);
             },
-            () => {
-              owedRead.current = true;
-              unseen.current = true;
-            },
+            () => undefined,
           )
           // Whatever happened above, the next read is not blocked.
           .then(undefined, () => undefined)
@@ -938,9 +924,7 @@ export function useServerThread(conversationId: string): ServerThread {
       })
       .on('postgres_changes', { event: 'UPDATE', schema: 'public', table: 'messages', filter: `conversation_id=eq.${conversationId}` }, (payload) => {
         const m = payload.new as MessageRow & { deleted_at?: string | null };
-        // A change to a message older than what is loaded stays out: added, it would become the oldest
-        // one here and « load earlier » would skip everything between it and the rest.
-        setRows((list) => (m.deleted_at ? list.filter((x) => x.id !== m.id) : !list.length || list.some((x) => x.id === m.id) || m.created_at >= list[0].created_at ? merge(list, [m]) : list));
+        setRows((list) => (m.deleted_at ? list.filter((x) => x.id !== m.id) : merge(list, [m])));
       })
       // Listening (first time or after a dropped connection): the gap is filled from the server.
       .subscribe(whenListening(catchUpSoon));
@@ -1042,11 +1026,7 @@ export function useServerThread(conversationId: string): ServerThread {
       // Shown from its server row until the thread has it (this screen, or the chat opened again meanwhile).
       setPending((p) => {
         const { [id]: mine, ...rest } = p;
-        if (!mine) return rest;
-        if (sent) return { ...rest, [id]: { ...mine, failed: false, sent } };
-        // On the server already but not read back (a retry whose answer was lost twice): it stays on
-        // screen, not failed, until the thread receives it.
-        return e?.code === '23505' ? { ...rest, [id]: { ...mine, failed: false } } : rest;
+        return mine && sent ? { ...rest, [id]: { ...mine, failed: false, sent } } : rest;
       });
     },
     [conversationId, uid, kind, setPending],

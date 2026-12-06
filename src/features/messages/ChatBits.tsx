@@ -110,7 +110,7 @@ export const ReactionChips = memo(function ReactionChips({ chips, mine, onToggle
             accessibilityState={{ selected: c.mine }}
             accessibilityLabel={c.mine ? tx('{emoji} {n}, yours: tap to take it back', { emoji: c.emoji, n: c.count }) : tx('{emoji} {n}: tap to react', { emoji: c.emoji, n: c.count })}
           >
-            {c.mine ? null : <GlassLayer radius={radius.pill} level="thin" still />}
+            {c.mine ? null : <GlassLayer radius={radius.pill} level="thin" />}
             <Text variant="caption" raw>
               {c.emoji}
             </Text>
