@@ -86,9 +86,9 @@ let leftAt: string | null = null;
 /** A pane that takes the taps and shows nothing (kept by Android although it draws nothing). */
 const BLOCK = { collapsable: false, onStartShouldSetResponder: () => true } as const;
 
-const EDGE = 4000;
 const PAD = 6;
 const HOLE_RADIUS = radius.xl + PAD;
+const DIM = 'rgba(0,0,0,0.66)';
 
 function Overlay({ stage }: { stage: TourStage }) {
   const t = useTheme();
@@ -194,14 +194,14 @@ function Overlay({ stage }: { stage: TourStage }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step.id, box]);
 
-  // One pane with a very wide edge: the edge is the dimmed page, its rounded inside is the light.
-  const holeStyle = useAnimatedStyle(() => ({
-    left: hx.value - EDGE,
-    top: hy.value - EDGE,
-    width: hw.value + EDGE * 2,
-    height: hh.value + EDGE * 2,
-    borderRadius: EDGE + (hw.value > 1 ? HOLE_RADIUS : 0),
-  }));
+  // The dimmed page is four plain panes around the light, and a small frame that rounds its corners.
+  // It used to be one pane with an edge 4 000 points wide: an iPhone draws such an edge as a picture
+  // of the whole pane (over two gigabytes), and iOS closed the app as soon as the visit started.
+  const topStyle = useAnimatedStyle(() => ({ height: Math.max(0, hy.value) }));
+  const bottomStyle = useAnimatedStyle(() => ({ top: Math.max(0, hy.value + hh.value) }));
+  const leftStyle = useAnimatedStyle(() => ({ top: Math.max(0, hy.value), width: Math.max(0, hx.value), height: Math.max(0, hh.value) }));
+  const rightStyle = useAnimatedStyle(() => ({ top: Math.max(0, hy.value), left: Math.max(0, hx.value + hw.value), height: Math.max(0, hh.value) }));
+  const cornersStyle = useAnimatedStyle(() => ({ left: hx.value, top: hy.value, width: Math.max(0, hw.value), height: Math.max(0, hh.value) }));
 
   const to = useCallback(
     (i: number) => {
@@ -249,7 +249,13 @@ function Overlay({ stage }: { stage: TourStage }) {
 
   return (
     <View ref={root} onLayout={onLayout} style={styles.root} pointerEvents="box-none" testID="tour">
-      <Animated.View pointerEvents="none" style={[styles.dim, holeStyle]} />
+      <Animated.View pointerEvents="none" style={[styles.dim, styles.dimTop, topStyle]} />
+      <Animated.View pointerEvents="none" style={[styles.dim, styles.dimBottom, bottomStyle]} />
+      <Animated.View pointerEvents="none" style={[styles.dim, styles.dimLeft, leftStyle]} />
+      <Animated.View pointerEvents="none" style={[styles.dim, styles.dimRight, rightStyle]} />
+      <Animated.View pointerEvents="none" style={[styles.corners, cornersStyle]}>
+        <View style={styles.cornersFrame} />
+      </Animated.View>
       {/* The dimmed page takes the taps; the lit piece keeps its own. */}
       {rect ? (
         <>
@@ -334,7 +340,14 @@ function Overlay({ stage }: { stage: TourStage }) {
 
 const styles = StyleSheet.create({
   root: { position: 'absolute', left: 0, top: 0, right: 0, bottom: 0, overflow: 'hidden' },
-  dim: { position: 'absolute', borderWidth: EDGE, borderColor: 'rgba(0,0,0,0.66)' },
+  dim: { position: 'absolute', backgroundColor: DIM },
+  dimTop: { left: 0, top: 0, right: 0 },
+  dimBottom: { left: 0, right: 0, bottom: 0 },
+  dimLeft: { left: 0 },
+  dimRight: { right: 0 },
+  // The light's own box, clipped: only the frame's corners show inside it.
+  corners: { position: 'absolute', overflow: 'hidden' },
+  cornersFrame: { position: 'absolute', left: -HOLE_RADIUS, top: -HOLE_RADIUS, right: -HOLE_RADIUS, bottom: -HOLE_RADIUS, borderWidth: HOLE_RADIUS, borderRadius: HOLE_RADIUS * 2, borderColor: DIM },
   block: { position: 'absolute' },
   cardWrap: { position: 'absolute' },
   card: { borderRadius: radius.xl, overflow: 'hidden', padding: 18, gap: 8 },
