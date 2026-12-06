@@ -49,7 +49,7 @@ import { allMessages, cannedReply, localChatUniverse, resolveConversation, sende
 import { haptic } from '@/motion/haptics';
 import { useNow } from '@/lib/useNow';
 import { PressableScale } from '@/motion/PressableScale';
-import { spring } from '@/motion/tokens';
+import { duration, spring } from '@/motion/tokens';
 import { useCityId, useStore } from '@/state/store';
 import type { Message } from '@/data/types';
 import { font, layout, radius, space } from '@/theme/tokens';
@@ -256,13 +256,23 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const [preview, setPreview] = useState<string[]>([]);
   const choose = async (from: 'library' | 'camera') => {
     try {
+      if (Platform.OS !== 'web') {
+        // The sheet leaves first. The camera or the photo library opened over a sheet still on
+        // screen (and the preview opened while that sheet was closing) left iOS with a window it
+        // could not show: a black screen until the app was quit. Same order as the profile photo.
+        setAttach(false);
+        await new Promise((r) => setTimeout(r, duration.base + 60));
+      }
       let picked: string[] | null;
       if (from === 'camera') {
         const one = await takeChatPhoto();
         picked = one ? [one] : null;
       } else picked = await pickChatPhotos();
       setAttach(false);
-      if (picked && picked.length) setPreview(picked);
+      if (!picked || !picked.length) return;
+      // The system screen finishes leaving before the preview sheet comes.
+      if (Platform.OS !== 'web') await new Promise((r) => setTimeout(r, 350));
+      setPreview(picked);
     } catch (e) {
       setAttach(false);
       toast(e instanceof Error ? e.message : 'Could not open your photos', 'x', 'live');
