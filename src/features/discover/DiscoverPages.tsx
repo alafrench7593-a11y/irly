@@ -32,6 +32,7 @@ import { SoonPill } from '@/features/soon/SoonPill';
 import { SoonRail } from '@/features/soon/SoonRail';
 import { FEATURES } from '@/lib/features';
 import { PressableScale } from '@/motion/PressableScale';
+import { HomeGames } from '@/features/games/HomeGames';
 import { ScrollReveal } from '@/motion/ScrollReveal';
 import { useStore } from '@/state/store';
 import { radius, space } from '@/theme/tokens';
@@ -293,6 +294,11 @@ export function ActivitiesPage({ cityId, scrollY, top, bottom }: PageProps) {
             light={city.light}
           />
         </View>
+      </ScrollReveal>
+
+      {/* IRLY Games: played face to face, each phone in place of the cards. */}
+      <ScrollReveal scrollY={scrollY} style={styles.section}>
+        <HomeGames flush caption="Play in person, together: your phones replace the cards." />
       </ScrollReveal>
     </PageScroll>
   );

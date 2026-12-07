@@ -7156,6 +7156,7 @@ export const fr: Record<string, string> = {
   'Play, bluff and meet people.': 'Joue, bluffe et rencontre du monde.',
   'Discover the games': 'Découvrir les jeux',
   'Games to break the ice and meet people.': 'Des jeux pour briser la glace et rencontrer du monde.',
+  'Play in person, together: your phones replace the cards.': 'Jouez ensemble, en vrai : vos téléphones remplacent les cartes.',
   'Bluff, investigate and unmask the Wolves with other players.': 'Bluffe, enquête et démasque les Loups avec d\'autres joueurs.',
   'Discover the modes': 'Découvrir les modes',
   'No table is open right now. Create one, or play online: a table opens for you.': 'Aucune table n\'est ouverte pour l\'instant. Crées-en une, ou joue en ligne : une table s\'ouvre pour toi.',
