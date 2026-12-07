@@ -25,7 +25,7 @@ import { setCommunityCover, useActivityThumbs, usePhotoLink } from '@/features/s
 import { CoverEditor, coverEditorSlot } from '@/components/visual/CoverEditor';
 import { isContentStaff, useStaffRole } from '@/features/admin/api';
 import { communityPhoto, GUIDELINES } from '@/features/community/official';
-import { CommunityEmpty, IntroCard, WelcomeCharter } from '@/features/community/Welcome';
+import { CommunityEmpty, IntroCard, useIntroduceOnce, WelcomeCharter } from '@/features/community/Welcome';
 import { Photo } from '@/components/visual/Photo';
 import { openReport } from '@/features/moderation/reportStore';
 import { shareNative, useEngagement } from '@/features/server/engage';
@@ -50,7 +50,7 @@ import { PostMedia } from '@/features/posts/PostMedia';
 import { PostCard as PostCardView, PostCardSkeleton, type PostOption } from '@/features/posts/PostCard';
 import { createActivityFromPost, useActivityFromPost } from '@/features/posts/activityFromPost';
 import { useChannels, useCommunityExtras } from '@/features/community/groups';
-import { CommunityActivityFeed, ProposeActivity } from '@/features/community/CommunityActivitiesSlot';
+import { CommunityActivityFeed, ProposeActivity, useProposeActivity } from '@/features/community/CommunityActivitiesSlot';
 import { SpaceChips } from '@/features/community/GroupsUI';
 import { haptic } from '@/motion/haptics';
 import { PressableScale } from '@/motion/PressableScale';
@@ -355,11 +355,15 @@ function CommunityScreen() {
   const postsHeader = (
     <View style={{ gap: space[5], paddingBottom: space[5] }}>
       {split ? null : hero}
-      {c.isMember ? <Composer onPost={(body, poll) => feed.post({ body, poll, category: channels.length ? postSpace : null })} onMedia={(body) => openComposer(body)} /> : null}
-      {c.isMember && !c.official ? (
-        <View style={styles.pad}>
-          <IntroCard c={c} cityName={city.name} />
-        </View>
+      {/* One place to take part: write, a poll, photos, propose an activity, introduce yourself. */}
+      {c.isMember ? (
+        <Composer
+          onPost={(body, poll) => feed.post({ body, poll, category: channels.length ? postSpace : null })}
+          onMedia={(body) => openComposer(body)}
+          community={c}
+          cityName={city.name}
+          join={joinFirst}
+        />
       ) : null}
       <PinnedStrip posts={feed.posts} />
       {FEATURES.communityPostsExtras ? <CommunityActivityFeed communityId={c.id} onSeeAll={() => setTab('activities')} /> : null}
@@ -601,8 +605,24 @@ function PostSkeletons() {
 
 /* ───────── Composer ───────── */
 
-function Composer({ initial = '', onPost, onMedia }: { initial?: string; onPost: (body: string, poll: string[] | null) => Promise<void>; onMedia: (body: string) => void }) {
+function Composer({
+  initial = '',
+  onPost,
+  onMedia,
+  community,
+  cityName,
+  join,
+}: {
+  initial?: string;
+  onPost: (body: string, poll: string[] | null) => Promise<void>;
+  onMedia: (body: string) => void;
+  community: CommunityDetail;
+  cityName: string;
+  join: () => Promise<boolean>;
+}) {
   const t = useTheme();
+  const propose = useProposeActivity(community, join);
+  const introduce = useIntroduceOnce(community, cityName);
   const [body, setBody] = useState(initial);
   const [poll, setPoll] = useState<string[] | null>(null);
   const [busy, setBusy] = useState(false);
@@ -648,21 +668,24 @@ function Composer({ initial = '', onPost, onMedia }: { initial?: string; onPost:
           {poll.length < 6 ? <Chip size="sm" icon="plus" label={tx('Add option')} onPress={() => setPoll([...poll, ''])} /> : null}
         </View>
       ) : null}
-      <View style={styles.row}>
-        <Chip size="sm" icon="layers" label={poll ? tx('Remove poll') : tx('Add a poll')} selected={Boolean(poll)} onPress={() => setPoll(poll ? null : ['', ''])} />
-        {!poll ? (
-          <Chip
-            size="sm"
-            icon="camera"
-            label={tx('Photos / video')}
-            onPress={() => {
-              onMedia(body);
-              setBody('');
-            }}
-          />
-        ) : null}
-        <View style={{ flex: 1 }} />
-        <Button label="Post" icon="send" size="sm" loading={busy} disabled={!body.trim()} onPress={send} />
+      <View style={[styles.row, { flexWrap: 'wrap' }]}>
+          <Chip size="sm" icon="layers" label={poll ? tx('Remove poll') : tx('Add a poll')} selected={Boolean(poll)} onPress={() => setPoll(poll ? null : ['', ''])} />
+          {!poll ? (
+            <Chip
+              size="sm"
+              icon="camera"
+              label={tx('Photos / video')}
+              onPress={() => {
+                onMedia(body);
+                setBody('');
+              }}
+            />
+          ) : null}
+          {!poll ? <Chip size="sm" icon="calendar" label={tx('Propose an activity')} onPress={() => void propose()} /> : null}
+          {!poll && introduce && !community.official ? <Chip size="sm" icon="message" label={tx('Introduce myself')} onPress={introduce} /> : null}
+        <View style={{ marginLeft: 'auto' }}>
+          <Button label="Post" icon="send" size="sm" loading={busy} disabled={!body.trim()} onPress={send} />
+        </View>
       </View>
     </View>
   );
