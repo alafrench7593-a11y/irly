@@ -92,8 +92,13 @@ export function deepLink(t: Target): string {
                   : t.title
                   ? `search?q=${encodeURIComponent(t.title)}`
                   : '';
-  // On the web, the address people can actually open; in the app, the public link.
-  if (Platform.OS === 'web' && typeof window !== 'undefined') return `${window.location.origin}${process.env.EXPO_BASE_URL ?? ''}/${path}`;
+  // Always IRLY's public address (getirly.com/app/…). On getirly.com itself, the space it runs in
+  // (/app, or /demo whose ids only exist there). Never the GitHub Pages copy: its address is a
+  // github.io one, and the base path was lost (github.io/a/<id> was a dead GitHub page).
+  if (Platform.OS === 'web' && typeof window !== 'undefined' && /(^|\.)getirly\.com$/.test(window.location.hostname)) {
+    const base = window.location.pathname.startsWith('/demo') ? '/demo' : '/app';
+    return `https://${window.location.hostname}${base}/${path}`;
+  }
   return webLink(`/${path}`);
 }
 
