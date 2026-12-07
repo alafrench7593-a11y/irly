@@ -70,6 +70,13 @@ function useAlreadyIntroduced(communityId: string, conversationId: string | null
 }
 
 /** The invitation to introduce oneself, once, for a member who has not said anything here yet. */
+/** The member's « Introduce myself » action, null once they have introduced themselves (or no chat yet). */
+export function useIntroduceOnce(c: CommunityDetail, cityName: string): (() => void) | null {
+  const introduce = useIntroduce(c, cityName);
+  const done = useAlreadyIntroduced(c.id, c.conversationId);
+  return introduce && !done ? introduce : null;
+}
+
 export function IntroCard({ c, cityName }: { c: CommunityDetail; cityName: string }) {
   const t = useTheme();
   const introduce = useIntroduce(c, cityName);

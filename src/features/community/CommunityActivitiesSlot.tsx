@@ -25,13 +25,18 @@ import { space } from '@/theme/tokens';
 type Community = { id: string; name: string; official: boolean; cityId: string; girlOnly: boolean; isMember: boolean };
 
 /** Opens the Create form attached to the community; a visitor joins it first (one tap). */
-export function ProposeActivity({ c, join }: { c: Community; join: () => Promise<boolean> }) {
+export function useProposeActivity(c: Community, join: () => Promise<boolean>): () => Promise<void> {
   const name = c.official ? tx(c.name) : c.name;
-  const propose = async () => {
+  return async () => {
     if (!c.isMember && !(await join())) return;
     track('ACTIVITY_PROPOSE', { via: 'community' });
     openCreate(null, { communityId: c.id, communityName: name, cityId: c.cityId, girlOnly: c.girlOnly || undefined });
   };
+}
+
+export function ProposeActivity({ c, join }: { c: Community; join: () => Promise<boolean> }) {
+  const name = c.official ? tx(c.name) : c.name;
+  const propose = useProposeActivity(c, join);
   return (
     <View style={styles.pad}>
       <ProposeActivityButton communityName={name} onPress={() => void propose()} />
