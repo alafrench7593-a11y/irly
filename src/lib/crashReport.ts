@@ -97,14 +97,14 @@ export function installCrashReporting(): void {
       previous(error, isFatal);
       return;
     }
-    // A fatal error used to end the app here. Members on 3.0.1 report the app closing right after
-    // sign-in, at every launch, and no report ever arrived. Until its cause is known the app stays
-    // open and the error is written on the phone and sent at once (still recorded as fatal).
-    if (sent >= MAX_PER_SESSION) return;
+    // Fatal: the error is written on the phone and sent at once (at most 1.5 s), then the app ends as
+    // React Native intends (no error is hidden). A report that could not leave goes at next launch.
+    if (sent >= MAX_PER_SESSION) return previous(error, isFatal);
     sent += 1;
-    void keepForNextLaunch(error)
-      .then(() => trackNow('JS_ERROR', { ...describe(error, true), kept: true }))
+    const report = keepForNextLaunch(error)
+      .then(() => trackNow('JS_ERROR', { ...describe(error, true) }))
       .then((ok) => (ok ? AsyncStorage.removeItem(PENDING) : undefined))
       .catch(() => undefined);
+    void Promise.race([report, new Promise((r) => setTimeout(r, 1500))]).then(() => previous(error, isFatal));
   });
 }

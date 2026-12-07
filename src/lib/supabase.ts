@@ -89,6 +89,9 @@ export const supabase: SupabaseClient | null =
 
 export const hasBackend = supabase !== null;
 
+/** The project's address and public key, for the few calls that must not wait for the session (launch breadcrumbs). */
+export const backend = { url, anonKey };
+
 // Native: refresh the session only while the app is in the foreground, and
 // right away when it comes back (Supabase's recommended pattern for React
 // Native). Otherwise a long background leaves realtime with an expired token.

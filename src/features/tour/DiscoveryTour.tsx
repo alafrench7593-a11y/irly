@@ -22,6 +22,7 @@ import { useAppSpace } from '@/state/appSpace';
 import { useCityId, useStore } from '@/state/store';
 import { radius, space } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
+import { crumb } from '@/lib/breadcrumbs';
 
 /**
  * « Discover IRLY »: a visit of the Home, on the Home itself. The page dims,
@@ -73,6 +74,9 @@ function useSteps(): Step[] {
 /** Mounted once, above the app (app/_layout): shows only while the visit runs and the Home is in front. */
 export function DiscoveryTour() {
   const running = useTour((s) => s.status === 'running');
+  useEffect(() => {
+    if (running) crumb('CRUMB_TOUR');
+  }, [running]);
   const stage = useTourStage((s) => s.stage);
   if (!running || !stage) return null;
   return <Overlay stage={stage} />;
