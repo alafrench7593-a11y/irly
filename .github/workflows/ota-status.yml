@@ -33,3 +33,5 @@ jobs:
           eas channel:view production --json --non-interactive | node -e 'const c=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log(JSON.stringify(c.currentPage?.updateBranches?.map?.(b=>b.name)??c, null, 0).slice(0,600))' || true
           echo '--- updates of branch production'
           eas update:list --branch production --limit 6 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const l=a.currentPage??a;for(const u of l)console.log(u.createdAt,u.platform,"runtime",u.runtimeVersion,"msg",u.message,"group",u.group)'
+          echo '--- fingerprint: build 3.0.3 (36) against this checkout'
+          eas fingerprint:compare --build-id 429cb4d6-819b-458a-810e-460dc35d9237 --non-interactive 2>&1 | head -120 || true
