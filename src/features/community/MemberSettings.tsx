@@ -68,7 +68,7 @@ export function MemberSettingsScreen({ id }: { id: string }) {
   return (
     <View style={[styles.root, { backgroundColor: t.c.bg }]}>
       <Ambient />
-      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + layout.headerHeight + 16, paddingBottom: insets.bottom + 48, gap: space[6] }}>
+      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + layout.headerHeight + 28, paddingBottom: insets.bottom + 48, gap: space[6] }}>
         {c.isMember ? (
           <View style={[styles.pad, styles.section]}>
             <Text variant="label">My notifications</Text>
