@@ -3022,7 +3022,7 @@ export const POSTS = [
       },
     ],
     faq: [
-      { q: 'Faut-il poser un jour de congé pour son anniversaire ?', a: 'Si tu le peux et que cela t’aide, un jour de congé te laisse du temps pour le programme choisi. Sinon, garde-le pour le soir ou le week-end : un anniversaire n’a pas besoin d’occuper toute la journée pour compter.' },
+      { q: 'Faut-il poser un jour de congé pour mon anniversaire ?', a: 'Si tu le peux et que cela t’aide, un jour de congé te laisse du temps pour le programme choisi. Sinon, garde-le pour le soir ou le week-end : un anniversaire n’a pas besoin d’occuper toute la journée pour compter.' },
       { q: 'Est-ce bizarre d’organiser moi-même mon anniversaire ?', a: 'Non. Dans beaucoup de pays, on organise soi-même son dîner ou son verre d’anniversaire. Inviter quelques personnes à quelque chose de simple est tout à fait normal, et l’anniversaire donne une raison claire à l’invitation.' },
       { q: 'Faut-il dire à de nouveaux collègues ou connaissances que c’est mon anniversaire ?', a: 'Si tu en as envie, oui. Une simple mention suffit. Ce n’est pas une demande, et les gens préfèrent souvent être prévenus plutôt que de l’apprendre après.' },
       { q: 'Et si personne parmi les invités ne peut venir ?', a: 'Garde la partie du programme qui ne dépend pas des autres, et propose une nouvelle date à la personne qui semblait la plus partante. Tout le monde a des semaines chargées. Un dîner quelques jours plus tard reste une fête.' },
