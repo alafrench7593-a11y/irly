@@ -39,9 +39,19 @@ The blog posts are short (400 to 600 words), in English and French, in `site/gui
 - [x] Saying yes to invitations without burning out
 - [x] Following up after meeting someone: a simple message that works
 - [x] Building a routine that brings the same faces back
-- [ ] Lonely on your birthday abroad: what to do
+- [x] Lonely on your birthday abroad: what to do
 - [ ] Meeting neighbours in your building or community
 - [ ] Volunteering as a way to meet people
 - [ ] Making friends after 6 months in Dubai when it still has not happened
 - [ ] Group chats: how to go from a chat to a real meeting
 - [ ] Is it normal to feel lonely in Dubai?
+- [ ] Making friends in Dubai as a single parent
+- [ ] Making friends when you do not drink alcohol
+- [ ] Making friends in Dubai when English is not your first language
+- [ ] Making friends as a student or intern in Dubai
+- [ ] Shift work and a social life: meeting people on odd hours
+- [ ] New parents in Dubai: making friends after a baby
+- [ ] Hosting a first small dinner at home for people you just met
+- [ ] Joining a hobby as a complete beginner to meet people
+- [ ] Rebuilding a social life after a hard year or burnout
+- [ ] Ramadan in Dubai when you are new: invitations and social life
