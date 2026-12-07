@@ -1,4 +1,5 @@
 import { useRouter } from 'expo-router';
+import { useState } from 'react';
 import { ActivityIndicator, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { PageHeader } from '@/components/navigation/Headers';
@@ -12,8 +13,8 @@ import { layout, space } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
 import { deleteCommunity, leaveCommunity, useCommunity } from './data';
 import { isManager, useMyRights } from './governance';
-import { useCommunityExtras } from './groups';
-import { HostTools, NotifyPrefs } from './GroupsUI';
+import { useChannels, useCommunityExtras } from './groups';
+import { ChannelsSheet, HostTools, NotifyPrefs } from './GroupsUI';
 import { IrlyTools } from './IrlyTools';
 
 /**
@@ -29,6 +30,8 @@ export function MemberSettingsScreen({ id }: { id: string }) {
   const { rights: my } = useMyRights(id);
   const extras = useCommunityExtras(id);
   const owner = useBusy<'leave' | 'delete'>();
+  const { channels } = useChannels(id);
+  const [categories, setCategories] = useState(false);
 
   if (!c) {
     return (
@@ -40,6 +43,7 @@ export function MemberSettingsScreen({ id }: { id: string }) {
     );
   }
 
+  const canModerate = c.myRole === 'owner' || c.myRole === 'moderator' || extras.rights.canModerate || my.canModerate;
   const leave = () =>
     owner.isRunning() ||
     confirm('Leave this community?', () =>
@@ -76,12 +80,15 @@ export function MemberSettingsScreen({ id }: { id: string }) {
           </View>
         ) : null}
 
-        {isManager(my) ? (
+        {isManager(my) || canModerate ? (
           <View style={[styles.pad, styles.section]}>
             <Text variant="label">The team</Text>
-            <Button label="Manage the community" icon="settings" variant="secondary" full onPress={() => router.push(`/community/manage/${c.id}`)} />
+            {isManager(my) ? <Button label="Manage the community" icon="settings" variant="secondary" full onPress={() => router.push(`/community/manage/${c.id}`)} /> : null}
+            {/* The post categories (« General » and the others) moved here from the Posts tab. */}
+            {canModerate ? <Button label="Categories" icon="settings" variant="secondary" full onPress={() => setCategories(true)} /> : null}
           </View>
         ) : null}
+        {canModerate ? <ChannelsSheet visible={categories} communityId={c.id} channels={channels} onClose={() => setCategories(false)} onRemoved={() => undefined} /> : null}
         <HostTools communityId={c.id} name={c.name} rights={extras.rights} onChanged={extras.reload} />
         {my.canIrly ? <IrlyTools communityId={c.id} name={c.name} onChanged={extras.reload} /> : null}
 

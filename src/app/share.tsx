@@ -1,8 +1,9 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { Page } from '@/components/layout/Page';
 import { Avatar } from '@/components/ui/Avatar';
+import { Field } from '@/components/ui/Controls';
 import { Icon, type IconName } from '@/components/ui/Icon';
 import { Text } from '@/components/ui/Text';
 import { t as tx } from '@/i18n';
@@ -58,7 +59,16 @@ export default function ShareScreen() {
       await shareToChat(conv, target);
     });
 
-  const accepted = friends.filter((f) => f.status === 'accepted');
+  // One search over everything, and communities first: they are what people share into most.
+  const [q, setQ] = useState('');
+  const match = (name: string) => !q.trim() || name.toLocaleLowerCase().includes(q.trim().toLocaleLowerCase());
+  const accepted = friends.filter((f) => f.status === 'accepted' && match(f.firstName));
+  const { communities, chats } = useMemo(() => {
+    const shown = conversations.filter((c) => match(c.title));
+    return { communities: shown.filter((c) => c.kind === 'community'), chats: shown.filter((c) => c.kind !== 'community') };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [conversations, q]);
+  const nothing = !!q.trim() && !accepted.length && !communities.length && !chats.length;
 
   return (
     <Page overline="Share" title={params.title || 'Share'} subtitle="Send it to someone, or anywhere outside IRLY.">
@@ -76,6 +86,27 @@ export default function ShareScreen() {
           />
         </View>
 
+        {conversations.length || friends.length ? (
+          <Field icon="search" placeholder="Search a community, a friend or a chat" value={q} onChangeText={setQ} autoCorrect={false} autoCapitalize="none" returnKeyType="search" accessibilityLabel="Search a community, a friend or a chat" />
+        ) : null}
+
+        {nothing ? (
+          <Text variant="bodyS" tone="secondary">
+            {tx('Nothing found for “{q}”', { q: q.trim() })}
+          </Text>
+        ) : null}
+
+        {communities.length ? (
+          <View style={{ gap: 10 }}>
+            <Text variant="label" tone="secondary">
+              Communities
+            </Text>
+            {communities.map((c) => (
+              <Row key={c.id} title={c.title} subtitle="Community" done={sent[c.id]} onPress={() => toChat(c.id)} avatar={c.title} />
+            ))}
+          </View>
+        ) : null}
+
         {accepted.length ? (
           <View style={{ gap: 10 }}>
             <Text variant="label" tone="secondary">
@@ -87,23 +118,25 @@ export default function ShareScreen() {
           </View>
         ) : null}
 
-        {conversations.length ? (
+        {chats.length ? (
           <View style={{ gap: 10 }}>
             <Text variant="label" tone="secondary">
-              Chats, groups and communities
+              Chats and groups
             </Text>
-            {conversations.map((c) => (
+            {chats.map((c) => (
               <Row
                 key={c.id}
                 title={c.title}
-                subtitle={c.kind === 'community' ? 'Community' : c.kind === 'event' ? 'Activity chat' : 'Private'}
+                subtitle={c.kind === 'event' ? 'Activity chat' : 'Private'}
                 done={sent[c.id]}
                 onPress={() => toChat(c.id)}
                 avatar={c.title}
               />
             ))}
           </View>
-        ) : (
+        ) : null}
+
+        {conversations.length ? null : (
           <View style={[styles.note, { backgroundColor: 'transparent', overflow: 'hidden' }]}>
             <GlassLayer radius={radius.lg} />
             <Text variant="bodyS" tone="secondary">

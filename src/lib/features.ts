@@ -39,6 +39,12 @@
  * « Networking · Meet people building something » among them). While off the
  * Home leaves them out; the categories, /category pages and Discover stay.
  * EXPO_PUBLIC_HOME_FOR_YOU=on.
+ *
+ * `communityPostsExtras`: on a community's Posts tab, the « coming up »
+ * activities strip and the floating Publish button. While off the tab reads
+ * like a group's page (who it is, « Write something », pinned posts, the
+ * feed); the activities stay in their own tab and the composer still opens
+ * the full editor for photos. EXPO_PUBLIC_COMMUNITY_POSTS_EXTRAS=on.
  */
 export const FEATURES = {
   matchIrly: process.env.EXPO_PUBLIC_MATCH_IRLY === 'on',
@@ -49,6 +55,7 @@ export const FEATURES = {
   homeSearch: process.env.EXPO_PUBLIC_HOME_SEARCH === 'on',
   homeFeed: process.env.EXPO_PUBLIC_HOME_FEED === 'on',
   homeForYou: process.env.EXPO_PUBLIC_HOME_FOR_YOU === 'on',
+  communityPostsExtras: process.env.EXPO_PUBLIC_COMMUNITY_POSTS_EXTRAS === 'on',
 } as const;
 
 export type FeatureId = keyof typeof FEATURES;
