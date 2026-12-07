@@ -28,7 +28,7 @@ jobs:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
         run: |
           echo '--- iOS builds'
-          eas build:list --platform ios --limit 4 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));for(const b of a)console.log(b.appVersion,"("+b.appBuildVersion+")",b.status,"runtime",b.runtimeVersion,"channel",b.channel,"commit",(b.gitCommitHash||"").slice(0,8))'
+          eas build:list --platform ios --limit 3 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const pick=(o,p="")=>Object.entries(o||{}).flatMap(([k,v])=>v&&typeof v==="object"?pick(v,p+k+"."):/runtime|channel|version|fingerprint|commit/i.test(k)?[p+k+"="+String(v).slice(0,60)]:[]);for(const b of a)console.log(pick(b).join(" | "))'
           echo '--- channel production'
           eas channel:view production --json --non-interactive | node -e 'const c=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log(JSON.stringify(c.currentPage?.updateBranches?.map?.(b=>b.name)??c, null, 0).slice(0,600))' || true
           echo '--- updates of branch production'
