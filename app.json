@@ -3,7 +3,7 @@
     "name": "IRLY",
     "slug": "irly",
     "scheme": "irly",
-    "version": "3.0.1",
+    "version": "3.0.2",
     "runtimeVersion": {
       "policy": "fingerprint"
     },
