@@ -20,14 +20,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+      - run: npm ci
       - run: npm i -g eas-cli@latest
       - name: Builds and updates
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
         run: |
+          # eas.json as the TestFlight build sees it (see ota.yml).
+          export ASC_KEY_ID="$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]')" ASC_ISSUER_ID="$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]')" ASC_APP_ID="$(printf '%s' "$ASC_APP_ID" | tr -d '[:space:]')"
+          node -e "const f='eas.json',j=require('./'+f),i=j.submit.production.ios;i.ascAppId=process.env.ASC_APP_ID;i.ascApiKeyId=process.env.ASC_KEY_ID;i.ascApiKeyIssuerId=process.env.ASC_ISSUER_ID;require('fs').writeFileSync(f,JSON.stringify(j,null,2))"
           echo '--- iOS builds'
-          eas build:list --platform ios --limit 4 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));for(const b of a)console.log(b.appVersion,"("+b.appBuildVersion+")",b.status,"runtime",b.runtimeVersion,"channel",b.channel,"commit",(b.gitCommitHash||"").slice(0,8))'
+          eas build:list --platform ios --limit 3 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const pick=(o,p="")=>Object.entries(o||{}).flatMap(([k,v])=>v&&typeof v==="object"?pick(v,p+k+"."):/runtime|channel|version|fingerprint|commit/i.test(k)?[p+k+"="+String(v).slice(0,60)]:[]);for(const b of a)console.log(pick(b).join(" | "))'
           echo '--- channel production'
           eas channel:view production --json --non-interactive | node -e 'const c=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log(JSON.stringify(c.currentPage?.updateBranches?.map?.(b=>b.name)??c, null, 0).slice(0,600))' || true
           echo '--- updates of branch production'
           eas update:list --branch production --limit 6 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const l=a.currentPage??a;for(const u of l)console.log(u.createdAt,u.platform,"runtime",u.runtimeVersion,"msg",u.message,"group",u.group)'
+          echo '--- fingerprint: build 3.0.3 (36) against this checkout'
+          eas fingerprint:compare --build-id 429cb4d6-819b-458a-810e-460dc35d9237 --non-interactive 2>&1 | head -120 || true
