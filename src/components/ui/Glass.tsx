@@ -26,6 +26,12 @@ type Props = {
    * card, thick: sheet). Ignored in Mixte.
    */
   variant?: GirlGlassVariant;
+  /**
+   * No live blur behind the pane: its solid tint, edge and sheen only (what Android draws).
+   * For panes repeated many times on one screen (each bubble of a chat): a live blur per
+   * pane is what the phone cannot hold, and the screen ends up black.
+   */
+  still?: boolean;
   children?: ReactNode;
 };
 
@@ -52,12 +58,12 @@ if (Platform.OS === 'web' && typeof document !== 'undefined' && !document.getEle
  * On Android a denser tint stands in for the blur (no live blur cost) and
  * keeps text legible. The blur never animates: a pane fades in as a whole.
  */
-export const Glass = memo(function Glass({ style, intensity, dark, light, border = true, level = 'regular', highlight = true, lifted, variant, children }: Props) {
+export const Glass = memo(function Glass({ style, intensity, dark, light, border = true, level = 'regular', highlight = true, lifted, variant, still, children }: Props) {
   const t = useTheme();
   const girl = t.flavor === 'girl' && !dark;
   if (girl) {
     return (
-      <GirlGlass style={style} intensity={intensity} border={border} highlight={highlight} lifted={lifted} variant={variant ?? glassLevels[level].girl}>
+      <GirlGlass style={style} intensity={intensity} border={border} highlight={highlight} lifted={lifted} still={still} variant={variant ?? glassLevels[level].girl}>
         {children}
       </GirlGlass>
     );
@@ -72,7 +78,7 @@ export const Glass = memo(function Glass({ style, intensity, dark, light, border
   const solid = isDark ? (dark ? 'rgba(40,42,46,0.86)' : 'rgba(24,26,31,0.95)') : girl ? 'rgba(255,246,250,0.96)' : 'rgba(255,255,255,0.95)';
   return (
     <View {...MIXTE_MARK} pointerEvents={decorative(children)} style={[styles.root, lifted ? { boxShadow: t.shadow.card } : null, style]}>
-      {Platform.OS === 'android' ? (
+      {Platform.OS === 'android' || still ? (
         <View style={[StyleSheet.absoluteFill, styles.under, { backgroundColor: solid }]} />
       ) : (
         <>
@@ -101,7 +107,7 @@ const MIXTE_MARK = Platform.OS === 'web' ? ({ dataSet: { irlyGlass: '1' } } as o
  * a sheen over the top half and a faint mother-of-pearl iridescence. The
  * rim is even (no lit side), so a pane reads as one piece of glass.
  */
-function GirlGlass({ style, intensity, border, highlight, lifted, variant, children }: { style?: StyleProp<ViewStyle>; intensity?: number; border: boolean; highlight: boolean; lifted?: boolean; variant: GirlGlassVariant; children?: ReactNode }) {
+function GirlGlass({ style, intensity, border, highlight, lifted, still, variant, children }: { style?: StyleProp<ViewStyle>; intensity?: number; border: boolean; highlight: boolean; lifted?: boolean; still?: boolean; variant: GirlGlassVariant; children?: ReactNode }) {
   // IRLY Network is the one violet place of IRLY Girl.
   const network = useTheme().network;
   const spec = (network ? networkGirlGlass : girlGlass)[variant];
@@ -109,7 +115,7 @@ function GirlGlass({ style, intensity, border, highlight, lifted, variant, child
   const shadow = variant === 'plum' ? girlElevation.plum : variant === 'sheet' ? girlElevation.float : girlElevation.card;
   return (
     <View {...WEB_MARK} pointerEvents={decorative(children)} style={[styles.root, lifted ? { boxShadow: shadow } : null, style]}>
-      {Platform.OS === 'android' ? (
+      {Platform.OS === 'android' || still ? (
         <View style={[StyleSheet.absoluteFill, styles.under, { backgroundColor: spec.fallback }]} />
       ) : (
         <>
