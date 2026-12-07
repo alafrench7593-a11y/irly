@@ -152,8 +152,8 @@ const clock = (at: number) => new Date(at).toLocaleTimeString(dateLocale(), { ho
  * read far back, no longer grows the screen without end. Load earlier shows RENDER_STEP more
  * of what is already on the phone before asking the server for older ones.
  */
-const RENDER_CAP = 150;
-const RENDER_STEP = 100;
+const RENDER_CAP = 80;
+const RENDER_STEP = 60;
 const ALL = '*';
 
 /** A live conversation from the IRLY server: realtime in, optimistic out. */
@@ -221,6 +221,10 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const keyboard = useKeyboardHeight();
   // Keep the view at the bottom, except right after loading older messages.
   const stick = useRef(true);
+  // « Load earlier »: the height of the list before the older messages came, and where the reader was.
+  const grow = useRef<number | null>(null);
+  const lastHeight = useRef(0);
+  const lastY = useRef(0);
   // Only messages that arrive while the chat is open slide in; the history appears at once
   // (dozens of entry animations on opening a chat cost frames for nothing).
   const [openedAt, setOpenedAt] = useState<number | null>(null);
@@ -231,58 +235,70 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const [replying, setReplying] = useState<{ conv: string; m: ThreadMessage } | null>(null);
   const replyingTo = replying?.conv === id ? replying.m : null;
   const input = useRef<TextInput>(null);
-  // One send at a time: a double tap must not post the same message twice.
-  const sending = useRef(false);
-  const send = async () => {
+  // A double tap must not post the same message twice. Only that: the next message does not wait
+  // for the one on its way (each has its own id and shows « sending » at once), or on a slow
+  // network Send would do nothing and the text would stay in the field.
+  const lastSent = useRef({ body: '', at: 0 });
+  const send = () => {
     const body = text.trim();
-    if (!body || sending.current) return;
-    sending.current = true;
+    if (!body || (body === lastSent.current.body && Date.now() - lastSent.current.at < 600)) return;
+    lastSent.current = { body, at: Date.now() };
     haptic('tap');
     setText('');
     const answer = replyingTo?.id;
     setReplying(null);
     stick.current = true;
     // Shown at once as "sending"; a failure stays in the thread with "Retry".
-    try {
-      await thread.send(body, answer);
-    } catch (e) {
-      toast(e instanceof Error ? e.message : 'Message not sent', 'x', 'live');
-    } finally {
-      sending.current = false;
-    }
+    thread.send(body, answer).catch((e: unknown) => toast(e instanceof Error ? e.message : 'Message not sent', 'x', 'live'));
   };
   // Photos to send: picked, previewed, then sent (or cancelled).
   const [attach, setAttach] = useState(false);
   const [preview, setPreview] = useState<string[]>([]);
+  // One sheet for the whole way: the choice, then the preview. The camera and the photo library
+  // open over it and it stays put while they come and go. Closing one sheet and opening another
+  // while the system screen was arriving or leaving left iOS with a window it never showed:
+  // nothing after the photo, or a screen that took no touch until the app was quit.
+  const [preparing, setPreparing] = useState(false);
+  const choosing = useRef(false);
   const choose = async (from: 'library' | 'camera') => {
+    if (choosing.current) return;
+    choosing.current = true;
+    setPreparing(true);
     try {
       let picked: string[] | null;
       if (from === 'camera') {
         const one = await takeChatPhoto();
         picked = one ? [one] : null;
       } else picked = await pickChatPhotos();
-      setAttach(false);
-      if (picked && picked.length) setPreview(picked);
+      // Cancelled: back on the choice, the sheet has not moved. Closed meanwhile: the photo is dropped.
+      if (picked?.length && choosing.current) {
+        setPreview(picked);
+        setAttach(false);
+      }
     } catch (e) {
+      // The system screen (if one opened) has left before the sheet goes.
+      if (Platform.OS !== 'web') await new Promise((r) => setTimeout(r, 600));
       setAttach(false);
       toast(e instanceof Error ? e.message : 'Could not open your photos', 'x', 'live');
+    } finally {
+      choosing.current = false;
+      setPreparing(false);
     }
   };
-  const sendingPhotos = useRef(false);
-  const sendPreview = async () => {
+  const closePhotos = () => {
+    choosing.current = false;
+    setAttach(false);
+    setPreview([]);
+  };
+  // The preview empties at once, so a second tap finds nothing to send; another batch picked
+  // while this one uploads is sent too.
+  const sendPreview = () => {
     const uris = preview;
-    if (!uris.length || sendingPhotos.current) return;
-    sendingPhotos.current = true;
+    if (!uris.length) return;
     setPreview([]);
     stick.current = true;
     haptic('tap');
-    try {
-      await thread.sendPhotos(uris);
-    } catch (e) {
-      toast(e instanceof Error ? e.message : 'Photo not sent', 'x', 'live');
-    } finally {
-      sendingPhotos.current = false;
-    }
+    thread.sendPhotos(uris).catch((e: unknown) => toast(e instanceof Error ? e.message : 'Photo not sent', 'x', 'live'));
   };
   const [info, setInfo] = useState(false);
   const media = useSignedLinks(
@@ -478,8 +494,14 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
         <ScrollView
           ref={scrollRef}
           contentContainerStyle={{ paddingTop: insets.top + layout.headerHeight + 24 + (ownActivity ? BANNER : 0) + (pinsShown ? PIN_BANNER : 0), paddingBottom: 24, paddingHorizontal: space.gutter, gap: 8 }}
-          onContentSizeChange={() => {
-            if (stick.current) scrollRef.current?.scrollToEnd({ animated: false });
+          onContentSizeChange={(_w, h) => {
+            // Older messages were added above: the message being read stays where it was.
+            if (grow.current !== null) {
+              const added = h - grow.current;
+              grow.current = null;
+              if (added > 0) scrollRef.current?.scrollTo({ y: lastY.current + added, animated: false });
+            } else if (stick.current) scrollRef.current?.scrollToEnd({ animated: false });
+            lastHeight.current = h;
           }}
           // The keyboard shrinks the list from the bottom: without this the last
           // messages went behind the composer when you tapped the field.
@@ -488,6 +510,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
           }}
           onScroll={(e) => {
             const { contentOffset, contentSize, layoutMeasurement } = e.nativeEvent;
+            lastY.current = contentOffset.y;
             stick.current = contentOffset.y + layoutMeasurement.height > contentSize.height - 120;
             // Reading further up: what is drawn stays put. Back at the bottom of a long chat: the latest RENDER_CAP only.
             if (!stick.current && from === null && hidden > 0) setFrom({ id: visible[0].id, at: visible[0].at });
@@ -520,6 +543,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
               onPress={async () => {
                 if (earlier) return;
                 stick.current = false;
+                grow.current = lastHeight.current;
                 // Older messages already on the phone: drawn first, no server call.
                 if (hidden > 0) {
                   const first = all[Math.max(0, hidden - RENDER_STEP)];
@@ -712,22 +736,28 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
           </View>
         </Sheet>
       ) : null}
-      <Sheet visible={attach} onClose={() => setAttach(false)} title="Send a photo" subtitle={tx('Everyone in this chat will see it')}>
-        <View style={{ paddingHorizontal: space.gutter, gap: 10 }}>
-          <Button label="Choose from my photos" icon="image" full onPress={() => choose('library')} />
-          {Platform.OS !== 'web' ? <Button label="Take a photo" icon="camera" variant="secondary" full onPress={() => choose('camera')} /> : null}
-        </View>
-      </Sheet>
-      <Sheet visible={preview.length > 0} onClose={() => setPreview([])} title={preview.length > 1 ? tx('{n} photos', { n: preview.length }) : tx('Photo')} subtitle={tx('Check it before sending')}>
-        <View style={{ paddingHorizontal: space.gutter, gap: 12 }}>
-          <ScrollView keyboardShouldPersistTaps="handled" horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
-            {preview.map((u) => (
-              <Image key={u} source={{ uri: u }} style={styles.previewPhoto} contentFit="cover" accessibilityLabel={tx('Photo')} />
-            ))}
-          </ScrollView>
-          <Button label={preview.length > 1 ? tx('Send {n} photos', { n: preview.length }) : tx('Send the photo')} icon="send" full onPress={sendPreview} />
-          <Button label="Cancel" variant="secondary" full onPress={() => setPreview([])} />
-        </View>
+      <Sheet
+        visible={attach || preview.length > 0}
+        onClose={closePhotos}
+        title={preview.length > 1 ? tx('{n} photos', { n: preview.length }) : preview.length ? tx('Photo') : 'Send a photo'}
+        subtitle={preview.length ? tx('Check it before sending') : tx('Everyone in this chat will see it')}
+      >
+        {preview.length ? (
+          <View style={{ paddingHorizontal: space.gutter, gap: 12 }}>
+            <ScrollView keyboardShouldPersistTaps="handled" horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8 }}>
+              {preview.map((u) => (
+                <Image key={u} source={{ uri: u }} style={styles.previewPhoto} contentFit="cover" accessibilityLabel={tx('Photo')} />
+              ))}
+            </ScrollView>
+            <Button label={preview.length > 1 ? tx('Send {n} photos', { n: preview.length }) : tx('Send the photo')} icon="send" full onPress={sendPreview} />
+            <Button label="Cancel" variant="secondary" full onPress={closePhotos} />
+          </View>
+        ) : (
+          <View style={{ paddingHorizontal: space.gutter, gap: 10 }}>
+            <Button label="Choose from my photos" icon="image" full disabled={preparing} onPress={() => choose('library')} />
+            {Platform.OS !== 'web' ? <Button label="Take a photo" icon="camera" variant="secondary" full disabled={preparing} onPress={() => choose('camera')} /> : null}
+          </View>
+        )}
       </Sheet>
       <ChatInfo
         visible={info}
@@ -946,7 +976,7 @@ const ThreadMessages = memo(function ThreadMessages({
           <View key={m.id}>
             {day}
             <Animated.View entering={joined ? FadeInDown.springify(420).dampingRatio(0.8) : undefined} style={styles.note}>
-              <GlassLayer radius={16} level="thin" />
+              <GlassLayer radius={16} level="thin" still />
               {m.official ? (
                 <Text variant="overline" tone="accent" align="center">
                   IRLY
@@ -962,7 +992,7 @@ const ThreadMessages = memo(function ThreadMessages({
                   style={styles.hello}
                   accessibilityLabel={tx('Say hello to {name}', { name: joined })}
                 >
-                  <GlassLayer radius={16} level="thin" />
+                  <GlassLayer radius={16} level="thin" still />
                   <Text variant="label">Say hello</Text>
                 </PressableScale>
               ) : null}
@@ -1054,7 +1084,7 @@ const ThreadMessages = memo(function ThreadMessages({
                 lit ? { borderWidth: 2, borderColor: t.c.steel } : null,
               ]}
             >
-              {mine ? null : <GlassLayer radius={20} />}
+              {mine ? null : <GlassLayer radius={20} still />}
               {quote ? <QuoteInBubble name={quote.name} text={quote.text} mine={mine} onPress={quote.loaded ? () => onQuote(quote.id) : undefined} /> : null}
               {m.share ? (
                 <View style={styles.shared}>
@@ -1330,7 +1360,7 @@ function Thread({ id }: { id: string }) {
             if (m.from === 'irly') {
               return (
                 <Animated.View key={m.id} entering={FadeInDown.springify(380).dampingRatio(0.8)} style={styles.note}>
-                    <GlassLayer radius={16} level="thin" />
+                    <GlassLayer radius={16} level="thin" still />
                   <Text variant="bodyS" tone="secondary" align="center">
                     {m.text}
                   </Text>
@@ -1376,7 +1406,7 @@ function Thread({ id }: { id: string }) {
                       flash === m.id ? { borderWidth: 2, borderColor: t.c.steel } : null,
                     ]}
                   >
-                    {own ? null : <GlassLayer radius={20} />}
+                    {own ? null : <GlassLayer radius={20} still />}
                     {quoted ? <QuoteInBubble name={nameOf(quoted)} text={quoted.text} mine={own} onPress={() => goTo(quoted.id)} /> : null}
                     {own || RICH.test(m.text) ? (
                       <RichText text={m.text} color={own ? t.c.onBrand : t.c.text} onBrand={own} />
