@@ -19,8 +19,7 @@ import type { CityId } from '@/data/types';
 import type { LightId } from '@/theme/lights';
 import { dateFor, planDay, type GeoIndex } from '@/features/ai/intent';
 import { postLooksLikeAPlan, type PlanDraft } from '@/features/community/assist';
-import { confirm } from '@/lib/confirm';
-import { deleteCommunity, joinCommunity, leaveCommunity, useCommunity, type CommunityDetail, useCommunityActivities, useCommunityFeed, type CommunityPost, pinActivity, type ActivityStatus } from '@/features/community/data';
+import { joinCommunity, useCommunity, type CommunityDetail, useCommunityActivities, useCommunityFeed, type CommunityPost, pinActivity, type ActivityStatus } from '@/features/community/data';
 import { createServerActivity } from '@/features/server/activities';
 import { setCommunityCover, useActivityThumbs, usePhotoLink } from '@/features/server/covers';
 import { CoverEditor, coverEditorSlot } from '@/components/visual/CoverEditor';
@@ -51,7 +50,7 @@ import { PostCard as PostCardView, PostCardSkeleton, type PostOption } from '@/f
 import { createActivityFromPost, useActivityFromPost } from '@/features/posts/activityFromPost';
 import { useChannels, useCommunityExtras } from '@/features/community/groups';
 import { CommunityActivityFeed, ProposeActivity } from '@/features/community/CommunityActivitiesSlot';
-import { HostTools, NotifyPrefs, SpaceChips } from '@/features/community/GroupsUI';
+import { SpaceChips } from '@/features/community/GroupsUI';
 import { haptic } from '@/motion/haptics';
 import { PressableScale } from '@/motion/PressableScale';
 import { font, layout, radius, space } from '@/theme/tokens';
@@ -60,12 +59,10 @@ import { GlassLayer } from '@/components/ui/GlassLayer';
 import { Ambient } from '@/components/visual/Ambient';
 import { SpaceFlavor } from '@/theme/space';
 import { enter } from '@/motion/enter';
-import { useBusy } from '@/lib/useBusy';
 import { ErrorScreen } from '@/components/layout/ErrorScreen';
 import { ScreenColumn } from '@/components/layout/responsive';
 import { communitySplit, useCommunitySplit } from '@/features/community/layout';
 import { irlyPinPost } from '@/features/community/irly';
-import { IrlyTools } from '@/features/community/IrlyTools';
 
 const when = (ms: number, cityId: string) => cityWhen(ms, cityId);
 // Upcoming needs no label; the others say what they are.
@@ -139,7 +136,6 @@ function CommunityScreen() {
   const { access } = useCommunityAccess(id);
   const [busy, setBusy] = useState(false);
   // Leave / Delete wait for the server: one at a time, a spinner meanwhile (a second tap asked again, then failed).
-  const owner = useBusy<'leave' | 'delete'>();
   const reduced = useReducedMotion();
   const list = useRef<FlatList<CommunityPost>>(null);
   // The cards' actions, the same functions on every render (the cards are memoized): each
@@ -332,51 +328,6 @@ function CommunityScreen() {
             <View style={{ flex: 1 }}>
               <Button label="Open chat" icon="message" full onPress={() => (c.conversationId ? setTab('chat') : join())} />
             </View>
-            {c.myRole === 'owner' ? (
-              c.official ? null : (
-                <Button
-                  label="Delete"
-                  variant="danger"
-                  loading={owner.busy === 'delete'}
-                  disabled={owner.busy !== null}
-                  onPress={() =>
-                    owner.isRunning() ||
-                    confirm('Delete this community? It disappears for everyone, and its chat leaves every inbox.', () =>
-                      void owner.run('delete', () =>
-                        deleteCommunity(c.id)
-                          .then(() => {
-                            toast('Community deleted', 'check', 'brand');
-                            if (router.canGoBack()) router.back();
-                            else router.replace('/communities');
-                          })
-                          .catch((e) => toast(e instanceof Error ? e.message : 'Could not delete', 'x', 'live')),
-                      ),
-                    )
-                  }
-                />
-              )
-            ) : (
-              <Button
-                label="Leave"
-                variant="secondary"
-                loading={owner.busy === 'leave'}
-                disabled={owner.busy !== null}
-                onPress={() =>
-                  owner.isRunning() ||
-                  confirm('Leave this community?', () =>
-                    void owner.run('leave', () =>
-                      leaveCommunity(c.id)
-                        .then(() => {
-                          setJoined(null);
-                          toast('You left the community', 'check', 'brand');
-                          refresh();
-                        })
-                        .catch((e) => toast(e instanceof Error ? e.message : 'Could not leave', 'x', 'live')),
-                    ),
-                  )
-                }
-              />
-            )}
           </>
         ) : (
           <View style={{ flex: 1 }}>
@@ -392,21 +343,6 @@ function CommunityScreen() {
         )}
         <IconButton icon="share" label={tx('Share')} onPress={() => void shareNative({ type: 'community', id: c.id, title: c.name }).catch(() => undefined)} />
       </Animated.View>
-
-      {/* The team's tools: only for those whose rights allow something there. */}
-      {isManager(my) ? (
-        <View style={styles.pad}>
-          <Button label="Manage the community" icon="settings" variant="secondary" full onPress={() => router.push(`/community/manage/${c.id}`)} />
-        </View>
-      ) : null}
-
-      {c.isMember ? (
-        <View style={[styles.pad, styles.row]}>
-          <NotifyPrefs communityId={c.id} prefs={extras.prefs} onChanged={extras.reload} />
-        </View>
-      ) : null}
-      {my.canIrly ? <IrlyTools communityId={c.id} name={c.name} onChanged={() => feed.refresh()} /> : null}
-      <HostTools communityId={c.id} name={c.name} rights={extras.rights} onChanged={() => (extras.reload(), feed.refresh())} />
 
       {/* IRLY's own: the welcome, the introduction and the rules; a member's community: the introduction. */}
       {c.official ? (
@@ -607,6 +543,7 @@ function CommunityScreen() {
           <View style={styles.row}>
             {locked ? null : <IconButton icon="search" label={tx('Search in the community')} onPress={() => router.push({ pathname: '/community/search/[id]', params: { id: c.id, name: c.name } })} />}
             <IconButton icon="book" label={tx('About')} onPress={() => setAbout(true)} />
+            {c.isMember || isManager(my) || my.canIrly ? <IconButton icon="settings" label={tx('Settings')} onPress={() => router.push(`/community/settings/${c.id}`)} /> : null}
           </View>
         }
       />

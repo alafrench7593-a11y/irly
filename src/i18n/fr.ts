@@ -6209,6 +6209,8 @@ export const fr: Record<string, string> = {
   'Who it is for, what members do together': 'Pour qui elle est, ce que les membres font ensemble',
   'Shown first in « About ».': 'Affiché en premier dans « À propos ».',
   'Welcome message': 'Message d’accueil',
+  'The team': 'L’équipe',
+  'This community is not available.': 'Cette communauté n’est pas disponible.',
   'My notifications': 'Mes notifications',
   'Welcome! Say hello in the chat and join our next plan.': 'Bienvenue ! Dis bonjour dans le chat et rejoins notre prochaine sortie.',
   'A welcome message has 600 characters at most': 'Un message d’accueil fait 600 caractères au maximum',
