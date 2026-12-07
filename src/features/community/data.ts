@@ -58,6 +58,8 @@ export type CommunityDetail = {
   introFirst: boolean;
   /** Its rules (read with the rest: the page's rules then need no request of their own). */
   rules?: string | null;
+  /** The team's welcome message, shown first in « About »; null when there is none (or the server has none yet). */
+  welcome?: string | null;
   /** My chat notifications are off. */
   muted: boolean;
 };
@@ -134,10 +136,24 @@ export async function setCommunityMuted(conversationId: string, muted: boolean):
 }
 
 /** A community's page: detail, cover and my mute setting for its chat, in one round trip (three reads side by side). */
+const COVER_COLS = 'cover_path, official, topic, rules, community_topics(emoji, intro_first)';
+
+/** The community's own columns; a server without the welcome message (before 20261207000000) answers without it. */
+async function coverRow(id: string) {
+  const res = await sb().from('communities').select(`${COVER_COLS}, welcome`).eq('id', id).maybeSingle();
+  if (res.error?.code === '42703') return sb().from('communities').select(COVER_COLS).eq('id', id).maybeSingle();
+  return res;
+}
+
+const welcomeOf = (row: unknown): string | null => {
+  const w = (row as { welcome?: unknown } | null)?.welcome;
+  return typeof w === 'string' ? w.trim() || null : null;
+};
+
 export async function fetchCommunityDetail(uid: string, id: string): Promise<CommunityDetail | null> {
   const [{ data, error: e }, { data: cover }, { data: mine }] = await Promise.all([
     sb().rpc('community_detail', { p_id: id }),
-    sb().from('communities').select('cover_path, official, topic, rules, community_topics(emoji, intro_first)').eq('id', id).maybeSingle(),
+    coverRow(id),
     sb().from('conversation_members').select('muted, conversations!inner(community_id)').eq('user_id', uid).eq('conversations.community_id', id).limit(1),
   ]);
   if (e) throw new Error(e.message);
@@ -163,6 +179,7 @@ export async function fetchCommunityDetail(uid: string, id: string): Promise<Com
     introFirst: Boolean(topicOf(cover)?.intro_first),
     // Undefined when that read failed: the rules are then read on their own.
     rules: cover ? (typeof cover.rules === 'string' ? cover.rules.trim() || null : null) : undefined,
+    welcome: welcomeOf(cover),
     muted: Boolean(r.conversation_id && (mine as { muted: boolean }[] | null)?.[0]?.muted),
   };
 }

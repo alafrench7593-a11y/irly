@@ -20,6 +20,7 @@ export function AboutSheet({
   name,
   about,
   aboutRaw,
+  welcome = null,
   rules,
   rulesLoading = false,
   guidelines,
@@ -33,6 +34,8 @@ export function AboutSheet({
   about: string | null;
   /** The description is the members' own words (never through the dictionary). */
   aboutRaw: boolean;
+  /** The team's welcome message (its own words), shown first. */
+  welcome?: string | null;
   rules: string | null;
   rulesLoading?: boolean;
   /** IRLY's own house rules (official communities), English keys. */
@@ -44,6 +47,20 @@ export function AboutSheet({
   return (
     <Sheet visible={visible} onClose={onClose} title={tx('About')} subtitle={name} scroll>
       <View style={{ gap: 16, paddingBottom: 8, paddingHorizontal: space.gutter + 4 }}>
+        {welcome ? (
+          <View style={styles.card} testID="community-welcome">
+            <GlassLayer radius={radius.xl} />
+            <View style={styles.row}>
+              <Icon name="sparkles" size={18} color={t.c.text} />
+              <Text variant="titleS" style={{ flex: 1 }}>
+                Welcome
+              </Text>
+            </View>
+            <Text variant="bodyS" raw selectable>
+              {welcome}
+            </Text>
+          </View>
+        ) : null}
         <Text variant="body" raw={aboutRaw}>
           {about ?? tx('A community on IRLY.')}
         </Text>

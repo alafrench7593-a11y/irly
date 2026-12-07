@@ -15,7 +15,9 @@ import { useTheme } from '@/theme/useTheme';
 import { AccessPicker } from './AccessPicker';
 import { QUESTION_MIN, setCommunityAccess, useCommunityAccess, type CommunityAccess, type CommunityAccessMode } from './applications';
 import type { CommunityDetail } from './data';
-import { RULES_MAX, updateCommunityInfo, useCommunityRules } from './space';
+import { useCommunityExtras } from './groups';
+import { NotifyPrefs } from './GroupsUI';
+import { RULES_MAX, WELCOME_MAX, updateCommunityInfo, useCommunityRules } from './space';
 
 const NAME_MIN = 3;
 const NAME_MAX = 60;
@@ -23,8 +25,8 @@ const TAGLINE_MAX = 80;
 const ABOUT_MAX = 600;
 
 /**
- * « Manage → Settings »: the community's name, tagline, description and
- * rules (the owner, or a co-admin with `settings`). Official communities
+ * « Manage → Settings »: the community's name, tagline, welcome message,
+ * description and rules (the owner, or a co-admin with `settings`). Official communities
  * keep their name; the server decides and writes the journal.
  */
 export function SettingsSection({ c }: { c: CommunityDetail | null }) {
@@ -42,8 +44,20 @@ export function SettingsSection({ c }: { c: CommunityDetail | null }) {
   // The form starts from what the server has, once (a reload while typing keeps what is typed).
   return (
     <View style={{ gap: space[6] }}>
+      <MyNotifications communityId={c.id} />
       <SettingsForm key={c.id} c={c} rules={rules} />
       {c.official ? null : <AccessSettings communityId={c.id} />}
+    </View>
+  );
+}
+
+/** My own notifications from this community (the same choice as on its page). */
+function MyNotifications({ communityId }: { communityId: string }) {
+  const extras = useCommunityExtras(communityId);
+  return (
+    <View style={[styles.pad, { gap: 6, alignItems: 'flex-start' }]}>
+      <Text variant="label">My notifications</Text>
+      <NotifyPrefs communityId={communityId} prefs={extras.prefs} onChanged={extras.reload} />
     </View>
   );
 }
@@ -98,16 +112,18 @@ function AccessForm({ communityId, current }: { communityId: string; current: Co
 
 function SettingsForm({ c, rules }: { c: CommunityDetail; rules: string | null }) {
   const t = useTheme();
-  const [form, setForm] = useState({ name: c.name, tagline: c.tagline ?? '', description: c.description ?? '', rules: rules ?? '' });
+  const [form, setForm] = useState({ name: c.name, tagline: c.tagline ?? '', welcome: c.welcome ?? '', description: c.description ?? '', rules: rules ?? '' });
   const [busy, setBusy] = useState(false);
   const name = form.name.trim();
   const changed = {
     name: !c.official && name !== c.name,
     tagline: form.tagline.trim() !== (c.tagline ?? ''),
+    // IRLY's own communities have their welcome charter: the field is not offered there.
+    welcome: !c.official && form.welcome.trim() !== (c.welcome ?? ''),
     description: form.description.trim() !== (c.description ?? ''),
     rules: form.rules.trim() !== (rules ?? ''),
   };
-  const dirty = changed.name || changed.tagline || changed.description || changed.rules;
+  const dirty = changed.name || changed.tagline || changed.welcome || changed.description || changed.rules;
   const valid = c.official || (name.length >= NAME_MIN && name.length <= NAME_MAX);
   const set = (k: keyof typeof form) => (v: string) => setForm((f) => ({ ...f, [k]: v }));
 
@@ -118,6 +134,7 @@ function SettingsForm({ c, rules }: { c: CommunityDetail; rules: string | null }
       await updateCommunityInfo(c.id, {
         name: changed.name ? name : undefined,
         tagline: changed.tagline ? form.tagline : undefined,
+        welcome: changed.welcome ? form.welcome : undefined,
         description: changed.description ? form.description : undefined,
         rules: changed.rules ? form.rules : undefined,
       });
@@ -159,6 +176,16 @@ function SettingsForm({ c, rules }: { c: CommunityDetail; rules: string | null }
         <Field value={form.tagline} onChangeText={set('tagline')} maxLength={TAGLINE_MAX} placeholder={tx('One line about the community')} accessibilityLabel={a11y('Tagline')} />
         <CharCount length={form.tagline.length} max={TAGLINE_MAX} />
       </View>
+      {c.official ? null : (
+        <View style={{ gap: 6 }}>
+          <Text variant="label">Welcome message</Text>
+          <Text variant="caption" tone="tertiary">
+            Shown first in « About ».
+          </Text>
+          <Field value={form.welcome} onChangeText={set('welcome')} maxLength={WELCOME_MAX} multiline placeholder={tx('Welcome! Say hello in the chat and join our next plan.')} accessibilityLabel={a11y('Welcome message')} />
+          <CharCount length={form.welcome.length} max={WELCOME_MAX} />
+        </View>
+      )}
       <View style={{ gap: 6 }}>
         <Text variant="label">Description</Text>
         <Field value={form.description} onChangeText={set('description')} maxLength={ABOUT_MAX} multiline placeholder={tx('Who it is for, what members do together')} accessibilityLabel={a11y('Description')} />

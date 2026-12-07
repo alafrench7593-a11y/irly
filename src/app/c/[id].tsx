@@ -616,6 +616,7 @@ function CommunityScreen() {
         name={c.name}
         about={c.description ?? c.tagline}
         aboutRaw={!c.official}
+        welcome={c.welcome ?? null}
         rules={rules}
         rulesLoading={rulesLoading}
         guidelines={c.official ? GUIDELINES : undefined}

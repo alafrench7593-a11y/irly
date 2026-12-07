@@ -25,7 +25,19 @@ export default function NewsPage() {
   return (
     <Page title="IRLY news" overline="From the IRLY team">
       {item ? (
-        <NewsArticleView item={item} />
+        <View style={{ gap: space[4] }}>
+          <NewsArticleView item={item} />
+          {/* To a friend, any chat (a community's included) or out of IRLY. The server checks who may read it and where an IRLY Girl item may go. */}
+          <View style={{ paddingHorizontal: space.gutter }}>
+            <Button
+              label="Share"
+              icon="share"
+              variant="secondary"
+              full
+              onPress={() => router.push({ pathname: '/share', params: { type: 'irly_news', id: item.id, title: item.title } })}
+            />
+          </View>
+        </View>
       ) : item === null ? (
         <View style={{ paddingHorizontal: space.gutter, gap: space[3] }} testID="news-gone">
           <Text variant="body" tone="secondary">

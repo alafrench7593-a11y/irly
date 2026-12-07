@@ -1,0 +1,8 @@
+- Corrigé : l'app pouvait se fermer quelques secondes après l'ouverture de l'accueil.
+- Chat : le clavier ne cache plus ce que tu écris, plus d'écran noir, et l'envoi d'une photo depuis une conversation se fait en une étape.
+- Activités : vois qui participe, avec leurs photos ; touche un visage pour ouvrir son profil.
+- IRLY News : partage une actu avec un ami ou dans le chat de ta communauté.
+- Communautés : les hôtes peuvent écrire un message d'accueil, affiché en premier dans « À propos ». Tes réglages de notifications sont aussi dans les paramètres de la communauté.
+- IRLY Games arrive dans Découvrir > Activités : jouez ensemble, en vrai, vos téléphones remplacent les cartes.
+- Les liens partagés s'ouvrent toujours sur IRLY.
+- Un accueil plus simple.

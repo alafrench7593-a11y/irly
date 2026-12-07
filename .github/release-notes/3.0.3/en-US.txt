@@ -1,0 +1,8 @@
+- Fixed: the app could close a few seconds after opening the Home.
+- Chat: the keyboard no longer hides what you type, no more black screen, and sending a photo from a conversation works in one step.
+- Activities: see who is going, with their photos; tap a face to open the profile.
+- IRLY News: share a news item with a friend or in your community's chat.
+- Communities: hosts can write a welcome message, shown first in About. Your notification choices are also in the community settings.
+- IRLY Games is now in Discover > Activities: play together in person, your phones replace the cards.
+- Shared links always open on IRLY.
+- A simpler Home.

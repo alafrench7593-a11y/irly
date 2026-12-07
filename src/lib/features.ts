@@ -34,6 +34,11 @@
  * Home leaves them out; the same feed and composer stay in the Live tab
  * (/live), and the tour of the Home skips its « post » step.
  * EXPO_PUBLIC_HOME_FEED=on.
+ *
+ * `homeForYou`: the « For you » rails on the Home (one rail per category,
+ * « Networking · Meet people building something » among them). While off the
+ * Home leaves them out; the categories, /category pages and Discover stay.
+ * EXPO_PUBLIC_HOME_FOR_YOU=on.
  */
 export const FEATURES = {
   matchIrly: process.env.EXPO_PUBLIC_MATCH_IRLY === 'on',
@@ -43,6 +48,7 @@ export const FEATURES = {
   homeIntro: process.env.EXPO_PUBLIC_HOME_INTRO === 'on',
   homeSearch: process.env.EXPO_PUBLIC_HOME_SEARCH === 'on',
   homeFeed: process.env.EXPO_PUBLIC_HOME_FEED === 'on',
+  homeForYou: process.env.EXPO_PUBLIC_HOME_FOR_YOU === 'on',
 } as const;
 
 export type FeatureId = keyof typeof FEATURES;
