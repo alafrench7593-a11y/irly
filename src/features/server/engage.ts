@@ -20,7 +20,7 @@ import { isMissingFunction } from '@/features/live/livePublish';
  * (row level security: only with what you can already see).
  */
 
-export type TargetType = 'irl_post' | 'activity' | 'community' | 'community_post' | 'comment' | 'profile' | 'place' | 'catalog' | 'news';
+export type TargetType = 'irl_post' | 'activity' | 'community' | 'community_post' | 'comment' | 'profile' | 'place' | 'catalog' | 'news' | 'irly_news';
 export type Target = { type: TargetType; id: string; title?: string };
 
 /** What a member can report something for (stored with the report). */
@@ -87,7 +87,9 @@ export function deepLink(t: Target): string {
               ? `comments?type=community_post&id=${encodeURIComponent(t.id)}`
               : t.type === 'place'
                 ? `place/${encodeURIComponent(t.id)}`
-                : t.title
+                : t.type === 'irly_news'
+                  ? `actu/${t.id}`
+                  : t.title
                   ? `search?q=${encodeURIComponent(t.title)}`
                   : '';
   // On the web, the address people can actually open; in the app, the public link.
@@ -345,6 +347,8 @@ export async function sharedHref(type: string, id: string | null, text: string):
   if (type === 'community') return `/c/${id}`;
   if (type === 'place') return `/place/${id}`;
   if (type === 'irl_post') return '/live';
+  // An IRLY News item: its page says « no longer available » to whoever may not read it.
+  if (type === 'irly_news') return `/actu/${id}`;
   if (type === 'community_post' && supabase) {
     const { data } = await supabase.from('community_posts').select('community_id').eq('id', id).maybeSingle();
     return data?.community_id ? `/c/${data.community_id}` : search;

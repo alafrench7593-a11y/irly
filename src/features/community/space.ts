@@ -357,7 +357,9 @@ export function useCommunityRules(communityId: string) {
   return { rules: state.key === key ? state.rules : (known ?? null), loading: Boolean(uid && communityId) && state.key !== key && known === undefined, reload: load };
 }
 
-export type CommunityInfo = { name?: string; tagline?: string | null; description?: string | null; rules?: string | null };
+export const WELCOME_MAX = 600;
+
+export type CommunityInfo = { name?: string; tagline?: string | null; description?: string | null; rules?: string | null; welcome?: string | null };
 
 /**
  * The owner (or a co-admin with `settings`) edits the community's name,
@@ -375,6 +377,8 @@ export async function updateCommunityInfo(communityId: string, info: CommunityIn
     p_tagline: blank(info.tagline),
     p_description: blank(info.description),
     p_rules: rules === undefined ? null : rules,
+    // Only when it changes: a server without it (before 20261207000000) still saves the rest.
+    ...(info.welcome === undefined ? {} : { p_welcome: (info.welcome ?? '').trim().slice(0, WELCOME_MAX) }),
   });
   if (!error) {
     changed('communities');
@@ -390,5 +394,5 @@ export async function updateCommunityInfo(communityId: string, info: CommunityIn
   if (e) throw new Error(friendlyError(e.message));
   if (!data?.length) throw new Error('Only the community’s hosts can edit it');
   changed('communities');
-  if (rules) throw new Error('This needs the latest version of IRLY’s server. Try again later.');
+  if (rules || info.welcome !== undefined) throw new Error('This needs the latest version of IRLY’s server. Try again later.');
 }
