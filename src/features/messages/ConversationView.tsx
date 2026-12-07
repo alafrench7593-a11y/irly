@@ -1088,7 +1088,7 @@ const ThreadMessages = memo(function ThreadMessages({
               {quote ? <QuoteInBubble name={quote.name} text={quote.text} mine={mine} onPress={quote.loaded ? () => onQuote(quote.id) : undefined} /> : null}
               {m.share ? (
                 <View style={styles.shared}>
-                  <Icon name={m.share.type === 'activity' ? 'calendar' : m.share.type === 'place' ? 'pin' : 'link'} size={16} color={mine ? t.c.onBrand : t.c.text} />
+                  <Icon name={m.share.type === 'activity' ? 'calendar' : m.share.type === 'place' ? 'pin' : m.share.type === 'irly_news' ? 'news' : 'link'} size={16} color={mine ? t.c.onBrand : t.c.text} />
                   <Text variant="titleS" raw color={mine ? t.c.onBrand : t.c.text} numberOfLines={2} style={{ flexShrink: 1 }}>
                     {m.text}
                   </Text>

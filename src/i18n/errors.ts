@@ -394,6 +394,7 @@ export const SERVER_ERRORS: Record<string, string> = {
   'mention 10 people at most': 'Mention 10 people at most',
   'only the owner or a co-admin in charge of settings can edit the community': 'Only the owner or a co-admin in charge of settings can edit the community',
   'rules have 4000 characters at most': 'Rules have 4000 characters at most',
+  'a welcome message has 600 characters at most': 'A welcome message has 600 characters at most',
   "the texts of IRLY's official communities are set by IRLY": 'The texts of IRLY’s official communities are set by IRLY',
   // Editing an activity (20261122000000_irly_activity_edit).
   'people joined this plan: its space and community stay as they are': 'People have joined: its space and community can no longer change',

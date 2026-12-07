@@ -1,0 +1,56 @@
+name: Apple review submission
+
+# Prepares an iOS version in App Store Connect and, with confirm = SUBMIT,
+# sends it to App Review: the version, its build once Apple has processed it,
+# What's New from .github/release-notes/<version>/, the App Review information
+# (kept, or copied from the previous version). Uses the App Store Connect key
+# already in the secrets. From main only, through the `production` environment.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: App Store version (e.g. 3.0.3)
+        type: string
+        required: true
+      build:
+        description: Build number to select (empty = the latest build of that version)
+        type: string
+        default: ''
+      confirm:
+        description: Type SUBMIT to send it to App Review (anything else only prepares it)
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: asc-submit
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: App Store Connect key
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: umask 077 && printf '%s' "$ASC_KEY_P8" > asc-api-key.p8
+      - run: node .github/scripts/asc-submit.mjs
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
+          VERSION: ${{ inputs.version }}
+          BUILD: ${{ inputs.build }}
+          CONFIRM: ${{ inputs.confirm }}
+      - if: always()
+        run: rm -f asc-api-key.p8
