@@ -1,0 +1,33 @@
+name: OTA status
+
+# Read only: the last iOS builds (runtime version, channel) and the last updates
+# of the production branch, to see whether an installed build can receive them.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  status:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i -g eas-cli@latest
+      - name: Builds and updates
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          echo '--- iOS builds'
+          eas build:list --platform ios --limit 4 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));for(const b of a)console.log(b.appVersion,"("+b.appBuildVersion+")",b.status,"runtime",b.runtimeVersion,"channel",b.channel,"commit",(b.gitCommitHash||"").slice(0,8))'
+          echo '--- channel production'
+          eas channel:view production --json --non-interactive | node -e 'const c=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log(JSON.stringify(c.currentPage?.updateBranches?.map?.(b=>b.name)??c, null, 0).slice(0,600))' || true
+          echo '--- updates of branch production'
+          eas update:list --branch production --limit 6 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const l=a.currentPage??a;for(const u of l)console.log(u.createdAt,u.platform,"runtime",u.runtimeVersion,"msg",u.message,"group",u.group)'
