@@ -464,6 +464,7 @@ export default function Home() {
           </ScrollReveal>
         ) : null;
       case 'forYou':
+        if (!FEATURES.homeForYou) return null;
         return forYou.map((sec, i) => (
           <ScrollReveal key={sec.category.id} scrollY={scrollY} style={styles.section}>
             <SectionHeader
