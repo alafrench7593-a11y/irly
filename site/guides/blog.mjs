@@ -2891,4 +2891,150 @@ export const POSTS = [
       { label: '15 activités de groupe pour rencontrer du monde à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-birthday-abroad',
+    path: 'blog/lonely-birthday-abroad/',
+    city: 'Dubai',
+    published: '2026-12-07',
+    title: 'Lonely on Your Birthday Abroad: What to Do | IRLY',
+    description: 'Lonely on your birthday abroad? How to plan the day ahead, who to invite, what to do alone and how to handle calls home without feeling worse.',
+    h1: 'Lonely on your birthday abroad: what to do',
+    lead: 'Decide what the day will look like a week before it comes, rather than waiting to see who remembers. Invite two or three people to something small, plan one thing you enjoy doing alone, and choose when to call home. A birthday with a plan rarely feels as empty as one left open.',
+    sections: [
+      {
+        h2: 'Why a birthday abroad can feel heavier',
+        html: `<p>Most days, being new in a city is just part of the routine. A birthday puts a spotlight on it. At home, the day organised itself: family, a dinner, friends who knew the date. Here, nothing happens unless you make it happen, and the quiet is easy to read as a verdict on your life in the city.</p>
+<p>It is not one. Friendships take time to build, and in the first year many people do not yet know your date, or know you well enough to plan something. Feeling flat on the day is common and says more about timing than about you. If the feeling goes beyond the birthday, <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a> covers the wider picture.</p>`,
+      },
+      {
+        h2: 'Decide the plan a week before',
+        html: `<p>The hardest version of the day is the one where you wait. Waiting turns every silent hour into a small disappointment. Deciding ahead changes the question from “will anyone do something?” to “what am I doing?”.</p>
+<ul>
+<li><strong>Pick the shape of the day:</strong> something with people, something alone, or both. Both often works best: a quiet morning for yourself, company in the evening.</li>
+<li><strong>Look at the day of the week.</strong> If it falls on a weekday, a dinner on the weekend before or after is easier for others to join. Nothing says you must celebrate on the date itself.</li>
+<li><strong>Book anything that needs booking.</strong> A table, a class, a ticket. Once it is booked, the day has a fixed point.</li>
+</ul>`,
+      },
+      {
+        h2: 'Inviting people you do not know well yet',
+        html: `<p>You do not need close friends to mark the day. Colleagues you get on with, people from a class or a club, someone you have met a few times: a birthday is one of the easiest reasons to bring them together, because it explains the invitation by itself.</p>
+<ul>
+<li><strong>Keep it small and simple.</strong> A coffee, a brunch, a walk followed by dinner. Two or three people is enough; a big party with near-strangers is harder for everyone.</li>
+<li><strong>Say it plainly.</strong> “It’s my birthday on Saturday and I’m having dinner with a couple of people, would you like to come?” is light, clear and easy to answer.</li>
+<li><strong>Make it easy to say yes or no.</strong> Give the place and time, and do not ask for presents. Some people will be busy; that is about their week, not about you.</li>
+</ul>
+<p>If writing the message is the hard part, <a href="../follow-up-message-after-meeting-someone/">following up after meeting someone</a> has wording that works for a first invitation. The people who come may well be the start of the circle you are building; <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a> explains what to do after.</p>`,
+      },
+      {
+        h2: 'If you spend some of it alone',
+        html: `<p>Time alone on your birthday does not have to feel like being left out. The difference is whether you chose it. Plan it the way you would plan a day off: a good breakfast, a walk somewhere you like, a film, a swim, something you have wanted to try. Treating yourself on purpose feels very different from waiting at home.</p>
+<p>Going out alone is easier than it sounds, especially in the daytime. <a href="../../dubai/going-out-alone/">Going out alone in Dubai</a> has ideas that work for one, and if the birthday falls on a weekend, <a href="../lonely-weekends-dubai/">lonely weekends in Dubai</a> shows how to set one plan before the weekend starts.</p>`,
+      },
+      {
+        h2: 'Birthday calls and messages from home',
+        html: `<p>Messages and calls from family and old friends are part of the day, and they can comfort or sting. Watching a celebration happen without you on a screen is often harder than people expect.</p>
+<ul>
+<li><strong>Choose the time of the call</strong> rather than taking it whenever it comes. Time zones help: a morning call can leave the rest of the day for your plans here.</li>
+<li><strong>Tell them what you are doing.</strong> Saying “I’m having dinner with people from my running club” makes it real, and reassures them.</li>
+<li><strong>Limit the scrolling.</strong> Photos from home on the day can leave you lower than before. Look later, when you feel like it.</li>
+</ul>
+<p>The same approach works for other dates away from family; <a href="../lonely-holidays-far-from-home/">lonely during the holidays far from home</a> goes further.</p>`,
+      },
+      {
+        h2: 'Building next year’s birthday from now',
+        html: `<p>This year’s birthday shows where your social life stands today; next year’s depends on the months in between. A weekly activity with the same people is the most reliable way to have someone to invite next time: <a href="../weekly-routine-see-same-people-again/">building a routine that brings the same faces back</a> explains how. Remember other people’s birthdays too; a short message on their day is often how acquaintances become friends.</p>
+<p>IRLY is one option among others for that: an app to meet people who share your interests and do things together in real life, not a dating app. You join communities around what you like, each with its own chat, and members create activities with a date, a time and a neighbourhood. It is free, on the App Store for iPhone and in the browser; the Android app is coming soon. A club, a class or a team can play the same role.</p>
+<p>If low mood stays long after the day, or loneliness weighs on most days for weeks, talk to a doctor or a mental health professional; it is a normal step. If you are in danger or think about harming yourself, call the emergency services right away: 999 (police) or 998 (ambulance) in the UAE, or the local emergency number where you are.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Should I take the day off work for my birthday?', a: 'If you can and it helps, a day off gives you time for the plan you chose. If not, keep the plan for the evening or the weekend: a birthday does not have to fill the whole day to count.' },
+      { q: 'Is it strange to organise my own birthday plan?', a: 'No. In many places people organise their own birthday dinner or drinks. Inviting a few people to something simple is a normal thing to do, and a birthday gives a clear reason for the invitation.' },
+      { q: 'Should I tell new colleagues or acquaintances that it is my birthday?', a: 'If you feel like it, yes. A light mention is enough. It is not asking for anything, and people often appreciate being told rather than finding out later.' },
+      { q: 'What if nobody I invite can come?', a: 'Keep the part of the plan that does not depend on others, and suggest one new date to the person who seemed keenest. Busy weeks happen to everyone. A dinner a few days later still counts as a celebration.' },
+    ],
+    cta: { title: 'Someone to invite next year', body: 'Join a community around what you like and meet the same people again, in real life.', label: 'Join a community' },
+    related: [
+      { label: 'What actually helps when you feel lonely in Dubai', path: 'dubai/lonely/' },
+      { label: 'Lonely during the holidays far from home', path: 'blog/lonely-holidays-far-from-home/' },
+      { label: 'Lonely on weekends in Dubai: one plan before it starts', path: 'blog/lonely-weekends-dubai/' },
+      { label: 'Following up after meeting someone', path: 'blog/follow-up-message-after-meeting-someone/' },
+      { label: 'Building a routine that brings the same faces back', path: 'blog/weekly-routine-see-same-people-again/' },
+      { label: 'Going out alone in Dubai', path: 'dubai/going-out-alone/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-birthday-abroad',
+    path: 'fr/blog/anniversaire-seul-a-l-etranger/',
+    city: 'Dubaï',
+    published: '2026-12-07',
+    title: 'Anniversaire seul à l’étranger : que faire | IRLY',
+    description: 'Ton anniversaire loin de chez toi, avec encore peu de monde autour : comment prévoir la journée, qui inviter, quoi faire seul et comment gérer les appels.',
+    h1: 'Seul pour ton anniversaire à l’étranger : que faire',
+    lead: 'Décide de ce que sera la journée une semaine avant, au lieu d’attendre de voir qui y pensera. Invite deux ou trois personnes à quelque chose de simple, prévois un moment que tu aimes passer seul, et choisis quand appeler chez toi. Un anniversaire préparé paraît rarement aussi vide qu’un anniversaire laissé au hasard.',
+    sections: [
+      {
+        h2: 'Pourquoi un anniversaire à l’étranger pèse davantage',
+        html: `<p>La plupart du temps, être nouveau dans une ville fait simplement partie du quotidien. Un anniversaire braque les projecteurs dessus. Chez toi, la journée s’organisait toute seule : la famille, un dîner, des amis qui connaissaient la date. Ici, rien ne se passe si tu ne le provoques pas, et le silence se lit facilement comme un verdict sur ta vie dans la ville.</p>
+<p>Ce n’en est pas un. Les amitiés prennent du temps, et la première année, beaucoup de gens ne connaissent pas encore ta date, ou ne te connaissent pas assez pour organiser quelque chose. Se sentir à plat ce jour-là est fréquent et tient plus au moment qu’à toi. Si le sentiment dépasse l’anniversaire, <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a> aborde le sujet plus largement.</p>`,
+      },
+      {
+        h2: 'Décide du programme une semaine avant',
+        html: `<p>Le plus dur, c’est d’attendre. L’attente transforme chaque heure silencieuse en petite déception. Décider à l’avance change la question : on passe de « est-ce que quelqu’un va faire quelque chose ? » à « qu’est-ce que je fais ? ».</p>
+<ul>
+<li><strong>Choisis la forme de la journée :</strong> un moment avec d’autres, un moment seul, ou les deux. Les deux marchent souvent le mieux : une matinée tranquille pour toi, de la compagnie le soir.</li>
+<li><strong>Regarde le jour de la semaine.</strong> S’il tombe en semaine, un dîner le week-end d’avant ou d’après est plus facile à rejoindre pour les autres. Rien n’oblige à fêter le jour même.</li>
+<li><strong>Réserve ce qui doit l’être.</strong> Une table, un cours, une place. Une fois réservé, la journée a un point fixe.</li>
+</ul>`,
+      },
+      {
+        h2: 'Inviter des personnes que tu connais encore peu',
+        html: `<p>Pas besoin d’amis proches pour marquer le coup. Des collègues avec qui tu t’entends bien, des personnes d’un cours ou d’un club, quelqu’un croisé plusieurs fois : un anniversaire est l’une des raisons les plus simples de les réunir, parce qu’il explique l’invitation à lui seul.</p>
+<ul>
+<li><strong>Reste simple et en petit comité.</strong> Un café, un brunch, une balade suivie d’un dîner. Deux ou trois personnes suffisent ; une grande fête avec des quasi-inconnus est plus difficile pour tout le monde.</li>
+<li><strong>Dis-le simplement.</strong> « C’est mon anniversaire samedi, je dîne avec deux ou trois personnes, ça te dit de venir ? » est léger, clair et facile à accepter ou à décliner.</li>
+<li><strong>Facilite le oui comme le non.</strong> Donne le lieu et l’heure, et ne demande pas de cadeau. Certains seront pris : cela tient à leur semaine, pas à toi.</li>
+</ul>
+<p>Si c’est le message qui coince, <a href="../message-apres-rencontre-relancer/">relancer quelqu’un après une rencontre</a> propose des formulations qui marchent pour une première invitation. Les personnes qui viendront seront peut-être le début du cercle que tu construis ; <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a> explique la suite.</p>`,
+      },
+      {
+        h2: 'Si tu en passes une partie seul',
+        html: `<p>Un moment seul le jour de ton anniversaire n’a pas à ressembler à un oubli. Toute la différence, c’est de l’avoir choisi. Prépare-le comme un jour de congé : un bon petit-déjeuner, une balade dans un endroit que tu aimes, un film, une baignade, une chose que tu voulais essayer. Se faire plaisir volontairement n’a rien à voir avec attendre chez soi.</p>
+<p>Sortir seul est plus simple qu’il n’y paraît, surtout en journée. <a href="../../dubai/sortir-seul/">Sortir seul à Dubaï</a> donne des idées pour une personne, et si l’anniversaire tombe un week-end, <a href="../week-end-seul-dubai/">seul le week-end à Dubaï</a> montre comment fixer un plan avant que le week-end commence.</p>`,
+      },
+      {
+        h2: 'Les appels et messages de chez toi ce jour-là',
+        html: `<p>Les messages et les appels de la famille et des anciens amis font partie de la journée, et ils peuvent réconforter comme faire mal. Voir une fête se dérouler sans toi sur un écran est souvent plus difficile qu’on ne l’imagine.</p>
+<ul>
+<li><strong>Choisis l’heure de l’appel</strong> plutôt que de décrocher n’importe quand. Le décalage horaire aide : un appel le matin laisse le reste de la journée à tes plans d’ici.</li>
+<li><strong>Raconte ce que tu fais.</strong> Dire « je dîne avec des gens de mon club de course » rend ta journée concrète, et rassure tes proches.</li>
+<li><strong>Évite de faire défiler les réseaux.</strong> Les photos de chez toi le jour même peuvent te miner davantage. Regarde-les plus tard, quand tu en as envie.</li>
+</ul>
+<p>La même approche vaut pour les autres dates loin de la famille ; <a href="../seul-pendant-les-fetes-loin-de-chez-soi/">seul pendant les fêtes loin de chez toi</a> va plus loin.</p>`,
+      },
+      {
+        h2: 'Préparer l’anniversaire de l’an prochain dès maintenant',
+        html: `<p>L’anniversaire de cette année montre où en est ta vie sociale aujourd’hui ; celui de l’an prochain dépend des mois qui viennent. Une activité hebdomadaire avec les mêmes personnes est le moyen le plus sûr d’avoir quelqu’un à inviter la prochaine fois : <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">construire une routine qui te fait revoir les mêmes visages</a> explique comment. Pense aussi aux anniversaires des autres : un petit message le jour J est souvent ce qui transforme une connaissance en ami.</p>
+<p>IRLY est une option parmi d’autres pour cela : une application pour rencontrer des personnes qui partagent tes centres d’intérêt et faire des choses ensemble dans la vraie vie, pas une application de rencontres amoureuses. Tu rejoins des communautés autour de ce que tu aimes, chacune avec son chat, et les membres créent des activités avec une date, une heure et un quartier. Elle est gratuite, sur l’App Store pour iPhone et dans le navigateur ; l’application Android arrive bientôt. Un club, un cours ou une équipe peuvent jouer le même rôle.</p>
+<p>Si le moral reste bas longtemps après la journée, ou si la solitude pèse presque tous les jours depuis des semaines, parles-en à un médecin ou à un professionnel de santé mentale : c’est une démarche normale. Si tu es en danger ou si tu penses à te faire du mal, appelle tout de suite les secours : le 999 (police) ou le 998 (ambulance) aux Émirats, ou le numéro d’urgence local là où tu es.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Faut-il poser un jour de congé pour son anniversaire ?', a: 'Si tu le peux et que cela t’aide, un jour de congé te laisse du temps pour le programme choisi. Sinon, garde-le pour le soir ou le week-end : un anniversaire n’a pas besoin d’occuper toute la journée pour compter.' },
+      { q: 'Est-ce bizarre d’organiser moi-même mon anniversaire ?', a: 'Non. Dans beaucoup de pays, on organise soi-même son dîner ou son verre d’anniversaire. Inviter quelques personnes à quelque chose de simple est tout à fait normal, et l’anniversaire donne une raison claire à l’invitation.' },
+      { q: 'Faut-il dire à de nouveaux collègues ou connaissances que c’est mon anniversaire ?', a: 'Si tu en as envie, oui. Une simple mention suffit. Ce n’est pas une demande, et les gens préfèrent souvent être prévenus plutôt que de l’apprendre après.' },
+      { q: 'Et si personne parmi les invités ne peut venir ?', a: 'Garde la partie du programme qui ne dépend pas des autres, et propose une nouvelle date à la personne qui semblait la plus partante. Tout le monde a des semaines chargées. Un dîner quelques jours plus tard reste une fête.' },
+    ],
+    cta: { title: 'Quelqu’un à inviter l’an prochain', body: 'Rejoins une communauté autour de ce que tu aimes et retrouve les mêmes personnes, en vrai.', label: 'Rejoindre une communauté' },
+    related: [
+      { label: 'Ce qui aide vraiment quand on se sent seul à Dubaï', path: 'fr/dubai/solitude/' },
+      { label: 'Seul pendant les fêtes loin de chez toi', path: 'fr/blog/seul-pendant-les-fetes-loin-de-chez-soi/' },
+      { label: 'Seul le week-end à Dubaï : un plan avant qu’il commence', path: 'fr/blog/week-end-seul-dubai/' },
+      { label: 'Relancer quelqu’un après une rencontre', path: 'fr/blog/message-apres-rencontre-relancer/' },
+      { label: 'Construire une routine qui te fait revoir les mêmes visages', path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/' },
+      { label: 'Sortir seul à Dubaï', path: 'fr/dubai/sortir-seul/' },
+    ],
+  },
 ];
