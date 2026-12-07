@@ -48,13 +48,14 @@ import { useTheme } from '@/theme/useTheme';
 import { watchWebUpdates } from '@/lib/webUpdate';
 import { guardNavigation } from '@/lib/navGuard';
 import { installCrashReporting, setCrashRoute } from '@/lib/crashReport';
-import { crumb, crumbRoute } from '@/lib/breadcrumbs';
+import { crumb, crumbRoute, startCrumbs } from '@/lib/breadcrumbs';
 
 // A double tap on Back pops one page; a link tapped twice opens its page once.
 guardNavigation();
 
 // Errors no screen catches (event handlers, timers) are reported too (lib/crashReport).
 installCrashReporting();
+startCrumbs();
 crumb('CRUMB_BOOT');
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
