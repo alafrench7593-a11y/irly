@@ -36,6 +36,7 @@ import { ApplyGate, PrivateWall } from '@/features/community/Applications';
 import { useCommunityAccess } from '@/features/community/applications';
 import { Agenda, type AgendaItem } from '@/features/community/Agenda';
 import { ChatInvite, ChatPane } from '@/features/community/ChatPane';
+import { FEATURES } from '@/lib/features';
 import { NewPostsPill, PublishButton } from '@/features/community/FeedOverlays';
 import { PinnedStrip } from '@/features/community/PinnedStrip';
 import { SpaceTabs, TabPanel, TABS_HEIGHT, type SpaceTab } from '@/features/community/SpaceTabs';
@@ -344,25 +345,25 @@ function CommunityScreen() {
         <IconButton icon="share" label={tx('Share')} onPress={() => void shareNative({ type: 'community', id: c.id, title: c.name }).catch(() => undefined)} />
       </Animated.View>
 
-      {/* IRLY's own: the welcome, the introduction and the rules; a member's community: the introduction. */}
-      {c.official ? (
-        <OfficialBlock c={c} cityName={city.name} />
-      ) : c.isMember ? (
+      {/* IRLY's own: the welcome, the introduction and the rules. A member's community asks for the introduction under the composer. */}
+      {c.official ? <OfficialBlock c={c} cityName={city.name} /> : null}
+    </View>
+  );
+
+  /* Posts, like a group's page: who it is, « Write something », the pinned posts, then the feed.
+     Activities live in their tab; categories are managed from Settings. */
+  const postsHeader = (
+    <View style={{ gap: space[5], paddingBottom: space[5] }}>
+      {split ? null : hero}
+      {c.isMember ? <Composer onPost={(body, poll) => feed.post({ body, poll, category: channels.length ? postSpace : null })} onMedia={(body) => openComposer(body)} /> : null}
+      {c.isMember && !c.official ? (
         <View style={styles.pad}>
           <IntroCard c={c} cityName={city.name} />
         </View>
       ) : null}
-    </View>
-  );
-
-  /* Posts: the pinned strip, the activities coming up, the composer, the sort. */
-  const postsHeader = (
-    <View style={{ gap: space[5], paddingBottom: space[5] }}>
-      {split ? null : hero}
       <PinnedStrip posts={feed.posts} />
-      <CommunityActivityFeed communityId={c.id} onSeeAll={() => setTab('activities')} />
-      <SpaceChips channels={channels} value={postSpace} onChange={setPostSpace} canManage={canModerate} communityId={c.id} />
-      {c.isMember ? <Composer onPost={(body, poll) => feed.post({ body, poll, category: channels.length ? postSpace : null })} onMedia={(body) => openComposer(body)} /> : null}
+      {FEATURES.communityPostsExtras ? <CommunityActivityFeed communityId={c.id} onSeeAll={() => setTab('activities')} /> : null}
+      <SpaceChips channels={channels} value={postSpace} onChange={setPostSpace} canManage={false} communityId={c.id} />
       <View style={styles.pad}>
         <Segmented
           options={[
@@ -518,8 +519,8 @@ function CommunityScreen() {
       <View style={[styles.tabs, { top: headerH }]}>
         <SpaceTabs value={tab} onChange={setTab} />
       </View>
+      {tab === 'posts' && c.isMember && FEATURES.communityPostsExtras ? <PublishButton bottom={insets.bottom + 20} onPress={() => openComposer()} /> : null}
       {tab === 'posts' ? <NewPostsPill count={feed.incoming.length} top={top + 10} onPress={() => (list.current?.scrollToOffset({ offset: 0, animated: !reduced }), feed.showIncoming())} /> : null}
-      {tab === 'posts' && c.isMember ? <PublishButton bottom={insets.bottom + 20} onPress={() => openComposer()} /> : null}
     </View>
   );
 

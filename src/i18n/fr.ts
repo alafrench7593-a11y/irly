@@ -1487,6 +1487,8 @@ export const fr: Record<string, string> = {
   'Could not copy the link': 'Impossible de copier le lien',
   'Private message': 'Message privé',
   'Chats, groups and communities': 'Chats, groupes et communautés',
+  'Chats and groups': 'Chats et groupes',
+  'Search a community, a friend or a chat': 'Chercher une communauté, un ami ou un chat',
   'Sent': 'Envoyé',
   'Send it to someone, or anywhere outside IRLY.': 'Envoie-le à quelqu’un, ou n’importe où en dehors d’IRLY.',
   'Your chats appear here once you sign in, join an activity or follow people.': 'Tes chats apparaissent ici dès que tu te connectes, rejoins une activité ou suis des personnes.',

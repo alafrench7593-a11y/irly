@@ -271,7 +271,7 @@ export function SpaceChips({
   );
 }
 
-function ChannelsSheet({ visible, communityId, channels, onClose, onRemoved }: { visible: boolean; communityId: string; channels: Channel[]; onClose: () => void; onRemoved: (slug: string) => void }) {
+export function ChannelsSheet({ visible, communityId, channels, onClose, onRemoved }: { visible: boolean; communityId: string; channels: Channel[]; onClose: () => void; onRemoved: (slug: string) => void }) {
   const t = useTheme();
   const [name, setName] = useState('');
   const [busy, setBusy] = useState<string | null>(null);
