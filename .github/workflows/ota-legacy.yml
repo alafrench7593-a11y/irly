@@ -1,0 +1,64 @@
+name: OTA for an older build
+
+# Publishes the JavaScript of a past commit to an older installed build (e.g. the App Store
+# 3.0.1 (34) while a newer version waits for review). Manual, from main, with a confirmation.
+# Safety: it publishes only if the commit's native fingerprint, with eas.json as the
+# TestFlight workflow writes it, is exactly the target build's (eas fingerprint:compare).
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: 'Commit whose code to send (full sha)'
+        required: true
+      build:
+        description: 'Target iOS build number (e.g. 34)'
+        required: true
+      message:
+        description: 'What this update fixes'
+        required: true
+      confirm:
+        description: 'Type SEND to publish; anything else only checks the fingerprint'
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ota
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.commit }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm i -g eas-cli@latest
+      - name: Check, then publish
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          MESSAGE: ${{ inputs.message }}
+          BUILD: ${{ inputs.build }}
+          CONFIRM: ${{ inputs.confirm }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_APP_ID: ${{ secrets.ASC_APP_ID }}
+        run: |
+          export ASC_KEY_ID="$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]')" ASC_ISSUER_ID="$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]')" ASC_APP_ID="$(printf '%s' "$ASC_APP_ID" | tr -d '[:space:]')"
+          node -e "const f='eas.json',j=require('./'+f),i=j.submit.production.ios;i.ascAppId=process.env.ASC_APP_ID;i.ascApiKeyId=process.env.ASC_KEY_ID;i.ascApiKeyIssuerId=process.env.ASC_ISSUER_ID;require('fs').writeFileSync(f,JSON.stringify(j,null,2))"
+          ID=$(eas build:list --platform ios --limit 20 --json --non-interactive | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const b=a.find(x=>String(x.appBuildVersion)===process.env.BUILD);if(!b)process.exit(1);console.log(b.id)')
+          echo "target build $BUILD: $ID"
+          OUT=$(eas fingerprint:compare --build-id "$ID" --non-interactive 2>&1); echo "$OUT"
+          echo "$OUT" | grep -q "matches" || { echo "Fingerprint differs from build $BUILD: nothing published."; exit 1; }
+          if [ "$CONFIRM" != "SEND" ]; then echo "Checked only (confirm is not SEND)."; exit 0; fi
+          eas update --channel production --platform ios --message "$MESSAGE" --non-interactive
