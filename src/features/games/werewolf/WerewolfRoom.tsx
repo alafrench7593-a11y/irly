@@ -2,7 +2,7 @@ import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useRouter } from 'expo-router';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { Alert, AppState, Pressable, ScrollView, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Animated, { FadeIn, FadeInDown, useReducedMotion } from 'react-native-reanimated';
 import { Avatar } from '@/components/ui/Avatar';
@@ -89,6 +89,16 @@ export function WerewolfRoom({ room, me, messages, onBack, onLeave, children }: 
     setPanel(null);
     setCardSeen(true);
   };
+  // A secret card never stays on screen when the app leaves the front (the app switcher keeps a
+  // picture of it, and a phone left on the table shows it): it closes, and opens again on request.
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (state) => {
+      if (state === 'active') return;
+      setPanel((p) => (p === 'card' ? null : p));
+      setCardSeen(true);
+    });
+    return () => sub.remove();
+  }, []);
   const { act, run, busy } = useAct(room.id, reload);
   const [inviting, setInviting] = useState(false);
   const present = room.people.filter((p) => !p.left);
