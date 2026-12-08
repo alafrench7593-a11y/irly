@@ -935,6 +935,7 @@ export const POSTS = [
     path: 'blog/make-friends-dubai-40s-50s/',
     city: 'Dubai',
     published: '2026-11-08',
+    updated: '2026-12-08',
     title: 'Making Friends in Dubai in Your 40s and 50s | IRLY',
     description: 'New in Dubai in your 40s or 50s? Where friendships grow at this stage: roles that use your experience, inviting people home, and circles of all ages.',
     h1: 'Making friends in Dubai in your 40s and 50s: how to start',
@@ -954,16 +955,32 @@ export const POSTS = [
 <li><strong>A community around your language, culture or faith,</strong> where newcomers of all ages are usually welcome.</li>
 <li><strong>A school or residents’ committee,</strong> if you have children at school or live in a community with shared spaces.</li>
 </ul>
-<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has more ideas to start with.</p>`,
+<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has more ideas to start with, and <a href="../../dubai/expat-communities/">expat communities in Dubai</a> covers groups built around a country or a language.</p>`,
+      },
+      {
+        h2: 'When the routines that used to bring people are gone',
+        html: `<p>At this age, the usual sources of new friends often dry up at the same time. Once children are older or studying elsewhere, the school gate no longer brings you new faces. A senior role can mean that colleagues report to you, which makes friendship at work more delicate. If you moved for a partner’s job, you may have no workplace here at all; <a href="../moved-for-partner-job-dubai-own-circle/">moving to Dubai for your partner’s job</a> deals with that situation. If you arrived as a couple, <a href="../new-dubai-couple-social-life/">building a social life as a new couple in Dubai</a> covers plans for two and time apart.</p>
+<p>The answer is not to wait for a new structure to appear. Choose one on purpose: a weekly class, a volunteering shift, a sports session at the same hour. Familiar faces come from seeing the same people again, at any age; <a href="../weekly-routine-see-same-people-again/">a routine that brings the same faces back</a> shows how to set one up.</p>`,
       },
       {
         h2: 'Be the one who invites',
-        html: `<p>Many people your age would like more friends but wait for someone else to take the first step. You can be that person. Invite two or three people you have met to a simple meal at home, suggest a regular weekend walk, or start a small monthly dinner where each guest brings someone new. An invitation to someone’s home feels personal in a way a group event does not, and many people find hosting easier at this stage of life. Keep it simple and regular: the same plan each month builds more than one big evening.</p>`,
+        html: `<p>Many people your age would like more friends but wait for someone else to take the first step. You can be that person. Invite two or three people you have met to a simple meal at home, suggest a regular weekend walk, or start a small monthly dinner where each guest brings someone new. An invitation to someone’s home feels personal in a way a group event does not, and many people find hosting easier at this stage of life. Keep it simple and regular: the same plan each month builds more than one big evening. If you would rather start a group around an interest, <a href="../start-small-group-weekly-walk-book-club/">how to start a small group yourself</a> walks through it.</p>`,
+      },
+      {
+        h2: 'From a pleasant chat to a real friendship',
+        html: `<p>Many people in their 40s and 50s have plenty of pleasant acquaintances and few close friends. The step between the two is usually a one-to-one plan. After a good conversation at a class, an event or a dinner, suggest something specific within a week or two: a coffee, a walk, a visit to a market you both mentioned. Say why (“I enjoyed talking about the book, shall we continue over coffee on Saturday?”) so it does not feel like a business meeting.</p>
+<p>Then keep the rhythm without making it heavy. A short message after you meet, a second plan before too long, and an easy yes when they invite you back. <a href="../follow-up-message-after-meeting-someone/">Following up after meeting someone</a> has examples. Some people will not reply; at this age many lives are full, and that is rarely about you.</p>`,
       },
       {
         h2: 'Keep old friendships, and give new ones time',
         html: `<p>The friends you already have, at home or elsewhere, still count. Schedule calls with them instead of waiting for the right moment; they make the first months here lighter. With new people, do not filter by age: your next good friend may be ten years younger or older, and shared interests matter more than the same birth year. Expect it to take some months of regular plans, as at any age. If the quiet weeks start to weigh on you, talking to a doctor or a mental health professional is a normal step. For more, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a> and <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>.</p>`,
       },
+    ],
+    faq: [
+      { q: 'I don’t enjoy nightlife or loud events. What else is there?', a: 'Plenty. Daytime and weekend plans suit this stage well: a morning walk group, a class, a volunteering shift, a coffee after a session. They are quieter, easier for talking, and you see the same people each week.' },
+      { q: 'Is it awkward to invite people I barely know to my home?', a: 'Less than it seems. Keep it small, simple and clear: two or three people, a relaxed meal, a time to finish. Many people are glad someone took the first step.' },
+      { q: 'I manage a team. Can I still make friends through work?', a: 'Friendship with people who report to you stays delicate. Look sideways instead: peers at your level in other departments or companies, or a professional association in your field, where nobody reports to anyone.' },
+      { q: 'My children have left and the house is quiet. Where do I start?', a: 'Start with one regular plan that fills a slot the children used to fill: a weekly class, a volunteering shift or a morning walk group. If the quiet weighs on you most days, talk to a doctor or a mental health professional.' },
     ],
     cta: { title: 'Ready to meet people at your own pace?', body: 'Find a regular activity with people who want to meet too, whatever their age, in real life.', label: 'Find my people' },
     related: [
@@ -981,8 +998,9 @@ export const POSTS = [
     path: 'fr/blog/se-faire-des-amis-dubai-40-50-ans/',
     city: 'Dubaï',
     published: '2026-11-08',
+    updated: '2026-12-08',
     title: 'Se faire des amis à Dubaï après 40 ans : où commencer | IRLY',
-    description: 'Nouveau ou nouvelle à Dubaï à 40 ou 50 ans ? Où naissent les amitiés à cet âge : un rôle qui valorise ton expérience, recevoir chez toi, des amis de tous âges.',
+    description: 'Nouveau ou nouvelle à Dubaï à 40 ou 50 ans ? Où naissent les amitiés à cet âge : un rôle qui valorise ton expérience, recevoir chez toi, amis de tous âges.',
     h1: 'Se faire des amis à Dubaï après 40 ans : par où commencer',
     lead: 'Se faire des amis à Dubaï à 40 ou 50 ans, c’est tout à fait possible, mais rarement dans des soirées pensées pour un public plus jeune. À cette étape, les amitiés naissent plutôt d’un rôle que tu prends, des personnes que tu invites chez toi, et de valeurs partagées plus que de sorties. Et il te faut moins de nouveaux amis que tu ne le crois : une ou deux personnes que tu peux appeler souvent comptent plus qu’un agenda plein.',
     sections: [
@@ -1000,16 +1018,32 @@ export const POSTS = [
 <li><strong>Une communauté autour de ta langue, de ta culture ou de ta foi,</strong> où les nouveaux arrivants de tous âges sont en général bien accueillis.</li>
 <li><strong>Un comité de parents ou de résidents,</strong> si tes enfants sont scolarisés ou si tu vis dans une résidence avec des espaces communs.</li>
 </ul>
-<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne d’autres idées pour commencer.</p>`,
+<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne d’autres idées pour commencer, et notre guide des <a href="../../dubai/communautes-expatries/">communautés d’expatriés à Dubaï</a> présente les groupes construits autour d’un pays ou d’une langue.</p>`,
+      },
+      {
+        h2: 'Quand les routines qui amenaient du monde ont disparu',
+        html: `<p>À cet âge, les sources habituelles de nouveaux amis se tarissent souvent en même temps. Une fois les enfants plus grands ou partis étudier ailleurs, la sortie de l’école ne t’amène plus de nouveaux visages. Un poste à responsabilités veut parfois dire que tes collègues sont sous ta direction, ce qui rend l’amitié au travail plus délicate. Si tu as suivi ton ou ta partenaire pour son poste, tu n’as peut-être aucun lieu de travail ici ; <a href="../suivre-partenaire-dubai-ton-propre-cercle/">suivre ton ou ta partenaire à Dubaï</a> traite de cette situation. Si tu t’installes en couple, <a href="../arriver-dubai-en-couple-vie-sociale/">arriver à Dubaï en couple et se construire une vie sociale</a> parle des plans à deux et du temps chacun de son côté.</p>
+<p>La solution n’est pas d’attendre qu’un nouveau cadre apparaisse. Choisis-en un exprès : un cours chaque semaine, un créneau de bénévolat, une séance de sport à heure fixe. C’est en revoyant les mêmes personnes que des visages deviennent familiers, à tout âge ; <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui te fait revoir les mêmes visages</a> montre comment en installer une.</p>`,
       },
       {
         h2: 'Sois la personne qui invite',
-        html: `<p>Beaucoup de gens de ton âge aimeraient avoir plus d’amis, mais attendent que quelqu’un d’autre fasse le premier pas. Tu peux être cette personne. Invite deux ou trois personnes rencontrées à un repas simple chez toi, propose une balade régulière le week-end, ou lance un petit dîner mensuel où chaque invité amène quelqu’un de nouveau. Une invitation à la maison a quelque chose de personnel qu’un événement de groupe n’a pas, et beaucoup trouvent plus facile de recevoir à cette étape de la vie. Reste simple et régulier : le même plan chaque mois construit plus qu’une grande soirée.</p>`,
+        html: `<p>Beaucoup de gens de ton âge aimeraient avoir plus d’amis, mais attendent que quelqu’un d’autre fasse le premier pas. Tu peux être cette personne. Invite deux ou trois personnes rencontrées à un repas simple chez toi, propose une balade régulière le week-end, ou lance un petit dîner mensuel où chaque invité amène quelqu’un de nouveau. Une invitation à la maison a quelque chose de personnel qu’un événement de groupe n’a pas, et beaucoup trouvent plus facile de recevoir à cette étape de la vie. Reste simple et régulier : le même plan chaque mois construit plus qu’une grande soirée. Si tu préfères lancer un groupe autour d’un centre d’intérêt, <a href="../creer-un-petit-groupe-balade-club-lecture/">créer ton propre petit groupe</a> explique comment faire.</p>`,
+      },
+      {
+        h2: 'D’une conversation agréable à une vraie amitié',
+        html: `<p>À 40 ou 50 ans, beaucoup de gens ont de nombreuses connaissances agréables et peu d’amis proches. Le pas entre les deux, c’est en général un plan à deux. Après une bonne conversation dans un cours, un événement ou un dîner, propose quelque chose de précis dans les quinze jours : un café, une balade, un marché dont vous avez parlé. Dis pourquoi (« j’ai aimé parler de ce livre, on continue autour d’un café samedi ? ») pour que ça ne ressemble pas à un rendez-vous professionnel.</p>
+<p>Ensuite, garde le rythme sans l’alourdir. Un petit message après votre rencontre, un deuxième plan sans trop attendre, et un oui facile quand on t’invite en retour. <a href="../message-apres-rencontre-relancer/">Relancer quelqu’un après une rencontre</a> donne des exemples. Certaines personnes ne répondront pas ; à cet âge, beaucoup de vies sont pleines, et c’est rarement à cause de toi.</p>`,
       },
       {
         h2: 'Garde tes anciennes amitiés, et laisse du temps aux nouvelles',
         html: `<p>Les amis que tu as déjà, au pays ou ailleurs, comptent toujours. Prévois des appels avec eux au lieu d’attendre le bon moment : ils rendent les premiers mois ici plus légers. Avec les nouvelles personnes, ne trie pas par âge : ton prochain bon ami a peut-être dix ans de plus ou de moins, et les centres d’intérêt communs comptent plus que l’année de naissance. Compte quelques mois de plans réguliers, comme à tout âge. Si les semaines calmes commencent à te peser, en parler à un médecin ou à un professionnel de santé mentale est une démarche normale. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> et <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>.</p>`,
       },
+    ],
+    faq: [
+      { q: 'Je n’aime pas les soirées ni les endroits bruyants. Que faire d’autre ?', a: 'Beaucoup de choses. Les plans de journée et du week-end conviennent bien à cette étape : un groupe de marche le matin, un cours, un créneau de bénévolat, un café après une séance. C’est plus calme, on peut parler, et tu revois les mêmes personnes chaque semaine.' },
+      { q: 'Est-ce gênant d’inviter chez moi des gens que je connais à peine ?', a: 'Moins qu’on ne le croit. Reste petit, simple et clair : deux ou trois personnes, un repas détendu, une heure de fin. Beaucoup sont contents que quelqu’un fasse le premier pas.' },
+      { q: 'Je dirige une équipe. Puis-je quand même me faire des amis au travail ?', a: 'L’amitié avec des personnes sous ta direction reste délicate. Regarde plutôt à côté : des pairs de ton niveau dans d’autres services ou d’autres entreprises, ou une association professionnelle de ton domaine, où personne ne dépend de personne.' },
+      { q: 'Mes enfants sont partis et la maison est calme. Par où commencer ?', a: 'Commence par un plan régulier qui remplit un créneau que les enfants occupaient : un cours chaque semaine, du bénévolat ou un groupe de marche le matin. Si ce calme te pèse presque tous les jours, parles-en à un médecin ou à un professionnel de santé mentale.' },
     ],
     cta: { title: 'Envie de rencontrer du monde à ton rythme ?', body: 'Trouve une activité régulière avec des gens qui veulent aussi se rencontrer, quel que soit leur âge, en vrai.', label: 'Trouver mes gens' },
     related: [
