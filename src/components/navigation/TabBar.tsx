@@ -26,6 +26,7 @@ import { useTheme } from '@/theme/useTheme';
 const TABS: Record<string, { label: string; icon: IconName }> = {
   index: { label: 'Home', icon: 'home' },
   discover: { label: 'Discover', icon: 'compass' },
+  agenda: { label: 'Activities', icon: 'calendar' },
 };
 
 /**
@@ -36,7 +37,8 @@ const TABS: Record<string, { label: string; icon: IconName }> = {
  * left of every tab root, Settings at its top right.
  * Creating (activity, event, post, live, community) starts from Create on Home.
  */
-const ALL_SLOTS = ['index', 'discover', 'live', 'match', 'network', 'profile'] as const;
+// Second slot: Activities; Discover there instead while FEATURES.discoverTab is on.
+const ALL_SLOTS = ['index', FEATURES.discoverTab ? 'discover' : 'agenda', 'live', 'match', 'network', 'profile'] as const;
 // Owner's rule, 3 Dec 2026: while Match IRLY is closed (src/lib/features.ts) its disc is
 // not shown at all; the other slots share the bar. /match and its links stay as they are.
 const SLOTS = ALL_SLOTS.filter((slot) => slot !== 'match' || FEATURES.matchIrly);
