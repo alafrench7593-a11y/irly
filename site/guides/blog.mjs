@@ -3071,4 +3071,136 @@ export const POSTS = [
       { label: 'Sortir seul à Dubaï', path: 'fr/dubai/sortir-seul/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-meet-neighbours',
+    path: 'blog/meet-neighbours-building-community-dubai/',
+    city: 'Dubai',
+    published: '2026-12-09',
+    title: 'Meeting Neighbours in Your Dubai Building or Community | IRLY',
+    description: 'How to meet your neighbours in a Dubai tower or community: where you already cross paths, what to say, small plans that work, and what to keep private.',
+    h1: 'Meeting neighbours in your Dubai building or community',
+    lead: 'Start with the places you already share: the lift, the gym, the pool, the dog walk, the school run. Say hello to the same people more than once, then suggest one small, easy plan nearby. Neighbours become friends through repetition and proximity, not through one big introduction.',
+    sections: [
+      {
+        h2: 'Why neighbours are worth the effort',
+        html: `<p>In many Dubai towers and communities, people live a few metres apart for years without knowing each other’s names. People move often, schedules differ and most social life happens elsewhere. Yet neighbours have one thing no other group has: you see them without planning to. That is the ingredient friendships need most. A person you pass three times a week becomes familiar without either of you trying, and familiar people are the easiest to invite. Neighbours are also the ones who can water a plant, lend a charger or notice when you have been ill.</p>`,
+      },
+      {
+        h2: 'Where you already cross paths',
+        html: `<ul>
+<li><strong>The lift and the lobby.</strong> Short, repeated and unavoidable. A greeting here is the first step, not a waste.</li>
+<li><strong>The building gym or pool.</strong> Going at the same time each week puts the same faces in front of you; <a href="../weekly-routine-see-same-people-again/">a routine that brings the same faces back</a> explains why that matters.</li>
+<li><strong>Dog walks and play areas.</strong> A dog or a child gives you an obvious, low-pressure reason to talk.</li>
+<li><strong>The residents’ group chat,</strong> if your building or community has one. Mostly practical messages, but it is where people first see your name.</li>
+<li><strong>Deliveries, parking and the building shop:</strong> small moments that repeat.</li>
+</ul>
+<p>Pick one or two of these and be there regularly. Showing up at the same hour is more useful than trying every shared space once.</p>`,
+      },
+      {
+        h2: 'From hello to a first conversation',
+        html: `<p>The jump from a nod to a conversation is smaller than it feels. A question about the place you share works best because it needs no context: “Do you know if the pool is open late on Fridays?”, “Is your dog friendly? Mine is still nervous.”, “I’ve just moved to the fourteenth floor. How long have you been here?” Say your first name early and use theirs the next time you meet. Most people find it a relief that someone else spoke first. For more openers that do not feel forced, read <a href="../what-to-say-start-conversation-activity/">what to say to start a conversation at an activity</a>.</p>`,
+      },
+      {
+        h2: 'Small plans that suit neighbours',
+        html: `<p>Once you have spoken a few times, suggest something easy, close and short. Proximity is the advantage, so use it:</p>
+<ul>
+<li>a coffee downstairs or at the café on the corner;</li>
+<li>an evening walk around the community, or a weekend walk with the dogs;</li>
+<li>a shared session at the building gym or a swim at the same time;</li>
+<li>a small gathering in a shared space, if the building allows it, where each person brings something.</li>
+</ul>
+<p>Invite two or three people rather than one if a one-to-one plan feels too much at first. If the same group keeps coming, you can make it a fixed slot; <a href="../start-small-group-weekly-walk-book-club/">how to start a small group yourself</a> shows how. Check your building’s rules before booking a shared room or putting a notice in the lobby.</p>`,
+      },
+      {
+        h2: 'Keep it comfortable for everyone',
+        html: `<p>Living next door changes the stakes a little: you will keep seeing each other whatever happens. Go at a pace that leaves room to step back. Meet in shared or public spaces before inviting anyone into your home, and do not post your flat number or your daily routine in a group chat or a public profile. If someone does not take up an invitation, keep greeting them as before; a neighbour who stays an acquaintance is still worth having. If a neighbour makes you uncomfortable, talk to your building management rather than handling it alone.</p>`,
+      },
+      {
+        h2: 'When the building is quiet',
+        html: `<p>Some buildings stay quiet however friendly you are: short lets, long working hours, people away all summer. Do not read it as a judgement on you. Keep the greetings going and add one regular plan outside the building, such as a class, a sport or a group that meets every week. One option is IRLY, an app to meet people who share your interests and do things together in real life: you can join communities or create an activity and choose who can see it. For the wider picture, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a>, <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a> and, if the quiet starts to weigh on you, <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>. If that weight is there most days, talking to a doctor or a mental health professional is a normal step.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is it strange to knock on a neighbour’s door to say hello?', a: 'It can feel abrupt in a tower. A greeting in the lift, the lobby or the gym is easier for both sides. Keep the door for when you already know each other a little.' },
+      { q: 'What if my neighbours never seem to be around?', a: 'In some buildings people travel a lot or work late. Try the shared spaces at different times, such as weekend mornings, and build a regular plan outside the building in the meantime.' },
+      { q: 'Should I join the residents’ group chat?', a: 'Yes, if there is one. Keep your messages practical and friendly at first. It helps people link your name to your face, but avoid sharing personal details there.' },
+      { q: 'How do I invite a neighbour without making it awkward if they say no?', a: 'Make the plan small and open: “A few of us are walking the dogs on Saturday at eight, join if you like.” A light invitation is easy to decline and easy to accept next time.' },
+    ],
+    cta: { title: 'Want to see the same people more often?', body: 'Join a community around what you like, or create an activity near you, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'Building a routine that brings the same faces back', path: 'blog/weekly-routine-see-same-people-again/' },
+      { label: 'How to start a small group yourself', path: 'blog/start-small-group-weekly-walk-book-club/' },
+      { label: 'What to say to start a conversation at an activity', path: 'blog/what-to-say-start-conversation-activity/' },
+      { label: 'Free social activities in Dubai', path: 'dubai/free-social-activities/' },
+      { label: 'Making friends in Dubai in your 40s and 50s', path: 'blog/make-friends-dubai-40s-50s/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-meet-neighbours',
+    path: 'fr/blog/rencontrer-ses-voisins-dubai-immeuble-residence/',
+    city: 'Dubaï',
+    published: '2026-12-09',
+    title: 'Rencontrer ses voisins à Dubaï : immeuble et résidence | IRLY',
+    description: 'Comment rencontrer tes voisins dans une tour ou une résidence à Dubaï : où vous vous croisez déjà, quoi dire, de petits plans simples et ce qui reste privé.',
+    h1: 'Rencontrer tes voisins à Dubaï, dans ton immeuble ou ta résidence',
+    lead: 'Commence par les lieux que vous partagez déjà : l’ascenseur, la salle de sport, la piscine, la promenade du chien, la sortie de l’école. Dis bonjour aux mêmes personnes plus d’une fois, puis propose un petit plan simple, tout près. Les voisins deviennent des amis par la répétition et la proximité, pas grâce à une grande présentation.',
+    sections: [
+      {
+        h2: 'Pourquoi les voisins valent l’effort',
+        html: `<p>Dans beaucoup de tours et de résidences à Dubaï, des gens vivent à quelques mètres les uns des autres pendant des années sans connaître leurs prénoms. Les gens déménagent souvent, les horaires diffèrent et la vie sociale se passe surtout ailleurs. Pourtant, les voisins ont un atout qu’aucun autre groupe n’a : tu les vois sans rien organiser. C’est l’ingrédient dont une amitié a le plus besoin. Une personne croisée trois fois par semaine devient familière sans effort, et les gens qu’on connaît de vue sont les plus faciles à inviter. Les voisins sont aussi ceux qui peuvent arroser une plante, prêter un chargeur ou remarquer que tu as été malade.</p>`,
+      },
+      {
+        h2: 'Là où vous vous croisez déjà',
+        html: `<ul>
+<li><strong>L’ascenseur et le hall.</strong> Des moments courts, répétés, inévitables : un bonjour ici est déjà un premier pas.</li>
+<li><strong>La salle de sport ou la piscine de l’immeuble.</strong> Y aller à la même heure chaque semaine te fait recroiser les mêmes visages ; <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui te fait revoir les mêmes visages</a> explique pourquoi c’est important.</li>
+<li><strong>Les promenades de chiens et les aires de jeux.</strong> Un chien ou un enfant donne une raison évidente et sans pression de parler.</li>
+<li><strong>Le groupe de discussion des résidents,</strong> si ton immeuble ou ta résidence en a un. Surtout des messages pratiques, mais c’est là que les gens découvrent ton prénom.</li>
+<li><strong>Les livraisons, le parking, la supérette de l’immeuble :</strong> de petits moments qui se répètent.</li>
+</ul>
+<p>Choisis-en un ou deux et sois-y régulièrement. Venir à la même heure t’apportera plus qu’essayer chaque espace commun une seule fois.</p>`,
+      },
+      {
+        h2: 'Du bonjour à une première conversation',
+        html: `<p>Le saut entre un signe de tête et une conversation est plus petit qu’il n’y paraît. Une question sur le lieu que vous partagez marche le mieux, parce qu’elle n’a besoin d’aucun contexte : « Tu sais si la piscine est ouverte tard le vendredi ? », « Il est gentil, ton chien ? Le mien est encore craintif. », « Je viens d’emménager au quatorzième, tu es là depuis longtemps ? ». Dis ton prénom tôt et utilise le sien la fois suivante. La plupart des gens sont soulagés que quelqu’un parle en premier. Pour d’autres idées d’accroche, lis <a href="../quoi-dire-pour-lancer-une-conversation-activite/">quoi dire pour lancer une conversation pendant une activité</a>.</p>`,
+      },
+      {
+        h2: 'De petits plans faits pour les voisins',
+        html: `<p>Une fois que vous avez parlé plusieurs fois, propose quelque chose de simple, proche et court. La proximité est ton atout, sers-t’en :</p>
+<ul>
+<li>un café en bas de l’immeuble ou au coin de la rue ;</li>
+<li>une balade le soir dans la résidence, ou le week-end avec les chiens ;</li>
+<li>une séance ensemble à la salle de l’immeuble, ou une baignade à la même heure ;</li>
+<li>une petite rencontre dans un espace commun, si l’immeuble le permet, où chacun apporte quelque chose.</li>
+</ul>
+<p>Invite deux ou trois personnes plutôt qu’une si un tête-à-tête te paraît trop au début. Si le même petit groupe revient, tu peux en faire un créneau fixe ; <a href="../creer-un-petit-groupe-balade-club-lecture/">créer ton propre petit groupe</a> explique comment. Vérifie le règlement de ton immeuble avant de réserver une salle commune ou de mettre une affiche dans le hall.</p>`,
+      },
+      {
+        h2: 'Garder les choses confortables pour tout le monde',
+        html: `<p>Habiter à côté change un peu la donne : vous continuerez à vous croiser quoi qu’il arrive. Avance à un rythme qui laisse de la marge. Privilégie les espaces communs ou publics avant d’inviter quelqu’un chez toi, et ne publie ni ton numéro d’appartement ni tes habitudes dans un groupe de discussion ou un profil public. Si quelqu’un ne donne pas suite à une invitation, continue de le saluer comme avant : un voisin qui reste une connaissance, c’est déjà bien. Si un voisin te met mal à l’aise, parles-en à la gestion de l’immeuble plutôt que de régler ça de ton côté.</p>`,
+      },
+      {
+        h2: 'Quand l’immeuble reste calme',
+        html: `<p>Certains immeubles restent calmes, même si tu es très sympathique : locations courtes, longues journées de travail, gens absents tout l’été. N’y vois pas un jugement sur toi. Continue les bonjours et ajoute un plan régulier en dehors de l’immeuble, comme un cours, un sport ou un groupe qui se retrouve chaque semaine. Option possible : IRLY, une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai, où tu peux rejoindre des communautés ou créer une activité et choisir qui peut la voir. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>, <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a> et, si le calme commence à te peser, <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>. Si ce poids est là presque tous les jours, en parler à un médecin ou à un professionnel de santé mentale est une démarche normale.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Est-ce bizarre de frapper chez un voisin pour dire bonjour ?', a: 'Dans une tour, ça peut paraître brusque. Un bonjour dans l’ascenseur, le hall ou la salle de sport est plus facile pour tout le monde. Garde la porte pour quand vous vous connaissez déjà un peu.' },
+      { q: 'Et si mes voisins ne sont jamais là ?', a: 'Dans certains immeubles, les gens voyagent beaucoup ou travaillent tard. Essaie les espaces communs à d’autres moments, comme le matin le week-end, et prévois en parallèle un plan régulier ailleurs.' },
+      { q: 'Faut-il rejoindre le groupe de discussion des résidents ?', a: 'Oui, s’il existe. Garde des messages pratiques et aimables au début. Ça aide les gens à associer ton prénom à ton visage, mais évite d’y partager des détails personnels.' },
+      { q: 'Comment inviter un voisin sans gêne s’il dit non ?', a: 'Propose un plan petit et ouvert : « On promène les chiens à quelques-uns samedi à huit heures, viens si tu veux. » Une invitation légère se refuse facilement, et s’accepte facilement la fois suivante.' },
+    ],
+    cta: { title: 'Envie de revoir les mêmes personnes plus souvent ?', body: 'Rejoins une communauté autour de ce que tu aimes, ou crée une activité près de chez toi, et rencontre des gens en vrai.', label: 'Trouver mes gens' },
+    related: [
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Construire une routine qui te fait revoir les mêmes visages', path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/' },
+      { label: 'Créer ton propre petit groupe', path: 'fr/blog/creer-un-petit-groupe-balade-club-lecture/' },
+      { label: 'Quoi dire pour lancer une conversation', path: 'fr/blog/quoi-dire-pour-lancer-une-conversation-activite/' },
+      { label: 'Activités gratuites à Dubaï', path: 'fr/dubai/activites-gratuites/' },
+      { label: 'Se faire des amis à Dubaï après 40 ans', path: 'fr/blog/se-faire-des-amis-dubai-40-50-ans/' },
+    ],
+  },
 ];
