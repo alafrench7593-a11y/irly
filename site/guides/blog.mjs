@@ -3150,7 +3150,7 @@ export const POSTS = [
     sections: [
       {
         h2: 'Pourquoi les voisins valent l’effort',
-        html: `<p>Dans beaucoup de tours et de résidences à Dubaï, des gens vivent à quelques mètres les uns des autres pendant des années sans connaître leurs prénoms. Les gens déménagent souvent, les horaires diffèrent et la vie sociale se passe surtout ailleurs. Pourtant, les voisins ont un atout qu’aucun autre groupe n’a : tu les vois sans rien organiser. C’est l’ingrédient dont une amitié a le plus besoin. Une personne croisée trois fois par semaine devient familière sans effort de part et d’autre, et les gens qu’on connaît de vue sont les plus faciles à inviter. Les voisins sont aussi ceux qui peuvent arroser une plante, prêter un chargeur ou remarquer que tu as été malade.</p>`,
+        html: `<p>Dans beaucoup de tours et de résidences à Dubaï, des gens vivent à quelques mètres les uns des autres pendant des années sans connaître leurs prénoms. Les gens déménagent souvent, les horaires diffèrent et la vie sociale se passe surtout ailleurs. Pourtant, les voisins ont un atout qu’aucun autre groupe n’a : tu les vois sans rien organiser. C’est l’ingrédient dont une amitié a le plus besoin. Une personne croisée trois fois par semaine devient familière sans effort, et les gens qu’on connaît de vue sont les plus faciles à inviter. Les voisins sont aussi ceux qui peuvent arroser une plante, prêter un chargeur ou remarquer que tu as été malade.</p>`,
       },
       {
         h2: 'Là où vous vous croisez déjà',
@@ -3158,7 +3158,7 @@ export const POSTS = [
 <li><strong>L’ascenseur et le hall.</strong> Des moments courts, répétés, inévitables : un bonjour ici est déjà un premier pas.</li>
 <li><strong>La salle de sport ou la piscine de l’immeuble.</strong> Y aller à la même heure chaque semaine te fait recroiser les mêmes visages ; <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui te fait revoir les mêmes visages</a> explique pourquoi c’est important.</li>
 <li><strong>Les promenades de chiens et les aires de jeux.</strong> Un chien ou un enfant donne une raison évidente et sans pression de parler.</li>
-<li><strong>Le groupe de discussion des résidents,</strong> si ton immeuble ou ta résidence en a un. Surtout des messages pratiques, mais c’est là que les gens voient ton prénom pour la première fois.</li>
+<li><strong>Le groupe de discussion des résidents,</strong> si ton immeuble ou ta résidence en a un. Surtout des messages pratiques, mais c’est là que les gens découvrent ton prénom.</li>
 <li><strong>Les livraisons, le parking, la supérette de l’immeuble :</strong> de petits moments qui se répètent.</li>
 </ul>
 <p>Choisis-en un ou deux et sois-y régulièrement. Venir à la même heure t’apportera plus qu’essayer chaque espace commun une seule fois.</p>`,
@@ -3184,7 +3184,7 @@ export const POSTS = [
       },
       {
         h2: 'Quand l’immeuble reste calme',
-        html: `<p>Certains immeubles restent calmes, même si tu es très sympathique : locations courtes, longues journées de travail, gens absents tout l’été. N’y vois pas un jugement sur toi. Continue les bonjours et ajoute un plan régulier en dehors de l’immeuble, comme un cours, un sport ou un groupe qui se retrouve chaque semaine. IRLY en est une : une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai : tu peux rejoindre des communautés ou créer une activité et choisir qui peut la voir. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>, <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a> et, si le calme commence à te peser, <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>. Si ce poids est là presque tous les jours, en parler à un médecin ou à un professionnel de santé mentale est une démarche normale.</p>`,
+        html: `<p>Certains immeubles restent calmes, même si tu es très sympathique : locations courtes, longues journées de travail, gens absents tout l’été. N’y vois pas un jugement sur toi. Continue les bonjours et ajoute un plan régulier en dehors de l’immeuble, comme un cours, un sport ou un groupe qui se retrouve chaque semaine. Option possible : IRLY, une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai, où tu peux rejoindre des communautés ou créer une activité et choisir qui peut la voir. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>, <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a> et, si le calme commence à te peser, <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>. Si ce poids est là presque tous les jours, en parler à un médecin ou à un professionnel de santé mentale est une démarche normale.</p>`,
       },
     ],
     faq: [
