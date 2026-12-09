@@ -4,7 +4,7 @@ import { ActivityIndicator, FlatList, ScrollView, StyleSheet, View, type Gesture
 import Animated, { useReducedMotion } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Button } from '@/components/ui/Button';
-import { Chip, Field } from '@/components/ui/Controls';
+import { Chip, Field, SectionHeader } from '@/components/ui/Controls';
 import { GlassLayer } from '@/components/ui/GlassLayer';
 import { Icon, type IconName } from '@/components/ui/Icon';
 import { Text } from '@/components/ui/Text';
@@ -14,7 +14,8 @@ import { useTabBarSpace } from '@/components/navigation/TabBar';
 import { Photo } from '@/components/visual/Photo';
 import { Ambient } from '@/components/visual/Ambient';
 import { cardPlace, cardPrice } from '@/components/cards/ActivityCards';
-import { CATEGORY_BY_ID, type CategoryKey } from '@/data/catalog/categories';
+import { CATEGORIES, CATEGORY_BY_ID, type CategoryKey } from '@/data/catalog/categories';
+import { DoorTile } from '@/features/discover/DiscoverPages';
 import { CITIES } from '@/data/destinations';
 import type { CityId } from '@/data/types';
 import { openCreate } from '@/features/create/createStore';
@@ -126,6 +127,18 @@ export default function ActivitiesTab() {
           <Chip key={f.id} size="sm" icon={f.icon} label={f.label} selected={filter === f.id} onPress={() => setFilter(filter === f.id ? null : f.id)} />
         ))}
       </ScrollView>
+      {/* Everything you can do here: every category of the catalogue, each opening its page (its kinds, people, communities, sessions). */}
+      {q.trim() ? null : (
+        <>
+          <SectionHeader overline="Every kind of plan" title="Browse by category" />
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.doors}>
+            {CATEGORIES.map((c) => (
+              <DoorTile key={c.id} door={{ label: c.label, caption: c.tagline, icon: c.icon, photo: c.photo, href: `/category/${c.id}` }} width={150} height={120} light={city.light} />
+            ))}
+          </ScrollView>
+          <SectionHeader overline="Join in" title="Happening soon" style={styles.soon} />
+        </>
+      )}
     </View>
   );
 
@@ -297,6 +310,8 @@ const styles = StyleSheet.create({
   search: { paddingHorizontal: space.gutter, marginTop: space[4] },
   filters: { gap: 8, paddingHorizontal: space.gutter, paddingVertical: space[4] },
   rowWrap: { paddingHorizontal: space.gutter },
+  doors: { gap: 10, paddingHorizontal: space.gutter, paddingBottom: space[2] },
+  soon: { marginTop: space[6] },
   card: { flexDirection: 'row', gap: 12, padding: 10, borderRadius: radius.xl, backgroundColor: 'transparent', overflow: 'hidden' },
   shadow: { shadowColor: '#000', shadowOpacity: 0.06, shadowRadius: 12, shadowOffset: { width: 0, height: 4 }, elevation: 2 },
   photo: { width: 96, height: 112, borderRadius: radius.lg, overflow: 'hidden' },
