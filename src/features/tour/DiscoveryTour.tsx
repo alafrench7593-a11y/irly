@@ -63,7 +63,8 @@ function useSteps(): Step[] {
       { id: 'networking', target: 'networking', overline: 'Business', title: 'Grow your professional network', body: 'Entrepreneurs, pros and business events around you.' },
       // The news feed is on the Home only while its flag is on (lib/features); else it lives in the Live tab.
       ...(FEATURES.homeFeed ? [{ id: 'post', target: 'feed', overline: 'News feed', title: 'Post in the news feed', body: 'A question, an outing, a moment: what you post is seen by your city for 24 hours.' }] : []),
-      { id: 'people', target: 'discover', fixed: true, overline: 'No follow needed', title: 'Discover profiles and write to them', body: 'Discover lists the people of your city. Open a profile and send a private message straight away, without following first.' },
+      // Points at the Discover tab: only while Discover is in the bar (lib/features).
+      ...(FEATURES.discoverTab ? [{ id: 'people', target: 'discover', fixed: true, overline: 'No follow needed', title: 'Discover profiles and write to them', body: 'Discover lists the people of your city. Open a profile and send a private message straight away, without following first.' }] : []),
       { id: 'around', target: 'live', overline: 'Right now', title: 'People and activities around you', body: 'Who is out at this moment, and what you can join today.' },
       { id: 'action', overline: 'Your turn', title: 'Don’t stay a spectator.', body: 'Your next encounter starts now.' },
     );

@@ -294,6 +294,8 @@ export type ServerActivity = {
   areaId: string;
   placeName: string | null;
   startsAt: number;
+  /** When it ends, if the host said (else null): the Activities tab hides it once over. */
+  endsAt: number | null;
   capacity: number | null;
   going: number;
   priceMinor: number;
@@ -335,7 +337,7 @@ export function useServerActivities(
     return together(`activities:${ask}`, async () => {
       let q = sb
         .from('activities')
-        .select('id, title, category_id, sub_id, area_id, city_id, girl_only, audience, place_name, starts_at, capacity, price_minor, currency, creator_id, going, cover_path, activity_participants(user_id, status)')
+        .select('id, title, category_id, sub_id, area_id, city_id, girl_only, audience, place_name, starts_at, ends_at, capacity, price_minor, currency, creator_id, going, cover_path, activity_participants(user_id, status)')
         .in('city_id', cityScope(cityId))
         // Only your own participation comes along (for « joined »): the count is `going`, exact on the server.
         // Embedding every participant ran their privacy rule once per row (measured ×17 slower for 60 × 40).
@@ -364,6 +366,7 @@ export function useServerActivities(
             audience: ((a.audience as ServerActivity['audience'] | null) ?? 'all'),
             placeName: a.place_name,
             startsAt: Date.parse(a.starts_at),
+            endsAt: a.ends_at ? Date.parse(a.ends_at as string) : null,
             capacity: a.capacity,
             // Exact count (participant rows are filtered by each member's privacy).
             going: (a.going as number | null) ?? parts.filter((p) => p.status === 'going').length,

@@ -45,6 +45,12 @@
  * like a group's page (who it is, « Write something », pinned posts, the
  * feed); the activities stay in their own tab and the composer still opens
  * the full editor for photos. EXPO_PUBLIC_COMMUNITY_POSTS_EXTRAS=on.
+ *
+ * `discoverTab`: Discover (people, activities, places, events and the city
+ * guide's search) as the second tab. While off, that slot is Activities
+ * (/agenda: search, filters, join, create); /discover and every link to it
+ * stay as they are, and the tour skips its « profiles » step.
+ * EXPO_PUBLIC_DISCOVER_TAB=on.
  */
 export const FEATURES = {
   matchIrly: process.env.EXPO_PUBLIC_MATCH_IRLY === 'on',
@@ -56,6 +62,7 @@ export const FEATURES = {
   homeFeed: process.env.EXPO_PUBLIC_HOME_FEED === 'on',
   homeForYou: process.env.EXPO_PUBLIC_HOME_FOR_YOU === 'on',
   communityPostsExtras: process.env.EXPO_PUBLIC_COMMUNITY_POSTS_EXTRAS === 'on',
+  discoverTab: process.env.EXPO_PUBLIC_DISCOVER_TAB === 'on',
 } as const;
 
 export type FeatureId = keyof typeof FEATURES;

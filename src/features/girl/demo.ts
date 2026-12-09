@@ -148,6 +148,7 @@ const toActivity = (p: DemoPlan, going: Record<string, boolean>): ServerActivity
   areaId: p.area,
   placeName: p.place,
   startsAt: planStartsAt(p),
+  endsAt: null,
   capacity: p.capacity,
   going: planGoing(p, going),
   priceMinor: 0,

@@ -4,6 +4,7 @@ import { TabBar } from '@/components/navigation/TabBar';
 import { useTheme } from '@/theme/useTheme';
 import { RAIL_SPACE, ScreenColumn, useLayout, WIDE_TABS } from '@/components/layout/responsive';
 import { ErrorScreen } from '@/components/layout/ErrorScreen';
+import { FEATURES } from '@/lib/features';
 
 /** A crash here shows Try again and a way home, not a blank screen (components/layout/ErrorScreen). */
 export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
@@ -35,7 +36,9 @@ export default function TabsLayout() {
       }}
     >
       <Tabs.Screen name="index" options={{ title: 'Home' }} />
-      <Tabs.Screen name="discover" options={{ title: 'Discover' }} />
+      {/* Second slot: Activities, or Discover while its flag is on (src/lib/features.ts); the other stays reachable by its links. */}
+      <Tabs.Screen name="agenda" options={{ title: 'Activities', href: FEATURES.discoverTab ? null : undefined }} />
+      <Tabs.Screen name="discover" options={{ title: 'Discover', href: FEATURES.discoverTab ? undefined : null }} />
       <Tabs.Screen name="live" options={{ title: 'IRL' }} />
       {/* Map: opened from the top left of every tab root, not from the bar. */}
       <Tabs.Screen name="map" options={{ title: 'Map', href: null }} />
