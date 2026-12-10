@@ -1061,6 +1061,7 @@ export const POSTS = [
     path: 'blog/new-dubai-couple-social-life/',
     city: 'Dubai',
     published: '2026-11-08',
+    updated: '2026-12-10',
     title: 'New in Dubai as a Couple: Building a Social Life | IRLY',
     description: 'Moving to Dubai as a couple can turn into a bubble for two. How to build a shared circle, keep a few plans of your own, and find a pace that suits you both.',
     h1: 'New in Dubai as a couple: building a social life together',
@@ -1088,6 +1089,20 @@ export const POSTS = [
         h2: 'Agree on a pace that suits you both',
         html: `<p>Partners rarely want the same amount of social time. One may want plans every weekend, the other a quiet evening after a long week. Talk about it openly: how many plans a week feel right, which evenings stay free for just the two of you, and who you would each like to see more. A small compromise, like one shared plan and one solo plan each week, usually works better than one of you always giving in. If the move puts real strain on your relationship, or one of you feels low for weeks, a couples counsellor or a mental health professional can help; it is a normal step. For more ideas, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
       },
+      {
+        h2: 'When one of you works far more than the other',
+        html: `<p>In many couples who move, one partner often starts a demanding job straight away and the other arrives with more free time, sometimes without a work visa or a network yet. The partner with free time usually builds the first contacts, and that is fine, as long as it does not quietly become their job alone. Share the load in small ways: the busier partner can bring one colleague and their partner to a weekend lunch, while the other brings people from a class or a sport. If your schedules barely overlap, protect one fixed shared slot each week and fill it with something social rather than errands. The partner who arrived without a job of their own may need more than a shared circle; <a href="../moved-for-partner-job-dubai-own-circle/">moving to Dubai for your partner’s job</a> covers that side.</p>`,
+      },
+      {
+        h2: 'Turning new acquaintances into friends you both see',
+        html: `<p>Couples often meet plenty of people in the first months and keep almost none of them. What makes the difference is repetition: seeing the same people again within a week or two, not once a quarter. After a pleasant evening, one of you sends a short message the next day and suggests a precise plan; <a href="../follow-up-message-after-meeting-someone/">a simple follow-up message</a> shows how. Agree between you on who follows up with whom, so nobody assumes the other did it. A regular slot helps even more, such as the same brunch spot on the first Saturday of the month, open to whoever you have met recently; <a href="../weekly-routine-see-same-people-again/">a routine that brings the same faces back</a> explains why this works. One option among others is IRLY, an app to meet people who share your interests and do things together in real life: you can join a community around something you both like, or create an activity and invite people you have met.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'How do we meet other couples in Dubai?', a: 'Through things couples already do: weekend sports, hiking groups, cooking or dance classes, and the partners of colleagues. Inviting one couple you get on with for a simple meal often leads to meeting their friends too.' },
+      { q: 'What if my partner does not want to go out as much as I do?', a: 'Let them choose the format now and then: a lunch at home, a walk or a small dinner often suits a quieter partner better than a big night out. Going to some plans on your own is fine too; it does not mean you are drifting apart.' },
+      { q: 'Is it fine to have friends my partner does not really know?', a: 'Yes. Each of you having a few people of your own makes the shared circle richer and takes pressure off the relationship. Introduce them when it feels natural, without forcing it.' },
+      { q: 'How long does it take to build a social circle as a couple?', a: 'It is usually counted in months rather than weeks. Going back to the same activities regularly matters more than how many people you meet at first.' },
     ],
     cta: { title: 'Looking for plans for two?', body: 'Find a regular activity you can join together, with people who want to meet too, in real life.', label: 'Find an activity' },
     related: [
@@ -1105,10 +1120,11 @@ export const POSTS = [
     path: 'fr/blog/arriver-dubai-en-couple-vie-sociale/',
     city: 'Dubaï',
     published: '2026-11-08',
+    updated: '2026-12-10',
     title: 'En couple à Dubaï : construire une vie sociale à deux | IRLY',
     description: 'Arriver à Dubaï en couple peut vite devenir une bulle à deux. Comment créer un cercle commun, garder chacun ses plans et trouver un rythme qui vous va.',
     h1: 'En couple à Dubaï : construire une vie sociale à deux',
-    lead: 'Arriver à Dubaï à deux est une vraie aide, mais ça rend aussi très facile de rester dans une bulle confortable. Pour construire une vie sociale en couple, prévoyez ensemble quelques activités régulières où vous rencontrez d’autres gens, garde au moins un plan rien qu’à toi, et parlez franchement du temps social que chacun de vous souhaite.',
+    lead: 'Arriver à Dubaï à deux est une vraie aide, mais ça rend aussi très facile de rester dans une bulle confortable. Pour construire une vie sociale en couple, choisis avec ton ou ta partenaire quelques activités régulières où vous rencontrez d’autres gens, garde au moins un plan rien qu’à toi, et parle franchement du temps social que chacun de vous souhaite.',
     sections: [
       {
         h2: 'Pourquoi un couple peut finir isolé',
@@ -1117,21 +1133,35 @@ export const POSTS = [
       {
         h2: 'Construis un cercle commun',
         html: `<ul>
-<li><strong>Choisissez ensemble une activité régulière qui vous plaît à tous les deux,</strong> où les mêmes personnes reviennent : un sport le week-end, un groupe de randonnée, un cours, une soirée quiz, un créneau de bénévolat.</li>
+<li><strong>Choisis avec ton ou ta partenaire une activité régulière qui vous plaît à tous les deux,</strong> où les mêmes personnes reviennent : un sport le week-end, un groupe de randonnée, un cours, une soirée quiz, un créneau de bénévolat.</li>
 <li><strong>Invite des gens chez vous.</strong> Un repas simple avec un autre couple, un voisin ou une collègue transforme des connaissances en amis plus vite qu’une sortie dehors.</li>
-<li><strong>Ne cherche pas que d’autres couples.</strong> Les amis célibataires, ceux qui ont des enfants et ceux qui n’en ont pas apportent chacun quelque chose de différent, et les groupes mélangés gardent votre cercle ouvert.</li>
+<li><strong>Ne cherche pas que d’autres couples.</strong> Les amis célibataires, ceux qui ont des enfants et ceux qui n’en ont pas apportent chacun quelque chose de différent, et les groupes mixtes gardent votre cercle ouvert.</li>
 <li><strong>Dis oui à deux quand c’est possible,</strong> puis propose un plan à ton tour quelques semaines plus tard pour que le contact ne s’éteigne pas.</li>
 </ul>
 <p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées à tester ensemble.</p>`,
       },
       {
         h2: 'Garde quelques plans rien qu’à toi',
-        html: `<p>Un cercle commun grandit plus vite quand chacun de vous a aussi quelque chose de son côté : une activité par semaine, un cours, un sport ou une communauté autour de sa langue ou de son métier. Tu rencontres des gens que vous n’auriez pas rencontrés ensemble, et tu peux les faire entrer plus tard dans le cercle commun. Ça évite aussi un schéma fréquent où l’un organise toute la vie sociale et l’autre se contente de suivre. Si sortir seul te met mal à l’aise au début, notre guide <a href="../../dubai/sortir-seul/">sortir seul à Dubaï</a> peut aider.</p>`,
+        html: `<p>Un cercle commun grandit plus vite quand chacun de vous a aussi quelque chose de son côté : une activité par semaine, un cours, un sport ou une communauté autour de sa langue ou de son métier. Tu rencontres des gens que vous n’auriez pas rencontrés ensemble, et tu peux les faire entrer plus tard dans le cercle commun. Ça évite aussi un schéma fréquent où l’un organise toute la vie sociale et l’autre se contente de suivre. Si sortir seul ou seule te met mal à l’aise au début, notre guide <a href="../../dubai/sortir-seul/">sortir seul à Dubaï</a> peut aider.</p>`,
       },
       {
         h2: 'Trouve un rythme qui vous convient à tous les deux',
-        html: `<p>Deux partenaires veulent rarement la même dose de vie sociale. L’un a envie de plans chaque week-end, l’autre d’une soirée calme après une longue semaine. Parlez-en franchement tous les deux : combien de plans par semaine vous semblent justes, quelles soirées restent rien qu’à vous deux, et qui chacun aimerait voir plus souvent. Un petit compromis, comme un plan commun et un plan en solo chaque semaine, marche en général mieux que si l’un de vous cède toujours. Si le déménagement met votre couple sous tension, ou si l’un de vous se sent mal pendant des semaines, un conseiller conjugal ou un professionnel de santé mentale peut aider : c’est une démarche normale. Pour d’autres idées, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>.</p>`,
+        html: `<p>Deux partenaires veulent rarement la même dose de vie sociale. L’un a envie de plans chaque week-end, l’autre d’une soirée calme après une longue semaine. Parles-en franchement avec ton ou ta partenaire : combien de plans par semaine vous semblent justes, quelles soirées restent rien qu’à vous deux, et qui chacun aimerait voir plus souvent. Un petit compromis, comme un plan commun et un plan en solo chaque semaine, marche en général mieux que si l’un de vous cède toujours. Si le déménagement met votre couple sous tension, ou si l’un de vous se sent mal pendant des semaines, un conseiller conjugal ou un professionnel de santé mentale peut aider : c’est une démarche normale. Pour d’autres idées, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>.</p>`,
       },
+      {
+        h2: 'Quand l’un de vous travaille beaucoup plus que l’autre',
+        html: `<p>Dans beaucoup de couples qui s’installent, l’un commence tout de suite un poste prenant et l’autre arrive avec plus de temps libre, parfois sans visa de travail ni réseau. C’est souvent ce partenaire-là qui crée les premiers contacts, et c’est très bien, tant que ça ne devient pas discrètement sa tâche à lui seul ou à elle seule. Partagez la charge par petites touches : celui qui travaille beaucoup peut inviter un collègue et son ou sa partenaire à un déjeuner le week-end, pendant que l’autre fait venir des gens rencontrés à un cours ou au sport. Si vos horaires se croisent à peine, protège un créneau commun fixe chaque semaine et remplis-le avec quelque chose de social plutôt qu’avec des courses. Si c’est toi qui es arrivé ou arrivée sans emploi, tu as parfois besoin de plus qu’un cercle commun ; <a href="../suivre-partenaire-dubai-ton-propre-cercle/">suivre ton ou ta partenaire à Dubaï</a> parle de ce côté-là.</p>`,
+      },
+      {
+        h2: 'Transformer des connaissances en amis que vous voyez tous les deux',
+        html: `<p>Les couples rencontrent souvent beaucoup de monde les premiers mois et n’en gardent presque personne. Ce qui fait la différence, c’est la répétition : revoir les mêmes personnes dans la semaine ou les deux semaines qui suivent, pas une fois par trimestre. Après une bonne soirée, l’un de vous envoie un court message le lendemain et propose un plan précis ; <a href="../message-apres-rencontre-relancer/">un message simple pour relancer</a> montre comment. Mettez-vous d’accord sur qui relance qui, pour que personne ne croie que l’autre l’a fait. Un rendez-vous régulier aide encore plus, comme le même brunch le premier samedi du mois, ouvert aux gens rencontrés récemment ; <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui te fait revoir les mêmes visages</a> explique pourquoi ça marche. IRLY est une option parmi d’autres : une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai, où tu peux rejoindre une communauté autour d’un intérêt commun, ou créer une activité et y inviter les gens rencontrés.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Comment rencontrer d’autres couples à Dubaï ?', a: 'Par ce que les couples font déjà : sport le week-end, groupes de randonnée, cours de cuisine ou de danse, et les partenaires de tes collègues. Inviter un couple avec qui le courant passe à un repas simple permet souvent de rencontrer aussi leurs amis.' },
+      { q: 'Et si mon ou ma partenaire veut moins sortir que moi ?', a: 'Laisse-lui parfois choisir le format : un déjeuner à la maison, une balade ou un petit dîner conviennent souvent mieux qu’une grande soirée à quelqu’un qui sort moins. Y aller seul ou seule de temps en temps ne veut pas dire que vous vous éloignez.' },
+      { q: 'Est-ce normal d’avoir des amis que mon ou ma partenaire connaît peu ?', a: 'Oui. Que chacun ait quelques personnes à soi enrichit le cercle commun et enlève de la pression au couple. Présente-les quand ça vient naturellement, sans forcer.' },
+      { q: 'Combien de temps faut-il pour se construire un cercle en couple ?', a: 'Ça se compte en général en mois plutôt qu’en semaines. Retourner régulièrement aux mêmes activités compte plus que le nombre de gens rencontrés au début.' },
     ],
     cta: { title: 'Envie de plans à deux ?', body: 'Trouve une activité régulière à rejoindre ensemble, avec des gens qui veulent aussi se rencontrer, en vrai.', label: 'Trouver une activité' },
     related: [
