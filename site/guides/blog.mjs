@@ -3233,4 +3233,122 @@ export const POSTS = [
       { label: 'Se faire des amis à Dubaï après 40 ans', path: 'fr/blog/se-faire-des-amis-dubai-40-50-ans/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-volunteering-meet-people',
+    path: 'blog/volunteering-meet-people-dubai/',
+    city: 'Dubai',
+    published: '2026-12-11',
+    title: 'Volunteering in Dubai to Meet People: How to Start | IRLY',
+    description: 'Volunteering in Dubai to meet people: where to find a role, why a regular shift beats a one-off day, and how to turn teammates into friends.',
+    h1: 'Volunteering in Dubai to meet people',
+    lead: 'Volunteering works for meeting people because you spend a few hours next to the same team with a shared task, so conversation comes without effort. Choose a cause you care about, ask for a regular role rather than a single day, and suggest a coffee with your teammates after a few shifts.',
+    sections: [
+      {
+        h2: 'Why volunteering makes conversation easy',
+        html: `<p>Most ways of meeting people ask you to make conversation out of nothing. Volunteering gives you something to do with your hands and a reason to talk: who carries what, where the next box goes, how the morning went. People who volunteer for the same cause also tend to share at least one value with you, which is a better start than a shared table at a networking event. And because the task comes first, nobody is judging how interesting you are in the first ten minutes. For people who find small talk tiring, that alone makes a difference; our guide on <a href="../introvert-make-friends-dubai/">making friends as an introvert</a> goes further.</p>`,
+      },
+      {
+        h2: 'Where to find a role',
+        html: `<ul>
+<li><strong>The national volunteering platform.</strong> The UAE has one, volunteers.ae, where organisations list opportunities you can apply for.</li>
+<li><strong>Charities and community groups</strong> you already know of, including those linked to your community, language or faith. Many welcome regular helpers even if they do not advertise it.</li>
+<li><strong>Environmental projects</strong> such as beach and park clean-ups, which often take newcomers and need no experience.</li>
+<li><strong>Your workplace.</strong> Some employers organise volunteering days; ask whether a team does it regularly.</li>
+<li><strong>Schools and parents’ groups,</strong> if you have children: helping at events puts you in touch with other parents quickly.</li>
+</ul>
+<p>Check what each organisation asks of volunteers before you commit, such as an application, a short briefing or a minimum number of hours.</p>`,
+      },
+      {
+        h2: 'A regular shift beats a one-off day',
+        html: `<p>A single big volunteering day feels good and rarely leads to a friendship: you meet dozens of people once and remember none of them. What builds friendships is seeing the same faces again and again. If you can, choose a role that repeats, such as the same morning every week or the same event every month, and stay with one team rather than moving around. After three or four shifts you will know a few names, and they will know yours. <a href="../weekly-routine-see-same-people-again/">A routine that brings the same faces back</a> explains why repetition matters more than the number of people you meet.</p>`,
+      },
+      {
+        h2: 'From teammates to friends',
+        html: `<p>The shift ends, everyone goes home, and the friendship stays at hello unless someone suggests more. Make the step small and close to the activity: “A few of us are getting a coffee after, want to come?” or “Same time next week? We could grab breakfast before.” Ask for a number or join the team’s group chat if there is one, then send a short message after the next shift. Keep the cause at the centre at first; plans away from volunteering come naturally once you have shared a few mornings. If you are unsure what to write, read <a href="../follow-up-message-after-meeting-someone/">a simple follow-up message after meeting someone</a>.</p>`,
+      },
+      {
+        h2: 'Choosing what suits you',
+        html: `<p>Pick something you would do even if you met nobody: that is what keeps you going back when motivation drops. Think about your time honestly; a modest commitment you keep is worth more than an ambitious one you drop after a month. Mornings at weekends suit people with office jobs; weekday slots suit people with more free time, and are often a good way to meet others in the same situation. If you have a skill people often need, such as languages, design, accounting or teaching, mention it: skilled roles tend to be regular and put you in a small, steady team. If a role turns out not to suit you, say so to the organisers and try another; it is normal to need a couple of attempts. For other free ideas, see <a href="../../dubai/free-social-activities/">free social activities in Dubai</a>.</p>`,
+      },
+      {
+        h2: 'Alongside volunteering',
+        html: `<p>Volunteering is one regular activity among others, and it works best combined with one more, such as a sport, a class or a group that meets around something you enjoy. One option is IRLY, an app to meet people who share your interests and do things together in real life: you can join communities or create an activity, for example a breakfast after the shift for your team. For the wider picture, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a> and our list of <a href="../../dubai/group-activities/">group activities to meet people</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Do I need experience to volunteer in Dubai?', a: 'Not for most roles. Clean-ups, events and sorting donations usually need no experience, and organisers explain what to do. Some roles, for example with children, ask for more.' },
+      { q: 'Can I go with a friend or my partner?', a: 'Yes, and it can make the first shift easier. Make a point of talking to the rest of the team too: if you only stay with the person you came with, you leave without knowing anyone new.' },
+      { q: 'Can I volunteer if I do not speak Arabic?', a: 'Many roles work in English, and some groups use other languages too. Ask the organisation which language its teams use before you apply.' },
+      { q: 'What if I feel nervous about the first shift?', a: 'That is normal. Arrive a few minutes early, introduce yourself to the organiser and ask for a simple task: having something to do takes the pressure off. If nervousness regularly stops you from going out at all, talking to a doctor or a mental health professional can help.' },
+    ],
+    cta: { title: 'Want to see the same people again?', body: 'Join a community around what you care about, or create an activity near you, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'Free social activities in Dubai', path: 'dubai/free-social-activities/' },
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: '15 group activities to meet people in Dubai', path: 'dubai/group-activities/' },
+      { label: 'Building a routine that brings the same faces back', path: 'blog/weekly-routine-see-same-people-again/' },
+      { label: 'Making friends in Dubai as an introvert', path: 'blog/introvert-make-friends-dubai/' },
+      { label: 'Meeting neighbours in your building or community', path: 'blog/meet-neighbours-building-community-dubai/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-volunteering-meet-people',
+    path: 'fr/blog/benevolat-rencontrer-du-monde-dubai/',
+    city: 'Dubaï',
+    published: '2026-12-11',
+    title: 'Bénévolat à Dubaï pour rencontrer du monde | IRLY',
+    description: 'Le bénévolat à Dubaï pour rencontrer du monde : où trouver une mission, pourquoi la régularité compte, et comment passer d’équipier à ami.',
+    h1: 'Faire du bénévolat à Dubaï pour rencontrer du monde',
+    lead: 'Le bénévolat aide à rencontrer du monde parce que tu passes quelques heures avec la même équipe autour d’une tâche commune : la conversation vient toute seule. Choisis une cause qui te tient à cœur, demande un rôle régulier plutôt qu’une seule journée, et propose un café à ton équipe après quelques sessions.',
+    sections: [
+      {
+        h2: 'Pourquoi le bénévolat facilite la conversation',
+        html: `<p>La plupart des façons de rencontrer du monde demandent de lancer la conversation à partir de rien. Le bénévolat te donne quelque chose à faire de tes mains et une raison de parler : qui porte quoi, où va le prochain carton, comment s’est passée la matinée. Les gens qui s’engagent pour la même cause partagent aussi au moins une valeur avec toi, ce qui est un meilleur départ qu’une table commune dans un événement de networking. Et comme la tâche passe en premier, personne ne se demande, dans les dix premières minutes, si tu es intéressant. Si les conversations de convenance te fatiguent, ça aide beaucoup ; notre article <a href="../introverti-se-faire-des-amis-dubai/">se faire des amis quand on est introverti</a> va plus loin.</p>`,
+      },
+      {
+        h2: 'Où trouver une mission',
+        html: `<ul>
+<li><strong>La plateforme nationale de bénévolat.</strong> Les Émirats en ont une, volunteers.ae, où les organisations publient des missions auxquelles tu peux postuler.</li>
+<li><strong>Les associations et groupes locaux</strong> que tu connais déjà, y compris ceux liés à ta communauté, ta langue ou ta religion. Beaucoup accueillent des bénévoles réguliers même s’ils ne l’annoncent pas.</li>
+<li><strong>Les projets pour l’environnement,</strong> comme le nettoyage de plages ou de parcs, qui prennent souvent des nouveaux venus et ne demandent aucune expérience.</li>
+<li><strong>Ton travail.</strong> Certains employeurs organisent des journées de bénévolat ; demande si une équipe le fait régulièrement.</li>
+<li><strong>Les écoles et groupes de parents,</strong> si tu as des enfants : aider pendant les événements te met vite en contact avec d’autres parents.</li>
+</ul>
+<p>Vérifie ce que chaque organisation demande avant de t’engager : un formulaire, une courte séance d’accueil ou un nombre minimum d’heures.</p>`,
+      },
+      {
+        h2: 'Mieux vaut un créneau régulier qu’une grande journée',
+        html: `<p>Une grande journée de bénévolat fait du bien, mais mène rarement à une amitié : tu croises des dizaines de personnes une fois et n’en retiens aucune. Ce qui construit une amitié, c’est de revoir les mêmes visages encore et encore. Si tu peux, choisis un rôle qui se répète, comme le même matin chaque semaine ou le même événement chaque mois, et reste avec une seule équipe plutôt que de changer. Après trois ou quatre sessions, tu connaîtras quelques prénoms, et on connaîtra le tien. <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">Une routine qui te fait revoir les mêmes visages</a> explique pourquoi la répétition compte plus que le nombre de gens rencontrés.</p>`,
+      },
+      {
+        h2: 'D’équipier à ami',
+        html: `<p>La session se termine, chacun rentre chez soi, et la relation en reste au bonjour si personne ne propose plus. Fais un petit pas, proche de l’activité : « On va prendre un café après à quelques-uns, tu viens ? » ou « Même heure la semaine prochaine ? On pourrait prendre un petit-déjeuner avant. » Demande un numéro ou rejoins le groupe de discussion de l’équipe s’il existe, puis envoie un court message après la session suivante. Garde la cause au centre au début ; les plans en dehors du bénévolat viennent naturellement après quelques matinées partagées. Si tu ne sais pas quoi écrire, lis <a href="../message-apres-rencontre-relancer/">un message simple pour relancer après une rencontre</a>.</p>`,
+      },
+      {
+        h2: 'Choisir ce qui te convient',
+        html: `<p>Choisis quelque chose que tu ferais même sans rencontrer personne : c’est ce qui te fera revenir quand la motivation baisse. Sois honnête sur ton temps ; un petit engagement que tu tiens vaut plus qu’un grand que tu abandonnes au bout d’un mois. Les matinées du week-end conviennent à ceux qui travaillent au bureau ; les créneaux en semaine conviennent à ceux qui ont plus de temps libre, et permettent souvent de rencontrer des gens dans la même situation. Si tu as une compétence souvent recherchée, comme les langues, le graphisme, la comptabilité ou l’enseignement, dis-le : ces rôles sont souvent réguliers et te placent dans une petite équipe stable. Si un rôle ne te va pas, dis-le aux organisateurs et essaie-en un autre : il est normal de devoir s’y reprendre à deux fois. Pour d’autres idées gratuites, jette un œil aux <a href="../../dubai/activites-gratuites/">activités gratuites pour rencontrer du monde à Dubaï</a>.</p>`,
+      },
+      {
+        h2: 'À côté du bénévolat',
+        html: `<p>Le bénévolat est une activité régulière parmi d’autres, et il marche mieux combiné à une autre, comme un sport, un cours ou un groupe qui se retrouve autour de quelque chose que tu aimes. IRLY est une possibilité : une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai, où tu peux rejoindre des communautés ou créer une activité, par exemple un petit-déjeuner après la session pour ton équipe. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> et notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Faut-il de l’expérience pour faire du bénévolat à Dubaï ?', a: 'Pas pour la plupart des rôles. Nettoyages, événements et tri de dons ne demandent en général aucune expérience, et les organisateurs expliquent quoi faire. Certains rôles, par exemple avec des enfants, demandent davantage.' },
+      { q: 'Je peux y aller avec un ami ou mon partenaire ?', a: 'Oui, et ça peut rendre la première session plus simple. Pense quand même à parler au reste de l’équipe : si tu restes seulement avec la personne avec qui tu es venu, tu repars sans connaître personne de nouveau.' },
+      { q: 'Peut-on faire du bénévolat sans parler arabe ?', a: 'Beaucoup de rôles se font en anglais, et certains groupes utilisent aussi d’autres langues. Demande à l’organisation dans quelle langue travaillent ses équipes avant de postuler.' },
+      { q: 'Et si j’appréhende la première session ?', a: 'C’est normal. Arrive quelques minutes en avance, présente-toi à l’organisateur et demande une tâche simple : avoir quelque chose à faire enlève de la pression. Si l’appréhension t’empêche régulièrement de sortir, en parler à un médecin ou à un professionnel de santé mentale peut aider.' },
+    ],
+    cta: { title: 'Envie de revoir les mêmes personnes ?', body: 'Rejoins une communauté autour de ce qui te tient à cœur, ou crée une activité près de chez toi, et rencontre des gens en vrai.', label: 'Trouver mes gens' },
+    related: [
+      { label: 'Activités gratuites à Dubaï', path: 'fr/dubai/activites-gratuites/' },
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: '15 activités de groupe pour rencontrer du monde à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+      { label: 'Construire une routine qui te fait revoir les mêmes visages', path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/' },
+      { label: 'Se faire des amis à Dubaï quand on est introverti', path: 'fr/blog/introverti-se-faire-des-amis-dubai/' },
+      { label: 'Rencontrer ses voisins à Dubaï', path: 'fr/blog/rencontrer-ses-voisins-dubai-immeuble-residence/' },
+    ],
+  },
 ];
