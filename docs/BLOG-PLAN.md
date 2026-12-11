@@ -41,7 +41,7 @@ The blog posts are short (400 to 600 words), in English and French, in `site/gui
 - [x] Building a routine that brings the same faces back
 - [x] Lonely on your birthday abroad: what to do
 - [x] Meeting neighbours in your building or community
-- [ ] Volunteering as a way to meet people
+- [x] Volunteering as a way to meet people
 - [ ] Making friends after 6 months in Dubai when it still has not happened
 - [ ] Group chats: how to go from a chat to a real meeting
 - [ ] Is it normal to feel lonely in Dubai?
