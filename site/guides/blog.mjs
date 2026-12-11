@@ -3332,7 +3332,7 @@ export const POSTS = [
       },
       {
         h2: 'À côté du bénévolat',
-        html: `<p>Le bénévolat est une activité régulière parmi d’autres, et il marche mieux combiné à une autre, comme un sport, un cours ou un groupe qui se retrouve autour de quelque chose que tu aimes. IRLY est une option parmi d’autres : une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai, où tu peux rejoindre des communautés ou créer une activité, par exemple un petit-déjeuner après la session pour ton équipe. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> et notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde</a>.</p>`,
+        html: `<p>Le bénévolat est une activité régulière parmi d’autres, et il marche mieux combiné à une autre, comme un sport, un cours ou un groupe qui se retrouve autour de quelque chose que tu aimes. IRLY est une possibilité : une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai, où tu peux rejoindre des communautés ou créer une activité, par exemple un petit-déjeuner après la session pour ton équipe. Pour aller plus loin, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> et notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde</a>.</p>`,
       },
     ],
     faq: [
