@@ -1,6 +1,6 @@
 # Épisode 1 V2 — « 12 groupes. 0 plan. »
 
-Format : vertical 1080 × 1920, 30 i/s, 41 s. Langue : français. Sans musique.
+Format : vertical 1080 × 1920, 30 i/s, 41 s. Langue : français. Musique sous la voix (baissée quand elle parle, coupée sur la rupture).
 
 ## Fichiers
 
@@ -61,7 +61,8 @@ Pour monter B ou C : changer `hook` dans `voix.json`, relancer `tools/voice_koko
 - Les activités montrées sont des exemples (données de démonstration), indiqués à l'écran.
 - « 6 000 kilomètres » : Paris–Dubaï fait environ 5 200 km à vol d'oiseau.
 - Le badge App Store est redessiné ; le remplacer par le fichier officiel d'Apple avant diffusion payante.
-- La voix est une voix de synthèse (Kokoro, Apache 2.0).
+- Voix de synthèse : Lise (Sonic 3.6, via Sume), assemblée par `tools/voice_assemble.py`.
+- Musique : beat « SERE » (Afrobeat x Afroswing type beat), fourni à part, non versionné. Acheter une licence commerciale (lease) au producteur avant publication.
 
 ## Reproduire
 
