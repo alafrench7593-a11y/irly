@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "text": "Tu veux sortir à Dubaï… mais pas forcément avec n'importe qui ?",
+  "start": 0.15,
+  "end": 3.465
+ },
+ {
+  "id": "id1",
+  "text": "Les groupes mixtes, les messages bizarres,",
+  "start": 3.815,
+  "end": 6.503
+ },
+ {
+  "id": "id2",
+  "text": "les plans que t'oses pas rejoindre seule.",
+  "start": 6.703,
+  "end": 8.83
+ },
+ {
+  "id": "disc",
+  "text": "Sur IRLY, il y a IRLY Girl : un espace réservé aux filles.",
+  "start": 10.53,
+  "end": 14.761
+ },
+ {
+  "id": "demo1",
+  "text": "Un beach day à JBR ?",
+  "start": 15.361,
+  "end": 16.73
+ },
+ {
+  "id": "demo2",
+  "text": "Un brunch à la Marina ?",
+  "start": 17.08,
+  "end": 18.212
+ },
+ {
+  "id": "demo3",
+  "text": "Du pilates au lever du soleil ?",
+  "start": 18.562,
+  "end": 20.288
+ },
+ {
+  "id": "obj",
+  "text": "Ces sorties sont réservées aux filles. Tu rejoins, et tu fais connaissance dans le chat.",
+  "start": 21.088,
+  "end": 25.099
+ },
+ {
+  "id": "emo",
+  "text": "Parce que Dubaï, c'est encore mieux entre copines.",
+  "start": 26.099,
+  "end": 28.833
+ },
+ {
+  "id": "cta",
+  "text": "Rejoins IRLY Girl.",
+  "start": 29.833,
+  "end": 31.384
+ }
+]

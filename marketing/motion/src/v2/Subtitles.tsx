@@ -65,7 +65,7 @@ type Props = {
   t: number;
   fps: number;
   lines: CaptionLine[];
-  /** Words drawn in the accent colour once spoken. */
+  /** Words set in bold once spoken (all text stays white). */
   emphasis: Record<string, string>;
   /** Vertical centre of the subtitle block. */
   y?: number;
@@ -99,7 +99,7 @@ export const Subtitles: React.FC<Props> = ({ t, fps, lines, emphasis, y = 330, m
             const color = emphasis[clean(w.w)];
             const lift = now ? pop(f, Math.round(w.s * fps) - 1, 12, 260) : 0;
             return (
-              <span key={j} style={{ display: 'inline-block', margin: `0 ${size * 0.13}px`, color: color && said ? color : '#fff', transform: `translateY(${-lift * 5}px) scale(${1 + lift * 0.05})`, textShadow: '0 2px 14px rgba(0,0,0,.45), 0 1px 2px rgba(0,0,0,.35)' }}>
+              <span key={j} style={{ display: 'inline-block', margin: `0 ${size * 0.13}px`, color: '#fff', fontWeight: color && said ? 800 : 600, transform: `translateY(${-lift * 5}px) scale(${1 + lift * 0.05})`, textShadow: '0 2px 14px rgba(0,0,0,.45), 0 1px 2px rgba(0,0,0,.35)' }}>
                 {w.w}
               </span>
             );

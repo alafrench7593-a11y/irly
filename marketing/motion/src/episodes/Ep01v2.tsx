@@ -189,7 +189,7 @@ export const Ep01v2: React.FC = () => {
         <AbsoluteFill style={{ opacity: ramp(f, Cc, Cc + 6) }}>
           <Photo name="burjNight" frame={f} from={Cc} dur={D - Cc + 26} zoom={[1.15, 1.22]} blur={28} tone="lonely" />
           <Shade all={0.35} />
-          <Title frame={f} y={700} size={170} out={ramp(f, D - 2, D + 10)} lines={[{ text: '12 GROUPES.', at: Cc + 4 }, { text: '0 PLAN.', at: Cc + 22, color: C.green }]} />
+          <Title frame={f} y={700} size={170} out={ramp(f, D - 2, D + 10)} lines={[{ text: '12 GROUPES.', at: Cc + 4 }, { text: '0 PLAN.', at: Cc + 22 }]} />
         </AbsoluteFill>
       )}
 
@@ -247,9 +247,9 @@ export const Ep01v2: React.FC = () => {
             size={70}
             lines={[
               { text: 'T’AS CHANGÉ DE PAYS.', at: Hh + 4 },
-              { text: 'MAINTENANT, TROUVE', at: Hh + 14, color: C.green },
-              { text: 'LES GENS AVEC QUI', at: Hh + 18, color: C.green },
-              { text: 'LE VIVRE.', at: Hh + 22, color: C.green },
+              { text: 'MAINTENANT, TROUVE', at: Hh + 14 },
+              { text: 'LES GENS AVEC QUI', at: Hh + 18 },
+              { text: 'LE VIVRE.', at: Hh + 22 },
             ]}
           />
           <PhonePro width={420} x={760} y={1060} rotateY={mix(-30, -14, pop(f, Hh + 6, 16, 120))} rotateX={4} rotateZ={3} scale={0.9 + pop(f, Hh + 6, 16, 120) * 0.1}>

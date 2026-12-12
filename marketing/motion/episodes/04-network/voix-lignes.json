@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "text": "T'es venu à Dubaï pour faire du business… mais tu connais qui, ici ?",
+  "start": 0.15,
+  "end": 3.671
+ },
+ {
+  "id": "id1",
+  "text": "Des messages LinkedIn sans réponse,",
+  "start": 4.021,
+  "end": 6.125
+ },
+ {
+  "id": "id2",
+  "text": "des afterworks où tu parles à personne.",
+  "start": 6.325,
+  "end": 8.771
+ },
+ {
+  "id": "disc",
+  "text": "Sur IRLY Network, tu découvres les pros francophones de Dubaï.",
+  "start": 10.471,
+  "end": 14.391
+ },
+ {
+  "id": "demo1",
+  "text": "Fondateurs, freelances, investisseurs…",
+  "start": 14.991,
+  "end": 18.41
+ },
+ {
+  "id": "demo2",
+  "text": "Tu vois ce qu'ils font, et ce qu'ils cherchent.",
+  "start": 18.76,
+  "end": 20.981
+ },
+ {
+  "id": "obj",
+  "text": "Tu leur envoies une demande, ou tu les retrouves à un café entrepreneurs, à Business Bay.",
+  "start": 21.781,
+  "end": 26.435
+ },
+ {
+  "id": "emo",
+  "text": "Ici, une seule rencontre peut changer ton année.",
+  "start": 27.435,
+  "end": 30.137
+ },
+ {
+  "id": "cta",
+  "text": "Développe ton réseau sur IRLY.",
+  "start": 31.137,
+  "end": 33.406
+ }
+]

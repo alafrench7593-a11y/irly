@@ -1,0 +1,51 @@
+{
+ "voice": "Lise (Sonic 3.6, voix française, via Sume) — fichiers par ligne assemblés par tools/voice_assemble.py",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Dans tes groupes, personne n'organise jamais rien ?",
+   "pause": 0.35,
+   "at": 0.15
+  },
+  {
+   "id": "id1",
+   "text": "Tout le monde attend que quelqu'un se lance.",
+   "pause": 0.2
+  },
+  {
+   "id": "id2",
+   "text": "Et du coup… personne ne se lance.",
+   "pause": 1.7
+  },
+  {
+   "id": "disc",
+   "text": "Sur IRLY, tu proposes ton activité en quatre étapes.",
+   "pause": 0.6
+  },
+  {
+   "id": "demo1",
+   "text": "Quoi, où, quand, combien de places.",
+   "pause": 0.35
+  },
+  {
+   "id": "demo2",
+   "text": "Et c'est en ligne.",
+   "pause": 0.8
+  },
+  {
+   "id": "obj",
+   "text": "Les francophones de Dubaï la voient dans leurs activités, et ceux que ça tente la rejoignent.",
+   "pause": 1.0
+  },
+  {
+   "id": "emo",
+   "text": "Ton premier plan, c'est peut-être le début de ta bande.",
+   "pause": 1.0
+  },
+  {
+   "id": "cta",
+   "text": "Lance-toi sur IRLY.",
+   "pause": 0.3
+  }
+ ]
+}

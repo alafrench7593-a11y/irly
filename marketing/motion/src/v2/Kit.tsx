@@ -156,7 +156,7 @@ export const Title: React.FC<{ frame: number; lines: { text: string; at: number;
     {lines.map((l, i) => {
       const p = pop(frame, l.at, 18, 160);
       return (
-        <div key={i} style={{ fontSize: size, fontWeight: weight, lineHeight: size < 100 ? 1.14 : 1.02, letterSpacing: -size * 0.035, color: l.color ?? '#fff', opacity: Math.min(1, p * 1.4), transform: `translateY(${(1 - p) * size * 0.4}px)`, textShadow: '0 6px 40px rgba(0,0,0,.4)' }}>
+        <div key={i} style={{ fontSize: size, fontWeight: weight, lineHeight: size < 100 ? 1.14 : 1.02, letterSpacing: -size * 0.035, color: '#fff', opacity: Math.min(1, p * 1.4), transform: `translateY(${(1 - p) * size * 0.4}px)`, textShadow: '0 6px 40px rgba(0,0,0,.4)' }}>
           {l.text}
         </div>
       );

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "text": "Arrivé à Dubaï il y a deux semaines… et ton seul contact, c'est ton agent immobilier ?",
+  "start": 0.15,
+  "end": 5.175
+ },
+ {
+  "id": "id1",
+  "text": "Le boulot, l'appart, la salle.",
+  "start": 5.525,
+  "end": 7.959
+ },
+ {
+  "id": "id2",
+  "text": "Le soir, tu rentres. Et tu scrolles.",
+  "start": 8.209,
+  "end": 10.584
+ },
+ {
+  "id": "disc",
+  "text": "Sur IRLY, les francophones de Dubaï proposent des sorties tous les jours.",
+  "start": 12.284,
+  "end": 16.426
+ },
+ {
+  "id": "demo1",
+  "text": "Un running à Kite Beach ?",
+  "start": 17.026,
+  "end": 18.433
+ },
+ {
+  "id": "demo2",
+  "text": "Un foot ce soir ?",
+  "start": 18.783,
+  "end": 19.731
+ },
+ {
+  "id": "demo3",
+  "text": "Un resto à la Marina ?",
+  "start": 20.081,
+  "end": 21.248
+ },
+ {
+  "id": "obj",
+  "text": "Tu rejoins, même seul. Le chat s'ouvre, tu dis bonjour… et tu sais déjà qui tu vas retrouver.",
+  "start": 22.048,
+  "end": 27.285
+ },
+ {
+  "id": "emo",
+  "text": "Ici, les amis, ça se trouve. Il faut juste savoir où chercher.",
+  "start": 28.285,
+  "end": 32.068
+ },
+ {
+  "id": "cta",
+  "text": "Télécharge IRLY.",
+  "start": 33.068,
+  "end": 34.834
+ }
+]

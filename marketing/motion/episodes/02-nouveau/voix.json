@@ -1,0 +1,56 @@
+{
+ "voice": "Lise (Sonic 3.6, voix française, via Sume) — fichiers par ligne assemblés par tools/voice_assemble.py",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Arrivé à Dubaï il y a deux semaines… et ton seul contact, c'est ton agent immobilier ?",
+   "pause": 0.35,
+   "at": 0.15
+  },
+  {
+   "id": "id1",
+   "text": "Le boulot, l'appart, la salle.",
+   "pause": 0.25
+  },
+  {
+   "id": "id2",
+   "text": "Le soir, tu rentres. Et tu scrolles.",
+   "pause": 1.7
+  },
+  {
+   "id": "disc",
+   "text": "Sur IRLY, les francophones de Dubaï proposent des sorties tous les jours.",
+   "pause": 0.6
+  },
+  {
+   "id": "demo1",
+   "text": "Un running à Kite Beach ?",
+   "pause": 0.35
+  },
+  {
+   "id": "demo2",
+   "text": "Un foot ce soir ?",
+   "pause": 0.35
+  },
+  {
+   "id": "demo3",
+   "text": "Un resto à la Marina ?",
+   "pause": 0.8
+  },
+  {
+   "id": "obj",
+   "text": "Tu rejoins, même seul. Le chat s'ouvre, tu dis bonjour… et tu sais déjà qui tu vas retrouver.",
+   "pause": 1.0
+  },
+  {
+   "id": "emo",
+   "text": "Ici, les amis, ça se trouve. Il faut juste savoir où chercher.",
+   "pause": 1.0
+  },
+  {
+   "id": "cta",
+   "text": "Télécharge IRLY.",
+   "pause": 0.3
+  }
+ ]
+}

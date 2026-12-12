@@ -1,0 +1,51 @@
+{
+ "voice": "Lise (Sonic 3.6, voix française, via Sume) — fichiers par ligne assemblés par tools/voice_assemble.py",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "T'es venu à Dubaï pour faire du business… mais tu connais qui, ici ?",
+   "pause": 0.35,
+   "at": 0.15
+  },
+  {
+   "id": "id1",
+   "text": "Des messages LinkedIn sans réponse,",
+   "pause": 0.2
+  },
+  {
+   "id": "id2",
+   "text": "des afterworks où tu parles à personne.",
+   "pause": 1.7
+  },
+  {
+   "id": "disc",
+   "text": "Sur IRLY Network, tu découvres les pros francophones de Dubaï.",
+   "pause": 0.6
+  },
+  {
+   "id": "demo1",
+   "text": "Fondateurs, freelances, investisseurs…",
+   "pause": 0.35
+  },
+  {
+   "id": "demo2",
+   "text": "Tu vois ce qu'ils font, et ce qu'ils cherchent.",
+   "pause": 0.8
+  },
+  {
+   "id": "obj",
+   "text": "Tu leur envoies une demande, ou tu les retrouves à un café entrepreneurs, à Business Bay.",
+   "pause": 1.0
+  },
+  {
+   "id": "emo",
+   "text": "Ici, une seule rencontre peut changer ton année.",
+   "pause": 1.0
+  },
+  {
+   "id": "cta",
+   "text": "Développe ton réseau sur IRLY.",
+   "pause": 0.3
+  }
+ ]
+}

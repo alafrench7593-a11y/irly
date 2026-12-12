@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hook",
+  "text": "Dans tes groupes, personne n'organise jamais rien ?",
+  "start": 0.15,
+  "end": 2.673
+ },
+ {
+  "id": "id1",
+  "text": "Tout le monde attend que quelqu'un se lance.",
+  "start": 3.023,
+  "end": 4.99
+ },
+ {
+  "id": "id2",
+  "text": "Et du coup… personne ne se lance.",
+  "start": 5.19,
+  "end": 7.278
+ },
+ {
+  "id": "disc",
+  "text": "Sur IRLY, tu proposes ton activité en quatre étapes.",
+  "start": 8.978,
+  "end": 12.083
+ },
+ {
+  "id": "demo1",
+  "text": "Quoi, où, quand, combien de places.",
+  "start": 12.683,
+  "end": 15.066
+ },
+ {
+  "id": "demo2",
+  "text": "Et c'est en ligne.",
+  "start": 15.416,
+  "end": 16.184
+ },
+ {
+  "id": "obj",
+  "text": "Les francophones de Dubaï la voient dans leurs activités, et ceux que ça tente la rejoignent.",
+  "start": 16.984,
+  "end": 21.728
+ },
+ {
+  "id": "emo",
+  "text": "Ton premier plan, c'est peut-être le début de ta bande.",
+  "start": 22.728,
+  "end": 25.884
+ },
+ {
+  "id": "cta",
+  "text": "Lance-toi sur IRLY.",
+  "start": 26.884,
+  "end": 28.714
+ }
+]

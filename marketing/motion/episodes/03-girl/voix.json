@@ -1,0 +1,56 @@
+{
+ "voice": "Lise (Sonic 3.6, voix française, via Sume) — fichiers par ligne assemblés par tools/voice_assemble.py",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Tu veux sortir à Dubaï… mais pas forcément avec n'importe qui ?",
+   "pause": 0.35,
+   "at": 0.15
+  },
+  {
+   "id": "id1",
+   "text": "Les groupes mixtes, les messages bizarres,",
+   "pause": 0.2
+  },
+  {
+   "id": "id2",
+   "text": "les plans que t'oses pas rejoindre seule.",
+   "pause": 1.7
+  },
+  {
+   "id": "disc",
+   "text": "Sur IRLY, il y a IRLY Girl : un espace réservé aux filles.",
+   "pause": 0.6
+  },
+  {
+   "id": "demo1",
+   "text": "Un beach day à JBR ?",
+   "pause": 0.35
+  },
+  {
+   "id": "demo2",
+   "text": "Un brunch à la Marina ?",
+   "pause": 0.35
+  },
+  {
+   "id": "demo3",
+   "text": "Du pilates au lever du soleil ?",
+   "pause": 0.8
+  },
+  {
+   "id": "obj",
+   "text": "Ces sorties sont réservées aux filles. Tu rejoins, et tu fais connaissance dans le chat.",
+   "pause": 1.0
+  },
+  {
+   "id": "emo",
+   "text": "Parce que Dubaï, c'est encore mieux entre copines.",
+   "pause": 1.0
+  },
+  {
+   "id": "cta",
+   "text": "Rejoins IRLY Girl.",
+   "pause": 0.3
+  }
+ ]
+}
