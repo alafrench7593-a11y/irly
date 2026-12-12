@@ -3,6 +3,7 @@
 usage : python3 tools/voice_kokoro.py episodes/<ep> <dossier des modèles kokoro>
 Écrit <ep>/voix.wav et <ep>/voix-lignes.json (début et fin de chaque ligne, en secondes).
 Un champ « say » donne la graphie phonétique envoyée au moteur ; « text » reste le texte affiché.
+Un champ « at » (secondes) cale le début d'une ligne sur le storyboard : le silence est complété avant elle.
 """
 import json, sys, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -12,6 +13,9 @@ spec = json.load(open(f'{ep}/voix.json'))
 k = Kokoro(f'{models}/kokoro-v1.0.onnx', f'{models}/voices-v1.0.bin')
 sr, out, t, marks = 24000, [], 0.0, []
 for line in spec['lines']:
+    if 'at' in line and line['at'] - 0.15 > t:
+        out.append(np.zeros(int((line['at'] - 0.15 - t) * sr), dtype=np.float32))
+        t = line['at'] - 0.15
     spoken = line.get('say', line['text']).replace('IRLY', 'irli').replace('JBR', 'J B R')
     audio, sr = k.create(spoken, voice=spec['voice'], speed=line.get('speed', 1.0), lang=spec['lang'])
     # Trim the model's own leading/trailing silence so pauses are exactly as written.

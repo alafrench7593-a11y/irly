@@ -46,3 +46,6 @@ export const mood = (m: number) => {
 
 export const FONT_UI = 'Manrope, system-ui, sans-serif';
 export const FONT_CAPTION = "'TikTok Sans', 'TikTok Sans Ext', Manrope, sans-serif";
+
+/** V2: a single premium family (Inter, SIL OFL) for titles, captions and UI. */
+export const FONT = "Inter, system-ui, sans-serif";
