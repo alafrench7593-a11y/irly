@@ -70,6 +70,10 @@ const NOTIFS: Notif[] = [
   ['Sorties Dubaï', 'Sara : On se dit ça plus tard 😅'],
 ].map(([group, body], i) => ({ group, body, at: [0, 9, 17, 24, 30, 36, 41, 46, 50, 54, 58, 62][i] }));
 
+/** 1 while the voice speaks (with soft edges), 0 between phrases: the music steps back under the words. */
+const voiceOn = (fr: number) =>
+  Math.max(0, ...(caps as CaptionLine[]).map((l) => Math.min(ramp(fr, sec(l.start) - 8, sec(l.start) - 2), 1 - ramp(fr, sec(l.end) + 2, sec(l.end) + 10))));
+
 const MONTAGE = ['beachMix', 'padelGirl', 'footballMix', 'dinnerMix', 'bikeGirl', 'kiteBeach', 'yachtGirl', 'desertSunsetGirl', 'buggyMix', 'swimMix', 'restaurantGirl', 'runGirl'];
 
 export const Ep01v2: React.FC = () => {
@@ -80,8 +84,8 @@ export const Ep01v2: React.FC = () => {
   // Scene boundaries (frames).
   const B = sec(4.4); // the group chat
   const B2 = word('samedi', 'samedi') - 4; // Saturday night, alone
-  const Cc = sec(9.1); // 12 groupes, 0 plan
-  const D = sec(10.85); // IRLY
+  const Cc = sec(9.9); // 12 groupes, 0 plan
+  const D = sec(11.4); // IRLY
   const E = at('padel'); // what you could do
   const F = at('objection'); // join, chat, create
   const G = at('km'); // the life you came for
@@ -266,6 +270,21 @@ export const Ep01v2: React.FC = () => {
 
       {/* Sound: voice, no music; only the sounds of the places. */}
       <Audio src={staticFile('ep01v2/voix.wav')} />
+      {/* Music: quiet under the hook, cut dead for « 12 groupes. 0 plan. », back with IRLY, up in the montage. */}
+      <Sequence durationInFrames={Cc}>
+        <Audio src={staticFile('ep01v2/musique.mp3')} volume={(x) => mix(0.16, 0.07, voiceOn(x)) * (1 - ramp(x, Cc - 6, Cc))} />
+      </Sequence>
+      <Sequence from={D - 4}>
+        <Audio
+          src={staticFile('ep01v2/musique.mp3')}
+          startFrom={Cc}
+          volume={(x) => {
+            const fr = x + D - 4;
+            const base = fr >= G && fr < Hh ? 0.3 : 0.22;
+            return mix(base, 0.085, voiceOn(fr)) * ramp(fr, D - 4, D + 4) * (1 - ramp(fr, EP01V2_FRAMES - 30, EP01V2_FRAMES));
+          }}
+        />
+      </Sequence>
       <Sequence durationInFrames={Cc}>
         <Audio src={staticFile('ep01v2/ville.wav')} volume={(x) => 0.4 * (1 - ramp(x, Cc - 12, Cc))} />
       </Sequence>

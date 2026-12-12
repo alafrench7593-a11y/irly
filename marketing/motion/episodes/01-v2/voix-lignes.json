@@ -3,66 +3,66 @@
   "id": "hook",
   "text": "T'es dans douze groupes WhatsApp de Français à Dubaï… mais ce soir, tu sors avec qui ?",
   "start": 0.15,
-  "end": 4.234
+  "end": 5.089
  },
  {
   "id": "chaud",
   "text": "Tout le monde est chaud.",
-  "start": 4.534000000000001,
-  "end": 5.416
+  "start": 5.339,
+  "end": 6.09
  },
  {
   "id": "date",
   "text": "Personne ne fixe de date.",
-  "start": 5.666,
-  "end": 7.065
+  "start": 6.31,
+  "end": 7.713
  },
  {
   "id": "samedi",
   "text": "Et samedi, t'es encore chez toi.",
-  "start": 7.365,
-  "end": 8.97
+  "start": 7.933,
+  "end": 9.723
  },
  {
   "id": "irly",
   "text": "C'est pour ça qu'on a créé IRLY, une application pour les francophones qui vivent à Dubaï.",
-  "start": 11.0,
-  "end": 15.617
+  "start": 11.55,
+  "end": 16.244
  },
  {
   "id": "padel",
   "text": "Un padel ce soir ?",
   "start": 17.0,
-  "end": 18.102
+  "end": 18.023
  },
  {
   "id": "cafe",
   "text": "Un café entre entrepreneurs demain ?",
-  "start": 18.552,
-  "end": 20.442999999999998
+  "start": 18.424,
+  "end": 20.343
  },
  {
   "id": "filles",
   "text": "Une sortie entre filles ce week-end ?",
-  "start": 20.892999999999997,
-  "end": 22.669999999999998
+  "start": 20.743,
+  "end": 22.57
  },
  {
   "id": "objection",
   "text": "Même si tu connais personne, tu peux rejoindre une activité… ou proposer directement la tienne.",
-  "start": 24.299999999999997,
-  "end": 29.546
+  "start": 24.3,
+  "end": 28.924
  },
  {
   "id": "km",
   "text": "Parce que franchement, t'as pas fait 6 000 kilomètres pour passer tous tes week-ends chez toi.",
   "start": 31.0,
-  "end": 35.434999999999995
+  "end": 35.686
  },
  {
   "id": "cta",
   "text": "Rejoins-nous sur IRLY.",
   "start": 37.4,
-  "end": 38.548
+  "end": 39.303
  }
 ]

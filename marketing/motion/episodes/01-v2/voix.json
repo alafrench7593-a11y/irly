@@ -1,17 +1,66 @@
 {
- "voice": "ff_siwis",
- "lang": "fr-fr",
+ "voice": "Lise (Sonic 3.6, voix française, via Sume) — fichiers par ligne assemblés par tools/voice_assemble.py",
  "lines": [
-  {"id": "hook", "at": 0.15, "text": "T'es dans douze groupes WhatsApp de Français à Dubaï… mais ce soir, tu sors avec qui ?", "say": "T'es dans douze groupes ouatsape de Français à Dubaï… mais ce soir, tu sors avec qui ?", "speed": 1.14, "pause": 0.3},
-  {"id": "chaud", "at": 3.3, "text": "Tout le monde est chaud.", "speed": 1.05, "pause": 0.25},
-  {"id": "date", "text": "Personne ne fixe de date.", "speed": 1.05, "pause": 0.3},
-  {"id": "samedi", "text": "Et samedi, t'es encore chez toi.", "speed": 1.0, "pause": 0.3},
-  {"id": "irly", "at": 11.0, "text": "C'est pour ça qu'on a créé IRLY, une application pour les francophones qui vivent à Dubaï.", "speed": 1.05, "pause": 0.4},
-  {"id": "padel", "at": 17.0, "text": "Un padel ce soir ?", "say": "Un padèl ce soir ?", "speed": 1.05, "pause": 0.45},
-  {"id": "cafe", "text": "Un café entre entrepreneurs demain ?", "speed": 1.05, "pause": 0.45},
-  {"id": "filles", "text": "Une sortie entre filles ce week-end ?", "say": "Une sortie entre filles, ce ouikènde ?", "speed": 1.05, "pause": 0.4},
-  {"id": "objection", "at": 24.3, "text": "Même si tu connais personne, tu peux rejoindre une activité… ou proposer directement la tienne.", "speed": 1.0, "pause": 0.4},
-  {"id": "km", "at": 31.0, "text": "Parce que franchement, t'as pas fait 6 000 kilomètres pour passer tous tes week-ends chez toi.", "say": "Parce que franchement, t'as pas fait six mille kilomètres pour passer tous tes ouikènde chez toi.", "speed": 1.0, "pause": 0.5},
-  {"id": "cta", "at": 37.4, "text": "Rejoins-nous sur IRLY.", "speed": 0.95, "pause": 0.3}
+  {
+   "id": "hook",
+   "text": "T'es dans douze groupes WhatsApp de Français à Dubaï… mais ce soir, tu sors avec qui ?",
+   "pause": 0.25,
+   "at": 0.15
+  },
+  {
+   "id": "chaud",
+   "text": "Tout le monde est chaud.",
+   "pause": 0.22
+  },
+  {
+   "id": "date",
+   "text": "Personne ne fixe de date.",
+   "pause": 0.22
+  },
+  {
+   "id": "samedi",
+   "text": "Et samedi, t'es encore chez toi.",
+   "pause": 0.3
+  },
+  {
+   "id": "irly",
+   "text": "C'est pour ça qu'on a créé IRLY, une application pour les francophones qui vivent à Dubaï.",
+   "pause": 0.4,
+   "at": 11.55
+  },
+  {
+   "id": "padel",
+   "text": "Un padel ce soir ?",
+   "pause": 0.4,
+   "at": 17.0
+  },
+  {
+   "id": "cafe",
+   "text": "Un café entre entrepreneurs demain ?",
+   "pause": 0.4
+  },
+  {
+   "id": "filles",
+   "text": "Une sortie entre filles ce week-end ?",
+   "pause": 0.4
+  },
+  {
+   "id": "objection",
+   "text": "Même si tu connais personne, tu peux rejoindre une activité… ou proposer directement la tienne.",
+   "pause": 0.4,
+   "at": 24.3
+  },
+  {
+   "id": "km",
+   "text": "Parce que franchement, t'as pas fait 6 000 kilomètres pour passer tous tes week-ends chez toi.",
+   "pause": 0.5,
+   "at": 31.0
+  },
+  {
+   "id": "cta",
+   "text": "Rejoins-nous sur IRLY.",
+   "pause": 0.3,
+   "at": 37.4
+  }
  ]
 }
