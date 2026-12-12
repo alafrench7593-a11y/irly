@@ -189,7 +189,7 @@ export const Ep01v2: React.FC = () => {
         <AbsoluteFill style={{ opacity: ramp(f, Cc, Cc + 6) }}>
           <Photo name="burjNight" frame={f} from={Cc} dur={D - Cc + 26} zoom={[1.15, 1.22]} blur={28} tone="lonely" />
           <Shade all={0.35} />
-          <Title frame={f} y={700} size={170} out={ramp(f, D - 2, D + 10)} lines={[{ text: '12 GROUPES.', at: Cc + 4 }, { text: '0 PLAN.', at: Cc + 22 }]} />
+          <Title frame={f} y={700} size={140} out={ramp(f, D - 2, D + 10)} lines={[{ text: '12 GROUPES.', at: Cc + 4 }, { text: '0 PLAN.', at: Cc + 22 }]} />
         </AbsoluteFill>
       )}
 
