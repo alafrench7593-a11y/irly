@@ -72,7 +72,7 @@ export const POSTS = [
       },
       {
         h2: 'If the weekend still feels heavy',
-        html: `<p>Loneliness that lasts weeks and weighs on most days is worth talking about with a doctor or a mental health professional; it is a normal step. If you are in danger or think about harming yourself, call the emergency services: <strong>999</strong> (police) or <strong>998</strong> (ambulance) in the UAE. For more ideas, read our guide on <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>, and our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a>.</p>`,
+        html: `<p>Loneliness that lasts weeks and weighs on most days is worth talking about with a doctor or a mental health professional; it is a normal step. If you are in danger or think about harming yourself, call the emergency services: <strong>999</strong> (police) or <strong>998</strong> (ambulance) in the UAE. For more ideas, read our guide on <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>, and our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a>. If a birthday is coming up and you dread it, <a href="../lonely-birthday-abroad/">lonely on your birthday abroad</a> helps you plan the day.</p>`,
       },
     ],
     faq: [
@@ -154,7 +154,7 @@ export const POSTS = [
       },
       {
         h2: 'Si le week-end reste pesant',
-        html: `<p>Si la solitude dure depuis des semaines et pèse presque tous les jours, parles-en à un médecin ou à un professionnel de santé mentale : c’est une démarche normale. Si tu es en danger ou si tu penses à te faire du mal, appelle les secours : le <strong>999</strong> (police) ou le <strong>998</strong> (ambulance) aux Émirats. Pour plus d’idées, lis notre guide <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a> et notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a>.</p>`,
+        html: `<p>Si la solitude dure depuis des semaines et pèse presque tous les jours, parles-en à un médecin ou à un professionnel de santé mentale : c’est une démarche normale. Si tu es en danger ou si tu penses à te faire du mal, appelle les secours : le <strong>999</strong> (police) ou le <strong>998</strong> (ambulance) aux Émirats. Pour plus d’idées, lis notre guide <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a> et notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a>. Si ton anniversaire approche et que tu le redoutes, l’article <a href="../anniversaire-seul-a-l-etranger/">anniversaire seul à l’étranger</a> t’aide à organiser la journée.</p>`,
       },
     ],
     faq: [
@@ -1079,7 +1079,7 @@ export const POSTS = [
 <li><strong>Do not only look for other couples.</strong> Single friends, friends with children and friends without them all bring something different, and mixed groups keep your circle open.</li>
 <li><strong>Say yes as a pair when you can,</strong> then invite them back a few weeks later so the contact does not fade.</li>
 </ul>
-<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas you can try together.</p>`,
+<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas you can try together. Your building is a good place to start as a couple too: see <a href="../meet-neighbours-building-community-dubai/">meeting your neighbours in Dubai</a>.</p>`,
       },
       {
         h2: 'Keep a few plans of your own',
@@ -1138,7 +1138,7 @@ export const POSTS = [
 <li><strong>Ne cherche pas que d’autres couples.</strong> Les amis célibataires, ceux qui ont des enfants et ceux qui n’en ont pas apportent chacun quelque chose de différent, et les groupes mixtes gardent votre cercle ouvert.</li>
 <li><strong>Dis oui à deux quand c’est possible,</strong> puis propose un plan à ton tour quelques semaines plus tard pour que le contact ne s’éteigne pas.</li>
 </ul>
-<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées à tester ensemble.</p>`,
+<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées à tester ensemble. Ton immeuble est aussi un bon point de départ à deux : lis <a href="../rencontrer-ses-voisins-dubai-immeuble-residence/">rencontrer ses voisins à Dubaï</a>.</p>`,
       },
       {
         h2: 'Garde quelques plans rien qu’à toi',
@@ -1196,7 +1196,7 @@ export const POSTS = [
 <li><strong>Daytime activities,</strong> which are often easier to join and less crowded than evening events.</li>
 <li><strong>A project of your own:</strong> learning a skill, studying, freelancing or looking for work, if that suits you. If you want to work or study here, first check with official sources what your residence status allows.</li>
 </ul>
-<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas to fill these slots.</p>`,
+<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas to fill these slots. <a href="../volunteering-meet-people-dubai/">Volunteering in Dubai</a> is another way to give your week fixed slots and people to see again.</p>`,
       },
       {
         h2: 'Build a circle that is yours',
@@ -1240,7 +1240,7 @@ export const POSTS = [
 <li><strong>Des activités en journée,</strong> souvent plus faciles à rejoindre et moins bondées que les soirées.</li>
 <li><strong>Un projet à toi :</strong> apprendre quelque chose de nouveau, reprendre des études, te lancer en freelance ou chercher un emploi, si ça te correspond. Si tu veux travailler ou étudier ici, vérifie d’abord auprès des sources officielles ce que ton statut de résident permet.</li>
 </ul>
-<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées pour remplir ces créneaux.</p>`,
+<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées pour remplir ces créneaux. <a href="../benevolat-rencontrer-du-monde-dubai/">Le bénévolat à Dubaï</a> est une autre façon de donner des créneaux fixes à ta semaine et des gens à retrouver.</p>`,
       },
       {
         h2: 'Construis un cercle qui est le tien',
@@ -1294,7 +1294,8 @@ export const POSTS = [
 <li><strong>Keep one tradition you love:</strong> a dish, a song, a small ritual. Sharing it with new friends turns it into something you have here too.</li>
 <li><strong>Limit scrolling</strong> through other people’s celebrations if it makes you feel worse.</li>
 <li><strong>Plan something for the day after,</strong> so the holiday is not followed by an empty day.</li>
-</ul>`,
+</ul>
+<p>A birthday far from home works the same way: <a href="../lonely-birthday-abroad/">lonely on your birthday abroad</a> covers how to plan that day.</p>`,
       },
       {
         h2: 'If it weighs on you',
@@ -1344,7 +1345,8 @@ export const POSTS = [
 <li><strong>Garde une tradition qui te tient à cœur :</strong> un plat, une chanson, un petit rituel. La partager avec tes nouveaux amis, c’est aussi la faire vivre ici.</li>
 <li><strong>Passe moins de temps</strong> sur les photos de fêtes des autres si ça te fait plus de mal que de bien.</li>
 <li><strong>Prévois quelque chose pour le lendemain,</strong> pour que la fête ne soit pas suivie d’une journée vide.</li>
-</ul>`,
+</ul>
+<p>Un anniversaire loin des tiens se prépare de la même façon : <a href="../anniversaire-seul-a-l-etranger/">anniversaire seul à l’étranger</a> explique comment organiser cette journée.</p>`,
       },
       {
         h2: 'Si ça te pèse',
@@ -1658,7 +1660,7 @@ export const POSTS = [
     sections: [
       {
         h2: 'Why it happens',
-        html: `<p>Being surrounded and being connected are two different things. Many conversations stay at the surface: work, plans, the weather, where to eat. They are pleasant, but nobody learns how you are really doing. In a city where people arrive and leave often, it is common to know many people a little and nobody well. Add a new job, a different language at work or friends in another time zone, and you can spend whole days talking without feeling heard. This does not mean something is wrong with you, or with the people around you. If it is because close friends have moved away, read <a href="../friends-leaving-dubai-starting-again/">when your friends leave Dubai</a>.</p>`,
+        html: `<p>Being surrounded and being connected are two different things. Many conversations stay at the surface: work, plans, the weather, where to eat. They are pleasant, but nobody learns how you are really doing. In a city where people arrive and leave often, it is common to know many people a little and nobody well. Add a new job, a different language at work or friends in another time zone, and you can spend whole days talking without feeling heard. This does not mean something is wrong with you, or with the people around you. If it is because close friends have moved away, read <a href="../friends-leaving-dubai-starting-again/">when your friends leave Dubai</a>. Some dates, such as a birthday, make the feeling sharper; <a href="../lonely-birthday-abroad/">lonely on your birthday abroad</a> is about that day.</p>`,
       },
       {
         h2: 'Work out what is missing',
@@ -1703,7 +1705,7 @@ export const POSTS = [
     sections: [
       {
         h2: 'Pourquoi ça arrive',
-        html: `<p>Être entouré et être vraiment en lien avec quelqu’un, ce n’est pas la même chose. Beaucoup de conversations restent en surface : le travail, les projets, la météo, où manger. Elles sont agréables, mais personne n’apprend comment tu vas vraiment. Dans une ville où les gens arrivent et repartent souvent, il est courant de connaître un peu beaucoup de monde, et vraiment personne. Ajoute un nouveau poste, une autre langue au travail ou des amis sur un autre fuseau horaire, et tu peux passer des journées entières à parler sans te sentir entendu. Ça ne veut pas dire que quelque chose cloche chez toi, ni chez les gens qui t’entourent. Si c’est parce que tes amis proches sont partis, lis <a href="../amis-qui-quittent-dubai-recommencer/">quand tes amis quittent Dubaï</a>.</p>`,
+        html: `<p>Être entouré et être vraiment en lien avec quelqu’un, ce n’est pas la même chose. Beaucoup de conversations restent en surface : le travail, les projets, la météo, où manger. Elles sont agréables, mais personne n’apprend comment tu vas vraiment. Dans une ville où les gens arrivent et repartent souvent, il est courant de connaître un peu beaucoup de monde, et vraiment personne. Ajoute un nouveau poste, une autre langue au travail ou des amis sur un autre fuseau horaire, et tu peux passer des journées entières à parler sans te sentir entendu. Ça ne veut pas dire que quelque chose cloche chez toi, ni chez les gens qui t’entourent. Si c’est parce que tes amis proches sont partis, lis <a href="../amis-qui-quittent-dubai-recommencer/">quand tes amis quittent Dubaï</a>. Certaines dates, comme un anniversaire, rendent ce sentiment plus vif ; l’article <a href="../anniversaire-seul-a-l-etranger/">anniversaire seul à l’étranger</a> parle de cette journée.</p>`,
       },
       {
         h2: 'Trouve ce qui manque',
@@ -1790,7 +1792,7 @@ export const POSTS = [
       {
         h2: 'Meet people who work the way you do',
         html: `<p>Other remote workers and freelancers have the same empty weekdays, which makes them the easiest people to meet at eleven on a Tuesday. Look for freelancer and founder meetups, groups around your trade, and coworking events open to non-members. Our guide to <a href="../../dubai/networking/">networking in Dubai</a> covers where these happen and how to follow up without it feeling like a sales call.</p>
-<p>Keep one group that has nothing to do with work as well. If every person you meet is a contact, you will still have no one to call on a bad day.</p>`,
+<p>Keep one group that has nothing to do with work as well. If every person you meet is a contact, you will still have no one to call on a bad day. A volunteering team can be that group: <a href="../volunteering-meet-people-dubai/">volunteering in Dubai to meet people</a> explains how to start.</p>`,
       },
       {
         h2: 'When it is more than the setup',
@@ -1869,7 +1871,7 @@ export const POSTS = [
       {
         h2: 'Rencontre des gens qui travaillent comme toi',
         html: `<p>Les autres télétravailleurs et indépendants ont les mêmes journées vides en semaine : ce sont les personnes les plus faciles à voir un mardi à onze heures. Cherche les rencontres d’indépendants et de fondateurs, les groupes autour de ton métier, et les événements de coworking ouverts aux non-membres. Notre guide du <a href="../../dubai/networking/">networking à Dubaï</a> indique où cela se passe et comment relancer sans avoir l’air de vendre quelque chose.</p>
-<p>Garde aussi un groupe qui n’a rien à voir avec le travail. Si chaque personne que tu rencontres est un contact professionnel, tu n’auras toujours personne à appeler un jour sans.</p>`,
+<p>Garde aussi un groupe qui n’a rien à voir avec le travail. Si chaque personne que tu rencontres est un contact professionnel, tu n’auras toujours personne à appeler un jour sans. Une équipe de bénévoles peut être ce groupe : <a href="../benevolat-rencontrer-du-monde-dubai/">le bénévolat à Dubaï pour rencontrer du monde</a> explique comment commencer.</p>`,
       },
       {
         h2: 'Quand ce n’est plus une question d’organisation',
@@ -2837,7 +2839,7 @@ export const POSTS = [
 <li><strong>A team or a league,</strong> where people commit for a season.</li>
 <li><strong>An ordinary place at an ordinary hour:</strong> the same café on Saturday morning, the same gym session, the same desk day at a co-working space. Staff and other regulars start to recognise you sooner than you expect.</li>
 </ul>
-<p>Large drop-in events, where the crowd changes completely from one date to the next, are fine for an evening out but poor at this. The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> list formats that repeat. If nothing near you fits, <a href="../start-small-group-weekly-walk-book-club/">starting a small weekly group</a> is a routine you set yourself.</p>`,
+<p>Large drop-in events, where the crowd changes completely from one date to the next, are fine for an evening out but poor at this. The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> list formats that repeat. If nothing near you fits, <a href="../start-small-group-weekly-walk-book-club/">starting a small weekly group</a> is a routine you set yourself. Your own building counts too: <a href="../meet-neighbours-building-community-dubai/">meeting your neighbours in Dubai</a> shows how the spaces you share can bring the same faces back.</p>`,
       },
       {
         h2: 'Act like a regular from the second week',
@@ -2914,7 +2916,7 @@ export const POSTS = [
 <li><strong>Une équipe ou un championnat,</strong> où l’on s’engage pour une saison.</li>
 <li><strong>Un lieu ordinaire à une heure ordinaire :</strong> le même café le samedi matin, la même séance à la salle, le même jour dans un espace de coworking. Le personnel et les autres habitués te reconnaissent plus vite que tu ne le penses.</li>
 </ul>
-<p>Les grands événements ouverts, où le public change entièrement d’une date à l’autre, conviennent pour une soirée mais pas pour cela. Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> recensent des formats qui se répètent. Si rien ne convient près de chez toi, <a href="../creer-un-petit-groupe-balade-club-lecture/">créer un petit groupe hebdomadaire</a> est une routine que tu fixes toi-même.</p>`,
+<p>Les grands événements ouverts, où le public change entièrement d’une date à l’autre, conviennent pour une soirée mais pas pour cela. Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> recensent des formats qui se répètent. Si rien ne convient près de chez toi, <a href="../creer-un-petit-groupe-balade-club-lecture/">créer un petit groupe hebdomadaire</a> est une routine que tu fixes toi-même. Ton immeuble compte aussi : <a href="../rencontrer-ses-voisins-dubai-immeuble-residence/">rencontrer ses voisins à Dubaï</a> montre comment les espaces communs te font recroiser les mêmes personnes.</p>`,
       },
       {
         h2: 'Comporte-toi en habitué dès la deuxième semaine',
@@ -3125,7 +3127,7 @@ export const POSTS = [
 <li><strong>The residents’ group chat,</strong> if your building or community has one. Mostly practical messages, but it is where people first see your name.</li>
 <li><strong>Deliveries, parking and the building shop:</strong> small moments that repeat.</li>
 </ul>
-<p>Pick one or two of these and be there regularly. Showing up at the same hour is more useful than trying every shared space once.</p>`,
+<p>Pick one or two of these and be there regularly. Showing up at the same hour is more useful than trying every shared space once. Outside the building, <a href="../volunteering-meet-people-dubai/">volunteering in Dubai</a> works the same way: the same people, at the same time, around a shared task.</p>`,
       },
       {
         h2: 'From hello to a first conversation',
@@ -3191,7 +3193,7 @@ export const POSTS = [
 <li><strong>Le groupe de discussion des résidents,</strong> si ton immeuble ou ta résidence en a un. Surtout des messages pratiques, mais c’est là que les gens découvrent ton prénom.</li>
 <li><strong>Les livraisons, le parking, la supérette de l’immeuble :</strong> de petits moments qui se répètent.</li>
 </ul>
-<p>Choisis-en un ou deux et sois-y régulièrement. Venir à la même heure t’apportera plus qu’essayer chaque espace commun une seule fois.</p>`,
+<p>Choisis-en un ou deux et sois-y régulièrement. Venir à la même heure t’apportera plus qu’essayer chaque espace commun une seule fois. En dehors de l’immeuble, <a href="../benevolat-rencontrer-du-monde-dubai/">le bénévolat à Dubaï</a> fonctionne de la même façon : les mêmes personnes, à la même heure, autour d’une tâche commune.</p>`,
       },
       {
         h2: 'Du bonjour à une première conversation',
