@@ -10,17 +10,17 @@ Dubaï.
 3
 00:00:02,520 --> 00:00:04,340
 Chaque semaine,
-quelqu'un écrit : on
+quelqu'un écrit : on
 
 4
 00:00:04,360 --> 00:00:05,964
 se fait un truc ce
-week-end ?
+week-end ?
 
 5
 00:00:06,060 --> 00:00:07,519
-Tout le monde répond :
-grave !
+Tout le monde
+répond : grave !
 
 6
 00:00:08,080 --> 00:00:09,720

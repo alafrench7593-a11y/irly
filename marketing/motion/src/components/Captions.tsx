@@ -21,16 +21,22 @@ type Props = {
 const clean = (w: string) => w.toLowerCase().replace(/[^a-zà-ÿ0-9'’-]/g, '');
 
 /** Splits a spoken line into pages of at most two short lines. */
-export const paginate = (words: Word[], maxChars: number) => {
+export const paginate = (input: Word[], maxChars: number) => {
+  // French punctuation (« répond : ») travels with the word before it, joined by a no-break space.
+  const words = input.reduce<Word[]>((acc, w) => {
+    const prev = acc[acc.length - 1];
+    if (prev && /^[:;!?»]$/.test(w.w)) acc[acc.length - 1] = { ...prev, w: `${prev.w}\u00a0${w.w}`, e: w.e };
+    else acc.push(w);
+    return acc;
+  }, []);
   const pages: Word[][][] = [];
   let page: Word[][] = [[]];
   let len = 0;
   for (const w of words) {
     const line = page[page.length - 1];
-    // Punctuation never starts a line, and a short sentence end stays with its line.
-    const glued = /^[:;!?»]$/.test(w.w);
+    // A short sentence end stays with its line.
     const closesSentence = /[.!?]$/.test(w.w) && len + w.w.length <= maxChars + 2;
-    if (len + w.w.length > maxChars && line.length && !glued && !closesSentence) {
+    if (len + w.w.length > maxChars && line.length && !closesSentence) {
       if (page.length === 2) {
         pages.push(page);
         page = [[]];
@@ -67,7 +73,7 @@ export const Captions: React.FC<Props> = ({ t, fps, lines, emphasis, y = 1250, m
     <div style={{ position: 'absolute', left: SAFE.left, right: SAFE.right, top: y, transform: `translateY(-50%) scale(${0.94 + enter * 0.06})`, opacity: Math.min(1, enter * 1.6), textAlign: 'center', fontFamily: FONT_CAPTION, isolation: 'isolate' }}>
       <div style={{ position: 'absolute', inset: '-26px -10px', borderRadius: 44, background: 'rgba(6,8,12,.46)', backdropFilter: 'blur(18px) saturate(1.2)', zIndex: -1 }} />
       {page.map((row, i) => (
-        <div key={i} style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.12, letterSpacing: -1 }}>
+        <div key={i} style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.12, letterSpacing: -1, whiteSpace: 'nowrap' }}>
           {row.map((w, j) => {
             const said = t >= w.s - 0.03;
             const now = t >= w.s - 0.03 && t <= w.e + 0.05;
