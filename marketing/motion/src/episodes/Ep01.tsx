@@ -4,7 +4,7 @@ import lines from '../../episodes/01-groupes-whatsapp/voix-lignes.json';
 import caps from '../../episodes/01-groupes-whatsapp/sous-titres.json';
 import { C, FONT_CAPTION, FONT_UI, FPS, SAFE } from '../theme';
 import { mix, pop, ramp } from '../lib/motion';
-import { loadFonts } from '../lib/fonts';
+import { useFonts } from '../lib/fonts';
 import { Backdrop, Finish } from '../components/Backdrop';
 import { Phone3D } from '../components/Phone3D';
 import { AppScreen } from '../components/AppScreen';
@@ -15,7 +15,6 @@ import { GlassPanel, LiquidGlassReveal } from '../components/LiquidGlass';
 import { Captions, type CaptionLine } from '../components/Captions';
 import { EndCard } from '../components/EndCard';
 
-loadFonts();
 
 type Id = (typeof lines)[number]['id'];
 const L = Object.fromEntries(lines.map((l) => [l.id, l])) as Record<Id, (typeof lines)[number]>;
@@ -84,6 +83,7 @@ const DemoTag: React.FC<{ o: number }> = ({ o }) => (
 );
 
 export const Ep01: React.FC = () => {
+  useFonts();
   const f = useCurrentFrame();
   const t = f / FPS;
 

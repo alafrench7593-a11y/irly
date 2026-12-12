@@ -1,18 +1,19 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { C, FONT_CAPTION } from '../theme';
-import { loadFonts } from '../lib/fonts';
+import { useFonts } from '../lib/fonts';
 import { Backdrop, Finish } from '../components/Backdrop';
 import { Phone3D } from '../components/Phone3D';
 import { GroupThread } from '../components/Messages';
 
-loadFonts();
 
 /**
  * Cover image. Text stays in the middle 1080 × 1350 band so the Instagram
  * grid crop (4:5) and the TikTok profile grid both keep it whole.
  */
-export const Thumb01: React.FC = () => (
+export const Thumb01: React.FC = () => {
+  useFonts();
+  return (
   <AbsoluteFill style={{ background: C.night }}>
     <Backdrop m={0.1} frame={0} light={{ x: 50, y: 60 }} />
     <Phone3D width={600} y={1240} rotateY={-14} rotateX={10} rotateZ={-4} finish="black">
@@ -40,4 +41,5 @@ export const Thumb01: React.FC = () => (
     </AbsoluteFill>
     <Finish m={0.1} frame={3} />
   </AbsoluteFill>
-);
+  );
+};
