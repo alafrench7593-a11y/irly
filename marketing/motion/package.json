@@ -1,0 +1,17 @@
+{
+  "name": "irly-motion",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@remotion/cli": "4.0.330",
+    "@remotion/renderer": "4.0.330",
+    "@remotion/bundler": "4.0.330",
+    "remotion": "4.0.330",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}

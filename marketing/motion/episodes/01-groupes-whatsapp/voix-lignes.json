@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "Tu es dans douze groupes WhatsApp à Dubaï.",
+  "start": 0.15,
+  "end": 2.268
+ },
+ {
+  "id": "ask",
+  "text": "Chaque semaine, quelqu'un écrit : on se fait un truc ce week-end ?",
+  "start": 2.618,
+  "end": 5.864000000000001
+ },
+ {
+  "id": "yes",
+  "text": "Tout le monde répond : grave !",
+  "start": 6.114000000000001,
+  "end": 7.4190000000000005
+ },
+ {
+  "id": "nobody",
+  "text": "Et puis, personne ne fixe l'heure du rendez-vous. Personne ne choisit le lieu.",
+  "start": 8.12,
+  "end": 11.83
+ },
+ {
+  "id": "empty",
+  "text": "Le samedi arrive. Et ton agenda est vide.",
+  "start": 12.43,
+  "end": 14.989
+ },
+ {
+  "id": "truth",
+  "text": "Le problème, ce n'est pas les gens. C'est qu'un plan sans date, ce n'est pas un plan.",
+  "start": 15.789,
+  "end": 19.679
+ },
+ {
+  "id": "irly",
+  "text": "Sur IRLY, une activité a déjà une heure, un lieu, et un nombre de places.",
+  "start": 20.179,
+  "end": 23.759
+ },
+ {
+  "id": "join",
+  "text": "Tu appuies sur Rejoindre.",
+  "start": 24.058999999999997,
+  "end": 25.29
+ },
+ {
+  "id": "chat",
+  "text": "Elle s'ajoute à ton calendrier, et le chat s'ouvre avec ceux qui se sont inscrits.",
+  "start": 25.54,
+  "end": 29.512999999999998
+ },
+ {
+  "id": "when",
+  "text": "Demain soir. 18 h. JBR.",
+  "start": 29.863,
+  "end": 31.891
+ },
+ {
+  "id": "moments",
+  "text": "Moins de messages. Et plus de moments.",
+  "start": 32.391,
+  "end": 34.439
+ },
+ {
+  "id": "end",
+  "text": "IRLY. Gratuit sur iPhone.",
+  "start": 34.839,
+  "end": 36.384
+ }
+]

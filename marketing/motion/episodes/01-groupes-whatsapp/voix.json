@@ -1,0 +1,84 @@
+{
+ "voice": "ff_siwis",
+ "lang": "fr-fr",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Tu es dans douze groupes WhatsApp à Dubaï.",
+   "pause": 0.35,
+   "speed": 1.05,
+   "say": "Tu es dans douze groupes, ouatsape, à Dubaï."
+  },
+  {
+   "id": "ask",
+   "text": "Chaque semaine, quelqu'un écrit : on se fait un truc ce week-end ?",
+   "pause": 0.25,
+   "speed": 1.08,
+   "say": "Chaque semaine, quelqu'un écrit : on se fait un truc ce ouikènde ?"
+  },
+  {
+   "id": "yes",
+   "text": "Tout le monde répond : grave !",
+   "pause": 0.7,
+   "speed": 1.05
+  },
+  {
+   "id": "nobody",
+   "text": "Et puis, personne ne fixe l'heure du rendez-vous. Personne ne choisit le lieu.",
+   "pause": 0.6,
+   "speed": 1.0,
+   "say": "Et puis, personne ne fixe l'heure du rendez-vous. Personne ne choisit le lieu."
+  },
+  {
+   "id": "empty",
+   "text": "Le samedi arrive. Et ton agenda est vide.",
+   "pause": 0.8,
+   "speed": 0.95,
+   "say": "Le samedi arrive. Et ton agenda est vide."
+  },
+  {
+   "id": "truth",
+   "text": "Le problème, ce n'est pas les gens. C'est qu'un plan sans date, ce n'est pas un plan.",
+   "pause": 0.5,
+   "speed": 1.05
+  },
+  {
+   "id": "irly",
+   "text": "Sur IRLY, une activité a déjà une heure, un lieu, et un nombre de places.",
+   "pause": 0.3,
+   "speed": 1.12
+  },
+  {
+   "id": "join",
+   "text": "Tu appuies sur Rejoindre.",
+   "pause": 0.25,
+   "speed": 1.1
+  },
+  {
+   "id": "chat",
+   "text": "Elle s'ajoute à ton calendrier, et le chat s'ouvre avec ceux qui se sont inscrits.",
+   "pause": 0.35,
+   "speed": 1.12
+  },
+  {
+   "id": "when",
+   "text": "Demain soir. 18 h. JBR.",
+   "pause": 0.5,
+   "speed": 1.0,
+   "say": "Demain soir. Dix-huit heures. J B R."
+  },
+  {
+   "id": "moments",
+   "text": "Moins de messages. Et plus de moments.",
+   "pause": 0.4,
+   "speed": 0.92,
+   "say": "Moins de messages. Et plus de moments."
+  },
+  {
+   "id": "end",
+   "text": "IRLY. Gratuit sur iPhone.",
+   "pause": 0.9,
+   "speed": 1.0
+  }
+ ]
+}
