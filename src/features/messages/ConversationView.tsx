@@ -61,6 +61,7 @@ import { useQuotedOutside, useReactions, type ReactionChip, type ReactionsByMess
 import { ContextMenuArea, MessageMenu, ModerationSheet, PinSheet, PinnedBanner, QuoteInBubble, ReactionChips, ReplyBar, RoleBadge, quoteText, type PinnedLine } from '@/features/messages/ChatBits';
 import { pinMessage, pinUntil, rememberPeople, useChatPins, type Mentionable, type PinLength } from '@/features/messages/communitySpace';
 import { RichText } from '@/components/ui/RichText';
+import { MentionSuggestions, useMentionComposer } from '@/features/posts/Mentions';
 import { chatCommunity, openActivityFromMessage } from '@/features/messages/toActivity';
 
 /**
@@ -460,6 +461,8 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const canPin = Boolean(communityChat && rights?.can_moderate && pinsSupported);
   // The members' names: an @Name in a message opens their profile.
   const people = useMemo<Mentionable[]>(() => Object.entries(members).map(([uid, x]) => ({ id: uid, name: x.name })), [members]);
+  // Writing @ offers the chat's people (a community's members from the server): a pick writes « @Name ».
+  const mention = useMentionComposer({ text, setText, communityId: communityChat, local: people, me });
   useEffect(() => rememberPeople(people), [people]);
   const [toActivity, setToActivity] = useState(false);
   const turnIntoActivity = async (m: ThreadMessage) => {
@@ -604,13 +607,16 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
           ) : null}
         </ScrollView>
         {replyingTo ? <ReplyBar name={replyingTo.from === 'me' ? tx('You') : (replyingTo.name ?? tx('Member'))} text={quoteText({ text: replyingTo.text, photo: Boolean(replyingTo.media) })} onClose={() => setReplying(null)} /> : null}
+        <View style={{ paddingHorizontal: space.gutter }}>
+          <MentionSuggestions query={mention.query} suggestions={mention.suggestions} loading={mention.loading} onPick={mention.pick} />
+        </View>
         <Glass lifted level="thick" style={[styles.composer, { paddingBottom: keyboard ? 12 : Math.max(insets.bottom, 12) }]} intensity={60}>
           <PressableScale haptic="select" onPress={() => setAttach(true)} scaleTo={0.88} style={styles.attach} accessibilityLabel="Send a photo">
             <GlassLayer radius={21} level="thin" />
             <Icon name="image" size={19} color={t.c.text} />
           </PressableScale>
           <View style={styles.inputWrap}>
-            <GlassLayer radius={radius.pill} level="thin" />
+            <GlassLayer radius={23} level="thin" />
             <TextInput
               ref={input}
               value={text}
@@ -618,9 +624,13 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
                 setText(v);
                 if (v.trim()) thread.setTyping();
               }}
+              onSelectionChange={mention.onSelectionChange}
               placeholder={tx('Message')}
               placeholderTextColor={t.c.textTertiary}
-              style={{ flex: 1, color: t.c.text, fontFamily: font.medium, fontSize: 16, paddingVertical: 0 }}
+              style={[styles.composerInput, { color: t.c.text }]}
+              // Grows with the text (up to about six lines, then scrolls inside): a long message is read in full before it is sent.
+              // Phones only: on the web a multi-line box would turn Enter into a new line instead of Send.
+              multiline={Platform.OS !== 'web'}
               onSubmitEditing={send}
               returnKeyType="send"
               // Send from the keyboard keeps it open for the next message (blurOnSubmit: the web ignores submitBehavior).
@@ -1427,14 +1437,17 @@ function Thread({ id }: { id: string }) {
         {replying ? <ReplyBar name={nameOf(replying)} text={replying.text} onClose={() => setReplying(null)} /> : null}
         <Glass lifted level="thick" style={[styles.composer, { paddingBottom: keyboard ? 12 : Math.max(insets.bottom, 12) }]} intensity={60}>
           <View style={styles.inputWrap}>
-            <GlassLayer radius={radius.pill} level="thin" />
+            <GlassLayer radius={23} level="thin" />
             <TextInput
               ref={input}
               value={text}
               onChangeText={setText}
               placeholder={tx('Message')}
               placeholderTextColor={t.c.textTertiary}
-              style={{ flex: 1, color: t.c.text, fontFamily: font.medium, fontSize: 16, paddingVertical: 0 }}
+              style={[styles.composerInput, { color: t.c.text }]}
+              // Grows with the text (up to about six lines, then scrolls inside): a long message is read in full before it is sent.
+              // Phones only: on the web a multi-line box would turn Enter into a new line instead of Send.
+              multiline={Platform.OS !== 'web'}
               onSubmitEditing={send}
               returnKeyType="send"
               submitBehavior="submit"
@@ -1571,7 +1584,7 @@ const styles = StyleSheet.create({
   earlier: { alignSelf: 'center', height: 36, paddingHorizontal: 16, borderRadius: radius.pill, justifyContent: 'center', marginBottom: 8, overflow: 'hidden' },
   root: { flex: 1 },
   intro: { alignItems: 'center', gap: 6, marginBottom: space[6] },
-  attach: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
+  attach: { width: 42, height: 42, marginBottom: 2, borderRadius: 21, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
   previewPhoto: { width: 200, height: 240, borderRadius: radius.lg },
   memberRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
   rename: { flex: 1, height: 44, borderRadius: radius.md, borderWidth: StyleSheet.hairlineWidth * 2, paddingHorizontal: 12, fontFamily: font.medium, fontSize: 15 },
@@ -1585,8 +1598,9 @@ const styles = StyleSheet.create({
   bubble: { paddingHorizontal: 14, paddingVertical: 10, borderRadius: 20 },
   typing: { flexDirection: 'row', gap: 5, paddingVertical: 14, overflow: 'hidden' },
   dot: { width: 7, height: 7, borderRadius: 4 },
-  composer: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: space.gutter, paddingTop: 10 },
-  inputWrap: { flex: 1, height: 46, borderRadius: radius.pill, paddingHorizontal: 18, justifyContent: 'center', overflow: 'hidden' },
+  composer: { flexDirection: 'row', alignItems: 'flex-end', gap: 10, paddingHorizontal: space.gutter, paddingTop: 10 },
+  inputWrap: { flex: 1, minHeight: 46, borderRadius: 23, paddingHorizontal: 18, paddingVertical: 12, justifyContent: 'center', overflow: 'hidden' },
+  composerInput: { fontFamily: font.medium, fontSize: 16, lineHeight: 21, maxHeight: 128, paddingTop: 0, paddingBottom: 0, textAlignVertical: 'center' },
   send: { width: 46, height: 46, borderRadius: 23, alignItems: 'center', justifyContent: 'center' },
   header: { position: 'absolute', top: 0, left: 0, right: 0, paddingBottom: 8 },
   titleRow: { flexDirection: 'row', alignItems: 'center', gap: 6, maxWidth: '100%' },

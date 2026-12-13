@@ -31,7 +31,8 @@ export function useMentionComposer({ text, setText, communityId, local, me }: { 
   const at = Math.min(caret ?? text.length, text.length);
   const match = QUERY_RE.exec(text.slice(0, at));
   const enabled = Boolean(communityId) || Boolean(local?.length);
-  const query = enabled && match && picked.length < MAX_MENTIONS ? match[2] : null;
+  // Counted on the text: people picked for an earlier message (a chat) or removed from the text no longer count.
+  const query = enabled && match && mentionsIn(text, picked).length < MAX_MENTIONS ? match[2] : null;
 
   const [found, setFound] = useState<{ q: string; rows: Mentionable[] } | null>(null);
   useEffect(() => {
