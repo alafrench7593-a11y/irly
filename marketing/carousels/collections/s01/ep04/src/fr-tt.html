@@ -2,52 +2,68 @@
 @font-face{font-family:M;font-weight:500;src:url(../../../../assets/fonts/Manrope_500Medium.ttf)}
 @font-face{font-family:M;font-weight:700;src:url(../../../../assets/fonts/Manrope_700Bold.ttf)}
 @font-face{font-family:M;font-weight:800;src:url(../../../../assets/fonts/Manrope_800ExtraBold.ttf)}
+@font-face{font-family:S;font-style:normal;src:url(../../../../assets/fonts/InstrumentSerif-Regular.woff2)}
+@font-face{font-family:S;font-style:italic;src:url(../../../../assets/fonts/InstrumentSerif-Italic.woff2)}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:#777}
+html,body{background:#555}
 body{font-family:M,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;gap:40px;padding:40px;align-items:center}
-.s{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--fg)}
-.safe{position:absolute;top:210px;right:150px;bottom:470px;left:88px;display:flex;flex-direction:column}
-.meta{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:24px;letter-spacing:.14em;text-transform:uppercase;opacity:.82}
-.meta .n{letter-spacing:.06em}
-.grow{flex:1;display:flex;flex-direction:column;justify-content:center}
-.k{font-weight:800;font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:var(--ac);margin-bottom:34px}
-.t{font-weight:800;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
-.b{font-weight:500;font-size:46px;line-height:1.25;letter-spacing:-.01em;margin-top:44px;max-width:860px;text-wrap:pretty}
-.text .t{font-size:116px}
-.list .t{font-size:76px;margin-bottom:40px}
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0A0B0E;color:#F4F2EE}
+.safe{position:absolute;top:210px;right:150px;bottom:470px;left:88px;display:flex;flex-direction:column;z-index:2}
+.meta{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:rgba(244,242,238,.86)}
+.meta .n{letter-spacing:.12em}
+.grow{flex:1;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.top{flex:1;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}
+.k{font-weight:700;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac);margin-bottom:26px;display:flex;align-items:center;gap:18px}
+.k:before{content:'';width:56px;height:1.5px;background:var(--ac)}
+.t{font-family:S;font-weight:400;letter-spacing:-.012em;line-height:.98;text-wrap:balance}
+.t em,.quote .t{font-style:italic}
+.b{font-weight:500;font-size:38px;line-height:1.32;margin-top:30px;max-width:840px;color:rgba(244,242,238,.82);text-wrap:pretty}
+.ph{position:absolute;left:0;top:0;width:100%;height:1000px;object-fit:cover}
+.photo .scrim{position:absolute;left:0;top:0;width:100%;height:520px;background:linear-gradient(rgba(10,11,14,.62),rgba(10,11,14,0))}
+.photo .rule{position:absolute;left:0;top:1000px;width:100%;height:2px;background:var(--ac)}
+.photo .gap{height:820px;flex:none}
+.photo .t{font-size:100px}
+.photo.quote .t{font-size:96px}
+.by{margin-top:26px;font-weight:700;font-size:30px;letter-spacing:.02em;color:var(--ac)}
+.by:before{content:'\2014\00a0'}
+.plain .t{font-size:120px}
+.list .t{font-size:96px;margin-bottom:34px}
 .list ol{list-style:none}
-.list li{display:flex;gap:30px;align-items:baseline;padding:30px 0;border-top:3px solid var(--line);font-weight:700;font-size:46px;line-height:1.2;letter-spacing:-.015em}
-.list li span{font-weight:800;font-size:30px;color:var(--ac);min-width:52px;letter-spacing:.04em}
-.quote .t{font-size:104px;font-style:normal}
-.quote .by{margin-top:50px;font-weight:700;font-size:40px;color:var(--ac)}
-.quote .by:before{content:'\2014\00a0'}
-.hook .img{position:absolute;left:0;bottom:0;width:1080px;height:1350px;object-fit:cover}
-.hook .t{font-size:100px;line-height:1.0;max-width:900px;position:relative}
-.hook .t.box{background:#0E1116;color:#F2F1EC;padding:34px 40px 40px;display:inline-block;box-decoration-break:clone}
-.hook .meta{position:relative}
-.app .t{font-size:78px}
-.app .b{font-size:38px;margin-top:22px}
-.app .phone{position:absolute;left:50%;transform:translateX(-50%);top:820px;width:560px;border-radius:64px;border:12px solid #0E1116;background:#0E1116;box-shadow:0 30px 80px rgba(0,0,0,.28);overflow:hidden}
-.app .phone img{display:block;width:100%;border-radius:52px}
-.tags{display:flex;gap:14px;margin-top:28px}
-.tag{font-weight:800;font-size:22px;letter-spacing:.12em;text-transform:uppercase;padding:10px 16px;border-radius:999px;border:2.5px solid currentColor}
-.tag.fill{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.logo{width:88px;height:88px;border-radius:22px;display:block}
-.inapp{display:flex;align-items:center;gap:18px;margin-bottom:30px;font-weight:800;font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:var(--ac)}
-.inapp .logo{width:64px;height:64px;border-radius:16px}
-.cta .logo{width:200px;height:200px;border-radius:46px;margin-bottom:60px}
-.cta .t{font-size:104px}
-.cta .sub{margin-top:56px;font-weight:800;font-size:40px}
-.cta .sub2{margin-top:14px;font-weight:500;font-size:34px;opacity:.85}
+.list li{display:flex;gap:28px;align-items:baseline;padding:28px 0;border-top:1.5px solid rgba(244,242,238,.2);font-weight:500;font-size:42px;line-height:1.22}
+.list li span{font-family:S;font-style:italic;font-size:48px;color:var(--ac);min-width:54px}
+.hook .img{position:absolute;left:0;width:1080px;height:1350px;object-fit:cover;top:470px;-webkit-mask-image:linear-gradient(transparent,#000 240px,#000 1150px,transparent);}
+.hook .blur{position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);object-fit:cover;filter:blur(38px) brightness(.62);display:block}
+.hook .scrim{position:absolute;left:0;top:0;width:100%;height:900px;background:linear-gradient(rgba(10,11,14,.72),rgba(10,11,14,.35) 55%,rgba(10,11,14,0))}
+.hook .t{font-size:112px;line-height:.96;max-width:880px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hook .gap{height:40px;flex:none}
+.app .t{font-size:84px}
+.app .b{font-size:34px;margin-top:18px}
+.app .phone{position:absolute;left:50%;transform:translateX(-50%);top:840px;width:560px;border-radius:64px;border:10px solid #23262d;background:#000;box-shadow:0 0 0 1.5px rgba(244,242,238,.25);overflow:hidden;z-index:1}
+.app .phone img{display:block;width:100%;border-radius:54px}
+.tags{display:flex;gap:12px;margin-top:24px}
+.tag{font-weight:700;font-size:19px;letter-spacing:.2em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(244,242,238,.5);color:rgba(244,242,238,.85)}
+.tag.fill{background:var(--ac);border-color:var(--ac);color:#0A0B0E}
+.inapp{display:flex;align-items:center;gap:16px;margin-bottom:26px;font-weight:700;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac)}
+.inapp img{width:58px;height:58px;border-radius:14px}
+.cta .bgp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta .dim{position:absolute;inset:0;background:rgba(10,11,14,.58)}
+.cta .grow{justify-content:flex-end}
+.cta .logo{width:150px;height:150px;border-radius:34px;margin-bottom:48px;box-shadow:0 0 0 1.5px rgba(244,242,238,.3)}
+.cta .t{font-size:116px}
+.cta .sub{margin-top:40px;font-weight:700;font-size:26px;letter-spacing:.24em;text-transform:uppercase;color:var(--ac)}
+.cta .sub2{margin-top:14px;font-weight:500;font-size:32px;color:rgba(244,242,238,.85)}
 </style></head><body>
-<section class="s hook" style="--bg:#0e1116;--fg:#F2F1EC">
-<img class="img" src="../../../../assets/illus/ep04.png" alt="" style="bottom:0px">
-<div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">1/7 →</span></div><div style="height:44px"></div><h1 class="t fit" >Depuis que t’es à Dubaï, tu veux absolument entreprendre.</h1></div></section>
-<section class="s list" style="--bg:#F2F1EC;--fg:#0E1116;--ac:#2F5378;--line:rgba(14,17,22,.16)"><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">2/7</span></div><div class="grow"><h2 class="t fit">Le starter pack</h2><ol class="fit"><li><span>01</span>Une licence free zone. En projet.</li><li><span>02</span>Trois podcasts business par jour.</li><li><span>03</span>Un nom de marque, zéro client.</li><li><span>04</span>Personne à qui en parler.</li></ol></div></div></section>
-<section class="s text" style="--bg:#5B7FA6;--fg:#0E1116;--ac:#F2F1EC;--line:rgba(14,17,22,.22)"><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">3/7</span></div><div class="grow"><h2 class="t fit">Entreprendre seul, c’est surtout être seul.</h2><p class="b fit">Une idée avance plus vite quand tu en parles à quelqu’un qui comprend.</p></div></div></section>
-<section class="s quote" style="--bg:#0E1116;--fg:#F2F1EC;--ac:#9DBBDD;--line:rgba(242,241,236,.18)"><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">4/7</span></div><div class="grow"><h2 class="t fit">« Je vais networker au prochain event. »</h2><div class="by fit">Une pile de cartes de visite plus tard…</div></div></div></section>
-<section class="s text" style="--bg:#F2F1EC;--fg:#0E1116;--ac:#2F5378;--line:rgba(14,17,22,.16)"><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">5/7</span></div><div class="grow"><div class="k fit">Mieux qu’un event</div><h2 class="t fit">Un café. Quelques fondateurs. Une vraie conversation.</h2></div></div></section>
-<section class="s app" style="--bg:#0E1116;--fg:#F2F1EC;--ac:#9DBBDD;--line:rgba(242,241,236,.18)"><div class="phone"><img src="../../../../assets/app/network.png" alt=""></div>
-<div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">6/7</span></div><div style="height:40px"></div><div class="inapp fit"><img class="logo" src="../../../../assets/logo-512.png" alt="IRLY">Dans IRLY</div><h2 class="t fit">IRLY Network : fondateurs, freelances, investisseurs.</h2><p class="b fit">Un profil pro et des rencontres business, en vrai.</p><div class="tags fit"><span class="tag fill">Démonstration</span><span class="tag">Capture réelle de l’app</span></div></div></section>
-<section class="s cta" style="--bg:#5B7FA6;--fg:#0E1116;--ac:#F2F1EC;--line:rgba(14,17,22,.22)"><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">7/7</span></div><div class="grow"><img class="logo" src="../../../../assets/logo-512.png" alt="IRLY"><h2 class="t fit">Ton futur associé boit peut-être son café à côté.</h2><div class="sub fit">IRLY · Gratuit sur iPhone</div><div class="sub2 fit">getirly.com · Pas une appli de rencontre.</div></div></div></section>
-</body></html>
+<section class="s hook" style="--ac:#9DBBDD"><img class="blur" src="../../../../assets/lux/ep04.png" alt=""><img class="img" src="../../../../assets/lux/ep04.png" alt=""><div class="scrim"></div><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">1/7 →</span></div><div class="gap"></div><h1 class="t fit">Depuis que t’es à Dubaï, tu veux absolument entreprendre.</h1></div></section>
+<section class="s list" style="--ac:#9DBBDD"><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">2/7</span></div><div class="grow"><h2 class="t fit">Le starter pack</h2><ol class="fit"><li><span>1</span>Une licence free zone. En projet.</li><li><span>2</span>Trois podcasts business par jour.</li><li><span>3</span>Un nom de marque, zéro client.</li><li><span>4</span>Personne à qui en parler.</li></ol></div></div></section>
+<section class="s photo text" style="--ac:#9DBBDD"><img class="ph" src="../../../../assets/photos/networkingGirl.jpg" alt=""><div class="scrim"></div><div class="rule"></div><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">3/7</span></div><div class="gap"></div><div class="top"><h2 class="t fit">Entreprendre seul, c’est surtout être seul.</h2><p class="b fit">Une idée avance plus vite quand tu en parles à quelqu’un qui comprend.</p></div></div></section>
+<section class="s photo quote" style="--ac:#9DBBDD"><img class="ph" src="../../../../assets/photos/restaurantGirl.jpg" alt=""><div class="scrim"></div><div class="rule"></div><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">4/7</span></div><div class="gap"></div><div class="top"><h2 class="t fit">« Je vais networker au prochain event. »</h2><div class="by fit">Une pile de cartes de visite plus tard…</div></div></div></section>
+<section class="s photo text" style="--ac:#9DBBDD"><img class="ph" src="../../../../assets/photos/dinnerView.jpg" alt=""><div class="scrim"></div><div class="rule"></div><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">5/7</span></div><div class="gap"></div><div class="top"><div class="k fit">Mieux qu’un event</div><h2 class="t fit">Un café. Quelques fondateurs. Une vraie conversation.</h2></div></div></section>
+<section class="s app" style="--ac:#9DBBDD"><div class="phone"><img src="../../../../assets/app/network.png" alt=""></div><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">6/7</span></div><div style="height:36px;flex:none"></div><div class="top" style="flex:none"><div class="inapp fit"><img src="../../../../assets/logo-512.png" alt="IRLY">Dans IRLY</div><h2 class="t fit">IRLY Network : fondateurs, freelances, investisseurs.</h2><p class="b fit">Un profil pro et des rencontres business, en vrai.</p><div class="tags fit"><span class="tag fill">Démonstration</span><span class="tag">Capture réelle de l’app</span></div></div></div></section>
+<section class="s cta" style="--ac:#9DBBDD"><img class="bgp" src="../../../../assets/photos/burjNight.jpg" alt=""><div class="dim"></div><div class="safe"><div class="meta fit"><span>Dubaï, sans filtre · 04</span><span class="n">7/7</span></div><div class="grow"><img class="logo" src="../../../../assets/logo-512.png" alt="IRLY"><h2 class="t fit">Ton futur associé boit peut-être son café à côté.</h2><div class="sub fit">IRLY · Gratuit sur iPhone</div><div class="sub2 fit">getirly.com · Pas une appli de rencontre.</div></div></div></section>
+<script>
+document.fonts.ready.then(()=>{document.querySelectorAll('section.s').forEach(sec=>{
+const box=sec.querySelector('.grow,.top');const t=sec.querySelector('.t');if(!box||!t)return;
+let fs=parseFloat(getComputedStyle(t).fontSize);let n=0;
+while(box.scrollHeight>box.clientHeight+1&&fs>56&&n<40){fs-=4;t.style.fontSize=fs+'px';n++}
+});document.body.dataset.fit='1'})
+</script></body></html>

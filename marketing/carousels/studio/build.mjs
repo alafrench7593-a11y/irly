@@ -10,6 +10,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { createRequire } from 'node:module'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { luxCss, luxSlide, fitScript } from './lux.mjs'
 
 const require = createRequire(import.meta.url)
 const here = path.dirname(fileURLToPath(import.meta.url))
@@ -25,6 +26,8 @@ const fmtArg = opt('--fmt', 'all')
 const only = opt('--only', '')
 const wantPng = args.includes('--png')
 const wantStory = args.includes('--storyboard')
+// Style : lux (défaut, photo et serif) ou flat (illustrations sur fonds pleins).
+const style = opt('--style', 'lux')
 
 const FORMATS = {
   ig: { w: 1080, h: 1350, safe: { t: 96, r: 88, b: 96, l: 88 } },
@@ -176,10 +179,11 @@ for (const c of list) {
     fmtNow = f
     const dir = path.join(colDir, c.id, 'src')
     fs.mkdirSync(dir, { recursive: true })
-    const file = path.join(dir, `${lang}-${f}.html`)
-    const html = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>IRLY ${c.id} ${lang} ${f}</title><style>${css(F)}</style></head><body>
-${c.slides.map((s, i) => slideHtml(c, s, i, c.slides.length)).join('\n')}
-</body></html>`
+    const file = path.join(dir, `${lang}-${f}${style === 'flat' ? '-flat' : ''}.html`)
+    const lux = style === 'lux'
+    const html = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>IRLY ${c.id} ${lang} ${f}</title><style>${lux ? luxCss(F) : css(F)}</style></head><body>
+${c.slides.map((s, i) => (lux ? luxSlide(c, s, i, c.slides.length, ui, mod.series) : slideHtml(c, s, i, c.slides.length))).join('\n')}
+${lux ? fitScript : ''}</body></html>`
     fs.writeFileSync(file, html)
     written.push({ c, f, file })
   }
@@ -188,13 +192,14 @@ ${c.slides.map((s, i) => slideHtml(c, s, i, c.slides.length)).join('\n')}
 // Rendu et contrôles dans le navigateur : débordements hors zone sûre.
 const { chromium } = require('playwright')
 const browser = await chromium.launch()
-const storyDir = path.join(root, 'storyboard', collection)
+const storyDir = path.join(root, 'storyboard', collection + (style === 'flat' ? '-flat' : ''))
 for (const { c, f, file } of written) {
   const F = FORMATS[f]
   const page = await browser.newPage({ viewport: { width: F.w + 80, height: F.h + 80 }, deviceScaleFactor: 1 })
   await page.goto(pathToFileURL(file).href)
   await page.evaluate(() => document.fonts.ready)
   await page.waitForLoadState('networkidle')
+  if (style === 'lux') await page.waitForFunction(() => document.body.dataset.fit === '1')
   const issues = await page.evaluate(() => {
     const out = []
     document.querySelectorAll('section.s').forEach((sec, i) => {
@@ -218,7 +223,7 @@ for (const { c, f, file } of written) {
     for (let i = 0; i < secs.length; i++) {
       const n = String(i + 1).padStart(2, '0')
       if (wantPng) {
-        const d = path.join(colDir, c.id, 'png', `${lang}-${f}`)
+        const d = path.join(colDir, c.id, 'png', `${lang}-${f}${style === 'flat' ? '-flat' : ''}`)
         fs.mkdirSync(d, { recursive: true })
         await secs[i].screenshot({ path: path.join(d, `${n}.png`) })
       }
