@@ -1,0 +1,61 @@
+{
+  "collection": "s01",
+  "reseau": "instagram",
+  "rythme": "3 par jour, heure de Dubaï",
+  "creneaux": ["08:30", "13:00", "20:00"],
+  "fuseau": "Asia/Dubai",
+  "ia": "Couvertures générées par IA : déclarer isAiGenerated sur chaque post.",
+  "ordre": ["ep01", "ep02", "ep03", "ep07", "ep10", "ep08", "ep04", "ep05", "ep06", "ep09"],
+  "posts": {
+    "ep01": {
+      "legende": "Dubaï était ton rêve. Personne ne t'avait parlé des vendredis soir sans personne à appeler.\n\nLe problème n'est presque jamais le manque d'amis. C'est le manque de plans : une date, un lieu, des gens qui viennent pour la même chose.\n\nEnregistre ce post pour le prochain vendredi où tu hésites à sortir.\n\nIRLY, gratuit sur iPhone. Pas une appli de rencontre.",
+      "hashtags": "#dubai #dubaiexpat #expatdubai #francaisadubai #vieadubai",
+      "commentaire": "Toi aussi, ton premier vrai fou rire à Dubaï a mis du temps à venir ? Raconte."
+    },
+    "ep02": {
+      "legende": "15 groupes WhatsApp. Un appart à louer, un iPhone à vendre, et un « quelqu'un pour un brunch ? » resté sans réponse.\n\nUn groupe sans date ni lieu, c'est une salle d'attente. Un plan, c'est une date, un lieu et des gens. Le chat vient après.\n\nTag la personne qui a lancé le dernier « faudrait qu'on se fasse un truc ».\n\nIRLY, gratuit sur iPhone.",
+      "hashtags": "#dubai #dubaiexpat #whatsapp #francaisadubai #sortiradubai",
+      "commentaire": "Combien de groupes en sourdine chez toi ? Sois honnête."
+    },
+    "ep03": {
+      "legende": "Six mois à Dubaï, des collègues sympas, mais pas encore de copines à appeler quand ça ne va pas.\n\nIRLY Girl, c'est un espace entre femmes dans l'app IRLY : vérification par selfie, pas de dating. Brunch, pilates, beach day.\n\nEnvoie ce post à celle avec qui tu veux bruncher ce week-end.",
+      "hashtags": "#dubaigirls #girlsindubai #expatwomen #francaisesadubai #dubailife",
+      "commentaire": "Ta sortie entre filles idéale à Dubaï, c'est quoi ? Brunch, plage ou padel ?"
+    },
+    "ep04": {
+      "legende": "Une licence free zone en projet, trois podcasts par jour, un nom de marque… et personne à qui en parler.\n\nEntreprendre seul, c'est surtout être seul. Une idée avance plus vite autour d'un café avec des gens qui comprennent.\n\nSur IRLY Network : fondateurs, freelances, investisseurs. Des rencontres business, en vrai.",
+      "hashtags": "#dubaientrepreneur #entrepreneurdubai #dubaibusiness #freelancedubai #startupdubai",
+      "commentaire": "Ton projet à Dubaï en une phrase ? Quelqu'un ici cherche peut-être la même chose."
+    },
+    "ep05": {
+      "legende": "À Dubaï, tout le monde veut ton contact. Beaucoup moins veulent te connaître.\n\nUn contact n'est pas une relation. Une relation, c'est quelqu'un que tu revois sans rien lui vendre.\n\nMoins de cartes, plus de cafés.\n\nIRLY, gratuit sur iPhone.",
+      "hashtags": "#networkingdubai #dubaibusiness #dubaiexpat #reseaupro #dubailife",
+      "commentaire": "La phrase de networking que tu ne veux plus jamais entendre ?"
+    },
+    "ep06": {
+      "legende": "Nouveau pays, même semaine : bureau, salle, livraison, série.\n\nDubaï a le désert, la mer, les rooftops. Un nouveau plan par semaine suffit pour en voir enfin quelque chose.\n\nRien ne te tente ? Propose ton propre plan sur IRLY, en quatre étapes.",
+      "hashtags": "#dubai #dubaiexpat #weekendadubai #sortiradubai #vieadubai",
+      "commentaire": "Le plan que tu repousses depuis ton arrivée ? Écris-le ici, c'est un engagement."
+    },
+    "ep07": {
+      "legende": "Une raquette de padel achetée avec motivation. Trois mois plus tard, toujours sous plastique.\n\nLe problème n'est pas la motivation : au padel, il faut être quatre. Rejoindre une partie déjà organisée règle le problème.\n\nPadel, foot, running, volley sur IRLY.",
+      "hashtags": "#padeldubai #padel #dubaisport #dubaiexpat #runningdubai",
+      "commentaire": "Ton niveau de padel, honnêtement : débutant, intermédiaire ou « je regarde des vidéos » ?"
+    },
+    "ep08": {
+      "legende": "Abonnement « club social », brunch networking hors de prix… Rencontrer des copines ne devrait pas être un luxe.\n\nIRLY Girl est gratuite. Quand un plan est payant, le prix est affiché avant de rejoindre.\n\nEnvoie ça à ta future copine de beach day.",
+      "hashtags": "#dubaigirls #girlsindubai #expatwomen #dubaifriends #francaisesadubai",
+      "commentaire": "La pire « offre » que tu as vue pour te faire des amies à Dubaï ?"
+    },
+    "ep09": {
+      "legende": "Semaine 1 : l'euphorie. Semaine 3 : ton premier week-end seul.\n\nLe plus dur arrive quand l'admin est finie. Le conseil qu'on aurait aimé avoir : faire un plan avec des inconnus dès la première semaine.\n\nEnregistre ce post pour quelqu'un qui arrive bientôt à Dubaï.",
+      "hashtags": "#nouveauadubai #expatdubai #demenageradubai #francaisadubai #dubaiexpat",
+      "commentaire": "Ce que tu dirais à toi-même le jour de ton arrivée à Dubaï ?"
+    },
+    "ep10": {
+      "legende": "Tes stories ont l'air d'une vie sociale. Ton frigo connaît la vérité.\n\nMoins de likes, plus de « t'es où ? ». Tu rejoins un plan, le chat s'ouvre, et ce soir tu as quelqu'un avec qui manger.\n\nIRLY, gratuit sur iPhone.",
+      "hashtags": "#dubai #dubaiexpat #dubailife #realtalk #sortiradubai",
+      "commentaire": "Dernière fois que tu as dîné avec quelqu'un sans le filmer ?"
+    }
+  }
+}
