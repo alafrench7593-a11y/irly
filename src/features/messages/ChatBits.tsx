@@ -136,10 +136,13 @@ export function MessageMenu({
   reactions,
   picked,
   onReact,
+  onGone,
   children,
 }: {
   visible: boolean;
   onClose: () => void;
+  /** The menu is fully gone: the next sheet (pin, report, moderation) opens then. */
+  onGone?: () => void;
   subtitle?: string;
   /** The message itself, a line, so the member sees what the menu is about. */
   preview?: string;
@@ -152,7 +155,7 @@ export function MessageMenu({
   const t = useTheme();
   const reduced = useReducedMotion();
   return (
-    <Sheet visible={visible} onClose={onClose} title="Message" subtitle={subtitle}>
+    <Sheet visible={visible} onClose={onClose} onGone={onGone} title="Message" subtitle={subtitle}>
       <View style={{ paddingHorizontal: space.gutter, gap: 10 }}>
         {preview ? (
           <Text variant="bodyS" tone="secondary" numberOfLines={2} raw style={{ marginBottom: 2 }}>
