@@ -35,6 +35,11 @@ type Props = {
   maxHeight?: number;
   /** Wraps the children in a scroll view, for forms: the field and its button stay reachable when the keyboard shrinks the sheet. */
   scroll?: boolean;
+  /**
+   * Told once the sheet is fully gone (its Modal unmounted). A sheet opened from this one's button
+   * opens here: two Modals on screen at once (one leaving, one arriving) could leave the app frozen on iOS.
+   */
+  onGone?: () => void;
 };
 
 /**
@@ -81,7 +86,7 @@ export function SheetScrollView({ children, ...props }: ScrollViewProps & { chil
  * is cut short: an invisible Modal left on screen takes every touch of the
  * app (the screen looked frozen).
  */
-export const Sheet = memo(function Sheet({ visible, onClose, title, subtitle, children, maxHeight = 0.88, scroll = false }: Props) {
+export const Sheet = memo(function Sheet({ visible, onClose, title, subtitle, children, maxHeight = 0.88, scroll = false, onGone }: Props) {
   const t = useTheme();
   const insets = useSafeAreaInsets();
   const { height: screenH } = useWindowDimensions();
@@ -109,9 +114,11 @@ export const Sheet = memo(function Sheet({ visible, onClose, title, subtitle, ch
   const run = useRef(0);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const onCloseRef = useRef(onClose);
+  const onGoneRef = useRef(onGone);
   useEffect(() => {
     onCloseRef.current = onClose;
-  }, [onClose]);
+    onGoneRef.current = onGone;
+  }, [onClose, onGone]);
   const clearTimer = useCallback(() => {
     if (timer.current) clearTimeout(timer.current);
     timer.current = null;
@@ -125,6 +132,7 @@ export const Sheet = memo(function Sheet({ visible, onClose, title, subtitle, ch
     clearTimer();
     setMounted(false);
     if (tell) onCloseRef.current();
+    onGoneRef.current?.();
   }, [clearTimer]);
 
   /** Slides the sheet out, then ends the run, whether or not the animation completes. */

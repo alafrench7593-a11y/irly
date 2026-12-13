@@ -441,6 +441,8 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
     [pins, me, members],
   );
   const [pinning, setPinning] = useState<ThreadMessage | null>(null);
+  // The sheet a menu button opens, once the menu is gone (never two sheets on screen at once).
+  const afterMenu = useRef<(() => void) | null>(null);
   const [pinBusy, setPinBusy] = useState<PinLength | 'off' | null>(null);
   const setPin = async (m: ThreadMessage, length: PinLength | 'off') => {
     if (pinBusy) return;
@@ -787,6 +789,11 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
       <MessageMenu
         visible={msgMenu !== null}
         onClose={() => setMsgMenu(null)}
+        onGone={() => {
+          const open = afterMenu.current;
+          afterMenu.current = null;
+          open?.();
+        }}
         subtitle={menuMine ? tx('Your message') : msgMenu?.name}
         preview={msgMenu ? quoteText({ text: msgMenu.text, photo: Boolean(msgMenu.media) }) : undefined}
         reactions={menuSettled}
@@ -824,8 +831,8 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
               full
               onPress={() => {
                 const m = msgMenu;
+                afterMenu.current = () => setPinning(m);
                 setMsgMenu(null);
-                setPinning(m);
               }}
             />
           )
@@ -864,8 +871,8 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
                 full
                 onPress={() => {
                   const m = msgMenu;
+                  afterMenu.current = () => setModerating(m);
                   setMsgMenu(null);
-                  setModerating(m);
                 }}
               />
             ) : null}
@@ -876,9 +883,11 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
               full
               onPress={() => {
                 const m = msgMenu;
+                afterMenu.current = () => {
+                  setReportName(m.name);
+                  setReporting({ kind: 'message', id: m.id, userId: m.senderId });
+                };
                 setMsgMenu(null);
-                setReportName(m.name);
-                setReporting({ kind: 'message', id: m.id, userId: m.senderId });
               }}
             />
           </>
