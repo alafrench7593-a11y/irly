@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
-import type { ReactNode } from 'react';
+import { useCallback, useRef, type ReactNode } from 'react';
 import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from 'react-native';
 import Animated, { useAnimatedStyle, withSpring } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -13,6 +13,7 @@ import { CITIES } from '@/data/destinations';
 import type { PhotoKey } from '@/data/photos';
 import { enter } from '@/motion/enter';
 import { useKeyboardHeight } from '@/motion/keyboard';
+import { useCaretInView } from '@/motion/useCaretInView';
 import { spring } from '@/motion/tokens';
 import { useCityId } from '@/state/store';
 import { space } from '@/theme/tokens';
@@ -47,6 +48,13 @@ export function StepShell({ step, total, overline, title, subtitle, cta, canCont
   const router = useRouter();
   const insets = useSafeAreaInsets();
   const keyboard = useKeyboardHeight();
+  const scroller = useRef<ScrollView>(null);
+  const scrolled = useRef(0);
+  // The field being typed in (bio, first name) stays above the keyboard and the Continue button.
+  const caret = useCaretInView(
+    scroller,
+    useCallback(() => scrolled.current, []),
+  );
   const city = CITIES[useCityId()];
   const key = city.destinationId === 'emirates' ? (photo ?? STEP_PHOTOS[step % STEP_PHOTOS.length]) : city.photo;
   return (
@@ -66,7 +74,19 @@ export function StepShell({ step, total, overline, title, subtitle, cta, canCont
           </View>
           <View style={{ width: 40 }} />
         </View>
-        <ScrollView contentContainerStyle={{ paddingBottom: space[8] + space[5] }} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
+        <ScrollView
+          ref={scroller}
+          onScroll={(e) => {
+            scrolled.current = e.nativeEvent.contentOffset.y;
+          }}
+          scrollEventThrottle={32}
+          onContentSizeChange={caret.onContentSizeChange}
+          onTouchStart={caret.onTouchStart}
+          onTouchEnd={caret.onTouchEnd}
+          contentContainerStyle={{ paddingBottom: space[8] + space[5] }}
+          keyboardShouldPersistTaps="handled"
+          showsVerticalScrollIndicator={false}
+        >
           <Animated.View entering={enter.rise(0, 60)} style={styles.head}>
             <Text variant="overline" color="rgba(255,255,255,0.7)">
               {overline}

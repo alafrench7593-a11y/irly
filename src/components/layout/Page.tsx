@@ -1,12 +1,13 @@
-import type { ReactNode } from 'react';
+import { useCallback, type ReactNode } from 'react';
 import { KeyboardAvoidingView, Platform, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
-import Animated, { useAnimatedScrollHandler, useSharedValue, type AnimatedRef } from 'react-native-reanimated';
+import Animated, { useAnimatedRef, useAnimatedScrollHandler, useSharedValue, type AnimatedRef } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { scheduleOnRN } from 'react-native-worklets';
 import { PageHeader } from '@/components/navigation/Headers';
 import { Text } from '@/components/ui/Text';
 import { Ambient } from '@/components/visual/Ambient';
 import { enter } from '@/motion/enter';
+import { useCaretInView } from '@/motion/useCaretInView';
 import { layout, space } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
 
@@ -36,6 +37,13 @@ export function Page({ title, overline, subtitle, right, children, overlay, cont
   const insets = useSafeAreaInsets();
   const scrollY = useSharedValue(0);
   const told = useSharedValue(0);
+  const ownRef = useAnimatedRef<Animated.ScrollView>();
+  const ref = scrollRef ?? ownRef;
+  // The field being typed in stays above the keyboard, even as a long text grows.
+  const caret = useCaretInView(
+    ref,
+    useCallback(() => scrollY.get(), [scrollY]),
+  );
   const onScroll = useAnimatedScrollHandler({
     onScroll: (e) => {
       scrollY.set(e.contentOffset.y);
@@ -54,8 +62,11 @@ export function Page({ title, overline, subtitle, right, children, overlay, cont
       {/* Forms on pages (sign-in, profile, create) stay above the keyboard. */}
       <KeyboardAvoidingView style={styles.flex} behavior={Platform.OS === 'web' ? undefined : 'padding'}>
         <Animated.ScrollView
-          ref={scrollRef}
+          ref={ref}
           onScroll={onScroll}
+          onContentSizeChange={caret.onContentSizeChange}
+          onTouchStart={caret.onTouchStart}
+          onTouchEnd={caret.onTouchEnd}
           scrollEventThrottle={16}
           showsVerticalScrollIndicator={false}
           keyboardShouldPersistTaps="handled"

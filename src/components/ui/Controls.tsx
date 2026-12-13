@@ -554,7 +554,8 @@ const styles = StyleSheet.create({
     borderWidth: StyleSheet.hairlineWidth * 2,
   },
   fieldMulti: { height: 'auto', minHeight: 52, alignItems: 'flex-start', paddingVertical: 14 },
-  mixteMulti: { minHeight: 92, maxHeight: 220, textAlignVertical: 'top' },
+  // No height cap: the whole text stays visible while it is written (the page scrolls, not the field).
+  mixteMulti: { minHeight: 92, textAlignVertical: 'top' },
   girlShell: { borderRadius: radius.md },
   girlRing: { position: 'absolute', top: -4, left: -4, right: -4, bottom: -4, borderRadius: radius.md + 4, borderWidth: 3 },
   girlField: {
