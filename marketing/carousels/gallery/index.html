@@ -1,0 +1,103 @@
+<title>IRLY carrousels S01</title>
+<meta name="claude:search" content="Galerie de storyboards pour dix carrousels Instagram et TikTok de l'application IRLY à Dubaï. On fait défiler chaque carrousel slide par slide et on bascule entre le format Instagram 4:5 et TikTok 9:16. Planche de validation façon studio créatif, fonds pleins noir, blanc, bleu acier et rose.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a creative studio's review board
+   IDEA a contact sheet on the studio wall, one strip per carousel
+   PICTURE the slides themselves, large, in a sideways strip
+   COLOUR ink ground, paper text, steel blue lead, pink only for IRLY Girl
+   TYPE Manrope 800 + Manrope 500
+   LAYOUT title and format switch on top, then one full-width strip per carousel */
+:root{color-scheme:light dark;--bg:light-dark(#F2F1EC,#0E1116);--ink:light-dark(#0E1116,#F2F1EC);--mut:light-dark(#4a5260,#a9b0bb);--steel:light-dark(#2F5378,#9DBBDD);--pink:light-dark(#A11D48,#F4B6C9);--line:light-dark(rgba(14,17,22,.14),rgba(242,241,236,.14));--card:light-dark(#fff,#161a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.03em;margin:0;font-weight:800}
+.lede{margin:12px 0 0;color:var(--mut);max-width:62ch}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px}
+.seg button{font:700 15px Manrope,sans-serif;border:0;background:none;color:var(--ink);padding:10px 18px;border-radius:999px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.car{border-bottom:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between;margin-bottom:18px}
+.head h2{margin:0;font-size:28px;letter-spacing:-.02em;font-weight:800}
+.head h2 span{color:var(--steel);margin-right:12px}
+.girl .head h2 span{color:var(--pink)}
+.hook{margin:6px 0 0;color:var(--mut);font-size:17px}
+.nav{display:flex;gap:8px}
+.nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:none;color:var(--ink);font:800 18px Manrope,sans-serif;cursor:pointer}
+.nav button:hover{background:var(--ink);color:var(--bg)}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.strip figure{margin:0;flex:0 0 auto;scroll-snap-align:start}
+.strip img{display:block;height:min(62vh,520px);width:auto;border-radius:6px;background:var(--card)}
+.tt .strip img{height:min(70vh,600px)}
+figcaption{margin-top:8px;font-size:13px;color:var(--mut);font-weight:700}
+.note{font-size:14px;color:var(--mut)}
+</style>
+
+<header class="band">
+  <div>
+    <h1>Collection 01 · Dubaï, sans filtre</h1>
+    <p class="lede">10 carrousels de 7 slides en français. Ce sont les storyboards à valider avant l'export PNG et la version anglaise. Les captures d'app sont réelles, avec des données de démonstration signalées sur la slide.</p>
+  </div>
+  <div class="seg" role="group" aria-label="Format">
+    <button id="f-ig" aria-pressed="true">Instagram 4:5</button>
+    <button id="f-tt" aria-pressed="false">TikTok 9:16</button>
+  </div>
+</header>
+
+<main id="list"></main>
+<p class="band note">Vignettes réduites pour la galerie. Les rendus réels font 1080×1350 et 1080×1920.</p>
+
+<script>
+{
+  const roles = ['Accroche', 'Identification', 'Amplification', 'Objection / humour', 'Le déclic', 'Démo IRLY', 'Appel à l’action']
+  const C = [
+    ['ep01', 'La solitude à Dubaï', 'Dubaï était ton rêve. La solitude ne faisait pas partie du plan.'],
+    ['ep02', 'Les groupes WhatsApp', '15 groupes WhatsApp. Toujours personne avec qui sortir.'],
+    ['ep03', 'IRLY Girl', 'T’es à Dubaï depuis 6 mois et t’as toujours pas de copines ?', 1],
+    ['ep04', 'Le syndrome de l’entrepreneur', 'Depuis que t’es à Dubaï, tu veux absolument entreprendre.'],
+    ['ep05', 'Le networking intéressé', 'À Dubaï, tout le monde veut ton contact. Mais qui veut vraiment te connaître ?'],
+    ['ep06', 'La routine', 'T’as changé de pays, mais pas de routine.'],
+    ['ep07', 'Le sport', 'T’as acheté une raquette de padel. Elle prend la poussière depuis 3 mois.'],
+    ['ep08', 'Les sorties entre filles', 'Pourquoi je devrais payer juste pour rencontrer des copines ?', 1],
+    ['ep09', 'Les nouveaux expatriés', 'Les 30 premiers jours à Dubaï dont personne ne parle.'],
+    ['ep10', 'Les réseaux sociaux', '2 000 abonnés. Personne avec qui manger ce soir.'],
+  ]
+  const list = document.getElementById('list')
+  let fmt = 'ig'
+  const render = () => {
+    document.body.className = fmt
+    list.innerHTML = C.map(([id, name, hook, girl]) => `<section class="band car${girl ? ' girl' : ''}">
+<div class="head"><div><h2><span>${id.slice(2)}</span>${name}</h2><p class="hook">${hook}</p></div>
+<div class="nav"><button data-d="-1" aria-label="Slide précédente">←</button><button data-d="1" aria-label="Slide suivante">→</button></div></div>
+<div class="strip" tabindex="0">${roles.map((r, i) => `<figure><img loading="lazy" src="img/${id}-fr-${fmt}-0${i + 1}.jpg" alt="${name}, slide ${i + 1}"><figcaption>${i + 1} · ${r}</figcaption></figure>`).join('')}</div></section>`).join('')
+  }
+  const step = (strip, d) => {
+    const figs = [...strip.children]
+    const x = strip.scrollLeft
+    const cur = figs.findIndex((f) => f.offsetLeft - strip.offsetLeft >= x - 4)
+    const t = figs[Math.max(0, Math.min(figs.length - 1, (cur < 0 ? 0 : cur) + d))]
+    strip.scrollTo({ left: t.offsetLeft - strip.offsetLeft, behavior: 'smooth' })
+  }
+  list.addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-d]')
+    if (b) step(b.closest('.car').querySelector('.strip'), +b.dataset.d)
+  })
+  list.addEventListener('keydown', (e) => {
+    if (!e.target.classList.contains('strip')) return
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(e.target, 1) }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(e.target, -1) }
+  })
+  for (const f of ['ig', 'tt']) document.getElementById('f-' + f).addEventListener('click', () => {
+    fmt = f
+    document.getElementById('f-ig').setAttribute('aria-pressed', f === 'ig')
+    document.getElementById('f-tt').setAttribute('aria-pressed', f === 'tt')
+    render()
+  })
+  render()
+}
+</script>
