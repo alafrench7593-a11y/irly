@@ -3353,4 +3353,122 @@ export const POSTS = [
       { label: 'Rencontrer ses voisins à Dubaï', path: 'fr/blog/rencontrer-ses-voisins-dubai-immeuble-residence/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-six-months-no-friends',
+    path: 'blog/still-no-friends-after-6-months-dubai/',
+    city: 'Dubai',
+    published: '2026-12-14',
+    title: 'No Friends After 6 Months in Dubai? What to Change | IRLY',
+    description: 'Six months in Dubai and still no real friends? Why it happens to many newcomers, how to look at your last months honestly, and what to change now.',
+    h1: 'Six months in Dubai and still no friends',
+    lead: 'If you have been in Dubai for six months and still have nobody to call on a free evening, it does not mean something is wrong with you. It usually means you have met many people once and few people often. The fix is to choose one or two regular things, keep going back, and be the one who suggests the second meeting.',
+    sections: [
+      {
+        h2: 'Why it takes longer than you expected',
+        html: `<p>The first months in a new city go on things that do not build friendships: a visa, a flat, a new job, learning the roads. By the time you have energy to spare, the people you met in week two have their own routines. Dubai also has a lot of one-off events, and they make a calendar feel full without bringing anyone back into your life. A friendship needs repeated, easy time with the same person, and that is the part most newcomers never get to. Our guide on <a href="../how-often-see-someone-become-friend/">how often you need to see someone before they become a friend</a> explains why the count matters more than the first impression.</p>`,
+      },
+      {
+        h2: 'Look at your last six months honestly',
+        html: `<p>Before changing anything, look at what actually happened. Take a few minutes with your calendar and your messages and ask:</p>
+<ul>
+<li>How many people have I seen more than twice?</li>
+<li>Of the things I went to, how many did I go back to?</li>
+<li>Who suggested the plans: me, or the other person?</li>
+<li>When someone was friendly, did I follow up within a week?</li>
+</ul>
+<p>Most people find the same pattern: lots of first meetings, very few second ones, and waiting for others to make the move. For example, ten different events over three months may have left you with ten friendly chats and no one to message, while the same yoga class ten times would have given you a few names, a few habits in common and an easy reason to suggest a coffee. That is good news, because it is something you can change this week.</p>`,
+      },
+      {
+        h2: 'Choose one or two regular things and stay',
+        html: `<p>Stop sampling and commit. Pick one activity that happens every week, such as a running group, a class, a sport or a volunteering shift, and go at least six or eight times before you judge it. Add a second only if you have the time. Arrive a little early and stay a little after: that is when people talk. Going back to the same place, on the same day, is what turns a stranger into a familiar face. <a href="../weekly-routine-see-same-people-again/">Building a routine that brings the same faces back</a> shows how to set this up around a busy week.</p>`,
+      },
+      {
+        h2: 'Be the one who suggests the second meeting',
+        html: `<p>Many people you have met would have been happy to see you again; they were simply waiting too. Make the step small and specific: a coffee after the next session, a walk on Friday morning, lunch near your office. Send it within a few days, while the conversation is fresh. If someone says no, ask once more another time; if they say no twice, move on without taking it personally. If you never know what to write, use <a href="../follow-up-message-after-meeting-someone/">a simple follow-up message that works</a>.</p>`,
+      },
+      {
+        h2: 'When it starts to weigh on you',
+        html: `<p>Six months without close friends can feel heavy, especially on weekends or after a hard day at work. Keep in touch with people at home, and do not let the loneliness decide that staying in is easier. Our page on <a href="../../dubai/lonely/">feeling lonely in Dubai</a> has more on this. If your mood stays low most days for weeks, or you have stopped enjoying things you used to like, talk to a doctor or a mental health professional. If you are in danger or thinking about harming yourself, call the emergency services: <strong>999</strong> (police) or <strong>998</strong> (ambulance) in the UAE.</p>`,
+      },
+      {
+        h2: 'A place to find regular plans',
+        html: `<p>One option is IRLY, an app to meet people who share your interests and do things together in real life. You can join communities around what you like or create an activity yourself, for example a coffee after your gym class, then another the next week, so the same people have a reason to come back. For the full picture, read <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is six months a long time to have no friends in a new city?', a: 'It feels long, but it is common. Friendships usually take months of regular contact, and the first months abroad tend to go on work and settling in. What matters is whether you now start seeing the same people regularly.' },
+      { q: 'What if my working hours rule out a weekly activity?', a: 'Look for early-morning or weekend slots, which some groups offer, or start something small yourself at a time that suits you, such as a Saturday walk. Even every other week works if you keep it steady.' },
+      { q: 'What if the people I meet already have their friends?', a: 'Some will, and that is fine. Look for people who keep coming back to the same activity and who ask you questions: they are often open to someone new, whatever their situation.' },
+      { q: 'Is it time to think about leaving Dubai?', a: 'That is a personal decision with many factors. Before deciding, try a few months of one regular activity and steady follow-ups, as it often changes how the city feels.' },
+    ],
+    cta: { title: 'Want to see the same faces every week?', body: 'Join a community around what you enjoy, or create an activity near you, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'Feeling lonely in Dubai', path: 'dubai/lonely/' },
+      { label: 'How often to see someone before they become a friend', path: 'blog/how-often-see-someone-become-friend/' },
+      { label: 'Building a routine that brings the same faces back', path: 'blog/weekly-routine-see-same-people-again/' },
+      { label: 'Following up after meeting someone', path: 'blog/follow-up-message-after-meeting-someone/' },
+      { label: 'Volunteering in Dubai to meet people', path: 'blog/volunteering-meet-people-dubai/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-six-months-no-friends',
+    path: 'fr/blog/toujours-pas-d-amis-apres-6-mois-dubai/',
+    city: 'Dubaï',
+    published: '2026-12-14',
+    title: 'Toujours pas d’amis après 6 mois à Dubaï ? | IRLY',
+    description: 'Six mois à Dubaï et toujours pas de vrais amis ? Pourquoi ça arrive à beaucoup de nouveaux venus, comment faire le point et quoi changer dès maintenant.',
+    h1: 'Six mois à Dubaï et toujours pas d’amis',
+    lead: 'Si tu es à Dubaï depuis six mois et que tu n’as toujours personne à appeler un soir de libre, ça ne veut pas dire que quelque chose cloche chez toi. En général, tu as rencontré beaucoup de gens une fois et peu de gens souvent. La solution : choisir une ou deux activités régulières, y retourner, et être celui ou celle qui propose la deuxième rencontre.',
+    sections: [
+      {
+        h2: 'Pourquoi ça prend plus de temps que prévu',
+        html: `<p>Les premiers mois dans une nouvelle ville passent dans des choses qui ne créent pas d’amitiés : le visa, l’appartement, le nouveau travail, apprendre à se repérer. Quand tu retrouves de l’énergie, les gens rencontrés la deuxième semaine ont déjà leurs habitudes. Dubaï propose aussi beaucoup d’événements ponctuels, qui remplissent un agenda sans ramener personne dans ta vie. Une amitié a besoin de temps simple et répété avec la même personne, et c’est justement l’étape que beaucoup de nouveaux arrivants n’atteignent jamais. Notre article <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a> explique pourquoi le nombre de rencontres compte plus que la première impression.</p>`,
+      },
+      {
+        h2: 'Regarde tes six derniers mois honnêtement',
+        html: `<p>Avant de changer quoi que ce soit, regarde ce qui s’est vraiment passé. Prends quelques minutes avec ton agenda et tes messages, et demande-toi :</p>
+<ul>
+<li>Combien de personnes ai-je vues plus de deux fois ?</li>
+<li>Parmi les activités essayées, lesquelles ai-je refaites ?</li>
+<li>Qui proposait les sorties : moi ou l’autre ?</li>
+<li>Quand quelqu’un était sympa, l’ai-je recontacté dans la semaine ?</li>
+</ul>
+<p>La plupart des gens retrouvent le même schéma : beaucoup de premières rencontres, très peu de deuxièmes, et l’attente que les autres fassent le premier pas. Par exemple, dix événements différents en trois mois t’ont peut-être laissé dix conversations sympas et personne à qui écrire, alors que le même cours de yoga dix fois t’aurait donné quelques prénoms, des habitudes en commun et une raison simple de proposer un café. C’est plutôt une bonne nouvelle, parce que ça se change dès cette semaine.</p>`,
+      },
+      {
+        h2: 'Choisis une ou deux activités régulières et tiens-t’y',
+        html: `<p>Arrête de tout essayer et engage-toi. Choisis une activité qui a lieu chaque semaine, comme un club de course à pied, un cours, un sport ou un créneau de bénévolat, et vas-y au moins six ou huit fois avant de juger. Ajoutes-en une deuxième seulement si tu as le temps. Arrive un peu en avance et reste un peu après : c’est là que les gens se parlent. Revenir au même endroit, le même jour, c’est ce qui transforme un inconnu en visage familier. <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">Construire une routine qui te fait revoir les mêmes visages</a> montre comment l’organiser même avec une semaine chargée.</p>`,
+      },
+      {
+        h2: 'Sois celui ou celle qui propose la deuxième rencontre',
+        html: `<p>Beaucoup de gens que tu as croisés auraient été contents de te revoir ; eux aussi attendaient. Fais un petit pas précis : un café après la prochaine séance, une balade vendredi matin, un déjeuner près de ton bureau. Envoie le message dans les jours qui suivent, tant que la conversation est fraîche. Si on te dit non, repropose une autre fois ; après deux refus, passe à autre chose sans le prendre pour toi. Si tu ne sais jamais quoi écrire, inspire-toi d’<a href="../message-apres-rencontre-relancer/">un message simple pour relancer après une rencontre</a>.</p>`,
+      },
+      {
+        h2: 'Quand ça commence à peser',
+        html: `<p>Six mois sans amis proches, ça peut être lourd, surtout le week-end ou après une journée de travail difficile. Garde le contact avec tes proches restés au pays, et ne laisse pas la solitude te convaincre qu’il est plus simple de rester chez toi. Notre page sur <a href="../../dubai/solitude/">la solitude à Dubaï</a> va plus loin. Si tu remarques que ton moral reste bas presque tous les jours pendant des semaines, ou que tu n’as plus envie de choses que tu aimais, parles-en à un médecin ou à un professionnel de santé mentale. Si tu es en danger ou si tu penses à te faire du mal, appelle les secours : le <strong>999</strong> (police) ou le <strong>998</strong> (ambulance) aux Émirats.</p>`,
+      },
+      {
+        h2: 'Un endroit pour trouver des sorties régulières',
+        html: `<p>IRLY est une possibilité : une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai. Tu peux rejoindre des communautés autour de ce que tu aimes ou créer toi-même une activité, par exemple un café après ton cours de sport, puis un autre la semaine suivante, pour que les mêmes personnes aient une raison de revenir. Pour une vue d’ensemble, lis <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Six mois sans amis dans une nouvelle ville, c’est long ?', a: 'Ça paraît long, mais c’est courant. Une amitié demande en général des mois de contacts réguliers, et les premiers mois à l’étranger passent surtout dans le travail et l’installation. Ce qui compte, c’est de commencer maintenant à revoir les mêmes personnes.' },
+      { q: 'Et si mes horaires de travail m’empêchent toute activité hebdomadaire ?', a: 'Cherche des créneaux tôt le matin ou le week-end, que certains groupes proposent, ou lance toi-même quelque chose de petit à l’heure qui te convient, comme une balade le samedi. Même toutes les deux semaines, ça marche si c’est régulier.' },
+      { q: 'Et si les gens que je rencontre ont déjà leurs amis ?', a: 'Certains, oui, et ce n’est pas grave. Repère ceux qui reviennent à la même activité et qui te posent des questions : ils sont souvent ouverts à quelqu’un de nouveau, quelle que soit leur situation.' },
+      { q: 'Est-ce le moment de penser à quitter Dubaï ?', a: 'C’est une décision personnelle qui dépend de beaucoup de choses. Avant de trancher, essaie quelques mois avec une activité régulière et des relances suivies : ça change souvent la façon dont tu vis la ville.' },
+    ],
+    cta: { title: 'Envie de revoir les mêmes visages chaque semaine ?', body: 'Rejoins une communauté autour de ce que tu aimes, ou crée une activité près de chez toi, et rencontre des gens en vrai.', label: 'Trouver mes gens' },
+    related: [
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'La solitude à Dubaï', path: 'fr/dubai/solitude/' },
+      { label: 'Combien de fois se voir avant de devenir amis', path: 'fr/blog/combien-de-fois-se-voir-pour-devenir-amis/' },
+      { label: 'Construire une routine qui te fait revoir les mêmes visages', path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/' },
+      { label: 'Relancer après une rencontre', path: 'fr/blog/message-apres-rencontre-relancer/' },
+      { label: 'Bénévolat à Dubaï pour rencontrer du monde', path: 'fr/blog/benevolat-rencontrer-du-monde-dubai/' },
+    ],
+  },
 ];
