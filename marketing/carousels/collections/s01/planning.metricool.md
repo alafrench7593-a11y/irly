@@ -19,3 +19,8 @@ Chaque créneau = 1 carrousel Instagram (fr-ig, 7 images, IA déclarée, comment
 
 TikTok ep02 à ep09 : publication manuelle (notification Metricool), musique choisie dans l'app
 TikTok (style afro-pop / Aya Nakamura), sans musique automatique. ep01 est parti en automatique à 18:30.
+
+Mise à jour du 14/12 (soir) :
+- Instagram padel (08:30) et copines (20:00) du 14/12 en échec côté Instagram : reprogrammés le 16/12 à 13:00 et 20:00 (heure de Dubaï), nouveaux ID 468230654 et 468230708.
+- TikTok restants repassés en publication automatique avec musique TikTok : 15/12 08:30 (468230990), 13:00 (468231091), 20:00 (468231245), 16/12 08:30 (468231330).
+- Les TikTok manuels du 13/12 et du 14/12 apparaissent « publiés » dans Metricool sans lien vidéo : à vérifier sur le profil.
