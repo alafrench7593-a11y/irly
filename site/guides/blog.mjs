@@ -3389,7 +3389,7 @@ export const POSTS = [
       },
       {
         h2: 'When it starts to weigh on you',
-        html: `<p>Six months without close friends can feel heavy, especially on weekends or after a hard day at work. Keep in touch with people at home, and do not let the loneliness decide that staying in is easier. Our page on <a href="../../dubai/lonely/">feeling lonely in Dubai</a> has more on this. If your mood stays low most days for weeks, or that you have stopped enjoying things you used to like, talk to a doctor or a mental health professional. If you are in danger or thinking about harming yourself, call the emergency services: <strong>999</strong> (police) or <strong>998</strong> (ambulance) in the UAE.</p>`,
+        html: `<p>Six months without close friends can feel heavy, especially on weekends or after a hard day at work. Keep in touch with people at home, and do not let the loneliness decide that staying in is easier. Our page on <a href="../../dubai/lonely/">feeling lonely in Dubai</a> has more on this. If your mood stays low most days for weeks, or you have stopped enjoying things you used to like, talk to a doctor or a mental health professional. If you are in danger or thinking about harming yourself, call the emergency services: <strong>999</strong> (police) or <strong>998</strong> (ambulance) in the UAE.</p>`,
       },
       {
         h2: 'A place to find regular plans',
@@ -3398,7 +3398,7 @@ export const POSTS = [
     ],
     faq: [
       { q: 'Is six months a long time to have no friends in a new city?', a: 'It feels long, but it is common. Friendships usually take months of regular contact, and the first months abroad tend to go on work and settling in. What matters is whether you now start seeing the same people regularly.' },
-      { q: 'What if my working hours rule out a weekly activity?', a: 'Look for early-morning or weekend slots, which many groups offer, or start something small yourself at a time that suits you, such as a Saturday walk. Even every other week works if you keep it steady.' },
+      { q: 'What if my working hours rule out a weekly activity?', a: 'Look for early-morning or weekend slots, which some groups offer, or start something small yourself at a time that suits you, such as a Saturday walk. Even every other week works if you keep it steady.' },
       { q: 'What if the people I meet already have their friends?', a: 'Some will, and that is fine. Look for people who keep coming back to the same activity and who ask you questions: they are often open to someone new, whatever their situation.' },
       { q: 'Is it time to think about leaving Dubai?', a: 'That is a personal decision with many factors. Before deciding, try a few months of one regular activity and steady follow-ups, as it often changes how the city feels.' },
     ],
@@ -3457,7 +3457,7 @@ export const POSTS = [
     ],
     faq: [
       { q: 'Six mois sans amis dans une nouvelle ville, c’est long ?', a: 'Ça paraît long, mais c’est courant. Une amitié demande en général des mois de contacts réguliers, et les premiers mois à l’étranger passent surtout dans le travail et l’installation. Ce qui compte, c’est de commencer maintenant à revoir les mêmes personnes.' },
-      { q: 'Et si mes horaires de travail m’empêchent toute activité hebdomadaire ?', a: 'Cherche des créneaux tôt le matin ou le week-end, que beaucoup de groupes proposent, ou lance toi-même quelque chose de petit à l’heure qui te convient, comme une balade le samedi. Même toutes les deux semaines, ça marche si c’est régulier.' },
+      { q: 'Et si mes horaires de travail m’empêchent toute activité hebdomadaire ?', a: 'Cherche des créneaux tôt le matin ou le week-end, que certains groupes proposent, ou lance toi-même quelque chose de petit à l’heure qui te convient, comme une balade le samedi. Même toutes les deux semaines, ça marche si c’est régulier.' },
       { q: 'Et si les gens que je rencontre ont déjà leurs amis ?', a: 'Certains, oui, et ce n’est pas grave. Repère ceux qui reviennent à la même activité et qui te posent des questions : ils sont souvent ouverts à quelqu’un de nouveau, quelle que soit leur situation.' },
       { q: 'Est-ce le moment de penser à quitter Dubaï ?', a: 'C’est une décision personnelle qui dépend de beaucoup de choses. Avant de trancher, essaie quelques mois avec une activité régulière et des relances suivies : ça change souvent la façon dont tu vis la ville.' },
     ],
