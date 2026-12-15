@@ -1369,7 +1369,7 @@ export const POSTS = [
       },
       {
         h2: 'Les jours calmes autour des fêtes',
-        html: `<p>Le jour même n’est souvent pas le plus dur. Les jours d’avant et d’après peuvent être plus vides, surtout quand collègues et amis partent en même temps. Regarde toute la période dans ton agenda et place un petit plan tous les deux ou trois jours : une balade, un café, un cours qui continue. Certaines salles de sport, certains cours et groupes continuent pendant cette période, d’autres ferment quelques jours : demande à ta prochaine séance quels jours ils ferment. Demande à ceux qui restent ce qu’ils prévoient, et propose de te joindre à eux. Si voir du monde finit par te fatiguer, c’est normal aussi ; <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans t’épuiser</a> t’aide à choisir les sorties à garder.</p>`,
+        html: `<p>Le jour même n’est souvent pas le plus dur. Les jours d’avant et d’après peuvent être plus vides, surtout quand collègues et amis partent en même temps. Regarde toute la période dans ton agenda et place un petit plan tous les deux ou trois jours : une balade, un café, un cours qui continue. Certaines salles de sport, certains cours et groupes continuent pendant cette période, d’autres ferment quelques jours : demande à ta prochaine séance quand ils font une pause. Demande à ceux qui restent ce qu’ils prévoient, et propose de te joindre à eux. Si voir du monde finit par te fatiguer, c’est normal aussi ; <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans t’épuiser</a> t’aide à choisir les sorties à garder.</p>`,
       },
       {
         h2: 'Si ça te pèse',
