@@ -1298,10 +1298,25 @@ export const POSTS = [
 <p>A birthday far from home works the same way: <a href="../lonely-birthday-abroad/">lonely on your birthday abroad</a> covers how to plan that day.</p>`,
       },
       {
+        h2: 'Hosting when you barely know your guests',
+        html: `<p>Inviting people you have met only a few times can feel bold, but over the holidays some of them may be hoping someone will ask. Keep it small: four to six people is enough, and easier to talk across one table. Send the invitation a week or two ahead with the day, the time and what to bring, so nobody has to guess. A shared meal takes pressure off you as host and gives everyone a story to tell about the dish they brought. Mix people from different parts of your life, and introduce each one with something you know about them, so conversation has a place to start. Have something ready for the first half hour, such as drinks at the door or a dish to finish together, while people arrive. If the idea of hosting a regular gathering appeals, <a href="../start-small-group-weekly-walk-book-club/">starting a small group yourself</a> explains how to keep it going after the holidays.</p>`,
+      },
+      {
+        h2: 'The quiet days around the holiday',
+        html: `<p>The day itself is often not the hardest part. The days before and after can be emptier, especially when colleagues and friends travel at the same time. Look at the whole stretch on your calendar and place one small plan every two or three days: a walk, a coffee, a class that still runs. Some gyms, classes and community groups keep running through the season, others close for a few days: ask at your next session which dates they skip. Ask people who are staying what they are doing, and suggest joining them. If you feel tired of socialising by the end, that is fine too; <a href="../say-yes-invitations-without-burning-out/">saying yes to invitations without burning out</a> helps you choose which plans to keep.</p>`,
+      },
+      {
         h2: 'If it weighs on you',
         html: `<p>Some sadness around holidays is common and usually passes. If you feel low for weeks, or if sleep or daily life becomes hard, talk to a doctor or a mental health professional; it is a normal step. If you are in danger or think about harming yourself, call the emergency services right away: 999 (police) or 998 (ambulance) in the UAE, or the local emergency number where you are. For more ideas, read <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a> and, if the weekends around the holidays are quiet, <a href="../lonely-weekends-dubai/">how to plan one thing before the weekend starts</a>.</p>`,
       },
     ],
+    faq: [
+      { q: 'Is it rude to ask to join someone else’s holiday celebration?', a: 'Not if you ask simply and accept a no without fuss. Something like “I am staying in Dubai this year, let me know if you need an extra pair of hands” leaves the other person free to answer either way.' },
+      { q: 'What if I do not celebrate the holiday but everyone around me does?', a: 'You can treat it as a quiet day off, or join a friend’s celebration out of curiosity if invited. Many people welcome a guest who wants to learn their traditions.' },
+      { q: 'Should I fly home for the holidays or stay?', a: 'It depends on cost, work and what you miss most. Staying one year can be a chance to build ties here; going home can recharge you. Either choice is valid.' },
+      { q: 'What if calls with family leave me feeling worse?', a: 'Keep them shorter, choose a time when you are not alone afterwards, and plan something right after the call, such as a walk or a coffee with someone.' },
+    ],
+    updated: '2026-12-15',
     cta: { title: 'Nothing planned for the holidays?', body: 'Find an activity or a community with people who are around too, in real life.', label: 'Find an activity' },
     related: [
       { label: 'Lonely in Dubai: what actually helps', path: 'dubai/lonely/' },
@@ -1349,10 +1364,25 @@ export const POSTS = [
 <p>Un anniversaire loin des tiens se prépare de la même façon : <a href="../anniversaire-seul-a-l-etranger/">anniversaire seul à l’étranger</a> explique comment organiser cette journée.</p>`,
       },
       {
+        h2: 'Recevoir des gens que tu connais à peine',
+        html: `<p>Inviter des personnes croisées seulement quelques fois peut sembler audacieux, mais pendant les fêtes, certains espèrent peut-être qu’on leur propose quelque chose. Reste simple : quatre à six personnes suffisent, et c’est plus facile de discuter autour d’une seule table. Envoie l’invitation une ou deux semaines avant, avec le jour, l’heure et ce qu’il faut apporter, pour que personne n’ait à deviner. Un repas partagé t’enlève une partie de la pression et donne à chacun quelque chose à raconter sur le plat qu’il a apporté. Mélange des gens de différents cercles de ta vie, et présente chacun en citant un détail que tu sais de lui, pour que la conversation ait un point de départ. Prévois quelque chose pour la première demi-heure, comme des boissons à l’arrivée ou un plat à finir ensemble, le temps que tout le monde arrive. Si l’idée de réunir des gens régulièrement te plaît, <a href="../creer-un-petit-groupe-balade-club-lecture/">créer un petit groupe toi-même</a> explique comment continuer après les fêtes.</p>`,
+      },
+      {
+        h2: 'Les jours calmes autour des fêtes',
+        html: `<p>Le jour même n’est souvent pas le plus dur. Les jours d’avant et d’après peuvent être plus vides, surtout quand collègues et amis partent en même temps. Regarde toute la période dans ton agenda et place un petit plan tous les deux ou trois jours : une balade, un café, un cours qui continue. Certaines salles de sport, certains cours et groupes continuent pendant cette période, d’autres ferment quelques jours : demande à ta prochaine séance quand ils font une pause. Demande à ceux qui restent ce qu’ils prévoient, et propose de te joindre à eux. Si voir du monde finit par te fatiguer, c’est normal aussi ; <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans t’épuiser</a> t’aide à choisir les sorties à garder.</p>`,
+      },
+      {
         h2: 'Si ça te pèse',
         html: `<p>Un peu de tristesse autour des fêtes est fréquent et passe en général. Si tu te sens mal pendant des semaines, ou si le sommeil ou le quotidien deviennent difficiles, parles-en à un médecin ou à un professionnel de santé mentale : c’est une démarche normale. Si tu es en danger ou si tu penses à te faire du mal, appelle tout de suite les secours : le 999 (police) ou le 998 (ambulance) aux Émirats, ou le numéro d’urgence local là où tu es. Pour d’autres idées, lis <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a> et, si les week-ends autour des fêtes sont calmes, <a href="../week-end-seul-dubai/">comment prévoir une chose avant que le week-end commence</a>.</p>`,
       },
     ],
+    faq: [
+      { q: 'Est-ce impoli de demander à rejoindre la fête de quelqu’un ?', a: 'Pas si tu demandes simplement et que tu acceptes un non sans insister. Une phrase comme « Je reste à Dubaï cette année, dis-moi si tu as besoin d’un coup de main » laisse l’autre libre de répondre.' },
+      { q: 'Et si je ne célèbre pas cette fête mais que tout le monde autour de moi la célèbre ?', a: 'Tu peux en faire un jour de repos tranquille, ou te joindre par curiosité à la fête d’un ami s’il t’invite. Beaucoup de gens apprécient un invité qui veut découvrir leurs traditions.' },
+      { q: 'Faut-il rentrer pour les fêtes ou rester ?', a: 'Ça dépend du coût, du travail et de ce qui te manque le plus. Rester une année peut être l’occasion de créer des liens ici ; rentrer peut te ressourcer. Les deux choix se valent.' },
+      { q: 'Et si les appels avec ma famille me font plus de mal que de bien ?', a: 'Fais-les plus courts, choisis un moment où tu ne seras pas seul juste après, et prévois quelque chose à la suite de l’appel, comme une balade ou un café avec quelqu’un.' },
+    ],
+    updated: '2026-12-15',
     cta: { title: 'Rien de prévu pour les fêtes ?', body: 'Trouve une activité ou une communauté avec des gens qui sont là aussi, en vrai.', label: 'Trouver une activité' },
     related: [
       { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
