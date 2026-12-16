@@ -3579,7 +3579,7 @@ export const POSTS = [
       {
         h2: 'Envoie une proposition précise',
         html: `<p>Remplace « faudrait qu’on se voie » par un message auquel on peut répondre en un mot :</p>
-<p>« Café samedi à 10 h, dans un café près du métro, j’y suis pendant une heure. Qui vient ? »</p>
+<p>« Café samedi à 10 h près du métro, j’y suis pendant une heure. Qui vient ? »</p>
 <ul>
 <li><strong>Un jour et une heure,</strong> pas une liste de week-ends.</li>
 <li><strong>Un lieu public et simple</strong> à rejoindre pour la plupart des membres.</li>
@@ -3608,7 +3608,7 @@ export const POSTS = [
     faq: [
       { q: 'Et si personne ne répond à ma proposition ?', a: 'Vas-y quand même si tu peux, ou décale d’une semaine et reposte-la. Le silence veut souvent dire que les gens sont occupés ou timides, pas qu’ils sont contre, et un deuxième message peut obtenir le premier oui.' },
       { q: 'Est-ce prudent de rencontrer des gens d’un groupe en ligne ?', a: 'Donne rendez-vous dans un lieu public fréquenté, dis à un proche où tu vas et organise ton propre trajet. Ne partage ni ton adresse ni d’informations personnelles avant de mieux connaître les gens.' },
-      { q: 'Que faire quand des gens annulent au dernier moment ?', a: 'Maintiens la sortie si au moins une autre personne vient, et ne le prends pas pour toi. Les annulations sont fréquentes dans un nouveau groupe et diminuent quand les gens se connaissent.' },
+      { q: 'Que faire quand des gens annulent au dernier moment ?', a: 'Maintiens la sortie si au moins une autre personne vient, et ne le prends pas pour toi. Les annulations sont fréquentes dans un nouveau groupe et diminuent souvent quand les gens se connaissent.' },
       { q: 'Je peux venir avec un ami ?', a: 'Oui, et ça aide souvent. Dis-le dans le groupe pour que chacun sache combien vous serez, et parlez aussi tous les deux aux autres.' },
     ],
     cta: { title: 'Tu préfères partir d’un plan ?', body: 'Crée une activité avec une date et un lieu, ou rejoins une communauté autour de ce que tu aimes, et rencontre des gens en vrai.', label: 'Créer une activité' },
