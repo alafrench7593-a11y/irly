@@ -3519,22 +3519,22 @@ export const POSTS = [
       {
         h2: 'Send one concrete proposal',
         html: `<p>Replace “we should meet” with a message people can answer in one word:</p>
-<p>“Coffee on Saturday at 10 at the café by the marina, I will be there for an hour. Who is in?”</p>
+<p>“Coffee on Saturday at 10, at a café near the metro, I will be there for an hour. Who is in?”</p>
 <ul>
 <li><strong>A day and a time,</strong> not a range of weekends.</li>
 <li><strong>A public, easy place</strong> that most people in the chat can reach.</li>
-<li><strong>A short, low-cost format:</strong> a coffee, a walk, a casual sport. Nobody worries about a dinner bill with strangers.</li>
+<li><strong>A short, low-cost format:</strong> a coffee, a walk, a casual sport. No one has to split a dinner bill with strangers.</li>
 <li><strong>A clear end,</strong> so joining does not feel like losing a whole afternoon.</li>
 </ul>
 <p>If you want to see the same people every week rather than once, our guide on <a href="../start-small-group-weekly-walk-book-club/">starting a small group yourself</a> covers how to set a regular slot.</p>`,
       },
       {
         h2: 'Make saying yes easy',
-        html: `<p>Give people two dates at most, never a long poll, and say when you will confirm: “I will book a table on Thursday evening.” Reply warmly to every yes so others see that people are coming. Expect fewer than the number who said yes; that is normal, and three people is a good first meetup. Write to two or three members privately as well: a direct invitation is much harder to ignore than a message in a busy chat. Arrive a few minutes early so the first person is not left alone, and have one easy question ready for each newcomer. <a href="../what-to-say-start-conversation-activity/">What to say to start a conversation</a> has examples.</p>`,
+        html: `<p>Give people two dates at most, never a long poll, and say when you will confirm: “I will confirm on Thursday evening.” Reply warmly to every yes so others see that people are coming. Expect fewer than the number who said yes; that is normal, and three people is a good first meetup. Write to two or three members privately as well: a direct invitation is much harder to ignore than a message in a busy chat. Arrive a few minutes early so the first person is not left alone, and have one easy question ready for each newcomer. <a href="../what-to-say-start-conversation-activity/">What to say to start a conversation</a> has examples.</p>`,
       },
       {
         h2: 'After the first meetup',
-        html: `<p>The first meetup only matters if there is a second. Before people leave, suggest the next date in person, while everyone is still in a good mood, then post it in the chat the same day with a short thank-you. If a smaller group clicked, start a separate chat for those few: a group of four that meets often is worth more than a group of two hundred that never does. Send individual messages to the people you got on well with; <a href="../follow-up-message-after-meeting-someone/">a simple follow-up message</a> shows how. Seeing the same faces regularly is what builds friendships, as <a href="../how-often-see-someone-become-friend/">how often you need to see someone</a> explains.</p>`,
+        html: `<p>The first meetup only matters if there is a second. Before people leave, suggest the next date in person, while everyone is still in a good mood, then post it in the chat the same day with a short thank-you. If a smaller group clicked, start a separate chat for those few: a group of four that meets often is worth more than a group of two hundred that never does. Send individual messages to the people you got on well with; <a href="../follow-up-message-after-meeting-someone/">a simple follow-up message</a> shows how. Seeing the same faces regularly is what builds friendships, as our article on <a href="../how-often-see-someone-become-friend/">how often you need to see someone</a> explains.</p>`,
       },
       {
         h2: 'When the chat is too big or too quiet',
@@ -3546,10 +3546,10 @@ export const POSTS = [
       },
     ],
     faq: [
-      { q: 'What if nobody replies to my proposal?', a: 'Go anyway if you can, or move it by a week and post it again. Silence usually means people are busy or shy, not against the idea, and a second message often gets the first yes.' },
+      { q: 'What if nobody replies to my proposal?', a: 'Go anyway if you can, or move it by a week and post it again. Silence usually means people are busy or shy, not against the idea, and a second message can get the first yes.' },
       { q: 'Is it safe to meet people from an online group chat?', a: 'Meet in a busy public place, tell a friend where you are going, and arrange your own transport. Do not share your home address or personal details until you know people better.' },
-      { q: 'What should I do when people cancel at the last minute?', a: 'Keep the plan if at least one other person is coming, and do not take it personally. Cancellations are common with new groups and tend to drop once people know each other.' },
-      { q: 'How do I leave a group chat without being rude?', a: 'Most people will not notice, but a short note such as “I am cutting down on chats, message me if you plan something” is enough. Muting it is another option.' },
+      { q: 'What should I do when people cancel at the last minute?', a: 'Keep the plan if at least one other person is coming, and do not take it personally. Cancellations are common with new groups and often drop once people know each other.' },
+      { q: 'Can I bring a friend to the first meetup?', a: 'Yes, and it often helps. Say so in the chat so people know how many to expect, and make sure you both talk to the others too.' },
     ],
     cta: { title: 'Rather start with a plan?', body: 'Create an activity with a date and a place, or join a community around what you enjoy, and meet people in real life.', label: 'Create an activity' },
     related: [
@@ -3569,7 +3569,7 @@ export const POSTS = [
     published: '2026-12-16',
     title: 'Groupe WhatsApp : passer du chat à une vraie sortie | IRLY',
     description: 'Ton groupe répète « faudrait qu’on se voie » et rien ne se passe ? Comment en faire une vraie sortie : le message à envoyer, les détails, et la suite.',
-    h1: 'Passer d’un groupe WhatsApp à une vraie rencontre',
+    h1: 'Passer d’un groupe WhatsApp à une vraie sortie',
     lead: 'Un groupe de discussion devient une rencontre quand quelqu’un arrête de demander si les gens veulent se voir et propose un plan précis : un jour, une heure, un lieu. Envoie ce message, rends le oui facile, vas-y même si deux personnes seulement viennent, et fixe la prochaine date avant de partir.',
     sections: [
       {
@@ -3579,37 +3579,37 @@ export const POSTS = [
       {
         h2: 'Envoie une proposition précise',
         html: `<p>Remplace « faudrait qu’on se voie » par un message auquel on peut répondre en un mot :</p>
-<p>« Café samedi à 10 h au café près de la marina, j’y suis pendant une heure. Qui vient ? »</p>
+<p>« Café samedi à 10 h, dans un café près du métro, j’y suis pendant une heure. Qui vient ? »</p>
 <ul>
 <li><strong>Un jour et une heure,</strong> pas une liste de week-ends.</li>
 <li><strong>Un lieu public et simple</strong> à rejoindre pour la plupart des membres.</li>
-<li><strong>Un format court et peu cher :</strong> un café, une balade, un sport sans prise de tête. Personne ne s’inquiète d’une addition partagée avec des inconnus.</li>
+<li><strong>Un format court et peu cher :</strong> un café, une balade, un sport sans prise de tête. Pas d’addition à partager avec des inconnus.</li>
 <li><strong>Une fin claire,</strong> pour que venir ne donne pas l’impression de sacrifier tout un après-midi.</li>
 </ul>
 <p>Si tu veux revoir les mêmes personnes chaque semaine plutôt qu’une seule fois, notre article <a href="../creer-un-petit-groupe-balade-club-lecture/">créer un petit groupe toi-même</a> explique comment fixer un créneau régulier.</p>`,
       },
       {
         h2: 'Rends le oui facile',
-        html: `<p>Propose deux dates au maximum, jamais un long sondage, et dis quand tu confirmes : « Je réserve une table jeudi soir. » Réponds chaleureusement à chaque oui pour que les autres voient que des gens viennent. Attends-toi à moins de monde que de oui ; c’est normal, et trois personnes, c’est déjà une belle première sortie. Écris aussi en privé à deux ou trois membres : une invitation directe est bien plus difficile à ignorer qu’un message dans un groupe chargé. Arrive quelques minutes en avance pour que la première personne ne se retrouve pas seule, et garde une question simple en tête pour chaque nouveau venu. <a href="../quoi-dire-pour-lancer-une-conversation-activite/">Quoi dire pour lancer une conversation</a> donne des exemples.</p>`,
+        html: `<p>Propose deux dates au maximum, jamais un long sondage, et dis quand tu confirmes : « Je confirme jeudi soir. » Réponds chaleureusement à chaque oui pour que les autres voient que des gens viennent. Attends-toi à voir moins de monde que de oui ; c’est normal, et trois personnes, c’est déjà une belle première sortie. Écris aussi en privé à deux ou trois membres : une invitation directe est bien plus difficile à ignorer qu’un message dans un groupe chargé. Arrive quelques minutes en avance pour que la première personne ne se retrouve pas seule, et garde une question simple en tête pour chaque nouveau venu. <a href="../quoi-dire-pour-lancer-une-conversation-activite/">Quoi dire pour lancer une conversation</a> donne des exemples.</p>`,
       },
       {
         h2: 'Après la première sortie',
-        html: `<p>La première sortie ne compte que s’il y en a une deuxième. Avant que les gens partent, propose la prochaine date de vive voix, pendant que tout le monde est de bonne humeur, puis poste-la dans le groupe le jour même avec un petit merci. Si un petit groupe s’est bien entendu, crée une discussion à part pour ces quelques personnes : un groupe de quatre qui se voit souvent vaut plus qu’un groupe de deux cents qui ne se voit jamais. Envoie un message individuel aux personnes avec qui le courant est passé ; <a href="../message-apres-rencontre-relancer/">un message simple pour relancer</a> montre comment faire. C’est en revoyant les mêmes visages que les amitiés se construisent, comme l’explique <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>.</p>`,
+        html: `<p>La première sortie ne compte que s’il y en a une deuxième. Avant que les gens partent, propose la prochaine date de vive voix, pendant que tout le monde est de bonne humeur, puis poste-la dans le groupe le jour même avec un petit merci. Si un petit groupe s’est bien entendu, crée une discussion à part pour ces quelques personnes : un groupe de quatre qui se voit souvent vaut plus qu’un groupe de deux cents qui ne se voit jamais. Envoie un message individuel aux personnes avec qui le courant est passé ; <a href="../message-apres-rencontre-relancer/">un message simple pour relancer</a> montre comment faire. C’est en revoyant les mêmes visages que les amitiés se construisent, comme l’explique notre article <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>.</p>`,
       },
       {
         h2: 'Quand le groupe est trop grand ou trop calme',
         html: `<p>Dans un très grand groupe, ta proposition peut disparaître en quelques minutes. Poste-la à un moment où les gens regardent leur téléphone, comme en début de soirée, et rappelle-la une fois la veille, en deux lignes. Si le groupe est devenu silencieux, ne t’excuse pas d’écrire : un plan concret est le message le plus bienvenu qu’un groupe calme puisse recevoir. Et si un groupe ne t’apporte que du stress ou de la pub, mets-le en sourdine ou quitte-le ; ton énergie sera mieux utilisée dans les deux ou trois groupes où les gens se voient vraiment. Notre guide des <a href="../../dubai/communautes-expatries/">communautés d’expatriés à Dubaï</a> liste d’autres endroits pour rencontrer du monde.</p>`,
       },
       {
-        h2: 'Partir d’un plan plutôt que d’un chat',
+        h2: 'Partir d’un plan plutôt que d’un groupe',
         html: `<p>Une autre approche consiste à commencer par le plan lui-même. Sur IRLY, une application pour rencontrer des gens qui partagent tes centres d’intérêt et faire des choses ensemble en vrai, tu peux créer une activité avec une date, une heure et un quartier, choisir qui peut la voir et combien de personnes peuvent venir ; une discussion est créée avec elle, et le lieu de rendez-vous exact y est partagé. Tu peux aussi rejoindre une communauté et sa discussion autour d’un thème qui te plaît. Dans les deux cas, la conversation commence une fois qu’il y a quelque chose où aller.</p>`,
       },
     ],
     faq: [
-      { q: 'Et si personne ne répond à ma proposition ?', a: 'Vas-y quand même si tu peux, ou décale d’une semaine et reposte-la. Le silence veut souvent dire que les gens sont occupés ou timides, pas qu’ils sont contre, et un deuxième message obtient souvent le premier oui.' },
-      { q: 'Est-ce prudent de rencontrer des gens d’un groupe en ligne ?', a: 'Retrouvez-vous dans un lieu public fréquenté, dis à un proche où tu vas et organise ton propre trajet. Ne partage ni ton adresse ni d’informations personnelles avant de mieux connaître les gens.' },
+      { q: 'Et si personne ne répond à ma proposition ?', a: 'Vas-y quand même si tu peux, ou décale d’une semaine et reposte-la. Le silence veut souvent dire que les gens sont occupés ou timides, pas qu’ils sont contre, et un deuxième message peut obtenir le premier oui.' },
+      { q: 'Est-ce prudent de rencontrer des gens d’un groupe en ligne ?', a: 'Donne rendez-vous dans un lieu public fréquenté, dis à un proche où tu vas et organise ton propre trajet. Ne partage ni ton adresse ni d’informations personnelles avant de mieux connaître les gens.' },
       { q: 'Que faire quand des gens annulent au dernier moment ?', a: 'Maintiens la sortie si au moins une autre personne vient, et ne le prends pas pour toi. Les annulations sont fréquentes dans un nouveau groupe et diminuent quand les gens se connaissent.' },
-      { q: 'Comment quitter un groupe sans être impoli ?', a: 'La plupart des gens ne le remarqueront pas, mais un petit mot comme « Je réduis mes groupes, écris-moi si vous organisez quelque chose » suffit. Le mettre en sourdine est une autre option.' },
+      { q: 'Je peux venir avec un ami ?', a: 'Oui, et ça aide souvent. Dis-le dans le groupe pour que chacun sache combien vous serez, et parlez aussi tous les deux aux autres.' },
     ],
     cta: { title: 'Tu préfères partir d’un plan ?', body: 'Crée une activité avec une date et un lieu, ou rejoins une communauté autour de ce que tu aimes, et rencontre des gens en vrai.', label: 'Créer une activité' },
     related: [
