@@ -1179,6 +1179,7 @@ export const POSTS = [
     path: 'blog/moved-for-partner-job-dubai-own-circle/',
     city: 'Dubai',
     published: '2026-11-09',
+    updated: '2026-12-17',
     title: 'Moved to Dubai for Your Partner’s Job? Your Own Circle | IRLY',
     description: 'Moved to Dubai for your partner’s job? How to give your days a structure of their own, build a circle that is yours and talk about it at home.',
     h1: 'Moved to Dubai for your partner’s job: building your own circle',
@@ -1194,7 +1195,7 @@ export const POSTS = [
 <ul>
 <li><strong>Two or three regular slots a week</strong> at set times: a class, a sport, a volunteering shift, a language course.</li>
 <li><strong>Daytime activities,</strong> which are often easier to join and less crowded than evening events.</li>
-<li><strong>A project of your own:</strong> learning a skill, studying, freelancing or looking for work, if that suits you. If you want to work or study here, first check with official sources what your residence status allows.</li>
+<li><strong>A project of your own:</strong> learning a skill, studying, freelancing or looking for work, if that suits you.</li>
 </ul>
 <p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas to fill these slots. <a href="../volunteering-meet-people-dubai/">Volunteering in Dubai</a> is another way to give your week fixed slots and people to see again.</p>`,
       },
@@ -1203,9 +1204,27 @@ export const POSTS = [
         html: `<p>Your partner’s colleagues and their own partners can be a good start, but if they are your only circle, your social life depends on one workplace. Look for people through what you like: a community around your language or your former profession, a regular sport, a volunteering group, a professional network in your field. In these groups, many people also moved for someone else’s job and are looking for the same thing. Going on your own may feel strange at first; our guide on <a href="../../dubai/going-out-alone/">going out alone in Dubai</a> can help. When you get on well with someone, suggest a plan with just the two of you before bringing partners in, so the friendship starts as yours.</p>`,
       },
       {
+        h2: 'When your partner works long hours or travels',
+        html: `<p>New jobs often come with long days, late calls or trips, and evenings at home alone can make the first months feel longer. Treat those evenings as slots to plan rather than gaps to wait through. If you know a trip is coming, book something for those days in advance: a class, a dinner with someone you have met once or twice, a weekend activity you would not choose as a couple. Keep a small routine you enjoy for the quiet evenings too, such as a walk at the same time or a call with a friend back home. The aim is not to be busy every night, but to stop your week from depending on when your partner gets home. Weekends can feel the same way, and our post on <a href="../lonely-weekends-dubai/">lonely weekends in Dubai</a> has ideas for them.</p>`,
+      },
+      {
+        h2: 'Keep something of your old life',
+        html: `<p>Following someone can feel like putting your own story on hold. Keeping a thread of it helps: stay in touch with former colleagues, follow your field, keep up a skill or a hobby you had before. If you worked in a profession, a professional network in Dubai can give you both conversations and people who see you for what you do, not only as someone’s partner. Friends back home matter as well, but plan calls rather than leaving them to chance, and do not let them replace the effort of meeting people here. Our post on <a href="../what-to-say-start-conversation-activity/">what to say to start a conversation at an activity</a> can help with those first exchanges.</p>`,
+      },
+      {
         h2: 'Talk about it at home, and look after yourself',
         html: `<p>It is easy to keep these feelings to yourself, especially while your partner is settling into a new job. Say plainly how your days feel and what would help: a weekend plan you choose, one evening a week kept for your own activity, or simply being asked how your week went. Shared plans as a couple matter too, and our post on <a href="../new-dubai-couple-social-life/">building a social life together as a couple</a> covers that side. If you feel low most days for weeks, or lose interest in things you used to enjoy, talking to a doctor or a mental health professional is a normal step. For more, read <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>.</p>`,
       },
+      {
+        h2: 'Starting from what you like',
+        html: `<p>IRLY is one option among others for this. You choose your interests, join communities around them and see the activities their members suggest; joining an open community puts you straight into its chat. You can also create an activity yourself, with a date, a neighbourhood and how many people can come, and choose who sees it. If you would rather start in a women-only space, IRLY Girl is reserved for women.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'How long does it take to feel settled after following a partner?', a: 'There is no set timeline. Many people find the first months the hardest, and it usually gets easier once a few regular activities and two or three people you see again are part of your week.' },
+      { q: 'Should I only make friends with other trailing partners?', a: 'They are often easy to meet because they share your situation, but it helps to also meet people through your interests or your field, so your circle does not depend on one group or one workplace.' },
+      { q: 'Can I work or study in Dubai if I came on my partner’s visa?', a: 'It depends on your residence status and the rules that apply to it. Check with official UAE sources or the relevant authority before taking a job, freelancing or enrolling.' },
+      { q: 'What if I feel low for a long time?', a: 'You do not need to wait until things feel serious: a doctor or a mental health professional can help you understand what is going on. If you feel in danger or think about harming yourself, call 999 or 998 straight away.' },
     ],
     cta: { title: 'Want a circle of your own?', body: 'Find a regular activity around what you like, with people who want to meet too, in real life.', label: 'Find my people' },
     related: [
@@ -1223,8 +1242,9 @@ export const POSTS = [
     path: 'fr/blog/suivre-partenaire-dubai-ton-propre-cercle/',
     city: 'Dubaï',
     published: '2026-11-09',
+    updated: '2026-12-17',
     title: 'Suivre ton ou ta partenaire à Dubaï : ton propre cercle | IRLY',
-    description: 'Tu as suivi ton ou ta partenaire à Dubaï pour son travail ? Comment structurer tes journées, créer un cercle à toi et en parler à la maison.',
+    description: 'Tu as suivi ton conjoint ou ta conjointe à Dubaï pour son travail ? Comment structurer tes journées, créer un cercle à toi et en parler à la maison.',
     h1: 'Suivre ton ou ta partenaire à Dubaï : construire ton propre cercle',
     lead: 'Quand tu t’installes à Dubaï pour le travail de ton ou ta partenaire, l’autre arrive avec des collègues, un emploi du temps et une raison d’être là, alors que toi, tu commences souvent avec des journées vides. Construire ton propre cercle, c’est donner à ta semaine une structure à toi, rencontrer des gens par ce que tu aimes plutôt que par son travail, et parler franchement à la maison de ce que tu vis.',
     sections: [
@@ -1238,7 +1258,7 @@ export const POSTS = [
 <ul>
 <li><strong>Deux ou trois créneaux réguliers par semaine</strong> à heure fixe : un cours, un sport, du bénévolat, une langue à apprendre.</li>
 <li><strong>Des activités en journée,</strong> souvent plus faciles à rejoindre et moins bondées que les soirées.</li>
-<li><strong>Un projet à toi :</strong> apprendre quelque chose de nouveau, reprendre des études, te lancer en freelance ou chercher un emploi, si ça te correspond. Si tu veux travailler ou étudier ici, vérifie d’abord auprès des sources officielles ce que ton statut de résident permet.</li>
+<li><strong>Un projet à toi :</strong> apprendre quelque chose de nouveau, reprendre des études, te lancer en freelance ou chercher un emploi, si ça te correspond.</li>
 </ul>
 <p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées pour remplir ces créneaux. <a href="../benevolat-rencontrer-du-monde-dubai/">Le bénévolat à Dubaï</a> est une autre façon de donner des créneaux fixes à ta semaine et des gens à retrouver.</p>`,
       },
@@ -1247,9 +1267,27 @@ export const POSTS = [
         html: `<p>Les collègues de ton ou ta partenaire et leurs propres partenaires peuvent être un bon début, mais s’ils sont ton seul cercle, ta vie sociale dépend d’un seul lieu de travail. Cherche des gens à travers ce que tu aimes : une communauté autour de ta langue ou de ton ancien métier, un sport régulier, un groupe de bénévoles, un réseau professionnel dans ton domaine. Dans ces groupes, beaucoup de personnes sont aussi venues pour le travail de quelqu’un d’autre et cherchent la même chose. Y aller sans personne peut sembler étrange au début : notre guide <a href="../../dubai/sortir-seul/">sortir seul à Dubaï</a> peut aider. Quand le courant passe avec quelqu’un, propose un plan rien qu’à vous deux avant d’inclure les partenaires, pour que cette amitié commence comme la tienne.</p>`,
       },
       {
+        h2: 'Quand l’autre travaille tard ou part en déplacement',
+        html: `<p>Un nouveau poste s’accompagne souvent de longues journées, d’appels tardifs ou de déplacements, et les soirées seul à la maison peuvent rendre les premiers mois plus longs. Vois ces soirées comme des créneaux à organiser, pas comme des vides à subir. Si tu sais qu’un déplacement arrive, réserve quelque chose pour ces jours-là à l’avance : un cours, un dîner avec quelqu’un que tu as vu une ou deux fois, une activité de week-end que vous ne choisiriez pas à deux. Garde aussi une petite routine que tu aimes pour les soirées calmes, comme une marche à heure fixe ou un appel avec un proche resté au pays. Le but n’est pas d’être occupé tous les soirs, mais que ta semaine ne dépende plus de l’heure à laquelle l’autre rentre. Les week-ends peuvent faire le même effet, et notre article sur <a href="../week-end-seul-dubai/">les week-ends seul à Dubaï</a> donne des idées pour les remplir.</p>`,
+      },
+      {
+        h2: 'Garde quelque chose de ta vie d’avant',
+        html: `<p>Suivre quelqu’un peut donner l’impression de mettre ta propre histoire entre parenthèses. En garder un fil aide : reste en contact avec d’anciens collègues, suis l’actualité de ton domaine, entretiens une compétence ou un loisir que tu avais avant. Si tu exerçais un métier, un réseau professionnel à Dubaï peut t’apporter des conversations et des gens qui te voient pour ce que tu fais, et pas seulement comme le ou la partenaire de quelqu’un. Tes amis restés au pays comptent aussi, mais prévois les appels au lieu de les laisser au hasard, et ne les laisse pas remplacer l’effort de rencontrer des gens ici. Notre article sur <a href="../quoi-dire-pour-lancer-une-conversation-activite/">quoi dire pour lancer une conversation pendant une activité</a> peut t’aider pour ces premiers échanges.</p>`,
+      },
+      {
         h2: 'Parles-en à la maison, et prends soin de toi',
         html: `<p>On garde facilement ce ressenti pour soi, surtout quand l’autre a la tête dans son nouveau poste. Dis simplement comment se passent tes journées et ce qui t’aiderait : un plan de week-end que tu choisis, une soirée par semaine réservée à ton activité, ou juste qu’on te demande comment s’est passée ta semaine. Les plans à deux comptent aussi, et notre article sur <a href="../arriver-dubai-en-couple-vie-sociale/">la vie sociale en couple à Dubaï</a> couvre ce côté-là. Si tu te sens mal la plupart des jours pendant des semaines, ou si tu perds l’envie de faire ce que tu aimais, en parler à un médecin ou à un professionnel de santé mentale est une démarche normale. Pour aller plus loin, lis <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>.</p>`,
       },
+      {
+        h2: 'Partir de ce que tu aimes',
+        html: `<p>IRLY est une option parmi d’autres pour ça. Tu choisis tes centres d’intérêt, tu rejoins des communautés autour d’eux et tu vois les activités que proposent leurs membres ; rejoindre une communauté ouverte te fait entrer directement dans son chat. Tu peux aussi créer une activité toi-même, avec une date, un quartier et un nombre de places, et choisir qui la voit. Si tu préfères commencer dans un espace entre femmes, IRLY Girl est réservé aux femmes.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Combien de temps faut-il pour se sentir installé après avoir suivi son ou sa partenaire ?', a: 'Il n’y a pas de délai type. Beaucoup trouvent les premiers mois les plus durs, et ça devient souvent plus facile quand quelques activités régulières et deux ou trois personnes que tu revois font partie de ta semaine.' },
+      { q: 'Faut-il seulement se lier avec d’autres conjoints expatriés ?', a: 'Ils sont souvent faciles à rencontrer parce qu’ils vivent la même chose, mais rencontrer aussi des gens par tes centres d’intérêt ou ton métier évite que ton cercle dépende d’un seul groupe ou d’un seul lieu de travail.' },
+      { q: 'Est-ce que je peux travailler ou étudier à Dubaï avec le visa de mon ou ma partenaire ?', a: 'Ça dépend de ton statut de résident et des règles qui s’y appliquent. Renseigne-toi auprès des sources officielles des Émirats ou de l’autorité concernée avant d’accepter un emploi, de te lancer en freelance ou de t’inscrire.' },
+      { q: 'Et si je me sens mal pendant longtemps ?', a: 'Pas besoin d’attendre que ça devienne grave : un médecin ou un professionnel de santé mentale peut t’aider à y voir plus clair. Si tu te sens en danger ou que tu penses à te faire du mal, appelle tout de suite le 999 ou le 998.' },
     ],
     cta: { title: 'Envie d’un cercle à toi ?', body: 'Trouve une activité régulière autour de ce que tu aimes, avec des gens qui veulent aussi se rencontrer, en vrai.', label: 'Trouver mes gens' },
     related: [
