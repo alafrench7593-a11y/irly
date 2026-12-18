@@ -44,8 +44,8 @@ The blog posts are short (400 to 600 words), in English and French, in `site/gui
 - [x] Volunteering as a way to meet people
 - [x] Making friends after 6 months in Dubai when it still has not happened
 - [x] Group chats: how to go from a chat to a real meeting
-- [ ] Is it normal to feel lonely in Dubai?
-- [ ] Making friends in Dubai as a single parent
+- [x] Is it normal to feel lonely in Dubai? (covered by /dubai/lonely/)
+- [x] Making friends in Dubai as a single parent
 - [ ] Making friends when you do not drink alcohol
 - [ ] Making friends in Dubai when English is not your first language
 - [ ] Making friends as a student or intern in Dubai
