@@ -82,8 +82,11 @@ export const luxSlide = (c, s, i, n, ui, series) => {
   const b = s.body ? `<p class="b fit">${esc(s.body)}</p>` : ''
   const sec = (cls, inner, pre = '') => `<section class="s ${cls}" style="--ac:${ac}">${pre}<div class="safe">${meta}${inner}</div></section>`
 
-  if (s.t === 'hook')
-    return sec('hook', `<div class="gap"></div><h1 class="t fit">${esc(s.title)}</h1>`, `<img class="blur" src="${A}/lux/${s.img}.png" alt=""><img class="img" src="${A}/lux/${s.img}.png" alt=""><div class="scrim"></div>`)
+  if (s.t === 'hook') {
+    // Couverture : image de couverture (lux/<img>.png) ou photo de Dubaï (photos/<ph>.jpg).
+    const src = s.ph ? `${A}/photos/${s.ph}.jpg` : `${A}/lux/${s.img}.png`
+    return sec('hook', `<div class="gap"></div><h1 class="t fit">${esc(s.title)}</h1>`, `<img class="blur" src="${src}" alt=""><img class="img" src="${src}" alt=""><div class="scrim"></div>`)
+  }
 
   if ((s.t === 'text' || s.t === 'quote') && s.ph) {
     const pre = `<img class="ph" src="${A}/photos/${s.ph}.jpg" alt=""><div class="scrim"></div><div class="rule"></div>`
