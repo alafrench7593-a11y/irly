@@ -24,3 +24,7 @@ Mise à jour du 14/12 (soir) :
 - Instagram padel (08:30) et copines (20:00) du 14/12 en échec côté Instagram : reprogrammés le 16/12 à 13:00 et 20:00 (heure de Dubaï), nouveaux ID 468230654 et 468230708.
 - TikTok restants repassés en publication automatique avec musique TikTok : 15/12 08:30 (468230990), 13:00 (468231091), 20:00 (468231245), 16/12 08:30 (468231330).
 - Les TikTok manuels du 13/12 et du 14/12 apparaissent « publiés » dans Metricool sans lien vidéo : à vérifier sur le profil.
+
+Mise à jour du 18/12 :
+- Confirmé : les 5 TikTok manuels (ep02 466297889, ep03 466298081, ep07 466298998, ep10 466299892, ep08 466299926) ne sont jamais partis (aucun lien vidéo).
+- Republiés en automatique, musique TikTok auto, public : ep02 18/12 16:00 (474336250), ep03 18/12 20:00 (474336319), ep07 19/12 08:30 (474336393), ep10 19/12 13:00 (474336443), ep08 19/12 20:00 (474336494), heure de Dubaï.
