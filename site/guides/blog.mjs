@@ -3659,4 +3659,118 @@ export const POSTS = [
       { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-single-parent-friends',
+    path: 'blog/single-parent-make-friends-dubai/',
+    city: 'Dubai',
+    published: '2026-12-18',
+    title: 'Single Parent in Dubai: How to Make Friends | IRLY',
+    description: 'Making friends in Dubai as a single parent: where to meet people with little free time, how to use the hours without the kids, and what to ask for.',
+    h1: 'Making friends in Dubai as a single parent',
+    lead: 'As a single parent in Dubai, the hard part is rarely meeting people; it is finding time, and energy, to see them again. What works is using the places your children already take you, protecting a small slot of your own each week, and being direct about the plans that fit your life.',
+    sections: [
+      {
+        h2: 'Why it is harder than it looks',
+        html: `<p>Most social plans assume a free evening, a spontaneous drink or a weekend with nothing booked. As a single parent you may have none of these, or only on the weeks when the children are with their other parent. Many couples you meet through school also socialise as couples, and it can feel as if there is no obvious place for you. Add the tiredness of doing everything alone, and it is easy to tell yourself you will make friends later. The trouble is that later rarely comes on its own, so it helps to start with plans that fit the life you already have.</p>`,
+      },
+      {
+        h2: 'Use the places your children already take you',
+        html: `<p>School gates, nurseries, children’s classes and weekend matches put you next to the same parents week after week. That repetition is exactly what turns a face into an acquaintance, as our article on <a href="../weekly-routine-see-same-people-again/">a routine that brings the same faces back</a> explains. Small moves are enough: stay ten minutes after drop-off, sit with another parent during a class rather than on your phone, and suggest a coffee to someone you keep chatting with. Parents of your children’s friends are an easy start, because a playdate gives you a reason to meet again. Not every friend has to be a parent, but this is the circle you see most often, so it is a good place to begin.</p>`,
+      },
+      {
+        h2: 'Make the most of your hours without the children',
+        html: `<p>If you share custody, or your children are at school for part of the day, those hours are your best chance to build something of your own. Plan them in advance rather than using them only to catch up on chores:</p>
+<ul>
+<li><strong>One regular activity</strong> on the same day each week, so you see the same people again: a class, a sport, a volunteering shift.</li>
+<li><strong>Daytime plans</strong> such as a morning walk or a coffee while the children are at school, which are often easier to fit than evenings.</li>
+<li><strong>A weekend plan booked early</strong> for the weekends you are alone, so they do not turn into empty days. Our post on <a href="../lonely-weekends-dubai/">lonely weekends in Dubai</a> has ideas for those.</li>
+</ul>`,
+      },
+      {
+        h2: 'Say what fits your life, and ask for help',
+        html: `<p>New friends cannot guess your constraints, so name them simply: “Mornings are easier for me”, “I can come if I bring my daughter”, “Every other weekend I’m free”. People usually appreciate knowing what works rather than receiving a string of polite refusals. Swapping favours with another parent, such as one taking both sets of children for an afternoon, can free time for both of you and often builds a friendship along the way. If you feel exhausted or low most days for weeks, talk to a doctor or a mental health professional; looking after yourself is part of looking after your children. For more on loneliness in the city, read <a href="../../dubai/lonely/">what actually helps when you feel lonely in Dubai</a>.</p>`,
+      },
+      {
+        h2: 'Start your own small plan',
+        html: `<p>If nothing fits your schedule, create the plan yourself. A walk at the same time each week, or a coffee after the school run, is easy to repeat and easy for others to join. Keep it short, at a place where children are welcome if you sometimes need to bring yours, and keep the same day and time so people can plan around it. Do not judge it by the first week: a plan that two people attend three weeks in a row is already working, and the regulars are the ones who become friends. Our guide to <a href="../start-small-group-weekly-walk-book-club/">starting a small group yourself</a> walks through the first steps, and <a href="../../dubai/make-friends/">how to make friends in Dubai</a> covers the wider picture.</p>`,
+      },
+      {
+        h2: 'Finding people through IRLY',
+        html: `<p>IRLY is one option among others. You choose your interests, join communities around them and see the activities their members suggest; joining an open community puts you straight into its chat. You can also create an activity at a time that suits you, choose who can see it and how many people can come. If you would rather start in a women-only space, IRLY Girl is reserved for women. IRLY is for people aged 18 and over.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is it fine to bring my children when I meet new people?', a: 'Often, yes, especially with other parents. Say so when you suggest the plan, and keep some adult-only plans for the times you are free, so conversations can go further.' },
+      { q: 'Should I only look for friends who are single parents too?', a: 'They understand your constraints well, but limiting yourself to them makes the circle small. Mixing parents, people without children and friends from an activity gives you more chances to meet people you click with.' },
+      { q: 'Do I have to tell new people I am a single parent?', a: 'No more than you want to. Sharing the practical part, such as which days you are free, is enough to make plans work; the rest can come once you know each other.' },
+      { q: 'What if other parents mostly socialise as couples?', a: 'Suggest plans that do not depend on being a couple, such as a class or a shared interest, and invite one person rather than a whole family. Friendships often start one to one.' },
+    ],
+    cta: { title: 'Want plans that fit your week?', body: 'Join a community around what you enjoy, or create an activity at a time that works for you, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'A weekly routine that brings the same faces back', path: 'blog/weekly-routine-see-same-people-again/' },
+      { label: 'Lonely on weekends in Dubai', path: 'blog/lonely-weekends-dubai/' },
+      { label: 'How to start a small group yourself', path: 'blog/start-small-group-weekly-walk-book-club/' },
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'How to find female friends in Dubai', path: 'dubai/make-female-friends/' },
+      { label: 'Lonely in Dubai: what actually helps', path: 'dubai/lonely/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-single-parent-friends',
+    path: 'fr/blog/parent-solo-se-faire-des-amis-dubai/',
+    city: 'Dubaï',
+    published: '2026-12-18',
+    title: 'Parent solo à Dubaï : comment se faire des amis | IRLY',
+    description: 'Parent solo à Dubaï ? Où rencontrer des gens avec peu de temps libre, comment utiliser les heures sans les enfants et oser dire ce qui te convient.',
+    h1: 'Parent solo à Dubaï : se faire des amis',
+    lead: 'Quand tu es parent solo à Dubaï, le plus dur n’est pas de rencontrer des gens, c’est de trouver le temps et l’énergie de les revoir. Ce qui marche : t’appuyer sur les lieux où tes enfants t’emmènent déjà, garder un petit créneau à toi chaque semaine, et dire franchement quels plans collent à ta vie.',
+    sections: [
+      {
+        h2: 'Pourquoi c’est plus difficile qu’il n’y paraît',
+        html: `<p>La plupart des sorties supposent une soirée libre, un verre improvisé ou un week-end sans rien de prévu. En tant que parent solo, tu n’as peut-être rien de tout ça, ou seulement les semaines où les enfants sont chez l’autre parent. Beaucoup de couples rencontrés par l’école sortent aussi en couple, et tu peux avoir l’impression de ne pas avoir de place évidente. Ajoute la fatigue de tout gérer sans relais, et il devient facile de te dire que tu te feras des amis plus tard. Le problème, c’est que « plus tard » arrive rarement tout seul : mieux vaut commencer par des plans qui s’intègrent à la vie que tu as déjà.</p>`,
+      },
+      {
+        h2: 'Appuie-toi sur les lieux où tes enfants t’emmènent',
+        html: `<p>La sortie de l’école, la crèche, les activités des enfants et les matchs du week-end te mettent à côté des mêmes parents semaine après semaine. C’est cette répétition qui transforme un visage en connaissance, comme l’explique notre article sur <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui fait revoir les mêmes personnes</a>. De petits gestes suffisent : rester dix minutes après le dépôt, t’asseoir avec un autre parent pendant un cours plutôt que sur ton téléphone, proposer un café à quelqu’un avec qui tu discutes souvent. Les parents des copains de tes enfants sont un bon point de départ, parce que faire jouer les enfants ensemble donne une raison de se revoir. Tous tes amis n’ont pas à être parents, mais c’est le cercle que tu croises le plus, donc un bon endroit pour commencer.</p>`,
+      },
+      {
+        h2: 'Profite des heures sans les enfants',
+        html: `<p>Si tu as une garde partagée, ou si tes enfants sont à l’école une partie de la journée, ces heures sont ta meilleure chance de construire quelque chose à toi. Prévois-les à l’avance au lieu de les consacrer seulement aux corvées :</p>
+<ul>
+<li><strong>Une activité régulière</strong>, le même jour chaque semaine, pour revoir les mêmes personnes : un cours, un sport, du bénévolat.</li>
+<li><strong>Des plans en journée</strong>, comme une marche le matin ou un café pendant l’école, souvent plus faciles à caser que les soirées.</li>
+<li><strong>Un plan de week-end réservé tôt</strong> pour les week-ends sans les enfants, pour qu’ils ne deviennent pas des journées vides. Notre article sur <a href="../week-end-seul-dubai/">les week-ends seul à Dubaï</a> donne des idées.</li>
+</ul>`,
+      },
+      {
+        h2: 'Dis ce qui te convient, et demande de l’aide',
+        html: `<p>Les nouvelles personnes que tu rencontres ne peuvent pas deviner tes contraintes, alors dis-les simplement : « Le matin, c’est plus facile pour moi », « Je peux venir si j’emmène ma fille », « Je suis libre un week-end sur deux ». La plupart des gens préfèrent savoir ce qui marche plutôt que recevoir une série de refus polis. Échanger des services avec un autre parent, par exemple l’un garde les enfants des deux pendant un après-midi, libère du temps pour chacun et crée souvent une amitié au passage. Si tu te sens à bout ou mal la plupart des jours pendant des semaines, parles-en à un médecin ou à un professionnel de santé mentale : prendre soin de toi fait partie de prendre soin de tes enfants. Pour aller plus loin, lis <a href="../../dubai/solitude/">ce qui aide vraiment quand on se sent seul à Dubaï</a>.</p>`,
+      },
+      {
+        h2: 'Lance ton propre petit plan',
+        html: `<p>Si rien ne colle à ton emploi du temps, crée le plan toi-même. Une marche à la même heure chaque semaine, ou un café après l’école, se répète facilement et d’autres peuvent s’y joindre sans effort. Fais court, dans un lieu où les enfants sont les bienvenus si tu dois parfois venir avec les tiens, et garde le même jour et la même heure pour que les gens puissent s’organiser. Ne le juge pas sur la première semaine : un plan où deux personnes reviennent trois semaines de suite marche déjà, et ce sont les habitués qui deviennent des amis. Notre guide pour <a href="../creer-un-petit-groupe-balade-club-lecture/">créer un petit groupe toi-même</a> détaille les premières étapes, et <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> donne la vue d’ensemble.</p>`,
+      },
+      {
+        h2: 'Trouver des gens avec IRLY',
+        html: `<p>IRLY est une option parmi d’autres. Tu choisis tes centres d’intérêt, tu rejoins des communautés autour d’eux et tu vois les activités que proposent leurs membres ; rejoindre une communauté ouverte te fait entrer directement dans son chat. Tu peux aussi créer une activité à l’heure qui t’arrange, choisir qui la voit et combien de personnes peuvent venir. Si tu préfères commencer dans un espace entre femmes, IRLY Girl est réservé aux femmes. IRLY est réservé aux personnes de 18 ans et plus.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Est-ce que je peux venir avec mes enfants quand je rencontre de nouvelles personnes ?', a: 'Souvent, oui, surtout avec d’autres parents. Précise-le en proposant le plan, et garde quelques sorties entre adultes pour les moments où tu es libre, pour que les conversations aillent plus loin.' },
+      { q: 'Faut-il chercher uniquement d’autres parents solos ?', a: 'Ils comprennent bien tes contraintes, mais te limiter à eux réduit ton cercle. Mélanger parents, personnes sans enfants et gens rencontrés pendant une activité te donne plus de chances de trouver des personnes avec qui le courant passe.' },
+      { q: 'Dois-je dire tout de suite que je suis parent solo ?', a: 'Pas plus que tu ne le souhaites. Partager le côté pratique, comme les jours où tu es libre, suffit pour organiser des plans ; le reste viendra quand vous vous connaîtrez mieux.' },
+      { q: 'Et si les autres parents sortent surtout en couple ?', a: 'Propose des plans qui ne dépendent pas du couple, comme un cours ou un centre d’intérêt commun, et invite une seule personne plutôt qu’une famille entière. Les amitiés commencent souvent à deux.' },
+    ],
+    cta: { title: 'Envie de plans qui collent à ta semaine ?', body: 'Rejoins une communauté autour de ce que tu aimes, ou crée une activité à l’heure qui t’arrange, et rencontre des gens en vrai.', label: 'Trouver mes gens' },
+    related: [
+      { label: 'Une routine hebdomadaire pour revoir les mêmes personnes', path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/' },
+      { label: 'Seul le week-end à Dubaï', path: 'fr/blog/week-end-seul-dubai/' },
+      { label: 'Créer un petit groupe toi-même', path: 'fr/blog/creer-un-petit-groupe-balade-club-lecture/' },
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Trouver des copines à Dubaï', path: 'fr/dubai/trouver-des-copines/' },
+      { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
+    ],
+  },
 ];
