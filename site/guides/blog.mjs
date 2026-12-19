@@ -39,7 +39,7 @@ export const POSTS = [
         h2: 'Make it easy to go',
         html: `<ul>
 <li><strong>Decide early in the week.</strong> Plans made on the day rarely happen.</li>
-<li><strong>Choose something regular.</strong> A weekly session turns strangers into familiar faces after a few weeks.</li>
+<li><strong>Choose something regular.</strong> A weekly session turns strangers into familiar faces after a few weeks. If you have kept at it for months without it turning into friendships, <a href="../still-no-friends-after-6-months-dubai/">still no friends after six months</a> looks at what usually gets in the way.</li>
 <li><strong>Tell someone you are going.</strong> A short message to the organiser or a group chat makes it harder to cancel.</li>
 <li><strong>Keep the rest of the weekend free.</strong> Rest is fine once one plan is in.</li>
 </ul>`,
@@ -121,7 +121,7 @@ export const POSTS = [
         h2: 'Mets toutes les chances de ton côté',
         html: `<ul>
 <li><strong>Décide tôt dans la semaine.</strong> Les plans décidés le jour même se font rarement.</li>
-<li><strong>Choisis quelque chose de régulier.</strong> Une séance chaque semaine transforme des inconnus en visages familiers en quelques semaines.</li>
+<li><strong>Choisis quelque chose de régulier.</strong> Une séance chaque semaine transforme des inconnus en visages familiers en quelques semaines. Si tu t’y tiens depuis des mois sans que des amitiés naissent, <a href="../toujours-pas-d-amis-apres-6-mois-dubai/">toujours pas d’amis après six mois</a> regarde ce qui bloque le plus souvent.</li>
 <li><strong>Dis à quelqu’un que tu viens.</strong> Un petit message à l’organisateur ou dans un groupe rend l’annulation plus difficile.</li>
 <li><strong>Garde le reste du week-end libre.</strong> Se reposer, c’est bien, une fois le plan calé.</li>
 </ul>`,
@@ -362,7 +362,7 @@ export const POSTS = [
         html: `<p>A colleague becomes a friend the first time you meet without work as the reason. Keep that first plan small and easy to say yes to: a coffee at the weekend, a walk, a game of padel, or joining something they already said they like.</p>
 <ul>
 <li><strong>Invite two or three people together.</strong> It feels lighter than a one-to-one invitation, for you and for them.</li>
-<li><strong>Be precise.</strong> A day, a time and a place. “A few of us are getting coffee on Saturday morning near the Marina, want to come?” is easier to answer than “we should hang out”.</li>
+<li><strong>Be precise.</strong> A day, a time and a place. “A few of us are getting coffee on Saturday morning near the Marina, want to come?” is easier to answer than “we should hang out”. The same applies to a team group chat; <a href="../group-chat-to-real-meetup/">turning a group chat into a real plan</a> shows how.</li>
 <li><strong>Take a no lightly.</strong> Try once more another time, then let them come to you. Two polite refusals usually mean “not now”, and pressing costs you more at work than it would elsewhere.</li>
 </ul>
 <p>After a first plan that went well, propose the next one within a couple of weeks. <a href="../how-often-see-someone-become-friend/">How often you need to see someone before they become a friend</a> explains why the second and third meetings matter more than the first.</p>`,
@@ -440,7 +440,7 @@ export const POSTS = [
         html: `<p>Un collègue devient un ami la première fois que vous vous voyez sans que le travail en soit la raison. Garde ce premier plan petit et facile à accepter : un café le week-end, une balade, une partie de padel, ou une activité qu’il a déjà dit aimer.</p>
 <ul>
 <li><strong>Invite deux ou trois personnes ensemble.</strong> C’est plus léger qu’une invitation en tête-à-tête, pour toi comme pour elles.</li>
-<li><strong>Sois précis.</strong> Un jour, une heure, un lieu. « On prend un café samedi matin à quelques-uns du côté de la Marina, tu viens ? » appelle une réponse plus facilement que « il faudrait qu’on se voie ».</li>
+<li><strong>Sois précis.</strong> Un jour, une heure, un lieu. « On prend un café samedi matin à quelques-uns du côté de la Marina, tu viens ? » appelle une réponse plus facilement que « il faudrait qu’on se voie ». C’est pareil dans le groupe de discussion de l’équipe ; <a href="../groupe-whatsapp-passer-a-une-vraie-rencontre/">faire d’un groupe de discussion une vraie sortie</a> montre comment faire.</li>
 <li><strong>Prends un non avec légèreté.</strong> Repropose une fois, plus tard, puis laisse la personne venir vers toi. Deux refus polis veulent en général dire « pas maintenant », et insister coûte plus cher au travail qu’ailleurs.</li>
 </ul>
 <p>Après un premier plan réussi, propose le suivant dans les deux semaines. <a href="../combien-de-fois-se-voir-pour-devenir-amis/">Combien de fois il faut se voir avant de devenir amis</a> explique pourquoi la deuxième et la troisième rencontre comptent plus que la première.</p>`,
@@ -535,7 +535,7 @@ export const POSTS = [
       {
         h2: 'Rebuild a week that is yours',
         html: `<p>Choose one or two regular activities that you pick for yourself, with a set time each week: a class, a sport, a volunteering slot, a community around your language or a hobby. Something you had dropped because it did not suit you both is a good place to start.</p>
-<p>Seeing the same people each week gives you something to look forward to and slowly builds friendships that have nothing to do with the relationship. You do not need to tell anyone your story on day one. <a href="../../dubai/going-out-alone/">Going out alone in Dubai</a> helps with the first outings, and <a href="../../dubai/free-social-activities/">free social activities in Dubai</a> if money is tight after the separation. Apps are one more way to find groups: IRLY, for example, is an app to meet people who share your interests and do things together in real life, not a dating app. It is free, on the App Store for iPhone and in the browser; the Android app is coming soon.</p>`,
+<p>Seeing the same people each week gives you something to look forward to and slowly builds friendships that have nothing to do with the relationship. If you have children and now look after them on your own for part of the week, <a href="../single-parent-make-friends-dubai/">making friends in Dubai as a single parent</a> looks at how to fit this around them. You do not need to tell anyone your story on day one. <a href="../../dubai/going-out-alone/">Going out alone in Dubai</a> helps with the first outings, and <a href="../../dubai/free-social-activities/">free social activities in Dubai</a> if money is tight after the separation. Apps are one more way to find groups: IRLY, for example, is an app to meet people who share your interests and do things together in real life, not a dating app. It is free, on the App Store for iPhone and in the browser; the Android app is coming soon.</p>`,
       },
       {
         h2: 'Staying or leaving, and when to ask for more help',
@@ -603,7 +603,7 @@ export const POSTS = [
       {
         h2: 'Reconstruis une semaine à toi',
         html: `<p>Choisis une ou deux activités régulières, rien que pour toi, à heure fixe chaque semaine : un cours, un sport, un créneau de bénévolat, une communauté autour de ta langue ou d’un loisir. Une activité que tu avais abandonnée parce qu’elle ne vous convenait pas à tous les deux est un bon point de départ.</p>
-<p>Revoir les mêmes personnes chaque semaine te donne quelque chose à attendre et construit peu à peu des amitiés qui n’ont rien à voir avec la relation. Tu n’as pas à raconter ton histoire dès le premier jour. <a href="../../dubai/sortir-seul/">Sortir seul à Dubaï</a> aide pour les premières sorties, et les <a href="../../dubai/activites-gratuites/">activités gratuites à Dubaï</a> si le budget est serré après la séparation. Les applications sont un moyen de plus de trouver des groupes : IRLY, par exemple, est une application pour rencontrer des personnes qui partagent tes centres d’intérêt et faire des choses ensemble dans la vraie vie, pas une application de rencontres amoureuses. Elle est gratuite, disponible sur l’App Store pour iPhone et dans le navigateur ; l’application Android arrive bientôt.</p>`,
+<p>Revoir les mêmes personnes chaque semaine te donne quelque chose à attendre et construit peu à peu des amitiés qui n’ont rien à voir avec la relation. Si tu as des enfants et que tu t’en occupes désormais seul ou seule une partie de la semaine, <a href="../parent-solo-se-faire-des-amis-dubai/">parent solo à Dubaï : se faire des amis</a> explique comment organiser tout ça autour d’eux. Tu n’as pas à raconter ton histoire dès le premier jour. <a href="../../dubai/sortir-seul/">Sortir seul à Dubaï</a> aide pour les premières sorties, et les <a href="../../dubai/activites-gratuites/">activités gratuites à Dubaï</a> si le budget est serré après la séparation. Les applications sont un moyen de plus de trouver des groupes : IRLY, par exemple, est une application pour rencontrer des personnes qui partagent tes centres d’intérêt et faire des choses ensemble dans la vraie vie, pas une application de rencontres amoureuses. Elle est gratuite, disponible sur l’App Store pour iPhone et dans le navigateur ; l’application Android arrive bientôt.</p>`,
       },
       {
         h2: 'Rester ou partir, et quand demander plus d’aide',
@@ -807,10 +807,10 @@ export const POSTS = [
 <ul>
 <li><strong>Work.</strong> A lunch with one colleague, then a plan outside the office. <a href="../make-friends-at-work-dubai/">Making friends at work in Dubai</a> covers how to do it without blurring work and friendship.</li>
 <li><strong>The class or gym you already go to.</strong> Keeping the same session each week puts the same faces in front of you; <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a> gives the next steps.</li>
-<li><strong>Where you live.</strong> The building, the compound, the dog walk, the school gate if you have children: people you pass every day and have never spoken to.</li>
+<li><strong>Where you live.</strong> The building, the compound, the dog walk, the school gate if you have children: people you pass every day and have never spoken to. If you are raising children on your own, <a href="../single-parent-make-friends-dubai/">making friends in Dubai as a single parent</a> starts from these places.</li>
 <li><strong>Something you used to do.</strong> A sport or a hobby you dropped when work took over is an easy way back into a group.</li>
 </ul>
-<p>Pick one of these as your anchor and give it a couple of months before judging it. <a href="../weekly-routine-see-same-people-again/">A routine that brings the same faces back</a> explains how to turn it into a fixed slot.</p>`,
+<p>Pick one of these as your anchor and give it a couple of months before judging it. <a href="../weekly-routine-see-same-people-again/">A routine that brings the same faces back</a> explains how to turn it into a fixed slot. If you have been here a while and friendships still have not come, <a href="../still-no-friends-after-6-months-dubai/">still no friends after six months in Dubai</a> helps you take stock.</p>`,
       },
       {
         h2: 'Choose plans that fit a busy life',
@@ -879,10 +879,10 @@ export const POSTS = [
 <ul>
 <li><strong>Le travail.</strong> Un déjeuner avec un collègue, puis un plan en dehors du bureau. <a href="../amis-au-travail-dubai/">Se faire des amis au travail à Dubaï</a> explique comment faire sans tout mélanger.</li>
 <li><strong>Le cours ou la salle où tu vas déjà.</strong> Garder la même séance chaque semaine te fait recroiser les mêmes visages ; <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> explique la suite.</li>
-<li><strong>Là où tu habites.</strong> L’immeuble, la résidence, la promenade du chien, la sortie de l’école si tu as des enfants : des gens que tu croises tous les jours sans leur avoir jamais parlé.</li>
+<li><strong>Là où tu habites.</strong> L’immeuble, la résidence, la promenade du chien, la sortie de l’école si tu as des enfants : des gens que tu croises tous les jours sans leur avoir jamais parlé. Si tu élèves tes enfants seul ou seule, <a href="../parent-solo-se-faire-des-amis-dubai/">parent solo à Dubaï : se faire des amis</a> part de ces lieux-là.</li>
 <li><strong>Quelque chose que tu faisais avant.</strong> Un sport ou un loisir abandonné quand le travail a pris le dessus est un moyen simple de retrouver un groupe.</li>
 </ul>
-<p>Choisis-en un comme point d’ancrage et laisse-lui un ou deux mois avant de le juger. <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">Une routine qui te fait revoir les mêmes visages</a> explique comment en faire un créneau fixe.</p>`,
+<p>Choisis-en un comme point d’ancrage et laisse-lui un ou deux mois avant de le juger. <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">Une routine qui te fait revoir les mêmes visages</a> explique comment en faire un créneau fixe. Si tu es là depuis un moment et que ça n’a toujours pas pris, <a href="../toujours-pas-d-amis-apres-6-mois-dubai/">toujours pas d’amis après six mois à Dubaï</a> t’aide à faire le point.</p>`,
       },
       {
         h2: 'Choisis des plans compatibles avec une vie chargée',
@@ -1456,7 +1456,7 @@ export const POSTS = [
       },
       {
         h2: 'Send the first invitation',
-        html: `<p>Start with people you already half know: a colleague, a neighbour, someone from a class, a group chat you are in. A personal message works better than a public post at first. Keep it short and specific: “I’m starting an easy walk on Saturday mornings at 8, about an hour. Want to come this week? Bring anyone you like.” Asking people to bring a friend is the simplest way to grow, and it makes the first session feel less like a test for everyone. You can also post your plan in a community or on an app where people look for activities; IRLY is one of these options, along with local groups and social networks. When people you have not met join, keep to public places and share personal details only when you feel comfortable.</p>`,
+        html: `<p>Start with people you already half know: a colleague, a neighbour, someone from a class, a group chat you are in. A personal message works better than a public post at first. If the people you have in mind are all in one group chat, <a href="../group-chat-to-real-meetup/">from group chat to a real meetup</a> shows how to word the proposal there and who to message privately as well. Keep it short and specific: “I’m starting an easy walk on Saturday mornings at 8, about an hour. Want to come this week? Bring anyone you like.” Asking people to bring a friend is the simplest way to grow, and it makes the first session feel less like a test for everyone. You can also post your plan in a community or on an app where people look for activities; IRLY is one of these options, along with local groups and social networks. When people you have not met join, keep to public places and share personal details only when you feel comfortable.</p>`,
       },
       {
         h2: 'Host the first sessions',
@@ -1507,7 +1507,7 @@ export const POSTS = [
       },
       {
         h2: 'Envoie la première invitation',
-        html: `<p>Commence par les personnes que tu connais déjà un peu : un collègue, une voisine, quelqu’un rencontré en cours, un groupe de discussion dont tu fais partie. Au début, un message personnel marche mieux qu’une annonce publique. Reste court et précis : « Je lance une balade tranquille le samedi à 8 h, environ une heure. Tu viens cette semaine ? Amène qui tu veux. » Demander d’amener un ami est la façon la plus simple de faire grandir le groupe, et ça rend la première séance moins intimidante pour tout le monde. Tu peux aussi publier ton plan dans une communauté ou sur une appli où les gens cherchent des activités ; IRLY est l’une de ces options, avec les groupes locaux et les réseaux sociaux. Quand des personnes que tu ne connais pas encore te rejoignent, reste dans des lieux publics et ne partage tes coordonnées que lorsque tu te sens à l’aise.</p>`,
+        html: `<p>Commence par les personnes que tu connais déjà un peu : un collègue, une voisine, quelqu’un rencontré en cours, un groupe de discussion dont tu fais partie. Au début, un message personnel marche mieux qu’une annonce publique. Si les personnes auxquelles tu penses sont toutes dans le même groupe, <a href="../groupe-whatsapp-passer-a-une-vraie-rencontre/">passer d’un groupe WhatsApp à une vraie rencontre</a> montre comment y formuler la proposition et à qui écrire aussi en privé. Reste court et précis : « Je lance une balade tranquille le samedi à 8 h, environ une heure. Tu viens cette semaine ? Amène qui tu veux. » Demander d’amener un ami est la façon la plus simple de faire grandir le groupe, et ça rend la première séance moins intimidante pour tout le monde. Tu peux aussi publier ton plan dans une communauté ou sur une appli où les gens cherchent des activités ; IRLY est l’une de ces options, avec les groupes locaux et les réseaux sociaux. Quand des personnes que tu ne connais pas encore te rejoignent, reste dans des lieux publics et ne partage tes coordonnées que lorsque tu te sens à l’aise.</p>`,
       },
       {
         h2: 'Anime les premières séances',
@@ -1656,7 +1656,7 @@ export const POSTS = [
       },
       {
         h2: 'When it slows down',
-        html: `<p>In a city where many people travel and work long hours, gaps are normal. A slow reply or a cancelled plan is rarely a verdict on you. Suggest another date once or twice, and keep it light. If the other person never proposes anything in return after several tries, put your energy elsewhere without bitterness: you need a few people who meet you halfway, not everyone. Keep meeting new people in parallel, so that one quiet connection does not leave your whole week empty. The pillar guide on <a href="../../dubai/make-friends/">making friends in Dubai</a> gives a wider plan.</p>`,
+        html: `<p>In a city where many people travel and work long hours, gaps are normal. A slow reply or a cancelled plan is rarely a verdict on you. Suggest another date once or twice, and keep it light. If the other person never proposes anything in return after several tries, put your energy elsewhere without bitterness: you need a few people who meet you halfway, not everyone. Keep meeting new people in parallel, so that one quiet connection does not leave your whole week empty. If months have passed and nothing has stuck yet, <a href="../still-no-friends-after-6-months-dubai/">still no friends after six months in Dubai</a> helps you see what to change. The pillar guide on <a href="../../dubai/make-friends/">making friends in Dubai</a> gives a wider plan.</p>`,
       },
     ],
     cta: { title: 'Want a rhythm that is already there?', body: 'Join a small activity that comes back every week, and see the same faces again, in real life.', label: 'Find an activity' },
@@ -1702,7 +1702,7 @@ export const POSTS = [
       },
       {
         h2: 'Quand ça ralentit',
-        html: `<p>Dans une ville où beaucoup de gens voyagent et ont de longues journées de travail, les creux sont normaux. Une réponse lente ou un plan annulé est rarement un jugement sur toi. Propose une autre date une ou deux fois, sans en faire une affaire. Si l’autre ne propose jamais rien en retour après plusieurs essais, mets ton énergie ailleurs, sans amertume : tu as besoin de quelques personnes qui font la moitié du chemin, pas de tout le monde. Continue à rencontrer de nouvelles personnes en parallèle, pour qu’un lien en sommeil ne vide pas toute ta semaine. Le guide principal <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> propose un plan plus large.</p>`,
+        html: `<p>Dans une ville où beaucoup de gens voyagent et ont de longues journées de travail, les creux sont normaux. Une réponse lente ou un plan annulé est rarement un jugement sur toi. Propose une autre date une ou deux fois, sans en faire une affaire. Si l’autre ne propose jamais rien en retour après plusieurs essais, mets ton énergie ailleurs, sans amertume : tu as besoin de quelques personnes qui font la moitié du chemin, pas de tout le monde. Continue à rencontrer de nouvelles personnes en parallèle, pour qu’un lien en sommeil ne vide pas toute ta semaine. Si des mois ont passé sans que rien ne prenne, <a href="../toujours-pas-d-amis-apres-6-mois-dubai/">toujours pas d’amis après six mois à Dubaï</a> t’aide à voir ce qui peut changer. Le guide principal <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> propose un plan plus large.</p>`,
       },
     ],
     cta: { title: 'Envie d’un rythme déjà en place ?', body: 'Rejoins une petite activité qui revient chaque semaine et retrouve les mêmes visages, en vrai.', label: 'Trouver une activité' },
@@ -2768,7 +2768,7 @@ export const POSTS = [
 <li><strong>Give a way out.</strong> “No worries if this week is full” makes it easier to answer honestly, whatever the answer is.</li>
 <li><strong>Meet in a public place</strong> the first few times, as with anyone new.</li>
 </ul>
-<p>The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> give formats that suit a second meeting, and <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a> covers the case where you already see each other every week.</p>`,
+<p>The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> give formats that suit a second meeting, and <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a> covers the case where you already see each other every week. If you met in a group chat rather than face to face, <a href="../group-chat-to-real-meetup/">from group chat to a real meetup</a> covers that first step.</p>`,
       },
       {
         h2: 'If there is no answer',
@@ -2842,7 +2842,7 @@ export const POSTS = [
 <li><strong>Laisse une porte de sortie.</strong> « Pas de souci si ta semaine est pleine » aide à répondre franchement, quelle que soit la réponse.</li>
 <li><strong>Retrouvez-vous dans un lieu public</strong> les premières fois, comme avec toute personne nouvelle.</li>
 </ul>
-<p>Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> donnent des formats adaptés à une deuxième rencontre, et <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> traite le cas où vous vous voyez déjà chaque semaine.</p>`,
+<p>Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> donnent des formats adaptés à une deuxième rencontre, et <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> traite le cas où vous vous voyez déjà chaque semaine. Si vous vous êtes rencontrés dans un groupe de discussion plutôt qu’en vrai, <a href="../groupe-whatsapp-passer-a-une-vraie-rencontre/">passer d’un groupe WhatsApp à une vraie rencontre</a> explique comment franchir ce premier pas.</p>`,
       },
       {
         h2: 'Si tu n’as pas de réponse',
@@ -3191,7 +3191,7 @@ export const POSTS = [
         html: `<ul>
 <li><strong>The lift and the lobby.</strong> Short, repeated and unavoidable. A greeting here is the first step, not a waste.</li>
 <li><strong>The building gym or pool.</strong> Going at the same time each week puts the same faces in front of you; <a href="../weekly-routine-see-same-people-again/">a routine that brings the same faces back</a> explains why that matters.</li>
-<li><strong>Dog walks and play areas.</strong> A dog or a child gives you an obvious, low-pressure reason to talk.</li>
+<li><strong>Dog walks and play areas.</strong> A dog or a child gives you an obvious, low-pressure reason to talk. If you are bringing up children on your own, <a href="../single-parent-make-friends-dubai/">making friends as a single parent</a> builds on this.</li>
 <li><strong>The residents’ group chat,</strong> if your building or community has one. Mostly practical messages, but it is where people first see your name.</li>
 <li><strong>Deliveries, parking and the building shop:</strong> small moments that repeat.</li>
 </ul>
@@ -3257,7 +3257,7 @@ export const POSTS = [
         html: `<ul>
 <li><strong>L’ascenseur et le hall.</strong> Des moments courts, répétés, inévitables : un bonjour ici est déjà un premier pas.</li>
 <li><strong>La salle de sport ou la piscine de l’immeuble.</strong> Y aller à la même heure chaque semaine te fait recroiser les mêmes visages ; <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui te fait revoir les mêmes visages</a> explique pourquoi c’est important.</li>
-<li><strong>Les promenades de chiens et les aires de jeux.</strong> Un chien ou un enfant donne une raison évidente et sans pression de parler.</li>
+<li><strong>Les promenades de chiens et les aires de jeux.</strong> Un chien ou un enfant donne une raison évidente et sans pression de parler. Si tu élèves tes enfants seul ou seule, <a href="../parent-solo-se-faire-des-amis-dubai/">se faire des amis quand on est parent solo</a> part de là.</li>
 <li><strong>Le groupe de discussion des résidents,</strong> si ton immeuble ou ta résidence en a un. Surtout des messages pratiques, mais c’est là que les gens découvrent ton prénom.</li>
 <li><strong>Les livraisons, le parking, la supérette de l’immeuble :</strong> de petits moments qui se répètent.</li>
 </ul>
