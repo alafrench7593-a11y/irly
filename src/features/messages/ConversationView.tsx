@@ -158,6 +158,9 @@ const RENDER_STEP = 60;
 const ALL = '*';
 
 /** A live conversation from the IRLY server: realtime in, optimistic out. */
+/** How long after a sheet has gone the phone's photo picker may open (iOS is still closing the sheet's window before). */
+const PICKER_AFTER_SHEET_MS = 450;
+
 function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const t = useTheme();
   const router = useRouter();
@@ -924,8 +927,9 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
             loading={photoBusy}
             onPress={() => {
               if (photoBusy) return;
-              // The phone's photo picker opens once this sheet has left the screen.
-              afterPhotoMenu.current = () => void changePhoto('pick');
+              // The phone's photo picker opens once this sheet has left the screen, and once iOS has
+              // finished taking its window down: a picker asked for during that is refused without a word.
+              afterPhotoMenu.current = () => setTimeout(() => void changePhoto('pick'), PICKER_AFTER_SHEET_MS);
               setPhotoMenu(false);
             }}
           />
