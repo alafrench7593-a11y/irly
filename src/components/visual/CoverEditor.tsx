@@ -3,11 +3,12 @@ import { ActivityIndicator, StyleSheet, type StyleProp, type ViewStyle } from 'r
 import Animated from 'react-native-reanimated';
 import { Glass } from '@/components/ui/Glass';
 import { Icon } from '@/components/ui/Icon';
+import { usePhotoSource } from '@/components/ui/PhotoSourceSheet';
 import { Text } from '@/components/ui/Text';
 import { toast } from '@/components/ui/Toast';
 import { surprise } from '@/features/create/photoLibrary';
 import { PhotoLibrarySheet } from '@/features/create/PhotoLibrarySheet';
-import { pickPhoto } from '@/features/server/covers';
+import { shrinkCover } from '@/features/server/covers';
 import { enter } from '@/motion/enter';
 import { haptic } from '@/motion/haptics';
 import { PressableScale } from '@/motion/PressableScale';
@@ -51,10 +52,14 @@ export const CoverEditor = memo(function CoverEditor({
   const [libraryOpen, setLibraryOpen] = useState(false);
   // The library photo saved last from here: « Surprise me » twice never draws it again.
   const [lastDrawn, setLastDrawn] = useState<string | null>(null);
+  // Library or camera from the app's photo sheet, the same as when a community is created: the
+  // system picker opened straight from this button did not appear on some iPhones.
+  const photos = usePhotoSource({ aspect: [16, 10], title: 'Change the photo' });
   const change = async (next: 'pick' | 'reset' | { url: string }) => {
     if (saving) return;
     try {
-      const picked = next === 'pick' ? await pickPhoto() : null;
+      const chosen = next === 'pick' ? await photos.pick() : null;
+      const picked = chosen ? await shrinkCover(chosen.uri) : null;
       if (next === 'pick' && !picked) return;
       setSaving(true);
       if (typeof next === 'object') {
@@ -108,6 +113,7 @@ export const CoverEditor = memo(function CoverEditor({
           </Glass>
         </PressableScale>
       ) : null}
+      {photos.sheet}
       {library ? (
         <PhotoLibrarySheet
           visible={libraryOpen}
