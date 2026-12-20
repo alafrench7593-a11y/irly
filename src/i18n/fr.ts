@@ -14,6 +14,7 @@ export const fr: Record<string, string> = {
   'Talk with the members in the community chat': 'Parle avec les membres dans le chat de la communauté',
   'Join to talk in the community chat': 'Rejoins-la pour parler dans le chat de la communauté',
   'Manage the community': 'Gérer la communauté',
+  'Edit the name and description': 'Modifier le nom et la description',
   'No member matches this search': 'Aucun membre ne correspond à cette recherche',
   'No members to show yet': 'Aucun membre à afficher pour l’instant',
   'Manage {name}': 'Gérer {name}',

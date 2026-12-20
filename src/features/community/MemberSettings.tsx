@@ -83,6 +83,8 @@ export function MemberSettingsScreen({ id }: { id: string }) {
         {isManager(my) || canModerate ? (
           <View style={[styles.pad, styles.section]}>
             <Text variant="label">The team</Text>
+            {/* Name, tagline, welcome, description and rules: straight to their form (the last tab of Manage). */}
+            {my.canSettings ? <Button label="Edit the name and description" icon="edit" variant="secondary" full onPress={() => router.push(`/community/manage/${c.id}?section=settings`)} /> : null}
             {isManager(my) ? <Button label="Manage the community" icon="settings" variant="secondary" full onPress={() => router.push(`/community/manage/${c.id}`)} /> : null}
             {/* The post categories (« General » and the others) moved here from the Posts tab. */}
             {canModerate ? <Button label="Categories" icon="settings" variant="secondary" full onPress={() => setCategories(true)} /> : null}
