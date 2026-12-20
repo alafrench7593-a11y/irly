@@ -39,7 +39,8 @@ import { sharedHref } from '@/features/server/engage';
 import { useActivityCards } from '@/features/server/activityCards';
 import { ActivityChatBanner, ActivityShareCard } from '@/components/cards/ActivityCards';
 import { useAccount, useAuthStatus } from '@/features/auth/account';
-import { pickPhoto, setChatPhoto, setCommunityCover, useChatPhoto, usePhotoLink } from '@/features/server/covers';
+import { setChatPhoto, setCommunityCover, shrinkCover, useChatPhoto, usePhotoLink } from '@/features/server/covers';
+import { usePhotoSource } from '@/components/ui/PhotoSourceSheet';
 import { pickChatPhotos, takeChatPhoto, useSignedLinks } from '@/features/server/media';
 import { TapPhoto } from '@/features/photo/TapPhoto';
 import { hueOf } from '@/lib/format';
@@ -158,9 +159,6 @@ const RENDER_STEP = 60;
 const ALL = '*';
 
 /** A live conversation from the IRLY server: realtime in, optimistic out. */
-/** How long after a sheet has gone the phone's photo picker may open (iOS is still closing the sheet's window before). */
-const PICKER_AFTER_SHEET_MS = 450;
-
 function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const t = useTheme();
   const router = useRouter();
@@ -179,10 +177,14 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   // photo picker after the photo menu. Two at once (one leaving, one arriving) could freeze iOS.
   const afterInfo = useRef<(() => void) | null>(null);
   const afterPhotoMenu = useRef<(() => void) | null>(null);
+  // Library or camera from the app's photo sheet, the same as when a community is created: the
+  // system picker opened straight from a button did not appear on some iPhones.
+  const photos = usePhotoSource({ aspect: [16, 10], title: chatPhoto.communityId ? 'Community photo' : 'Chat photo' });
   const changePhoto = async (next: 'pick' | 'reset') => {
     if (photoBusy) return;
     try {
-      const picked = next === 'pick' ? await pickPhoto() : null;
+      const chosen = next === 'pick' ? await photos.pick() : null;
+      const picked = chosen ? await shrinkCover(chosen.uri) : null;
       if (next === 'pick' && !picked) return;
       setPhotoBusy(true);
       // A community chat's picture is the community's photo: one source, shown everywhere.
@@ -908,6 +910,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
       <PinSheet visible={pinning !== null} busy={pinBusy === 'off' ? null : pinBusy} onClose={() => setPinning(null)} onPick={(length) => pinning && setPin(pinning, length)} />
       <ModerationSheet visible={moderating !== null} name={moderating?.name} busy={modBusy} onClose={() => setModerating(null)} onConfirm={(reason) => moderating && moderate(moderating, reason)} />
       <ReportSheet target={reporting} name={reportName} onClose={() => setReporting(null)} onBlocked={leave} />
+      {photos.sheet}
       <Sheet
         visible={photoMenu}
         onClose={() => setPhotoMenu(false)}
@@ -927,9 +930,8 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
             loading={photoBusy}
             onPress={() => {
               if (photoBusy) return;
-              // The phone's photo picker opens once this sheet has left the screen, and once iOS has
-              // finished taking its window down: a picker asked for during that is refused without a word.
-              afterPhotoMenu.current = () => setTimeout(() => void changePhoto('pick'), PICKER_AFTER_SHEET_MS);
+              // The photo sheet (library or camera) opens once this one has left the screen.
+              afterPhotoMenu.current = () => void changePhoto('pick');
               setPhotoMenu(false);
             }}
           />

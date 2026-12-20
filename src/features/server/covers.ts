@@ -23,8 +23,12 @@ import { conversationHead } from './chat';
 export async function pickPhoto(): Promise<string | null> {
   const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 1, allowsEditing: true, aspect: [16, 10] });
   if (res.canceled || !res.assets[0]) return null;
-  // Phone photos are 5–10 MB: 1280 px wide is plenty for a card and a header.
-  const small = await manipulateAsync(res.assets[0].uri, [{ resize: { width: 1280 } }], { compress: 0.75, format: SaveFormat.JPEG });
+  return shrinkCover(res.assets[0].uri);
+}
+
+/** Phone photos are 5–10 MB: 1280 px wide is plenty for a card and a header. */
+export async function shrinkCover(uri: string): Promise<string> {
+  const small = await manipulateAsync(uri, [{ resize: { width: 1280 } }], { compress: 0.75, format: SaveFormat.JPEG });
   return small.uri;
 }
 
