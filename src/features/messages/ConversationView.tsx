@@ -172,6 +172,10 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const chatPhotoUri = usePhotoLink(chatPhoto.path, true);
   const [photoMenu, setPhotoMenu] = useState(false);
   const [photoBusy, setPhotoBusy] = useState(false);
+  // What opens once a sheet is fully gone: the photo menu after the chat's info, the phone's
+  // photo picker after the photo menu. Two at once (one leaving, one arriving) could freeze iOS.
+  const afterInfo = useRef<(() => void) | null>(null);
+  const afterPhotoMenu = useRef<(() => void) | null>(null);
   const changePhoto = async (next: 'pick' | 'reset') => {
     if (photoBusy) return;
     try {
@@ -781,8 +785,13 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
         activityId={thread.activityId}
         canEditPhoto={chatPhoto.canEdit}
         onEditPhoto={() => {
+          afterInfo.current = () => setPhotoMenu(true);
           setInfo(false);
-          setPhotoMenu(true);
+        }}
+        onGone={() => {
+          const open = afterInfo.current;
+          afterInfo.current = null;
+          open?.();
         }}
         archived={thread.archived}
       />
@@ -896,9 +905,30 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
       <PinSheet visible={pinning !== null} busy={pinBusy === 'off' ? null : pinBusy} onClose={() => setPinning(null)} onPick={(length) => pinning && setPin(pinning, length)} />
       <ModerationSheet visible={moderating !== null} name={moderating?.name} busy={modBusy} onClose={() => setModerating(null)} onConfirm={(reason) => moderating && moderate(moderating, reason)} />
       <ReportSheet target={reporting} name={reportName} onClose={() => setReporting(null)} onBlocked={leave} />
-      <Sheet visible={photoMenu} onClose={() => setPhotoMenu(false)} title="Chat photo" subtitle={tx('Everyone in the chat sees it')}>
+      <Sheet
+        visible={photoMenu}
+        onClose={() => setPhotoMenu(false)}
+        onGone={() => {
+          const open = afterPhotoMenu.current;
+          afterPhotoMenu.current = null;
+          open?.();
+        }}
+        title="Chat photo"
+        subtitle={tx('Everyone in the chat sees it')}
+      >
         <View style={{ paddingHorizontal: space.gutter, gap: 10 }}>
-          <Button label="Change the photo" icon="camera" full loading={photoBusy} onPress={() => changePhoto('pick')} />
+          <Button
+            label="Change the photo"
+            icon="camera"
+            full
+            loading={photoBusy}
+            onPress={() => {
+              if (photoBusy) return;
+              // The phone's photo picker opens once this sheet has left the screen.
+              afterPhotoMenu.current = () => void changePhoto('pick');
+              setPhotoMenu(false);
+            }}
+          />
           {chatPhoto.path ? <Button label="Use the IRLY photo" icon="x" variant="secondary" full onPress={() => changePhoto('reset')} /> : null}
         </View>
       </Sheet>
@@ -1218,6 +1248,7 @@ function ChatInfo({
   activityId,
   canEditPhoto,
   onEditPhoto,
+  onGone,
   archived,
 }: {
   visible: boolean;
@@ -1229,6 +1260,8 @@ function ChatInfo({
   activityId: string | null;
   canEditPhoto: boolean;
   onEditPhoto: () => void;
+  /** Told once the sheet is fully gone: what its buttons open, opens then. */
+  onGone?: () => void;
   archived: boolean;
 }) {
   const t = useTheme();
@@ -1240,7 +1273,7 @@ function ChatInfo({
     router.push(path as never);
   };
   return (
-    <Sheet visible={visible} onClose={onClose} title={title} subtitle={tx('{n} members', { n: list.length })}>
+    <Sheet visible={visible} onClose={onClose} onGone={onGone} title={title} subtitle={tx('{n} members', { n: list.length })}>
       <ScrollView style={{ maxHeight: 460, flexShrink: 1 }} contentContainerStyle={{ paddingHorizontal: space.gutter, gap: 10 }} keyboardShouldPersistTaps="handled">
         {communityId ? <Button label="Open the community" icon="heartHandshake" variant="secondary" full onPress={() => go(`/c/${communityId}`)} /> : null}
         {activityId ? <Button label="Open the activity" icon="calendar" variant="secondary" full onPress={() => go(`/a/${activityId}`)} /> : null}
