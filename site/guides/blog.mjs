@@ -3773,4 +3773,122 @@ export const POSTS = [
       { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-no-alcohol-friends',
+    path: 'blog/make-friends-without-drinking-dubai/',
+    city: 'Dubai',
+    published: '2026-12-21',
+    title: 'Making Friends in Dubai When You Don’t Drink | IRLY',
+    description: 'Making friends in Dubai without drinking alcohol: plans not built around a bar, what to say when someone offers a drink, and how to suggest plans yourself.',
+    h1: 'Making friends in Dubai when you don’t drink',
+    lead: 'You can build a real social life in Dubai without drinking. The trick is to choose plans built around an activity rather than a bar, to answer drink offers simply and without a speech, and to suggest the next meeting yourself, so the plans you are invited to match the way you live.',
+    sections: [
+      {
+        h2: 'Why it can feel harder at first',
+        html: `<p>A lot of expat socialising in Dubai happens around brunches, rooftops and after-work drinks, so if you don’t drink, for religious, health or personal reasons, you may wonder whether you fit in. In practice, many plans have nothing to do with alcohol, and you are unlikely to be the only person at the table who isn’t drinking. The harder part is that drinking plans are often the default invitation, especially at work, so you see them first. If you only answer the invitations you receive, you end up choosing between a plan you do not enjoy and staying home. The way out is to go looking for the other kind of plan, and to start some yourself.</p>`,
+      },
+      {
+        h2: 'Pick plans built around an activity',
+        html: `<p>When an evening is organised around doing something, nobody notices what is in your glass. Activities also make conversation easier, because you always have something to talk about. Good options include:</p>
+<ul>
+<li><strong>Sport and movement:</strong> running groups, padel, climbing, yoga or a weekly walk. Our guide to <a href="../../dubai/running-clubs/">running clubs in Dubai</a> is a good starting point.</li>
+<li><strong>Morning plans:</strong> a coffee or breakfast after a workout, which rarely involve alcohol and suit the cooler hours.</li>
+<li><strong>Creative and learning plans:</strong> a class, a book club, a board game evening or a language exchange.</li>
+<li><strong>Giving time:</strong> volunteering, where you meet the same people again and work side by side.</li>
+</ul>
+<p>For more ideas, see our list of <a href="../../dubai/group-activities/">group activities in Dubai</a>.</p>`,
+      },
+      {
+        h2: 'What to say when someone offers a drink',
+        html: `<p>You don’t owe anyone an explanation. A short, friendly answer works best, followed by a change of subject: “I’m good with a juice, thanks”, “I don’t drink, but I’ll happily join”, or simply “Not for me”. Ordering a mocktail, a sparkling water or a coffee gives you something in your hand and ends most questions. If someone insists, repeating the same sentence calmly is enough; good friends won’t push. Saying early that you do not drink can even help, because people will think of you when they plan something else, such as a breakfast or a hike. If you need words to start conversations at an activity, read <a href="../what-to-say-start-conversation-activity/">what to say to start a conversation</a>.</p>`,
+      },
+      {
+        h2: 'Keep saying yes to some mixed plans',
+        html: `<p>You don’t have to avoid every place where others drink, if you feel comfortable there. A birthday dinner, a work leaving party or a beach afternoon can be fine if you go with a plan: arrive early, when conversations are easier, talk to two or three people, and leave when it starts to feel repetitive. Swapping numbers with someone you got on with, then suggesting a coffee or a walk, moves the friendship onto your ground. Our article on <a href="../say-yes-invitations-without-burning-out/">saying yes to invitations without burning out</a> helps you choose which ones are worth it.</p>`,
+      },
+      {
+        h2: 'Be the one who suggests the next plan',
+        html: `<p>The easiest way to make sure plans suit you is to propose them. Pick a regular slot, such as a Saturday morning walk, a weekly board game night at a café or a Friday breakfast, and invite the people you met. Keeping the same day and time helps people come back, and the regulars are the ones who become friends. Our guide to <a href="../start-small-group-weekly-walk-book-club/">starting a small group yourself</a> walks through the first steps, and <a href="../../dubai/make-friends/">how to make friends in Dubai</a> covers the wider picture.</p>`,
+      },
+      {
+        h2: 'Finding people through IRLY',
+        html: `<p>IRLY is one option among others. You choose your interests, join communities around them and see the activities their members suggest; joining an open community puts you straight into its chat. You can also create an activity yourself, such as a morning walk or a café meet-up, choose who can see it and how many people can come. If you would rather start among women, IRLY Girl is a space reserved for them. IRLY is for people aged 18 and over.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is it possible to have a social life in Dubai without drinking?', a: 'Yes. Plenty of plans have nothing to do with alcohol: sport, classes, volunteering, breakfasts and game nights are all easy ways to meet people.' },
+      { q: 'Do I have to explain why I do not drink?', a: 'No. A short answer like “I don’t drink, but I’ll happily join” is enough. Your reasons are yours to share or not.' },
+      { q: 'Should I skip work drinks?', a: 'Not necessarily, if you feel comfortable. Going for a while with a soft drink lets you get to know colleagues; you can then suggest a lunch or a coffee to the ones you click with.' },
+      { q: 'What if my new friends mostly meet in bars?', a: 'Join some of those plans if you enjoy the company, and regularly suggest a different one yourself, such as a breakfast or a walk. People often welcome a change.' },
+    ],
+    cta: { title: 'Looking for plans that are not built around a bar?', body: 'Join a community around what you enjoy, or create an activity yourself, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'What to say to start a conversation at an activity', path: 'blog/what-to-say-start-conversation-activity/' },
+      { label: 'Saying yes to invitations without burning out', path: 'blog/say-yes-invitations-without-burning-out/' },
+      { label: 'How to start a small group yourself', path: 'blog/start-small-group-weekly-walk-book-club/' },
+      { label: 'Group activities in Dubai', path: 'dubai/group-activities/' },
+      { label: 'Running clubs in Dubai', path: 'dubai/running-clubs/' },
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-no-alcohol-friends',
+    path: 'fr/blog/se-faire-des-amis-sans-alcool-dubai/',
+    city: 'Dubaï',
+    published: '2026-12-21',
+    title: 'Se faire des amis à Dubaï sans boire d’alcool | IRLY',
+    description: 'Se faire des amis à Dubaï sans boire d’alcool : des sorties loin des bars, quoi répondre quand on te propose un verre, et comment proposer tes plans.',
+    h1: 'Se faire des amis à Dubaï quand on ne boit pas',
+    lead: 'Tu peux avoir une vraie vie sociale à Dubaï sans boire d’alcool. L’astuce : choisir des sorties construites autour d’une activité plutôt que d’un bar, répondre simplement quand on te propose un verre, et proposer toi-même la prochaine rencontre, pour que les plans collent à ta façon de vivre.',
+    sections: [
+      {
+        h2: 'Pourquoi ça peut sembler plus difficile au début',
+        html: `<p>Une bonne partie de la vie sociale des expatriés à Dubaï se passe autour des brunchs, des rooftops et des verres après le travail. Si tu ne bois pas, pour des raisons religieuses, de santé ou simplement personnelles, tu peux te demander si tu as ta place. En réalité, de nombreux plans n’ont rien à voir avec l’alcool, et tu ne seras sans doute pas la seule personne à table à ne pas boire. Le plus dur, c’est que les sorties autour d’un verre sont souvent l’invitation par défaut, surtout au travail, donc ce sont celles que tu vois en premier. Si tu te contentes de répondre aux invitations reçues, tu finis par choisir entre un plan qui ne te plaît pas et rester chez toi. La solution : aller chercher l’autre type de sortie, et en lancer toi-même.</p>`,
+      },
+      {
+        h2: 'Choisis des sorties autour d’une activité',
+        html: `<p>Quand une soirée s’organise autour d’une activité, personne ne fait attention à ce qu’il y a dans ton verre. Et l’activité facilite la conversation, puisque tu as toujours un sujet. Quelques bonnes options :</p>
+<ul>
+<li><strong>Le sport :</strong> groupes de running, padel, escalade, yoga ou une marche chaque semaine. Notre guide des <a href="../../dubai/clubs-de-running/">clubs de running à Dubaï</a> est un bon point de départ.</li>
+<li><strong>Les plans du matin :</strong> un café ou un petit-déjeuner après le sport, rarement associés à l’alcool et adaptés aux heures plus fraîches.</li>
+<li><strong>Apprendre et créer :</strong> un cours, un club de lecture, une soirée jeux de société ou un échange linguistique.</li>
+<li><strong>Donner de ton temps :</strong> le bénévolat, où tu revois les mêmes personnes et travailles côte à côte.</li>
+</ul>
+<p>Pour d’autres idées, consulte notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe à Dubaï</a>.</p>`,
+      },
+      {
+        h2: 'Quoi répondre quand on te propose un verre',
+        html: `<p>Tu ne dois d’explication à personne. Une réponse courte et sympa marche le mieux, suivie d’un changement de sujet : « Un jus pour moi, merci », « Je ne bois pas, mais je viens avec plaisir », ou simplement « Pas pour moi ». Commander un mocktail, une eau pétillante ou un café te donne quelque chose à la main et coupe court à la plupart des questions. Si quelqu’un insiste, répéter calmement la même phrase suffit ; les vrais amis ne te mettront pas la pression. Dire tôt que tu ne bois pas peut même aider, parce que les gens penseront à toi quand ils organiseront autre chose, comme un petit-déjeuner ou une randonnée. Si tu cherches quoi dire pour lancer la conversation pendant une activité, lis <a href="../quoi-dire-pour-lancer-une-conversation-activite/">quoi dire pour lancer une conversation</a>.</p>`,
+      },
+      {
+        h2: 'Continue à dire oui à certaines sorties mixtes',
+        html: `<p>Inutile d’éviter tous les endroits où les autres boivent, si tu t’y sens à l’aise. Un dîner d’anniversaire, un pot de départ ou un après-midi à la plage peuvent très bien se passer si tu y vas avec un plan : arrive tôt, quand les conversations sont plus faciles, parle à deux ou trois personnes, et pars quand ça commence à tourner en rond. Échanger ton numéro avec quelqu’un avec qui le courant est passé, puis proposer un café ou une marche, fait passer l’amitié sur ton terrain. Notre article pour <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans t’épuiser</a> t’aide à choisir celles qui valent le coup.</p>`,
+      },
+      {
+        h2: 'Sois celui ou celle qui propose la prochaine sortie',
+        html: `<p>Le plus simple pour que les plans te conviennent, c’est de les proposer. Choisis un créneau régulier, comme une marche le samedi matin, une soirée jeux chaque semaine dans un café ou un petit-déjeuner le vendredi, et invite les personnes rencontrées. Garder le même jour et la même heure aide les gens à revenir, et ce sont les habitués qui deviennent des amis. Notre guide pour <a href="../creer-un-petit-groupe-balade-club-lecture/">créer un petit groupe toi-même</a> détaille les premières étapes, et <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> donne la vue d’ensemble.</p>`,
+      },
+      {
+        h2: 'Trouver des gens avec IRLY',
+        html: `<p>IRLY est une option parmi d’autres. Tu choisis tes centres d’intérêt, tu rejoins des communautés autour d’eux et tu vois les activités que proposent leurs membres ; rejoindre une communauté ouverte te fait entrer directement dans son chat. Tu peux aussi créer une activité toi-même, comme une marche le matin ou un rendez-vous dans un café, choisir qui la voit et combien de personnes peuvent venir. Si tu préfères commencer entre femmes, IRLY Girl leur est réservé. IRLY est réservé aux personnes de 18 ans et plus.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Peut-on avoir une vie sociale à Dubaï sans boire ?', a: 'Oui. Beaucoup de plans n’ont rien à voir avec l’alcool : le sport, les cours, le bénévolat, les petits-déjeuners et les soirées jeux sont autant de façons simples de rencontrer des gens.' },
+      { q: 'Dois-je expliquer pourquoi je ne bois pas ?', a: 'Non. Une réponse courte comme « Je ne bois pas, mais je viens avec plaisir » suffit. Tes raisons t’appartiennent.' },
+      { q: 'Faut-il éviter les verres entre collègues ?', a: 'Pas forcément, si tu t’y sens à l’aise. Y passer un moment avec une boisson sans alcool te permet de connaître tes collègues ; tu peux ensuite proposer un déjeuner ou un café à ceux avec qui le courant passe.' },
+      { q: 'Et si mes nouveaux amis se retrouvent surtout dans des bars ?', a: 'Rejoins certaines de ces sorties si tu apprécies la compagnie, et propose régulièrement autre chose toi-même, comme un petit-déjeuner ou une marche. Les gens accueillent souvent bien le changement.' },
+    ],
+    cta: { title: 'Envie de sorties qui ne tournent pas autour d’un bar ?', body: 'Rejoins une communauté autour de ce que tu aimes, ou crée une activité toi-même, et rencontre des gens en vrai.', label: 'Trouver mes gens' },
+    related: [
+      { label: 'Quoi dire pour lancer une conversation pendant une activité', path: 'fr/blog/quoi-dire-pour-lancer-une-conversation-activite/' },
+      { label: 'Dire oui aux invitations sans s’épuiser', path: 'fr/blog/dire-oui-aux-invitations-sans-s-epuiser/' },
+      { label: 'Créer un petit groupe toi-même', path: 'fr/blog/creer-un-petit-groupe-balade-club-lecture/' },
+      { label: 'Activités de groupe à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+      { label: 'Clubs de running à Dubaï', path: 'fr/dubai/clubs-de-running/' },
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+    ],
+  },
 ];
