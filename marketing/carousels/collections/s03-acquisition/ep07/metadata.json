@@ -1,0 +1,83 @@
+{
+  "id": "ep07",
+  "nom": "Travailler de chez soi, mais vivre dehors",
+  "espace": "IRLY",
+  "persona": "Freelance ou remote worker vivant seul à Dubaï.",
+  "theme": "Remote worker",
+  "hypothese": "Distinction entre contacts professionnels à distance et moments IRL.",
+  "hookA": "Ton collègue le plus proche ? Ton écran.",
+  "hookB": "Tu parles toute la journée. Mais avec qui tu sors ?",
+  "objectif": "Découvrir une activité",
+  "activation": "Découvrir une communauté, proposer un café ou une balade.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Ton collègue le plus proche ? Ton écran.",
+      "texte": "",
+      "cta": "",
+      "photo": "skylineGirl",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "list",
+      "titre": "Puis tu fermes l’ordi.",
+      "texte": "Réunions. / Messages. / Livraisons. / Et le silence.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Travailler à distance ne veut pas dire vivre à distance.",
+      "texte": "",
+      "cta": "",
+      "photo": "promenadeGirl",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Prévois un break IRL.",
+      "texte": "Découvre une communauté. Propose un café ou une balade.",
+      "cta": "",
+      "photo": "",
+      "capture": "activites"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Une heure loin de l’écran.",
+      "texte": "Une conversation qui fait du bien.",
+      "cta": "",
+      "photo": "waterfrontGirl",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Ferme l’ordi. Ouvre ton cercle.",
+      "texte": "",
+      "cta": "Découvre les activités IRLY",
+      "photo": "marinaYachtGirl",
+      "capture": ""
+    }
+  ],
+  "caption": "Team télétravail à Dubaï : tu finis à quelle heure aujourd'hui ? Une pause dehors peut changer ta routine. Découvre les activités IRLY.",
+  "hashtags": [
+    "#RemoteWorkDubai",
+    "#FreelanceDubai",
+    "#DubaiLife",
+    "#ExpatDubai",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep07",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

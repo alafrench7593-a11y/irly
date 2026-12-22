@@ -1,0 +1,83 @@
+{
+  "id": "ep01",
+  "nom": "Le premier week-end à Dubaï",
+  "espace": "IRLY",
+  "persona": "Francophone installé récemment à Dubaï, seul dans une ville encore inconnue.",
+  "theme": "Nouvelle arrivée",
+  "hypothese": "Identification à la chute après l'euphorie de l'arrivée.",
+  "hookA": "T'as trouvé un appart. Pas encore ta bande.",
+  "hookB": "Le plus dur, c'est pas d'arriver à Dubaï.",
+  "objectif": "Découvrir une activité",
+  "activation": "Découvrir les activités, en rejoindre une ou proposer la sienne.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "T’as trouvé un appart. Pas encore ta bande.",
+      "texte": "",
+      "cta": "",
+      "photo": "skylineGirl",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "list",
+      "titre": "Visa, clés, Wi-Fi. Tout est prêt.",
+      "texte": "Visa : fait. / Clés : récupérées. / Wi-Fi : branché. / Vendredi soir : vide.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Tu connais la ville par cœur sur Instagram.",
+      "texte": "Reste à la vivre avec quelqu’un.",
+      "cta": "",
+      "photo": "promenadeGirl",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Une activité. Un premier pas.",
+      "texte": "Découvre les activités. Rejoins-en une. Ou propose la tienne.",
+      "cta": "",
+      "photo": "",
+      "capture": "activites"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Les meilleurs souvenirs ne sont pas dans tes cartons.",
+      "texte": "",
+      "cta": "",
+      "photo": "beachMix",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Et si ton prochain week-end était différent ?",
+      "texte": "",
+      "cta": "Découvre les activités sur IRLY",
+      "photo": "burjArabSunset",
+      "capture": ""
+    }
+  ],
+  "caption": "Le plus dur après l'installation, c'est parfois de reconstruire sa vie sociale. T'es arrivé à Dubaï il y a combien de temps ? Sur IRLY, découvre ou propose une activité. Lien en bio.",
+  "hashtags": [
+    "#Dubai",
+    "#ExpatDubai",
+    "#FrancaisADubai",
+    "#VieADubai",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep01",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

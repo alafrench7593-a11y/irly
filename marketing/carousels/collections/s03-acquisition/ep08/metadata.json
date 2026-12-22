@@ -1,0 +1,83 @@
+{
+  "id": "ep08",
+  "nom": "Quand ton ami quitte Dubaï",
+  "espace": "IRLY",
+  "persona": "Résident depuis plusieurs années dont les amis déménagent.",
+  "theme": "Amitiés qui évoluent",
+  "hypothese": "Empathie, sans généraliser que les relations sont jetables.",
+  "hookA": "Son dernier café à Dubaï. Et ton cercle change.",
+  "hookB": "Ton pote repart en France. Et toi ?",
+  "objectif": "Découvrir les communautés",
+  "activation": "Rejoindre une communauté ou proposer une activité.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Son dernier café à Dubaï. Et ton cercle change.",
+      "texte": "",
+      "cta": "",
+      "photo": "burjArabSunset",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "text",
+      "titre": "Certains repartent. D’autres s’installent.",
+      "texte": "Les habitudes changent aussi.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Tu peux garder tes anciennes amitiés.",
+      "texte": "Et en créer de nouvelles.",
+      "cta": "",
+      "photo": "promenadeGirl",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Recrée des rendez-vous.",
+      "texte": "Rejoins une communauté. Propose une activité qui te ressemble.",
+      "cta": "",
+      "photo": "",
+      "capture": "rejoint"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Une nouvelle rencontre n’efface pas les anciennes.",
+      "texte": "",
+      "cta": "",
+      "photo": "dinnerMix",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Ton histoire à Dubaï continue.",
+      "texte": "",
+      "cta": "Découvre les communautés IRLY",
+      "photo": "nightDinner",
+      "capture": ""
+    }
+  ],
+  "caption": "Les départs font partie de l'expatriation, mais les amitiés peuvent durer, même à distance. Tu vis à Dubaï depuis combien de temps ?",
+  "hashtags": [
+    "#ExpatLife",
+    "#DubaiLife",
+    "#FrancaisADubai",
+    "#Amitie",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep08",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

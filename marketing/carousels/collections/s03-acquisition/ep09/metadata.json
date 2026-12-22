@@ -1,0 +1,83 @@
+{
+  "id": "ep09",
+  "nom": "Un café vaut parfois mieux qu’un gros brunch",
+  "espace": "IRLY",
+  "persona": "Adulte qui préfère les petits plans tranquilles aux sorties spectaculaires.",
+  "theme": "Sorties accessibles",
+  "hypothese": "Contraste avec l'image réseaux sociaux de Dubaï, désir de spontanéité.",
+  "hookA": "À Dubaï, parfois, t'as juste envie d'un café.",
+  "hookB": "T'as pas besoin d'un rooftop pour passer un bon moment.",
+  "objectif": "Créer une activité",
+  "activation": "Créer une activité simple : lieu, date, heure.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "À Dubaï, parfois, t’as juste envie d’un café.",
+      "texte": "",
+      "cta": "",
+      "photo": "restaurantGirl",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "text",
+      "titre": "Pas de dress code. Pas de mise en scène.",
+      "texte": "Juste un bon moment.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "La vraie question :",
+      "texte": "avec qui t’as envie de passer ton temps ?",
+      "cta": "",
+      "photo": "waterfrontGirl",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Crée ton plan à ta façon.",
+      "texte": "Une balade, un café, un sport. Choisis le lieu et l’heure.",
+      "cta": "",
+      "photo": "",
+      "capture": "creer"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Les meilleurs plans ne sont pas toujours les plus compliqués.",
+      "texte": "",
+      "cta": "",
+      "photo": "dinnerView",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Fais simple. Fais IRL.",
+      "texte": "",
+      "cta": "Propose ton activité sur IRLY",
+      "photo": "promenadeGirl",
+      "capture": ""
+    }
+  ],
+  "caption": "Le rooftop c'est sympa, mais une balade et un café aussi. C'est quoi ton plan idéal sans prise de tête à Dubaï ?",
+  "hashtags": [
+    "#DubaiLife",
+    "#SortirADubai",
+    "#DubaiCoffee",
+    "#FrancaisADubai",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep09",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

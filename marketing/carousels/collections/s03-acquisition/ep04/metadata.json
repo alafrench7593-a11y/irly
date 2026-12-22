@@ -1,0 +1,85 @@
+{
+  "id": "ep04",
+  "nom": "Une vraie copine de café",
+  "espace": "IRLY Girl",
+  "persona": "Femme adulte expatriée, nouvelle ou installée, qui souhaite rencontrer des femmes, sans ambiguïté romantique.",
+  "theme": "IRLY Girl",
+  "hypothese": "Identification à un besoin simple ; partage entre femmes.",
+  "hookA": "Je voulais une copine de café. Pas un date.",
+  "hookB": "Les filles à Dubaï, on se voit quand ?",
+  "objectif": "Découvrir IRLY Girl",
+  "activation": "Ouvrir IRLY Girl (espace réservé aux femmes, accès selon le genre du compte et vérification photo unique), rejoindre une communauté ou une activité.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Je voulais une copine de café. Pas un date.",
+      "texte": "",
+      "cta": "",
+      "photo": "restaurantGirl",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "text",
+      "titre": "Le brunch, la balade, la salle…",
+      "texte": "Faire ça seule, parfois ça suffit.",
+      "cta": "",
+      "photo": "brunchGirl",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Avoir une vie sociale à soi,",
+      "texte": "ça compte aussi.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "IRLY Girl.",
+      "texte": "Un espace réservé aux femmes. Découvre les activités et communautés.",
+      "cta": "",
+      "photo": "",
+      "capture": "girl-activites"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Un café. Une balade.",
+      "texte": "Peut-être votre premier rituel.",
+      "cta": "",
+      "photo": "waterfrontGirl",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Les filles, on sort ?",
+      "texte": "",
+      "cta": "Découvre IRLY Girl",
+      "photo": "girlsOut",
+      "capture": ""
+    }
+  ],
+  "caption": "Pas besoin d'un programme énorme : parfois, c'est juste une copine pour prendre un café et discuter. Les filles de Dubaï, vous êtes plutôt balade, sport ou brunch ? Découvre IRLY Girl.",
+  "hashtags": [
+    "#DubaiGirls",
+    "#FrancaisesADubai",
+    "#ExpatGirl",
+    "#DubaiLife",
+    "#IRLYGirl"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep04",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [
+    "IRLY Girl : accès selon le genre du compte et vérification photo unique (src/features/girl/access.tsx)."
+  ],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

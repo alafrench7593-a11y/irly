@@ -1,0 +1,83 @@
+{
+  "id": "ep02",
+  "nom": "Le groupe qui n’arrive jamais à se voir",
+  "espace": "IRLY",
+  "persona": "Expatrié avec beaucoup de contacts, mais personne de disponible.",
+  "theme": "Plans annulés",
+  "hypothese": "Humour de reconnaissance et partage à un ami.",
+  "hookA": "« On se capte samedi. » Le samedi : silence.",
+  "hookB": "Le groupe le plus actif. Le planning le plus vide.",
+  "objectif": "Créer une activité",
+  "activation": "Proposer une activité avec date et lieu, que les intéressés rejoignent.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "« On se capte samedi. » Le samedi : silence.",
+      "texte": "",
+      "cta": "",
+      "photo": "dinnerMix",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "list",
+      "titre": "Et le plan disparaît.",
+      "texte": "Un « peut-être ». / Deux « je te redis ». / Trois vus, zéro réponse.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Le problème, c’est pas de discuter.",
+      "texte": "C’est de réussir à se voir.",
+      "cta": "",
+      "photo": "nightDinner",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Propose un vrai plan.",
+      "texte": "Activité, date, lieu. Les intéressés peuvent rejoindre.",
+      "cta": "",
+      "photo": "",
+      "capture": "creer"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Moins de « bientôt ».",
+      "texte": "Plus de moments ensemble.",
+      "cta": "",
+      "photo": "dinnerView",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Donne une date à ton prochain plan.",
+      "texte": "",
+      "cta": "Propose une activité sur IRLY",
+      "photo": "buggyMix",
+      "capture": ""
+    }
+  ],
+  "caption": "On connaît tous le fameux « je te redis ». C'est quoi le plan que ton groupe repousse depuis des mois ? Propose une activité sur IRLY.",
+  "hashtags": [
+    "#Dubai",
+    "#ExpatLife",
+    "#FrancaisADubai",
+    "#SortirADubai",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep02",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

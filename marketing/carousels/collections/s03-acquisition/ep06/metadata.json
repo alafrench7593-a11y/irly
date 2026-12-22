@@ -1,0 +1,87 @@
+{
+  "id": "ep06",
+  "nom": "La ligue dxb",
+  "espace": "IRLY",
+  "persona": "Expatrié passionné de football, ancien joueur du dimanche, qui cherche un groupe.",
+  "theme": "Football",
+  "hypothese": "Nostalgie du foot entre amis et action évidente.",
+  "hookA": "Tes crampons ont pris la poussière à Dubaï ?",
+  "hookB": "T'as gardé tes crampons. T'as perdu ton équipe.",
+  "objectif": "Rejoindre La ligue dxb",
+  "activation": "Communautés, Découvrir, Football : rejoindre la communauté ou proposer un match.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Tes crampons ont pris la poussière à Dubaï ?",
+      "texte": "",
+      "cta": "",
+      "photo": "footballMix",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "text",
+      "titre": "Avant, t’avais ton équipe du dimanche.",
+      "texte": "Ici, tu sais même pas à qui demander.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Pas besoin d’être le prochain CR7.",
+      "texte": "Juste d’avoir envie de jouer.",
+      "cta": "",
+      "photo": "runMix",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "La ligue dxb sur IRLY.",
+      "texte": "Communautés → Découvrir → Football. Rejoins la communauté ou propose ton match.",
+      "cta": "",
+      "photo": "",
+      "capture": "activites"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Le match finit.",
+      "texte": "Les discussions continuent.",
+      "cta": "",
+      "photo": "beachMix",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Remets tes crampons.",
+      "texte": "",
+      "cta": "Rejoins La ligue dxb sur IRLY",
+      "photo": "footballMix",
+      "capture": ""
+    }
+  ],
+  "caption": "Les gars, on ressort les crampons ? La ligue dxb est sur IRLY. Rejoins la communauté foot et propose tes matchs. T'es attaquant ou t'as la défense de Ramos ?",
+  "hashtags": [
+    "#FootballDubai",
+    "#DubaiFootball",
+    "#LaLigueDXB",
+    "#DubaiSport",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep06",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [
+    "La ligue dxb : absente du code de l'app. Confirmer dans l'app le nom exact de la communauté et son mode d'accès avant publication.",
+    "Mention CR7 : personnalité réelle citée sur le ton de l'humour, sans lien avec la marque. À valider.",
+    "Légende : mention de Ramos, même remarque."
+  ],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "ep10",
+  "nom": "Une vie sociale à deux, et aussi chacun la sienne",
+  "espace": "IRLY",
+  "persona": "Adulte en couple, installé avec son partenaire, qui souhaite cultiver aussi des amitiés personnelles.",
+  "theme": "Couple expatrié",
+  "hypothese": "Identification au manque de cercle indépendant, sans culpabiliser le couple.",
+  "hookA": "Vous avez changé de pays à deux. Et tes propres potes ?",
+  "hookB": "T'es venu en couple à Dubaï. T'as aussi besoin de ton cercle.",
+  "objectif": "Découvrir une activité ou une communauté",
+  "activation": "Rejoindre ou proposer une activité ; découvrir une communauté.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Vous avez changé de pays à deux. Et tes propres potes ?",
+      "texte": "",
+      "cta": "",
+      "photo": "dinnerView",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "text",
+      "titre": "Quand l’autre a un plan,",
+      "texte": "ton planning est parfois vide.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Aimer être ensemble et avoir chacun ses amis,",
+      "texte": "c’est compatible.",
+      "cta": "",
+      "photo": "beachMix",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Fais une place à tes envies.",
+      "texte": "Sport, sorties, communautés. Rejoins ou propose une activité.",
+      "cta": "",
+      "photo": "",
+      "capture": "activites"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Deux vies sociales.",
+      "texte": "Encore plus de choses à se raconter.",
+      "cta": "",
+      "photo": "nightDinner",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Construis aussi ton cercle.",
+      "texte": "",
+      "cta": "Découvre IRLY",
+      "photo": "burjNight",
+      "capture": ""
+    }
+  ],
+  "caption": "Venir à deux n'empêche pas de créer des amitiés chacun de son côté. Vous avez rencontré vos amis comment à Dubaï ? Découvre IRLY, pensé pour les rencontres amicales.",
+  "hashtags": [
+    "#ExpatCouple",
+    "#DubaiLife",
+    "#ExpatDubai",
+    "#FrancaisADubai",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep10",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

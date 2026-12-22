@@ -62,6 +62,7 @@ body{font-family:M,sans-serif;-webkit-font-smoothing:antialiased;display:flex;fl
 .cta .logo{width:150px;height:150px;border-radius:34px;margin-bottom:48px;box-shadow:0 0 0 1.5px rgba(244,242,238,.3)}
 .cta .t{font-size:${tt ? 116 : 106}px}
 .cta .sub{margin-top:40px;font-weight:700;font-size:26px;letter-spacing:.24em;text-transform:uppercase;color:var(--ac)}
+.cta .btn{display:inline-block;align-self:flex-start;margin-top:40px;padding:22px 40px;border-radius:999px;background:#F4F2EE;color:#0A0B0E;font-weight:800;font-size:32px}
 .cta .sub2{margin-top:14px;font-weight:500;font-size:32px;color:rgba(244,242,238,.85)}
 `
 }
@@ -109,7 +110,7 @@ export const luxSlide = (c, s, i, n, ui, series) => {
     const pre = s.ph ? `<img class="bgp" src="${A}/photos/${s.ph}.jpg" alt=""><div class="dim"></div>` : ''
     return sec(
       'cta',
-      `<div class="grow"><img class="logo" src="${A}/logo-512.png" alt="IRLY"><h2 class="t fit">${esc(s.title)}</h2><div class="sub fit">${c.space === 'girl' ? 'IRLY Girl' : 'IRLY'} · ${ui.free}</div><div class="sub2 fit">getirly.com · ${ui.notDating}</div></div>`,
+      `<div class="grow"><img class="logo" src="${A}/logo-512.png" alt="IRLY"><h2 class="t fit">${esc(s.title)}</h2>${s.cta ? `<div class="btn fit">${esc(s.cta)}</div>` : ''}<div class="sub fit">${c.space === 'girl' ? 'IRLY Girl' : 'IRLY'} · ${ui.free}</div><div class="sub2 fit">getirly.com · ${ui.notDating}</div></div>`,
       pre,
     )
   }

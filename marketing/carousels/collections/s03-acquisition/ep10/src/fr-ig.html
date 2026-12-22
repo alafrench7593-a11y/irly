@@ -1,0 +1,69 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>IRLY ep10 fr ig</title><style>
+@font-face{font-family:M;font-weight:500;src:url(../../../../assets/fonts/Manrope_500Medium.ttf)}
+@font-face{font-family:M;font-weight:700;src:url(../../../../assets/fonts/Manrope_700Bold.ttf)}
+@font-face{font-family:M;font-weight:800;src:url(../../../../assets/fonts/Manrope_800ExtraBold.ttf)}
+@font-face{font-family:S;font-style:normal;src:url(../../../../assets/fonts/InstrumentSerif-Regular.woff2)}
+@font-face{font-family:S;font-style:italic;src:url(../../../../assets/fonts/InstrumentSerif-Italic.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#555}
+body{font-family:M,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;gap:40px;padding:40px;align-items:center}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:#0A0B0E;color:#F4F2EE}
+.safe{position:absolute;top:96px;right:88px;bottom:96px;left:88px;display:flex;flex-direction:column;z-index:2}
+.meta{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:rgba(244,242,238,.86)}
+.meta .n{letter-spacing:.12em}
+.grow{flex:1;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.top{flex:1;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}
+.k{font-weight:700;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac);margin-bottom:26px;display:flex;align-items:center;gap:18px}
+.k:before{content:'';width:56px;height:1.5px;background:var(--ac)}
+.t{font-family:S;font-weight:400;letter-spacing:-.012em;line-height:.98;text-wrap:balance}
+.t em,.quote .t{font-style:italic}
+.b{font-weight:500;font-size:38px;line-height:1.32;margin-top:30px;max-width:840px;color:rgba(244,242,238,.82);text-wrap:pretty}
+.ph{position:absolute;left:0;top:0;width:100%;height:760px;object-fit:cover}
+.photo .scrim{position:absolute;left:0;top:0;width:100%;height:300px;background:linear-gradient(rgba(10,11,14,.62),rgba(10,11,14,0))}
+.photo .rule{position:absolute;left:0;top:760px;width:100%;height:2px;background:var(--ac)}
+.photo .gap{height:708px;flex:none}
+.photo .t{font-size:92px}
+.photo.quote .t{font-size:88px}
+.by{margin-top:26px;font-weight:700;font-size:30px;letter-spacing:.02em;color:var(--ac)}
+.by:before{content:'\2014\00a0'}
+.plain .t{font-size:112px}
+.list .t{font-size:88px;margin-bottom:34px}
+.list ol{list-style:none}
+.list li{display:flex;gap:28px;align-items:baseline;padding:28px 0;border-top:1.5px solid rgba(244,242,238,.2);font-weight:500;font-size:42px;line-height:1.22}
+.list li span{font-family:S;font-style:italic;font-size:48px;color:var(--ac);min-width:54px}
+.hook .img{position:absolute;left:0;width:1080px;height:1350px;object-fit:cover;top:0;}
+.hook .blur{position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);object-fit:cover;filter:blur(38px) brightness(.62);display:none}
+.hook .scrim{position:absolute;left:0;top:0;width:100%;height:640px;background:linear-gradient(rgba(10,11,14,.72),rgba(10,11,14,.35) 55%,rgba(10,11,14,0))}
+.hook .t{font-size:102px;line-height:.96;max-width:880px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hook .gap{height:36px;flex:none}
+.app .t{font-size:72px}
+.app .b{font-size:34px;margin-top:18px}
+.app .phone{position:absolute;left:50%;transform:translateX(-50%);top:650px;width:470px;border-radius:64px;border:10px solid #23262d;background:#000;box-shadow:0 0 0 1.5px rgba(244,242,238,.25);overflow:hidden;z-index:1}
+.app .phone img{display:block;width:100%;border-radius:54px}
+.tags{display:flex;gap:12px;margin-top:24px}
+.tag{font-weight:700;font-size:19px;letter-spacing:.2em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(244,242,238,.5);color:rgba(244,242,238,.85)}
+.tag.fill{background:var(--ac);border-color:var(--ac);color:#0A0B0E}
+.inapp{display:flex;align-items:center;gap:16px;margin-bottom:26px;font-weight:700;font-size:21px;letter-spacing:.3em;text-transform:uppercase;color:var(--ac)}
+.inapp img{width:58px;height:58px;border-radius:14px}
+.cta .bgp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta .dim{position:absolute;inset:0;background:rgba(10,11,14,.58)}
+.cta .grow{justify-content:flex-end}
+.cta .logo{width:150px;height:150px;border-radius:34px;margin-bottom:48px;box-shadow:0 0 0 1.5px rgba(244,242,238,.3)}
+.cta .t{font-size:106px}
+.cta .sub{margin-top:40px;font-weight:700;font-size:26px;letter-spacing:.24em;text-transform:uppercase;color:var(--ac)}
+.cta .btn{display:inline-block;align-self:flex-start;margin-top:40px;padding:22px 40px;border-radius:999px;background:#F4F2EE;color:#0A0B0E;font-weight:800;font-size:32px}
+.cta .sub2{margin-top:14px;font-weight:500;font-size:32px;color:rgba(244,242,238,.85)}
+</style></head><body>
+<section class="s hook" style="--ac:#9DBBDD"><img class="blur" src="../../../../assets/photos/dinnerView.jpg" alt=""><img class="img" src="../../../../assets/photos/dinnerView.jpg" alt=""><div class="scrim"></div><div class="safe"><div class="meta fit"><span>IRLY Dubaï · 10</span><span class="n">1/6 →</span></div><div class="gap"></div><h1 class="t fit">Vous avez changé de pays à deux. Et tes propres potes ?</h1></div></section>
+<section class="s plain text" style="--ac:#9DBBDD"><div class="safe"><div class="meta fit"><span>IRLY Dubaï · 10</span><span class="n">2/6</span></div><div class="grow"><h2 class="t fit">Quand l’autre a un plan,</h2><p class="b fit">ton planning est parfois vide.</p></div></div></section>
+<section class="s photo text" style="--ac:#9DBBDD"><img class="ph" src="../../../../assets/photos/beachMix.jpg" alt=""><div class="scrim"></div><div class="rule"></div><div class="safe"><div class="meta fit"><span>IRLY Dubaï · 10</span><span class="n">3/6</span></div><div class="gap"></div><div class="top"><h2 class="t fit">Aimer être ensemble et avoir chacun ses amis,</h2><p class="b fit">c’est compatible.</p></div></div></section>
+<section class="s app" style="--ac:#9DBBDD"><div class="phone"><img src="../../../../assets/app/activites.png" alt=""></div><div class="safe"><div class="meta fit"><span>IRLY Dubaï · 10</span><span class="n">4/6</span></div><div style="height:36px;flex:none"></div><div class="top" style="flex:none"><div class="inapp fit"><img src="../../../../assets/logo-512.png" alt="IRLY">Dans IRLY</div><h2 class="t fit">Fais une place à tes envies.</h2><p class="b fit">Sport, sorties, communautés. Rejoins ou propose une activité.</p><div class="tags fit"><span class="tag fill">Démonstration</span><span class="tag">Capture réelle de l’app</span></div></div></div></section>
+<section class="s photo text" style="--ac:#9DBBDD"><img class="ph" src="../../../../assets/photos/nightDinner.jpg" alt=""><div class="scrim"></div><div class="rule"></div><div class="safe"><div class="meta fit"><span>IRLY Dubaï · 10</span><span class="n">5/6</span></div><div class="gap"></div><div class="top"><h2 class="t fit">Deux vies sociales.</h2><p class="b fit">Encore plus de choses à se raconter.</p></div></div></section>
+<section class="s cta" style="--ac:#9DBBDD"><img class="bgp" src="../../../../assets/photos/burjNight.jpg" alt=""><div class="dim"></div><div class="safe"><div class="meta fit"><span>IRLY Dubaï · 10</span><span class="n">6/6</span></div><div class="grow"><img class="logo" src="../../../../assets/logo-512.png" alt="IRLY"><h2 class="t fit">Construis aussi ton cercle.</h2><div class="btn fit">Découvre IRLY</div><div class="sub fit">IRLY · Gratuit sur iPhone</div><div class="sub2 fit">getirly.com · Pas une appli de rencontre.</div></div></div></section>
+<script>
+document.fonts.ready.then(()=>{document.querySelectorAll('section.s').forEach(sec=>{
+const box=sec.querySelector('.grow,.top');const t=sec.querySelector('.t');if(!box||!t)return;
+let fs=parseFloat(getComputedStyle(t).fontSize);let n=0;
+while(box.scrollHeight>box.clientHeight+1&&fs>56&&n<40){fs-=4;t.style.fontSize=fs+'px';n++}
+});document.body.dataset.fit='1'})
+</script></body></html>

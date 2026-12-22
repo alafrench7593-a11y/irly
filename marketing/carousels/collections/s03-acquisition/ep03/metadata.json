@@ -1,0 +1,83 @@
+{
+  "id": "ep03",
+  "nom": "Tout le monde connaît ton métier",
+  "espace": "IRLY",
+  "persona": "Jeune entrepreneur, freelance ou salarié ambitieux qui cherche des échanges de fond.",
+  "theme": "IRLY Network",
+  "hypothese": "Débat sur le networking intéressé, sans dénigrer une ville entière.",
+  "hookA": "À Dubaï, on te demande ce que tu fais. Rarement ce que tu construis.",
+  "hookB": "À Dubaï, t'es un contact ou un vrai contact ?",
+  "objectif": "Découvrir IRLY Network",
+  "activation": "Ouvrir IRLY Network, compléter le profil professionnel, rejoindre une communauté networking ou une rencontre pro.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "À Dubaï, on te demande ce que tu fais. Rarement ce que tu construis.",
+      "texte": "",
+      "cta": "",
+      "photo": "networkingGirl",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "text",
+      "titre": "Tu repars avec des contacts.",
+      "texte": "Pas forcément avec un échange utile.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "T’as pas besoin d’impressionner tout le monde.",
+      "texte": "Trouve les gens qui partagent ton ambition.",
+      "cta": "",
+      "photo": "skylineGirl",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Rencontre autour d’un projet.",
+      "texte": "Découvre IRLY Network. Présente ton activité. Propose un échange.",
+      "cta": "",
+      "photo": "",
+      "capture": "network"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Parler idées. Partager des conseils.",
+      "texte": "Avancer ensemble.",
+      "cta": "",
+      "photo": "dinnerMix",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Ton prochain échange peut commencer ici.",
+      "texte": "",
+      "cta": "Découvre IRLY Network",
+      "photo": "burjNight",
+      "capture": ""
+    }
+  ],
+  "caption": "Le networking, c'est mieux quand on parle de vrais projets. Tu bosses sur quoi en ce moment à Dubaï ? Découvre IRLY Network.",
+  "hashtags": [
+    "#DubaiEntrepreneur",
+    "#NetworkingDubai",
+    "#EntrepreneurFrancais",
+    "#Dubai",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep03",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}

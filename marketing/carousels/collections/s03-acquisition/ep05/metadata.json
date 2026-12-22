@@ -1,0 +1,83 @@
+{
+  "id": "ep05",
+  "nom": "Il manque un quatrième",
+  "espace": "IRLY",
+  "persona": "Sportif amateur qui cherche régulièrement des partenaires de padel.",
+  "theme": "Padel",
+  "hypothese": "Problème précis et partage immédiat avec un joueur.",
+  "hookA": "Trois joueurs. Une place vide.",
+  "hookB": "Le plus dur au padel ? Trouver le 4e.",
+  "objectif": "Créer ou rejoindre une session",
+  "activation": "Créer une activité padel (date, lieu, nombre de places) ou rejoindre une session existante.",
+  "slides": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Trois joueurs. Une place vide.",
+      "texte": "",
+      "cta": "",
+      "photo": "padelMix",
+      "capture": ""
+    },
+    {
+      "n": 2,
+      "type": "text",
+      "titre": "Tu proposes un match.",
+      "texte": "Personne n’a le même créneau.",
+      "cta": "",
+      "photo": "",
+      "capture": ""
+    },
+    {
+      "n": 3,
+      "type": "text",
+      "titre": "Ton prochain partenaire ne fait peut-être pas encore partie de tes contacts.",
+      "texte": "",
+      "cta": "",
+      "photo": "padelGirl",
+      "capture": ""
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "titre": "Propose une session padel.",
+      "texte": "Date. Lieu. Nombre de places.",
+      "cta": "",
+      "photo": "",
+      "capture": "detail-padel"
+    },
+    {
+      "n": 5,
+      "type": "text",
+      "titre": "Moins de messages.",
+      "texte": "Plus de jeu.",
+      "cta": "",
+      "photo": "beachMix",
+      "capture": ""
+    },
+    {
+      "n": 6,
+      "type": "cta",
+      "titre": "Qui prend la dernière place ?",
+      "texte": "",
+      "cta": "Propose ton prochain padel sur IRLY",
+      "photo": "runMix",
+      "capture": ""
+    }
+  ],
+  "caption": "Le quatrième joueur qui annule à la dernière minute… Qui connaît ? Propose une session padel dans IRLY.",
+  "hashtags": [
+    "#PadelDubai",
+    "#DubaiSport",
+    "#PadelLife",
+    "#FrancaisADubai",
+    "#IRLY"
+  ],
+  "utm": "https://getirly.com/?utm_source=instagram&utm_medium=social&utm_campaign=s03_acquisition&utm_content=ep05",
+  "fichiers": {
+    "instagram": "png/fr-ig/01.png ... 06.png",
+    "tiktok": "png/fr-tt/01.png ... 06.png"
+  },
+  "a_verifier": [],
+  "creation": "Mise en page générée par code (HTML et Playwright) à partir de photos de Dubaï et de captures réelles de l'app. Aucune image générée par IA."
+}
