@@ -1539,6 +1539,7 @@ export const POSTS = [
     path: 'blog/what-to-say-start-conversation-activity/',
     city: 'Dubai',
     published: '2026-11-10',
+    updated: '2026-12-22',
     title: 'What to Say to Start a Conversation at an Activity | IRLY',
     description: 'Not sure what to say at a class, a run or a meetup? Simple first lines for each moment, how to keep the talk going, join a group and leave on a good note.',
     h1: 'What to say to start a conversation at an activity',
@@ -1564,9 +1565,23 @@ export const POSTS = [
         html: `<p>Walking up to three people who already know each other feels harder than talking to one. Stand close, listen for a moment, and join on the topic they are on rather than starting a new one: “Sorry to jump in, are you talking about the beginner session? I was wondering about that too.” Often someone will turn towards you and include you. If the organiser is around, asking them to introduce you to one or two people is perfectly normal.</p>`,
       },
       {
+        h2: 'Topics that work, and ones to keep for later',
+        html: `<p>Once the activity has given you a start, a few topics travel well between people who have just met: how they found this group, a place in the city they like, a trip they are planning, or something they are learning. These are easy to answer and often lead to a shared interest. Some subjects are better kept for when you know each other: salary and rent, religion and politics, relationship status, or questions about someone’s body or age. They are not forbidden, but in a first chat they can make people guarded. A simple test is to ask only what you would be happy to answer yourself.</p>`,
+      },
+      {
+        h2: 'When you freeze or the silence feels long',
+        html: `<p>Almost everyone has a moment where their mind goes blank. A pause of a few seconds feels much longer to you than to the other person, and in the middle of an activity it is completely normal to go quiet and get back to what you are doing. If you want to restart, go back to the activity itself: comment on the next exercise, the route or the page you are on. You can also be honest: “Sorry, my mind just went blank” is a perfectly good line, and people usually laugh with you. Not every chat has to become a friendship; the aim at a first session is simply to recognise a few faces and be recognised, so the next time is easier.</p>`,
+      },
+      {
         h2: 'Leave on a good note',
         html: `<p>A conversation that ends well is easier to restart. Close it simply: “Nice talking to you, I’m Lina by the way. See you next week?” Saying your name and mentioning the next session gives you both an easy opening next time. If you clicked, you can suggest something small right away, like a coffee after the next session; <a href="../follow-up-message-after-meeting-someone/">following up after meeting someone</a> covers the message to send afterwards. Keep first plans in public places and share your number when you feel ready. For more on going alone, read <a href="../../dubai/going-out-alone/">going out alone in Dubai</a>, and for what comes after a few good chats, <a href="../gym-class-acquaintance-to-friend/">how to turn a class acquaintance into a friend</a>. If social situations make you anxious most of the time, talking to a mental health professional can help; it is a normal step. <a href="../social-anxiety-new-city-small-steps/">Social anxiety in a new city</a> gives small steps to take alongside that support.</p>`,
       },
+    ],
+    faq: [
+      { q: 'What if nobody talks to me at the first session?', a: 'It happens, and it says little about you: people are often focused on the activity or chatting with friends. Go back once or twice; being a familiar face makes the next conversation much easier to start.' },
+      { q: 'How long should a first chat last?', a: 'A few minutes is enough. A short, friendly exchange that ends with “see you next week” often does more than a long one that runs out of steam.' },
+      { q: 'Is it fine to talk to someone in the middle of the activity?', a: 'Keep it short while people are concentrating, and save longer chats for breaks and the time just before or after. Watch whether the other person is focused or happy to talk.' },
+      { q: 'What if my English is not fluent?', a: 'Short, simple questions work in any language, and people at a shared activity are usually happy to slow down or rephrase. Saying “sorry, my English is still improving” usually makes people more patient.' },
     ],
     cta: { title: 'Want an easy place to start?', body: 'Join a small activity where conversation comes naturally, with people who want to meet too, in real life.', label: 'Find an activity' },
     related: [
@@ -1584,6 +1599,7 @@ export const POSTS = [
     path: 'fr/blog/quoi-dire-pour-lancer-une-conversation-activite/',
     city: 'Dubaï',
     published: '2026-11-10',
+    updated: '2026-12-22',
     title: 'Quoi dire pour lancer une conversation à une activité | IRLY',
     description: 'Tu ne sais pas quoi dire en cours, à un footing ou à une rencontre ? Des phrases simples pour chaque moment, pour relancer, rejoindre un groupe et conclure.',
     h1: 'Quoi dire pour lancer une conversation pendant une activité',
@@ -1609,9 +1625,23 @@ export const POSTS = [
         html: `<p>Aborder trois personnes qui se connaissent déjà paraît plus dur que parler à une seule. Approche-toi, écoute un instant, et entre dans la conversation sur leur sujet plutôt que d’en lancer un nouveau : « Pardon de m’incruster, vous parlez de la séance débutants ? Je me posais la même question. » Souvent, quelqu’un se tourne vers toi et t’inclut. Si l’organisateur est là, lui demander de te présenter à une ou deux personnes est tout à fait normal.</p>`,
       },
       {
+        h2: 'Les sujets qui marchent, et ceux à garder pour plus tard',
+        html: `<p>Une fois que l’activité t’a donné un point de départ, certains sujets passent bien entre personnes qui viennent de se rencontrer : comment elles ont trouvé ce groupe, un endroit qu’elles aiment en ville, un voyage prévu, ou quelque chose qu’elles apprennent en ce moment. Ce sont des questions faciles, qui mènent souvent à un intérêt commun. D’autres sujets attendent que vous vous connaissiez mieux : le salaire et le loyer, la religion et la politique, la vie amoureuse, ou les remarques sur le physique ou l’âge. Ils ne sont pas interdits, mais dans une première discussion ils peuvent mettre les gens sur la réserve. Un test simple : ne pose que les questions auxquelles tu répondrais volontiers toi-même.</p>`,
+      },
+      {
+        h2: 'Quand tu bloques ou que le silence paraît long',
+        html: `<p>Presque tout le monde a déjà eu un blanc. Une pause de quelques secondes te paraît bien plus longue qu’à l’autre personne, et au milieu d’une activité, il est tout à fait normal de se taire et de reprendre ce que vous faites. Si tu veux relancer, reviens à l’activité elle-même : commente l’exercice suivant, le parcours ou la page en cours. Tu peux aussi être honnête : « Pardon, j’ai un blanc » est une très bonne phrase, et en général on en rit ensemble. Toutes les discussions n’ont pas à devenir des amitiés : à une première séance, le but est simplement de reconnaître quelques visages et d’être reconnu, pour que la fois suivante soit plus facile.</p>`,
+      },
+      {
         h2: 'Termine sur une bonne note',
         html: `<p>Une conversation qui finit bien est plus facile à reprendre. Conclus simplement : « Ravie d’avoir discuté avec toi, moi c’est Lina, au fait. À la semaine prochaine ? » Donner ton prénom et évoquer la prochaine séance vous donne à tous les deux une façon simple de reprendre la conversation la prochaine fois. Si le courant est passé, tu peux proposer tout de suite quelque chose de simple, comme un café après la prochaine séance ; <a href="../message-apres-rencontre-relancer/">relancer quelqu’un après une rencontre</a> détaille le message à envoyer ensuite. Garde les premiers rendez-vous dans des lieux publics et donne ton numéro quand tu te sens prêt. Si tu y vas seul, lis notre guide <a href="../../dubai/sortir-seul/">sortir seul à Dubaï</a> et, pour la suite après quelques bonnes discussions, <a href="../connaissance-sport-cours-devenir-ami/">comment faire d’une connaissance de cours un ami</a>. Si les situations sociales t’angoissent la plupart du temps, en parler à un professionnel de santé mentale peut aider : c’est une démarche normale. <a href="../anxiete-sociale-nouvelle-ville-petits-pas/">Anxiété sociale dans une nouvelle ville</a> propose des petits pas à faire en parallèle de cet accompagnement.</p>`,
       },
+    ],
+    faq: [
+      { q: 'Et si personne ne me parle à la première séance ?', a: 'Ça arrive, et ça ne dit pas grand-chose de toi : les gens sont souvent concentrés sur l’activité ou avec leurs amis. Reviens une ou deux fois ; être un visage connu rend la conversation suivante bien plus facile à lancer.' },
+      { q: 'Combien de temps doit durer une première discussion ?', a: 'Quelques minutes suffisent. Un échange court et sympa qui se termine par « à la semaine prochaine » compte souvent plus qu’une longue discussion qui s’essouffle.' },
+      { q: 'Je peux parler à quelqu’un en pleine activité ?', a: 'Reste bref quand les gens sont concentrés, et garde les discussions plus longues pour les pauses et les moments juste avant ou après. Observe si l’autre est absorbé ou content de discuter.' },
+      { q: 'Et si je ne parle pas parfaitement anglais ou français ?', a: 'Les questions courtes et simples marchent dans toutes les langues, et les gens qui partagent une activité acceptent en général volontiers de parler plus lentement ou de reformuler. Dire « désolé, mon anglais n’est pas parfait » rend en général les gens plus patients.' },
     ],
     cta: { title: 'Envie d’un endroit facile pour commencer ?', body: 'Rejoins une petite activité où la conversation vient naturellement, avec des gens qui veulent aussi se rencontrer, en vrai.', label: 'Trouver une activité' },
     related: [
