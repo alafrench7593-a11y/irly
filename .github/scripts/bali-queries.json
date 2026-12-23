@@ -12,10 +12,7 @@
   [
    "gym",
    "fitness",
-   "workout",
-   "weights",
-   "dumbbell",
-   "dumbbells"
+   "workout"
   ]
  ],
  "kayak": [
@@ -53,12 +50,14 @@
   ]
  ],
  "rooftopNeon": [
-  "Bali rooftop bar night",
+  "Bali night club party",
   [
-   "bar",
-   "rooftop",
-   "night",
-   "lounge"
+   "party",
+   "club",
+   "nightclub",
+   "dj",
+   "nightlife",
+   "night"
   ]
  ],
  "djSunset": [
@@ -104,12 +103,21 @@
   ]
  ],
  "beachClub": [
-  "Bali beach club",
+  "Bali beach club pool",
   [
-   "beach",
-   "pool",
-   "lounger",
-   "club"
+   [
+    "beach",
+    "pool"
+   ],
+   [
+    "club",
+    "bar",
+    "resort",
+    "party",
+    "loungers",
+    "sunbed",
+    "sunbeds"
+   ]
   ]
  ],
  "beachSunset": [
@@ -144,27 +152,29 @@
   [
    "coworking",
    "laptop",
-   "workspace",
-   "desk"
+   "work",
+   "working",
+   "office"
   ]
  ],
  "founders": [
-  "Bali business meeting",
+  "Bali digital nomad laptop",
   [
-   "meeting",
-   "business people",
-   "businessman",
-   "conference",
-   "team"
+   "laptop",
+   "nomad",
+   "work",
+   "working",
+   "computer"
   ]
  ],
  "meeting": [
-  "Bali business meeting",
+  "Bali coworking laptop",
   [
-   "meeting",
-   "business people",
-   "conference",
-   "team"
+   "laptop",
+   "coworking",
+   "work",
+   "working",
+   "computer"
   ]
  ],
  "office": [
@@ -607,12 +617,12 @@
   ]
  ],
  "fineDining": [
-  "Bali fine dining",
+  "Bali restaurant",
   [
-   "dining",
    "restaurant",
-   "dish",
-   "plate"
+   "dining",
+   "dinner",
+   "cafe"
   ]
  ],
  "golf": [
@@ -1063,6 +1073,29 @@
    "jukung",
    "harbour",
    "harbor"
+  ]
+ ],
+ "baliAtv": [
+  "Bali ATV quad",
+  [
+   "atv",
+   "quad",
+   "buggy",
+   "offroad"
+  ]
+ ],
+ "padel": [
+  "Bali padel",
+  [
+   "padel",
+   "tennis",
+   "court"
+  ]
+ ],
+ "yoga": [
+  "Bali yoga",
+  [
+   "yoga"
   ]
  ]
 }
