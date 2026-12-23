@@ -420,7 +420,8 @@ const BALI_SWAP: Partial<Record<string, string>> = {
   mosque: 'baliTemplePura', mosqueGirl: 'baliTemplePura', fort: 'baliTemplePura', souk: 'baliMarket',
   dunes: 'baliVolcano', hikeDesert: 'baliVolcano', camping: 'baliVolcano', glamping: 'baliJungle', wadiMix: 'baliWaterfall', lake: 'baliWaterfall',
   desertGirl: 'baliVolcano', desertSelfieGirl: 'baliVolcano', camelDesert: 'baliVolcano',
-  quadGirl: 'baliScooter', quadsGirl: 'baliScooter', buggyMix: 'baliScooter', roadtrip: 'baliScooter', automotive: 'baliScooter',
+  quadGirl: 'baliAtv', quadsGirl: 'baliAtv', buggyMix: 'baliAtv', roadtrip: 'baliScooter', automotive: 'baliScooter',
+  nightDinner: 'fineDining', dinnerView: 'fineDining',
   girlsOut: 'girlFriends', newcomerGirl: 'girlFriends', poolGirl: 'baliVilla', terraceCat: 'baliVilla', dogWalk: 'dogPark', strollerMom: 'momBaby',
   kiteBeach: 'kitesurf', girlTrip: 'girlTravel',
 };
@@ -431,8 +432,9 @@ const baliFile = (key: string, px: number) => `${LIBRARY_BASE}/bali_${key}-${px 
 
 /** In Bali: the photo to show for a key, or undefined to keep the usual rules (the key's photos are not of Dubai). */
 function baliPhoto(key: string, px: number, seed: string | undefined, girl: boolean): string | undefined {
-  if (BALI_OWN.has(key) || ANYWHERE.has(key)) return undefined;
+  if (BALI_OWN.has(key)) return undefined;
   if (BALI_SET.has(key)) return baliFile(key, px);
+  if (ANYWHERE.has(key)) return undefined;
   const swap = BALI_SWAP[key];
   if (swap && BALI_SET.has(swap)) return baliFile(swap, px);
   if (OWN_SET.has(key) && !swap) {
