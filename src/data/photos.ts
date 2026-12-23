@@ -421,6 +421,7 @@ const BALI_SWAP: Partial<Record<string, string>> = {
   dunes: 'baliVolcano', hikeDesert: 'baliVolcano', camping: 'baliVolcano', glamping: 'baliJungle', wadiMix: 'baliWaterfall', lake: 'baliWaterfall',
   desertGirl: 'baliVolcano', desertSelfieGirl: 'baliVolcano', camelDesert: 'baliVolcano',
   quadGirl: 'baliScooter', quadsGirl: 'baliScooter', buggyMix: 'baliScooter', roadtrip: 'baliScooter', automotive: 'baliScooter',
+  rooftopNeon: 'lounge', nightDinner: 'fineDining', dinnerView: 'fineDining',
   girlsOut: 'girlFriends', newcomerGirl: 'girlFriends', poolGirl: 'baliVilla', terraceCat: 'baliVilla', dogWalk: 'dogPark', strollerMom: 'momBaby',
   kiteBeach: 'kitesurf', girlTrip: 'girlTravel',
 };
