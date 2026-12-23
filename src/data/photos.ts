@@ -1,4 +1,5 @@
 import { PixelRatio } from 'react-native';
+import { BALI_KEYS } from './baliKeys';
 import { DUBAI_KEYS } from './dubaiKeys';
 import { KEY_FILMS, VARIANTS } from './photoVariants';
 /**
@@ -272,8 +273,8 @@ const FILMS: Partial<Record<string, string>> = {
 const OWN_FILM = new Set(KEY_FILMS);
 /** The film for a photo key, if there is one: its own clip first, never one shared with another subject. */
 export const filmFor = (key: string): string | undefined =>
-  // A photo the IRLY team put instead (back office) is shown as it is, without the film.
-  overrides[key] ? undefined : OWN_FILM.has(key) ? `${FILM_BASE}/k-${key}.mp4` : FILMS[key] ? `${FILM_BASE}/${FILMS[key]}.mp4` : undefined;
+  // A photo the IRLY team put instead (back office) is shown as it is, without the film. The films are of Dubai: none in Bali.
+  overrides[key] || inBali ? undefined : OWN_FILM.has(key) ? `${FILM_BASE}/k-${key}.mp4` : FILMS[key] ? `${FILM_BASE}/${FILMS[key]}.mp4` : undefined;
 
 /** The Home hero film of a city: Dubai and Abu Dhabi have theirs, by day and by night. */
 export const cityFilm = (cityId: string, heroKey: string): string | undefined => (cityId === 'dubai' || cityId === 'abudhabi' ? filmFor(heroKey) : undefined);
@@ -390,6 +391,71 @@ export function variantsOf(key: string, girl = false): readonly string[] {
 
 
 /**
+ * IRLY Bali (owner, 2026-12-23): photos of Bali, never of Dubai. Set from the
+ * destination shown (src/features/photo/overrides.ts). In Bali a key takes
+ * its Bali photo (.github/scripts/bali-media.mjs, served as bali_<key>);
+ * a Dubai landmark or one of IRLY's own photos (all taken in Dubai) takes
+ * the closest Bali subject; a key whose photos are all of Dubai takes a view
+ * of Bali. Sports photos taken anywhere stay as they are.
+ */
+let inBali = false;
+/** The destination shown: Bali photos in IRLY Bali. */
+export function setPhotoPlace(destinationId: string | null | undefined): void {
+  inBali = destinationId === 'bali';
+}
+const BALI_SET = new Set<string>(BALI_KEYS);
+/** Keys whose photos are of Bali already. */
+const BALI_OWN = new Set<string>(['bali', 'baliDawn', 'baliTemple', 'baliRoad', 'tanahLot']);
+/** Keys whose Dubai photo was searched anywhere (the sport, not the city): kept in Bali. */
+const ANYWHERE = new Set<string>(['basketball', 'boxing', 'crossfit', 'cycling', 'padel', 'running', 'surf', 'swimming', 'tennis', 'volleyball', 'waterPark', 'yoga']);
+/** Dubai places and IRLY's own Dubai photos: the Bali subject closest to them. */
+const BALI_SWAP: Partial<Record<string, string>> = {
+  dubai: 'baliRice', emirates: 'baliRice', abudhabi: 'baliRice', abudhabiSkyline: 'baliRice', sharjah: 'baliRice', ajman: 'baliRice', rak: 'baliRice',
+  fujairah: 'baliRice', uaq: 'baliRice', jlt: 'baliCanggu', burjKhalifa: 'baliRice', palmAerial: 'baliBeach', skylineGirl: 'baliRice', burjPortraitGirl: 'baliRice',
+  globalVillage: 'baliMarket', safariPark: 'baliJungle', dubaiPink: 'baliSunset', mall: 'baliMarket', finance: 'baliCanggu',
+  dubaiNight: 'baliNight', burjNight: 'baliNight', burjNightGirl: 'baliNight', eveningGirl: 'baliNight',
+  burjArabSunset: 'baliSunset', desertSunsetGirl: 'baliSunset',
+  dubaiMarina: 'baliBeach', marinaYachtGirl: 'baliBoat', islands: 'baliBeach', promenadeGirl: 'baliBeach', waterfrontGirl: 'baliBeach', horse: 'baliBeach', horseRiding: 'baliBeach',
+  dubaiCreek: 'baliBoat', dhow: 'baliBoat',
+  mosque: 'baliTemplePura', mosqueGirl: 'baliTemplePura', fort: 'baliTemplePura', souk: 'baliMarket',
+  dunes: 'baliVolcano', hikeDesert: 'baliVolcano', camping: 'baliVolcano', glamping: 'baliJungle', wadiMix: 'baliWaterfall', lake: 'baliWaterfall',
+  desertGirl: 'baliVolcano', desertSelfieGirl: 'baliVolcano', camelDesert: 'baliVolcano',
+  quadGirl: 'baliScooter', quadsGirl: 'baliScooter', buggyMix: 'baliScooter', roadtrip: 'baliScooter', automotive: 'baliScooter',
+  girlsOut: 'girlFriends', newcomerGirl: 'girlFriends', poolGirl: 'baliVilla', terraceCat: 'baliVilla', dogWalk: 'dogPark', strollerMom: 'momBaby',
+  kiteBeach: 'kitesurf', girlTrip: 'girlTravel',
+};
+/** Views of Bali, for a key that has nothing of Bali. */
+const BALI_VIEWS = ['baliRice', 'baliBeach', 'baliJungle', 'baliTemplePura', 'baliSunset', 'baliUbud'];
+const DUBAI_SET = new Set<string>(DUBAI_KEYS);
+const baliFile = (key: string, px: number) => `${LIBRARY_BASE}/bali_${key}-${px <= 600 ? 480 : 1200}.jpg`;
+
+/** In Bali: the photo to show for a key, or undefined to keep the usual rules (the key's photos are not of Dubai). */
+function baliPhoto(key: string, px: number, seed: string | undefined, girl: boolean): string | undefined {
+  if (BALI_OWN.has(key) || ANYWHERE.has(key)) return undefined;
+  if (BALI_SET.has(key)) return baliFile(key, px);
+  const swap = BALI_SWAP[key];
+  if (swap && BALI_SET.has(swap)) return baliFile(swap, px);
+  if (OWN_SET.has(key) && !swap) {
+    // IRLY Girl keeps IRLY's own photos of women; elsewhere their subject's photos.
+    if (girl && key.endsWith('Girl')) return undefined;
+    const plain = COUNTERPART[key];
+    if (plain) return BALI_SET.has(plain) ? baliFile(plain, px) : ANYWHERE.has(plain) ? photo(plain as PhotoKey, Math.round(px / Math.min(3, PixelRatio.get())), seed) : baliView(key, px, seed);
+  }
+  if (swap || OWN_SET.has(key)) return baliView(key, px, seed);
+  // A subject without a Bali photo: one of its other photos (searched anywhere), never the one taken in Dubai.
+  if (DUBAI_SET.has(key)) {
+    const others = variantsOf(key, girl);
+    return others.length ? sized(others[pick(key, others.length, seed)], px) : baliView(key, px, seed);
+  }
+  return undefined;
+}
+function baliView(key: string, px: number, seed: string | undefined): string {
+  const views = BALI_VIEWS.filter((k) => BALI_SET.has(k));
+  if (!views.length) return photo('bali', px, seed);
+  return baliFile(views[pick(`bali|${key}`, views.length, seed)], px);
+}
+
+/**
  * With `pinned`, always the key's first picture: for Dubai keys, the photo taken in Dubai (variants may be from anywhere).
  * `girl`: shown in IRLY Girl, where a key of women keeps its own photo.
  */
@@ -397,6 +463,10 @@ export function photo(key: PhotoKey, width = 900, seed?: string, pinned = false,
   const own = overrides[key];
   if (own) return own;
   const px = pixels(width);
+  if (inBali) {
+    const bali = baliPhoto(key, px, seed, girl);
+    if (bali) return bali;
+  }
   const variants = variantsOf(key, girl);
   if (pinned && !SHARED_PRIMARY.has(key)) return primary(key, px);
   if (SHARED_PRIMARY.has(key) && variants.length) return sized(variants[pick(key, variants.length, seed)], px);
@@ -414,6 +484,10 @@ export function bestPhoto(key: PhotoKey, width: number): string {
   const own = overrides[key];
   if (own) return own;
   const px = pixels(width);
+  if (inBali) {
+    const bali = baliPhoto(key, px, undefined, false);
+    if (bali) return bali;
+  }
   if (OWN_SET.has(key)) return primary(key, px);
   const hd = VARIANTS[key];
   return hd?.length ? sized(hd[0], px) : primary(key, px);
