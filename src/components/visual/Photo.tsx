@@ -13,6 +13,7 @@ import Animated, {
 } from "react-native-reanimated";
 import { photo as photoUrl } from "@/data/photos";
 import { usePhotoOverridesVersion } from "@/features/photo/overrides";
+import { useStore } from "@/state/store";
 import { forgetLink, signedLinks, storedKey, type Bucket } from "@/features/server/media";
 import type { Visual } from "@/data/types";
 import type { LightId } from "@/theme/lights";
@@ -79,10 +80,12 @@ export const Photo = memo(function Photo({
   // without one, chosen once per place on screen (never on every render).
   // The IRLY team may have replaced this key's photo (back office): a new list re-resolves it.
   const overrides = usePhotoOverridesVersion();
+  // IRLY Bali shows photos of Bali: another destination re-resolves the key.
+  const destination = useStore((s) => s.destinationId);
   const stockUrl = useMemo(
     () => photoUrl(visual.photo, width, recyclingKey, pinned, girl),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [visual.photo, width, recyclingKey, pinned, girl, overrides],
+    [visual.photo, width, recyclingKey, pinned, girl, overrides, destination],
   );
   // A stored photo's link that fails (expired: the screen kept it for hours)
   // is signed again once; if that fails too (file gone), the stock photo

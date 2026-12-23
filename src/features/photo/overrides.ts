@@ -1,7 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useRef } from 'react';
 import { create } from 'zustand';
-import { setPhotoOverrides } from '@/data/photos';
+import { setPhotoOverrides, setPhotoPlace } from '@/data/photos';
+import { useStore } from '@/state/store';
 import { useSyncVersion } from '@/features/server/sync';
 import { supabase } from '@/lib/supabase';
 
@@ -17,6 +18,12 @@ import { supabase } from '@/lib/supabase';
  * photo's version: a new photo is a new link, never a cached old picture.
  * The app's own photos stay the fallback for every key without a row.
  */
+// IRLY Bali shows photos of Bali (src/data/photos.ts): the destination shown, now and on every change.
+setPhotoPlace(useStore.getState().destinationId);
+useStore.subscribe((st, prev) => {
+  if (st.destinationId !== prev.destinationId) setPhotoPlace(st.destinationId);
+});
+
 const STORE = 'irly.photoOverrides.v1';
 const BUCKET = 'app-photos';
 const EVERY_MS = 60_000;
