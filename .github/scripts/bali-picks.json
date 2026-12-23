@@ -1,0 +1,415 @@
+{
+ "dinner": {
+  "id": "pixabay-585681",
+  "tags": "satay, skewer, chicken, grilled, meat, rice, sauce, plate, asian, indonesian, bali, dinner, meal, restaurant, spicy, tomato, cucumber, lettuce, wooden, barbecue",
+  "page": "https://pixabay.com/photos/meal-snack-yummy-kitchen-585681/",
+  "by": "keulefm",
+  "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ },
+ "dinnerGroup": {
+  "id": "pixabay-2105233",
+  "tags": "fish, seafood, thai, thailand, steamed, lime, garlic, chili, herb, lettuce, rice, plate, dinner, meal, cuisine, fresh, spicy, whole, restaurant, bowl",
+  "page": "https://pixabay.com/photos/fish-food-thai-thailand-dinner-2105233/",
+  "by": "qimono",
+  "byUrl": "https://pixabay.com/users/qimono-1962238/"
+ },
+ "rooftop": {
+  "id": "pixabay-3794306",
+  "tags": "fes, morocco, tannery, leather, dye-vat, medina, artisan, traditional, craft, hide, souq, old-city, cityscape, travel, tourism, africa, architecture, rooftop, h",
+  "page": "https://pixabay.com/photos/morocco-tannery-skin-fez-color-3794306/",
+  "by": "Monlaw",
+  "byUrl": "https://pixabay.com/users/Monlaw-9532617/"
+ },
+ "rooftopNeon": {
+  "id": "pixabay-4296611",
+  "tags": "sunset, city, architecture, cityscape, urban, nature, tourism, travel, landmark, buildings, panorama, bali, hostel, rooftop, modern",
+  "page": "https://pixabay.com/photos/sunset-city-architecture-cityscape-4296611/",
+  "by": "innokurnia",
+  "byUrl": "https://pixabay.com/users/innokurnia-12209033/"
+ },
+ "djSunset": {
+  "id": "pixabay-5548446",
+  "tags": "beach, sunset, seaside, shore, sand, ocean, sea, wave, silhouette, crowd, tourism, vacation, leisure, tropical, coast, evening, sky, cloud, canggu, bali, Indone",
+  "page": "https://pixabay.com/photos/beach-dusk-people-vacation-leisure-5548446/",
+  "by": "Peggy_Marco",
+  "byUrl": "https://pixabay.com/users/Peggy_Marco-1553824/"
+ },
+ "coffee": {
+  "id": "pixabay-2097457",
+  "tags": "bali, breakfast, fruit, egg, coffee, tea, watermelon, pineapple, papaya, lime, frangipani, flower, tropical, plate, cup, table, meal, morning, travel, indonesia",
+  "page": "https://pixabay.com/photos/bali-breakfast-food-fruit-eggs-2097457/",
+  "by": "Moira1st",
+  "byUrl": "https://pixabay.com/users/Moira1st-4645569/"
+ },
+ "coffeeBar": {
+  "id": "pixabay-2157626",
+  "tags": "coffee, cup, tasting, sampler, tray, beverage, espresso, caffeine, aroma, ceramic, glass, table, cafe, roast, dark, hot, drink, indonesia, bali, luwak",
+  "page": "https://pixabay.com/photos/luwak-coffee-cat-coffee-2157626/",
+  "by": "IppikiOokami",
+  "byUrl": "https://pixabay.com/users/IppikiOokami-1553739/"
+ },
+ "beachClub": {
+  "id": "pixabay-5560658",
+  "tags": "sunset, volleyball, beach, silhouette, nature, beach volleyball, sport, playing, golden hour, sun, sunlight, coast, shore, seashore, sea, ocean, leisure, vacati",
+  "page": "https://pixabay.com/photos/sunset-volleyball-beach-silhouette-5560658/",
+  "by": "Peggy_Marco",
+  "byUrl": "https://pixabay.com/users/Peggy_Marco-1553824/"
+ },
+ "beachSunset": {
+  "id": "pixabay-2975787",
+  "tags": "bali, sunset, palm, silhouette, reflection, pool, resort, tropical, beach, seascape, dusk, twilight, travel, vacation, indonesia, horizon, sky, tranquil, paradi",
+  "page": "https://pixabay.com/photos/bali-palm-trees-sunset-travel-2975787/",
+  "by": "Sushuti",
+  "byUrl": "https://pixabay.com/users/Sushuti-7116810/"
+ },
+ "gallery": {
+  "id": "pixabay-2558279",
+  "tags": "gallery-wall, picture-frame, framed-print, wall-art, interior, home-decor, minimal, modern, arrangement, display, black-and-white, mountain, landscape, photogra",
+  "page": "https://pixabay.com/photos/wall-picture-frame-display-interior-2558279/",
+  "by": "StockSnap",
+  "byUrl": "https://pixabay.com/users/StockSnap-894430/"
+ },
+ "nightMarket": {
+  "id": "pixabay-242946",
+  "tags": "bali, indonesia, market, street-market, shopping, souvenir, clothing, apparel, alley, lane, shop, storefront, motorbike, scooter, tourist, travel, culture, trad",
+  "page": "https://pixabay.com/photos/bali-indonesia-local-shopping-asia-242946/",
+  "by": "drkisane",
+  "byUrl": "https://pixabay.com/users/drkisane-57336/"
+ },
+ "villa": {
+  "id": "pixabay-4555818",
+  "tags": "villa, pool, swimming-pool, patio, sun-lounger, umbrella, gazebo, daybed, tropical, resort, courtyard, outdoor, luxury, modern, architecture, garden, palm, rela",
+  "page": "https://pixabay.com/photos/villa-property-bedroom-house-4555818/",
+  "by": "innokurnia",
+  "byUrl": "https://pixabay.com/users/innokurnia-12209033/"
+ },
+ "girlSunset": {
+  "id": "pixabay-4033394",
+  "tags": "bali, girl, pose, nature, meditates, relax, rest, lotus, sunset, rocks, stones, sea, water, ocean, sky",
+  "page": "https://pixabay.com/photos/bali-girl-pose-meditates-relax-4033394/",
+  "by": "Olgaozik",
+  "byUrl": "https://pixabay.com/users/Olgaozik-11540328/"
+ },
+ "girlSpa": {
+  "id": "pixabay-2419082",
+  "tags": "spa, bali, resort, wellness, relaxation, rose-petal, flower, floating, water, bowl, basin, aromatherapy, luxury, romantic, red, yellow, zen, decor, tropical, in",
+  "page": "https://pixabay.com/photos/lebar-cm-island-spa-vacation-2419082/",
+  "by": "huey3800",
+  "byUrl": "https://pixabay.com/users/huey3800-2632105/"
+ },
+ "girlChill": {
+  "id": "pixabay-4689382",
+  "tags": "bali, woman, back-view, palm, tropical, island, travel, vacation, nature, jungle, summer, brunette, curly, bikini, outdoor, exotic, green, paradise, relaxation,",
+  "page": "https://pixabay.com/photos/bali-summer-woman-palm-tree-4689382/",
+  "by": "Emischoemi",
+  "byUrl": "https://pixabay.com/users/Emischoemi-14186303/"
+ },
+ "girlClass": {
+  "id": "pixabay-4271941",
+  "tags": "dance, balinese, traditional, women, bali, culture, tradition, people, festival, ceremony, costume, ritual, indonesian, dance, women, bali, bali, bali, bali, ba",
+  "page": "https://pixabay.com/photos/dance-balinese-traditional-women-4271941/",
+  "by": "innokurnia",
+  "byUrl": "https://pixabay.com/users/innokurnia-12209033/"
+ },
+ "girlCoffee": {
+  "id": "pixabay-10276956",
+  "tags": "traditional mask, Indonesian culture, Balinese dance, performer, woman, costume, headdress, peacock feather, ornament, folklore, cultural performance, tradition",
+  "page": "https://pixabay.com/photos/indonesia-traditional-mask-culture-10276956/",
+  "by": "FLS3N_KAB_CIANJUR",
+  "byUrl": "https://pixabay.com/users/FLS3N_KAB_CIANJUR-55670022/"
+ },
+ "girlHike": {
+  "id": "pixabay-7380233",
+  "tags": "Bali, Indonesia, Balinese, temple, Hinduism, woman, traditional-dress, flower-offering, ceremony, staircase, stone, volcano, mountain, mist, morning, culture, s",
+  "page": "https://pixabay.com/photos/mountain-temple-morning-fog-7380233/",
+  "by": "AgungAtmaja",
+  "byUrl": "https://pixabay.com/users/AgungAtmaja-27318655/"
+ },
+ "girlTravel": {
+  "id": "pixabay-570661",
+  "tags": "bali, indonesia, temple, prayer, offering, woman, balinese, tradition, culture, religion, ritual, shrine, statue, architecture, heritage, ceremony, spiritual, t",
+  "page": "https://pixabay.com/photos/indonesia-bali-woman-pray-temple-570661/",
+  "by": "keulefm",
+  "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ },
+ "girlSurf": {
+  "id": "pixabay-2162874",
+  "tags": "sunrise, sun, silhouette, woman, girl, female, hand, sea, ocean, water, horizon, beach, coast, sky, orange, dawn, sunlight, reflection, travel, bali",
+  "page": "https://pixabay.com/photos/sunrise-girl-bali-sun-2162874/",
+  "by": "robinsonawang",
+  "byUrl": "https://pixabay.com/users/robinsonawang-4878975/"
+ },
+ "momBaby": {
+  "id": "pixabay-2057989",
+  "tags": "macaque, monkey, mother, baby, infant, primate, wildlife, animal, family, mammal, ubud, bali, indonesia, forest, nature, portrait, sitting, fur, gray, outdoor",
+  "page": "https://pixabay.com/photos/monkeys-ubud-bali-monkey-mother-2057989/",
+  "by": "ZPhotoo",
+  "byUrl": "https://pixabay.com/users/ZPhotoo-4527110/"
+ },
+ "momYoga": {
+  "id": "pixabay-5111131",
+  "tags": "bali, uluwatu, surfing, indonesia, travel, tradition, culture, vacations, ocean, sea, nature, cliff, surf, beach, summer, wave, surfer, seascape, tropical, sand",
+  "page": "https://pixabay.com/photos/bali-uluwatu-surfing-indonesia-5111131/",
+  "by": "palinska",
+  "byUrl": "https://pixabay.com/users/palinska-16234155/"
+ },
+ "familyBeach": {
+  "id": "pixabay-2490206",
+  "tags": "bali, sunset, beach, sea, silhouette, family, group, child, vacation, travel, summer, dusk, shore, ocean, jump, celebration, tropical, sky, sun, holiday",
+  "page": "https://pixabay.com/photos/bali-sunset-youth-2490206/",
+  "by": "ZJWZPRZ",
+  "byUrl": "https://pixabay.com/users/ZJWZPRZ-5858920/"
+ },
+ "beauty": {
+  "id": "pixabay-10019682",
+  "tags": "volcano, crater, agung, bali, indonesia, mountain, forested, hiking, sky, nature, natural, summit, geology, panorama, dawn, volcanic volcano, tourism, natural b",
+  "page": "https://pixabay.com/photos/volcano-crater-agung-bali-10019682/",
+  "by": "Wictor1979",
+  "byUrl": "https://pixabay.com/users/Wictor1979-20447759/"
+ },
+ "comedy": {
+  "id": "pixabay-2153545",
+  "tags": "bali, balinese, dancer, dance, traditional, costume, headdress, feather, performance, culture, indonesia, ceremonial, festival, makeup, stage, portrait, female,",
+  "page": "https://pixabay.com/photos/bali-dancer-traditional-2153545/",
+  "by": "123koehler",
+  "byUrl": "https://pixabay.com/users/123koehler-4551944/"
+ },
+ "dance": {
+  "id": "pixabay-301462",
+  "tags": "bali, legong, dance, tradition, culture, indonesia, costume, performance, dancer, temple-dance, balinese, ceremony, headdress, jewelry, yellow, gold, travel, to",
+  "page": "https://pixabay.com/photos/bali-legong-dance-bali-dance-301462/",
+  "by": "keulefm",
+  "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ },
+ "diving": {
+  "id": "pixabay-713823",
+  "tags": "nudibranch, seaslug, underwater, marine, macro, ocean, reef, seabed, sand, tropical, wildlife, mollusk, colorful, black, white, yellow, indonesia, tulamben, bal",
+  "page": "https://pixabay.com/photos/sea-slug-turan-ben-bali-underwater-713823/",
+  "by": "gshoptw",
+  "byUrl": "https://pixabay.com/users/gshoptw-921632/"
+ },
+ "dogPark": {
+  "id": "pixabay-2211434",
+  "tags": "jimbaran-beach, jimbaran, bali, indonesia, sunset, beach, silhouette, dog, person, shore, seaside, ocean, sea, wave, cloud, horizon, reflection, tropical, eveni",
+  "page": "https://pixabay.com/photos/jimbaran-beach-jimbaran-indonesia-2211434/",
+  "by": "jeniffertn",
+  "byUrl": "https://pixabay.com/users/jeniffertn-243408/"
+ },
+ "family": {
+  "id": "pixabay-237205",
+  "tags": "bali, indonesia, scooter, motorcycle, family, child, traffic, transport, commute, helmet, riding, travel, everyday, street, city, asia, urban, moped, mobility, ",
+  "page": "https://pixabay.com/photos/bali-traffic-family-motorcycle-237205/",
+  "by": "keulefm",
+  "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ },
+ "festival": {
+  "id": "pixabay-2952052",
+  "tags": "bali, uluwatu, kecak, dance, performance, traditional, culture, ceremony, ritual, indonesia, balinese, costume, dancer, temple, tourism, travel, fire, festival,",
+  "page": "https://pixabay.com/photos/bali-uluwatu-dance-performance-2952052/",
+  "by": "SZimmermann_DE",
+  "byUrl": "https://pixabay.com/users/SZimmermann_DE-6079540/"
+ },
+ "homeDecor": {
+  "id": "pixabay-4955089",
+  "tags": "real estate, luxury villa, vacation, villa, holiday, travel, summer, tourism, interior, nature, architecture, bali, design, bedroom, structure, brown bedroom, b",
+  "page": "https://pixabay.com/photos/real-estate-luxury-villa-vacation-4955089/",
+  "by": "thibaultjugain",
+  "byUrl": "https://pixabay.com/users/thibaultjugain-15674965/"
+ },
+ "indianFood": {
+  "id": "pixabay-2408818",
+  "tags": "idli, sambar, chutney, breakfast, south-indian, indian-food, steamed, rice-cake, savory, vegetarian, curry-leaf, mustard-seed, lentil, spicy, plate, bowl, tradi",
+  "page": "https://pixabay.com/photos/breakfast-idli-indian-foods-2408818/",
+  "by": "mcthrissur",
+  "byUrl": "https://pixabay.com/users/mcthrissur-5631244/"
+ },
+ "kids": {
+  "id": "pixabay-1083941",
+  "tags": "bali, indonesia, amed, beach, child, kid, sibling, friendship, smile, outdoor, tropical, village, portrait, casual, sitting, people, travel, vacation, happy, lo",
+  "page": "https://pixabay.com/photos/bali-indonesia-amed-beach-children-1083941/",
+  "by": "traveLink",
+  "byUrl": "https://pixabay.com/users/traveLink-1561933/"
+ },
+ "kitesurf": {
+  "id": "pixabay-1778289",
+  "tags": "kitesurfing, kitesurfer, kite, watersport, ocean, sea, wave, splash, wind, coast, shoreline, tropical, island, bali, sanur, blue, sky, cloud, adventure, surf",
+  "page": "https://pixabay.com/photos/kite-surfing-bali-sanur-aquatics-1778289/",
+  "by": "inmemo",
+  "byUrl": "https://pixabay.com/users/inmemo-2780365/"
+ },
+ "liveMusic": {
+  "id": "pixabay-4319964",
+  "tags": "bali, tradition, indonesia, balinese, musical, traditional, music, sound, ethnic, bali, bali, bali, indonesia, indonesia, indonesia, indonesia, indonesia",
+  "page": "https://pixabay.com/photos/bali-tradition-indonesia-balinese-4319964/",
+  "by": "christopher1710",
+  "byUrl": "https://pixabay.com/users/christopher1710-2854510/"
+ },
+ "lounge": {
+  "id": "pixabay-2407835",
+  "tags": "seminyak, bali, indonesia, beach, sunset, twilight, seaside, ocean, shore, resort, lounge, beanbag, umbrella, lantern, tropical, travel, vacation, evening, crow",
+  "page": "https://pixabay.com/photos/seminyak-bali-indonesia-holiday-2407835/",
+  "by": "mrsvickyaltaie",
+  "byUrl": "https://pixabay.com/users/mrsvickyaltaie-5621291/"
+ },
+ "luxury": {
+  "id": "pixabay-4955086",
+  "tags": "real estate, luxury villa, vacation, villa, holiday, travel, summer, tourism, interior, architecture, nature, bali, design, bedroom, structure",
+  "page": "https://pixabay.com/photos/real-estate-luxury-villa-vacation-4955086/",
+  "by": "thibaultjugain",
+  "byUrl": "https://pixabay.com/users/thibaultjugain-15674965/"
+ },
+ "meditation": {
+  "id": "pixabay-2687929",
+  "tags": "buddha, statue, temple, shrine, bali, indonesia, stone, religion, spiritual, meditation, offering, altar, heritage, ancient, traditional, culture, sacred, moss,",
+  "page": "https://pixabay.com/photos/indonesia-bali-statue-temple-2687929/",
+  "by": "jovanel",
+  "byUrl": "https://pixabay.com/users/jovanel-5936313/"
+ },
+ "music": {
+  "id": "pixabay-10402878",
+  "tags": "gamelan, Bali, Indonesia, musician, traditional, culture, Balinese, percussion, reyong, kettle-gong, gong, instrument, mallet, performance, ensemble, music, cer",
+  "page": "https://pixabay.com/photos/gamelan-indonesian-culture-10402878/",
+  "by": "u_ju3xxfbm56",
+  "byUrl": "https://pixabay.com/users/u_ju3xxfbm56-52210479/"
+ },
+ "nature": {
+  "id": "pixabay-5954980",
+  "tags": "cliff, coast, beach, island, coastline, seashore, sea, ocean, water, scenery, scenic, nature, sunset, sunrise, dawn, dusk, bali, indonesia, bali, bali, bali, ba",
+  "page": "https://pixabay.com/photos/cliff-coast-beach-island-coastline-5954980/",
+  "by": "Rudy1412",
+  "byUrl": "https://pixabay.com/users/Rudy1412-16923700/"
+ },
+ "photography": {
+  "id": "pixabay-4459975",
+  "tags": "sanur, indonesia, bali, asia, beach, sun, nature, tropical, sunrise, outdoor, vacation, photos, camera, water, holiday, people, temple, sky, brown camera",
+  "page": "https://pixabay.com/photos/sanur-indonesia-bali-asia-beach-4459975/",
+  "by": "terrier_ticket",
+  "byUrl": "https://pixabay.com/users/terrier_ticket-13385774/"
+ },
+ "sailing": {
+  "id": "pixabay-4737334",
+  "tags": "landscape, sea, volcano, the sail from the boat, nature, phishing, agun mountain, bali, indonesia",
+  "page": "https://pixabay.com/photos/landscape-sea-volcano-4737334/",
+  "by": "Kanenori",
+  "byUrl": "https://pixabay.com/users/Kanenori-4749850/"
+ },
+ "sauna": {
+  "id": "pixabay-1866200",
+  "tags": "frangipani, plumeria, flower, blossom, tropical, bali, indonesia, travel, vacation, spa, zen, wellness, aromatherapy, wooden, table, white, yellow, petal, natur",
+  "page": "https://pixabay.com/photos/to-travel-bali-indonesia-vacations-1866200/",
+  "by": "Ann-ChristinJ",
+  "byUrl": "https://pixabay.com/users/Ann-ChristinJ-3856080/"
+ },
+ "snorkel": {
+  "id": "pixabay-2698078",
+  "tags": "beach, seashore, ocean, sea, shoreline, sunset, dusk, twilight, silhouette, reflection, people, group, vacation, travel, holiday, outdoor, water, sky, cloud, ba",
+  "page": "https://pixabay.com/photos/bali-beach-suardiana-ocean-sea-2698078/",
+  "by": "putusuardiana",
+  "byUrl": "https://pixabay.com/users/putusuardiana-6317474/"
+ },
+ "streetFood": {
+  "id": "pixabay-2916255",
+  "tags": "satay, sate-lilit, balinese, indonesian, food, cuisine, seafood, fish, skewer, bamboo, banana-leaf, spice, seasoning, traditional, street-food, raw, uncooked, t",
+  "page": "https://pixabay.com/photos/satay-bali-balinese-food-asian-2916255/",
+  "by": "alitdesign",
+  "byUrl": "https://pixabay.com/users/alitdesign-4593555/"
+ },
+ "baliRice": {
+  "id": "pixabay-1514141",
+  "tags": "rice, rice-terrace, rice-field, terrace, terraced, paddy, agriculture, farming, landscape, nature, tropical, green, palm, palm-tree, indonesia, bali, jatiluwih,",
+  "page": "https://pixabay.com/photos/rice-rice-terrace-terraces-1514141/",
+  "by": "DaFranzos",
+  "byUrl": "https://pixabay.com/users/DaFranzos-2911074/"
+ },
+ "baliBeach": {
+  "id": "pixabay-7969001",
+  "tags": "bali, indonesia, kelingking, sea, nature, island, tree, forest",
+  "page": "https://pixabay.com/photos/bali-indonesia-kelingking-sea-7969001/",
+  "by": "kienhau",
+  "byUrl": "https://pixabay.com/users/kienhau-2462838/"
+ },
+ "baliNight": {
+  "id": "pixabay-3283434",
+  "tags": "sunrise, dawn, volcano, mountain, silhouette, starry-sky, twilight, landscape, nature, cloud, mist, horizon, blue, orange, indonesia, bali, travel, scenic, outd",
+  "page": "https://pixabay.com/photos/sunrise-heaven-nature-dawn-volcano-3283434/",
+  "by": "mario-k",
+  "byUrl": "https://pixabay.com/users/mario-k-8530336/"
+ },
+ "baliSunset": {
+  "id": "pixabay-4477583",
+  "tags": "sunset, temple, bali, cloud, spiritual, indonesia, landscape, the water, nature, asia, travel, sea, summer, sky, beach, sun, water, ocean, clouds",
+  "page": "https://pixabay.com/photos/sunset-temple-bali-cloud-spiritual-4477583/",
+  "by": "Njaj",
+  "byUrl": "https://pixabay.com/users/Njaj-13630466/"
+ },
+ "baliTemplePura": {
+  "id": "pixabay-10400105",
+  "tags": "temple, statue, guardian, stone carving, sculpture, Bali, Indonesia, Hinduism, architecture, entrance, gateway, ornament, religion, heritage, tropical, greenery",
+  "page": "https://pixabay.com/photos/bali-temple-statue-architecture-10400105/",
+  "by": "MY_SHOT",
+  "byUrl": "https://pixabay.com/users/MY_SHOT-56893212/"
+ },
+ "baliJungle": {
+  "id": "pixabay-4031425",
+  "tags": "monkey, macaque, long-tailed-macaque, primate, animal, wildlife, forest, tree, root, woodland, jungle, tropical, nature, outdoor, bali, indonesia, reserve, leaf",
+  "page": "https://pixabay.com/photos/monkey-tree-park-indonesia-bali-4031425/",
+  "by": "Olgaozik",
+  "byUrl": "https://pixabay.com/users/Olgaozik-11540328/"
+ },
+ "baliWaterfall": {
+  "id": "pixabay-8838755",
+  "tags": "sekumpul, bali, nature, green, forest, water, waterfall, indonesia, tourism, travel, exploration, outdoors",
+  "page": "https://pixabay.com/photos/sekumpul-bali-nature-green-forest-8838755/",
+  "by": "RobertSzilagyi",
+  "byUrl": "https://pixabay.com/users/RobertSzilagyi-44449873/"
+ },
+ "baliVolcano": {
+  "id": "pixabay-1674192",
+  "tags": "bali, indonesia, mountain, volcano, caldera, lake, landscape, panorama, tropical, nature, forest, hill, valley, sky, blue, green, travel, destination, outdoor, ",
+  "page": "https://pixabay.com/photos/bali-nature-mountain-pond-volcano-1674192/",
+  "by": "Nawalescape",
+  "byUrl": "https://pixabay.com/users/Nawalescape-2022130/"
+ },
+ "baliScooter": {
+  "id": "pixabay-7195528",
+  "tags": "bali, raining, children, scooter, culture, tradition, ritual, traditional clothing, traditional fashion, night, evening, bali, bali, bali, bali, bali, scooter",
+  "page": "https://pixabay.com/photos/bali-raining-children-scooter-7195528/",
+  "by": "AgungAtmaja",
+  "byUrl": "https://pixabay.com/users/AgungAtmaja-27318655/"
+ },
+ "baliVilla": {
+  "id": "pixabay-4220677",
+  "tags": "villa, rent, bali, property, outdoor, holiday, kuta, indonesia, tropical, architecture, eco, relax, pool, green, villa, bali, kuta, kuta, kuta, kuta, kuta",
+  "page": "https://pixabay.com/photos/villa-rent-bali-property-outdoor-4220677/",
+  "by": "innokurnia",
+  "byUrl": "https://pixabay.com/users/innokurnia-12209033/"
+ },
+ "baliMarket": {
+  "id": "pixabay-570657",
+  "tags": "indonesia, bali, klungkung, market, banana, basket, vendor, woman, street, traditional, carry, head, produce, fruit, local, outdoor, pink, daily-life, commerce,",
+  "page": "https://pixabay.com/photos/indonesia-bali-market-bananas-570657/",
+  "by": "keulefm",
+  "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ },
+ "baliCanggu": {
+  "id": "pixabay-4191227",
+  "tags": "people, sunset, nature, dusk, beach, bali, changgu",
+  "page": "https://pixabay.com/photos/people-sunset-dusk-beach-bali-4191227/",
+  "by": "kkikinika",
+  "byUrl": "https://pixabay.com/users/kkikinika-7147210/"
+ },
+ "baliUbud": {
+  "id": "pixabay-277349",
+  "tags": "ubud, bali, indonesia, temple, palace, pura, landmark, heritage, historic, architecture, courtyard, garden, pond, lotus, tropical, shrine, traditional, travel, ",
+  "page": "https://pixabay.com/photos/ubud-indonesia-temple-bali-history-277349/",
+  "by": "Michelle-Maria",
+  "byUrl": "https://pixabay.com/users/Michelle-Maria-165491/"
+ },
+ "baliBoat": {
+  "id": "pixabay-237196",
+  "tags": "bali, beach, tropical, coast, sea, sand, palm, outrigger, boat, fishing-boat, bay, island, indonesia, asia, travel, vacation, landscape, morning-light, wave, sh",
+  "page": "https://pixabay.com/photos/bali-beach-travel-boats-vacations-237196/",
+  "by": "keulefm",
+  "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ }
+}
