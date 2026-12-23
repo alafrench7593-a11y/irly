@@ -13,13 +13,6 @@
   "by": "qimono",
   "byUrl": "https://pixabay.com/users/qimono-1962238/"
  },
- "rooftop": {
-  "id": "pixabay-3794306",
-  "tags": "fes, morocco, tannery, leather, dye-vat, medina, artisan, traditional, craft, hide, souq, old-city, cityscape, travel, tourism, africa, architecture, rooftop, h",
-  "page": "https://pixabay.com/photos/morocco-tannery-skin-fez-color-3794306/",
-  "by": "Monlaw",
-  "byUrl": "https://pixabay.com/users/Monlaw-9532617/"
- },
  "rooftopNeon": {
   "id": "pixabay-4296611",
   "tags": "sunset, city, architecture, cityscape, urban, nature, tourism, travel, landmark, buildings, panorama, bali, hostel, rooftop, modern",
@@ -111,13 +104,6 @@
   "by": "innokurnia",
   "byUrl": "https://pixabay.com/users/innokurnia-12209033/"
  },
- "girlCoffee": {
-  "id": "pixabay-10276956",
-  "tags": "traditional mask, Indonesian culture, Balinese dance, performer, woman, costume, headdress, peacock feather, ornament, folklore, cultural performance, tradition",
-  "page": "https://pixabay.com/photos/indonesia-traditional-mask-culture-10276956/",
-  "by": "FLS3N_KAB_CIANJUR",
-  "byUrl": "https://pixabay.com/users/FLS3N_KAB_CIANJUR-55670022/"
- },
  "girlHike": {
   "id": "pixabay-7380233",
   "tags": "Bali, Indonesia, Balinese, temple, Hinduism, woman, traditional-dress, flower-offering, ceremony, staircase, stone, volcano, mountain, mist, morning, culture, s",
@@ -139,13 +125,6 @@
   "by": "robinsonawang",
   "byUrl": "https://pixabay.com/users/robinsonawang-4878975/"
  },
- "momBaby": {
-  "id": "pixabay-2057989",
-  "tags": "macaque, monkey, mother, baby, infant, primate, wildlife, animal, family, mammal, ubud, bali, indonesia, forest, nature, portrait, sitting, fur, gray, outdoor",
-  "page": "https://pixabay.com/photos/monkeys-ubud-bali-monkey-mother-2057989/",
-  "by": "ZPhotoo",
-  "byUrl": "https://pixabay.com/users/ZPhotoo-4527110/"
- },
  "momYoga": {
   "id": "pixabay-5111131",
   "tags": "bali, uluwatu, surfing, indonesia, travel, tradition, culture, vacations, ocean, sea, nature, cliff, surf, beach, summer, wave, surfer, seascape, tropical, sand",
@@ -159,20 +138,6 @@
   "page": "https://pixabay.com/photos/bali-sunset-youth-2490206/",
   "by": "ZJWZPRZ",
   "byUrl": "https://pixabay.com/users/ZJWZPRZ-5858920/"
- },
- "beauty": {
-  "id": "pixabay-10019682",
-  "tags": "volcano, crater, agung, bali, indonesia, mountain, forested, hiking, sky, nature, natural, summit, geology, panorama, dawn, volcanic volcano, tourism, natural b",
-  "page": "https://pixabay.com/photos/volcano-crater-agung-bali-10019682/",
-  "by": "Wictor1979",
-  "byUrl": "https://pixabay.com/users/Wictor1979-20447759/"
- },
- "comedy": {
-  "id": "pixabay-2153545",
-  "tags": "bali, balinese, dancer, dance, traditional, costume, headdress, feather, performance, culture, indonesia, ceremonial, festival, makeup, stage, portrait, female,",
-  "page": "https://pixabay.com/photos/bali-dancer-traditional-2153545/",
-  "by": "123koehler",
-  "byUrl": "https://pixabay.com/users/123koehler-4551944/"
  },
  "dance": {
   "id": "pixabay-301462",
@@ -411,5 +376,19 @@
   "page": "https://pixabay.com/photos/bali-beach-travel-boats-vacations-237196/",
   "by": "keulefm",
   "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ },
+ "momBaby": {
+  "id": "pixabay-1969975",
+  "tags": "bali, macaque, monkey, infant, mother, wildlife, tropical, jungle, forest, indonesia, ubud, primate, nature, animal, baby, mammal, outdoor, travel, green, branc",
+  "page": "https://pixabay.com/photos/bali-ape-child-monkey-child-1969975/",
+  "by": "hhach",
+  "byUrl": "https://pixabay.com/users/hhach-146898/"
+ },
+ "comedy": {
+  "id": "pixabay-2952054",
+  "tags": "kecak, bali, uluwatu, dance, performance, tradition, culture, indonesia, ritual, temple, choir, circle, hand, group, person, fire, ceremony, tourism, show, trad",
+  "page": "https://pixabay.com/photos/hands-bali-uluwatu-2952054/",
+  "by": "SZimmermann_DE",
+  "byUrl": "https://pixabay.com/users/SZimmermann_DE-6079540/"
  }
 }

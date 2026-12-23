@@ -18,10 +18,9 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **baliWaterfall**: by [RobertSzilagyi](https://pixabay.com/users/RobertSzilagyi-44449873/), https://pixabay.com/photos/sekumpul-bali-nature-green-forest-8838755/
 - **beachClub**: by [Peggy_Marco](https://pixabay.com/users/Peggy_Marco-1553824/), https://pixabay.com/photos/sunset-volleyball-beach-silhouette-5560658/
 - **beachSunset**: by [Sushuti](https://pixabay.com/users/Sushuti-7116810/), https://pixabay.com/photos/bali-palm-trees-sunset-travel-2975787/
-- **beauty**: by [Wictor1979](https://pixabay.com/users/Wictor1979-20447759/), https://pixabay.com/photos/volcano-crater-agung-bali-10019682/
 - **coffee**: by [Moira1st](https://pixabay.com/users/Moira1st-4645569/), https://pixabay.com/photos/bali-breakfast-food-fruit-eggs-2097457/
 - **coffeeBar**: by [IppikiOokami](https://pixabay.com/users/IppikiOokami-1553739/), https://pixabay.com/photos/luwak-coffee-cat-coffee-2157626/
-- **comedy**: by [123koehler](https://pixabay.com/users/123koehler-4551944/), https://pixabay.com/photos/bali-dancer-traditional-2153545/
+- **comedy**: by [SZimmermann_DE](https://pixabay.com/users/SZimmermann_DE-6079540/), https://pixabay.com/photos/hands-bali-uluwatu-2952054/
 - **dance**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/bali-legong-dance-bali-dance-301462/
 - **dinner**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/meal-snack-yummy-kitchen-585681/
 - **dinnerGroup**: by [qimono](https://pixabay.com/users/qimono-1962238/), https://pixabay.com/photos/fish-food-thai-thailand-dinner-2105233/
@@ -34,7 +33,6 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **gallery**: by [StockSnap](https://pixabay.com/users/StockSnap-894430/), https://pixabay.com/photos/wall-picture-frame-display-interior-2558279/
 - **girlChill**: by [Emischoemi](https://pixabay.com/users/Emischoemi-14186303/), https://pixabay.com/photos/bali-summer-woman-palm-tree-4689382/
 - **girlClass**: by [innokurnia](https://pixabay.com/users/innokurnia-12209033/), https://pixabay.com/photos/dance-balinese-traditional-women-4271941/
-- **girlCoffee**: by [FLS3N_KAB_CIANJUR](https://pixabay.com/users/FLS3N_KAB_CIANJUR-55670022/), https://pixabay.com/photos/indonesia-traditional-mask-culture-10276956/
 - **girlHike**: by [AgungAtmaja](https://pixabay.com/users/AgungAtmaja-27318655/), https://pixabay.com/photos/mountain-temple-morning-fog-7380233/
 - **girlSpa**: by [huey3800](https://pixabay.com/users/huey3800-2632105/), https://pixabay.com/photos/lebar-cm-island-spa-vacation-2419082/
 - **girlSunset**: by [Olgaozik](https://pixabay.com/users/Olgaozik-11540328/), https://pixabay.com/photos/bali-girl-pose-meditates-relax-4033394/
@@ -48,13 +46,12 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **lounge**: by [mrsvickyaltaie](https://pixabay.com/users/mrsvickyaltaie-5621291/), https://pixabay.com/photos/seminyak-bali-indonesia-holiday-2407835/
 - **luxury**: by [thibaultjugain](https://pixabay.com/users/thibaultjugain-15674965/), https://pixabay.com/photos/real-estate-luxury-villa-vacation-4955086/
 - **meditation**: by [jovanel](https://pixabay.com/users/jovanel-5936313/), https://pixabay.com/photos/indonesia-bali-statue-temple-2687929/
-- **momBaby**: by [ZPhotoo](https://pixabay.com/users/ZPhotoo-4527110/), https://pixabay.com/photos/monkeys-ubud-bali-monkey-mother-2057989/
+- **momBaby**: by [hhach](https://pixabay.com/users/hhach-146898/), https://pixabay.com/photos/bali-ape-child-monkey-child-1969975/
 - **momYoga**: by [palinska](https://pixabay.com/users/palinska-16234155/), https://pixabay.com/photos/bali-uluwatu-surfing-indonesia-5111131/
 - **music**: by [u_ju3xxfbm56](https://pixabay.com/users/u_ju3xxfbm56-52210479/), https://pixabay.com/photos/gamelan-indonesian-culture-10402878/
 - **nature**: by [Rudy1412](https://pixabay.com/users/Rudy1412-16923700/), https://pixabay.com/photos/cliff-coast-beach-island-coastline-5954980/
 - **nightMarket**: by [drkisane](https://pixabay.com/users/drkisane-57336/), https://pixabay.com/photos/bali-indonesia-local-shopping-asia-242946/
 - **photography**: by [terrier_ticket](https://pixabay.com/users/terrier_ticket-13385774/), https://pixabay.com/photos/sanur-indonesia-bali-asia-beach-4459975/
-- **rooftop**: by [Monlaw](https://pixabay.com/users/Monlaw-9532617/), https://pixabay.com/photos/morocco-tannery-skin-fez-color-3794306/
 - **rooftopNeon**: by [innokurnia](https://pixabay.com/users/innokurnia-12209033/), https://pixabay.com/photos/sunset-city-architecture-cityscape-4296611/
 - **sailing**: by [Kanenori](https://pixabay.com/users/Kanenori-4749850/), https://pixabay.com/photos/landscape-sea-volcano-4737334/
 - **sauna**: by [Ann-ChristinJ](https://pixabay.com/users/Ann-ChristinJ-3856080/), https://pixabay.com/photos/to-travel-bali-indonesia-vacations-1866200/
