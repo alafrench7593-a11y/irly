@@ -36,7 +36,7 @@ export function DestinationSheet({ visible, onClose }: Props) {
   };
 
   return (
-    <Sheet visible={visible} onClose={onClose} title="Where do you live?" subtitle="Your region is where you live. Switch city inside it freely; moving to another region is asked for here.">
+    <Sheet visible={visible} onClose={onClose} title="Where are you?" subtitle="Switch country or city whenever you like: your communities and chats stay yours.">
       <ScrollView style={{ maxHeight: 560 }} contentContainerStyle={{ paddingBottom: space[4] }} showsVerticalScrollIndicator={false}>
         {/* The quick switch: one tap per country, then the city below. */}
         <View style={styles.quick}>
@@ -64,7 +64,7 @@ export function DestinationSheet({ visible, onClose }: Props) {
                   {tx(dest.shortName)}
                 </Text>
                 <Text variant="caption" color={here ? t.c.bg : t.c.textSecondary}>
-                  {here ? tx('You live here') : tx('I live there now')}
+                  {here ? tx('You are here') : tx('Go there')}
                 </Text>
               </PressableScale>
             );
