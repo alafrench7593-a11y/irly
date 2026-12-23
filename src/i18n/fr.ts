@@ -7329,6 +7329,8 @@ export const fr: Record<string, string> = {
   'Move to another region': 'Changer de région',
   'This region is not open yet': 'Cette région n’est pas encore ouverte',
   'Where do you live?': 'Où vis-tu ?',
+  'Switch country or city whenever you like: your communities and chats stay yours.': 'Change de pays ou de ville quand tu veux : tes communautés et tes discussions restent les tiennes.',
+  'Go there': 'Y aller',
   'You changed region recently. You can move again from {date}.': 'Tu as changé de région récemment. Tu pourras de nouveau changer à partir du {date}.',
   'Your account, your profile and your private chats stay.': 'Ton compte, ton profil et tes conversations privées restent.',
   'You leave the communities of the region you are leaving, and their chats.': 'Tu quittes les communautés de la région que tu quittes, ainsi que leurs chats.',
