@@ -3921,4 +3921,122 @@ export const POSTS = [
       { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-english-not-first-language',
+    path: 'blog/make-friends-dubai-english-not-first-language/',
+    city: 'Dubai',
+    published: '2026-12-23',
+    title: 'Make Friends in Dubai With English as a Second Language | IRLY',
+    description: 'Making friends in Dubai when English is not your first language: plans where language matters less, phrases that help, and how to grow more confident.',
+    h1: 'Making friends in Dubai when English is not your first language',
+    lead: 'You do not need perfect English to make friends in Dubai. Start with plans where you do something together, so talking is not the whole evening, keep a few simple phrases ready for the moments that feel awkward, and mix time with people who speak your language with time in English, so your confidence grows week after week.',
+    sections: [
+      {
+        h2: 'Why it feels harder than it is',
+        html: `<p>English is the shared language of daily life for many expats in Dubai, so it is easy to feel that every conversation is a test. In a group, people talk fast, use slang and jump between topics, and by the time you have built your sentence the moment has passed. That can make you quieter than you really are, and quieter people get fewer invitations. The good news is that you are rarely the only one: many people around you also speak English as a second or third language, with their own accent and their own gaps. Most of them care far more about whether you are friendly than about your grammar.</p>`,
+      },
+      {
+        h2: 'Choose plans where talking is not the main event',
+        html: `<p>When a meeting is built around an activity, you share something before you share words. You can laugh at a missed shot, point at a view or help someone with a move, and conversation comes in short pieces, which are easier to follow. Good starting points:</p>
+<ul>
+<li><strong>Sport:</strong> running groups, padel, football or a fitness class. Our guide to <a href="../../dubai/running-clubs/">running clubs in Dubai</a> lists the formats to look for.</li>
+<li><strong>Hands-on classes:</strong> cooking, art, dance or photography, where the teacher does most of the talking at first.</li>
+<li><strong>Games:</strong> board game evenings, where the rules give everyone the same script.</li>
+<li><strong>Volunteering:</strong> working side by side on a task, with natural breaks to chat.</li>
+</ul>
+<p>For more ideas, see our list of <a href="../../dubai/group-activities/">group activities in Dubai</a>. Small groups help too: with four people you can follow every word, with twelve you cannot.</p>`,
+      },
+      {
+        h2: 'A few phrases that make it easier',
+        html: `<p>Most stressful moments are the same few, so it helps to prepare the words in advance. When you miss something: “Sorry, could you say that again?” or “I didn’t catch that, what was the name?” When you need time: “Give me a second, I’m looking for the word.” When you want to keep the conversation going without a long sentence: “How did you start doing this?” or “Have you been coming here for long?” Questions are your friend, because the other person does the talking and you learn how people speak here. Saying once, simply, that English is not your first language often helps: people slow down and become more patient. For more openers, read <a href="../what-to-say-start-conversation-activity/">what to say to start a conversation at an activity</a>.</p>`,
+      },
+      {
+        h2: 'Mix your own language with English',
+        html: `<p>Spending time with people who speak your language is not a failure: it gives you rest, humour and a sense of home, which you need when everything else is new. For French speakers, our guide to <a href="../../dubai/meet-french-people/">meeting French people in Dubai</a> shows where to start. The risk is only to stay there forever. A simple rhythm works for many people: one plan a week in your own language, one in English. A language exchange is a good bridge, because everyone is there to learn and mistakes are expected. Over time, the English plans stop feeling like work, and some friends from each side end up meeting each other.</p>`,
+      },
+      {
+        h2: 'Building confidence week after week',
+        html: `<p>Confidence comes from repetition more than from lessons. Going back to the same activity every week means the same faces, the same vocabulary and less to decode each time; after a month, you know who to sit next to. After a good conversation, a short message works better than a long one: “Nice to meet you today, see you next week?” is enough. If you write more easily than you speak, a group chat lets you take your time and keeps you in touch between meetings. And if loneliness starts to weigh on you for weeks, talking to a professional can help; our guide on <a href="../../dubai/lonely/">feeling lonely in Dubai</a> has more on this. The wider picture is in <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
+      },
+      {
+        h2: 'Finding people through IRLY',
+        html: `<p>IRLY is one option among others. Your profile can show the languages you speak, you choose your interests and join communities around them, and each activity has its own chat, so you can write before you meet. You can also create an activity yourself, such as a walk or a game night, choose who can see it and how many people can come. The app is available in English and French, and it is for people aged 18 and over.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Do I need good English to make friends in Dubai?', a: 'No. Many people in Dubai speak English as a second language, and mistakes are normal in mixed groups. What helps most is coming back to the same activity, so people get used to your accent and you to theirs.' },
+      { q: 'Is it bad to spend time mostly with people from my country?', a: 'No, it gives you support while you settle. Just add one plan in English each week, so your circle can grow beyond it.' },
+      { q: 'What can I do when I do not understand a group conversation?', a: 'Ask a short question like “sorry, what was that?”, or turn to one person and talk one to one. Smaller groups are easier to follow.' },
+      { q: 'Should I take English classes before trying to meet people?', a: 'You do not need to wait. Classes help, and a group class is also a place to meet people, but regular activities improve your everyday English faster than waiting until you feel ready.' },
+    ],
+    cta: { title: 'Want plans where you share more than words?', body: 'Join a community around what you enjoy, or create an activity yourself, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'What to say to start a conversation at an activity', path: 'blog/what-to-say-start-conversation-activity/' },
+      { label: 'Meeting French people in Dubai', path: 'dubai/meet-french-people/' },
+      { label: 'Group activities in Dubai', path: 'dubai/group-activities/' },
+      { label: 'Running clubs in Dubai', path: 'dubai/running-clubs/' },
+      { label: 'Feeling lonely in Dubai', path: 'dubai/lonely/' },
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-english-not-first-language',
+    path: 'fr/blog/se-faire-des-amis-dubai-sans-parler-bien-anglais/',
+    city: 'Dubaï',
+    published: '2026-12-23',
+    title: 'Se faire des amis à Dubaï quand on parle mal anglais | IRLY',
+    description: 'Se faire des amis à Dubaï quand l’anglais n’est pas ta langue : des sorties où parler compte moins, des phrases utiles et comment prendre confiance.',
+    h1: 'Se faire des amis à Dubaï quand l’anglais n’est pas ta langue maternelle',
+    lead: 'Pas besoin d’un anglais parfait pour te faire des amis à Dubaï. Commence par des sorties où vous faites quelque chose ensemble, pour que parler ne soit pas toute la soirée, garde quelques phrases simples pour les moments gênants, et alterne les moments en français et en anglais : ta confiance grandit de semaine en semaine.',
+    sections: [
+      {
+        h2: 'Pourquoi ça paraît plus dur que ça ne l’est',
+        html: `<p>L’anglais est la langue commune du quotidien pour beaucoup d’expatriés à Dubaï, et chaque conversation peut vite ressembler à un examen. En groupe, ça parle vite, avec de l’argot, on saute d’un sujet à l’autre, et le temps que tu construises ta phrase, le moment est passé. Résultat : tu parles moins que d’habitude, et les personnes qui parlent peu reçoivent moins d’invitations. La bonne nouvelle, c’est que tu es rarement seul ou seule dans ce cas : beaucoup de gens autour de toi parlent aussi anglais comme deuxième ou troisième langue, avec leur accent et leurs trous de vocabulaire. La plupart regardent bien plus si tu es sympa que si ta grammaire est juste.</p>`,
+      },
+      {
+        h2: 'Choisis des sorties où parler n’est pas l’essentiel',
+        html: `<p>Quand une rencontre tourne autour d’une activité, vous partagez quelque chose avant de partager des mots. Tu peux rire d’un tir raté, montrer une vue, aider quelqu’un sur un mouvement, et la conversation vient par petits morceaux, plus faciles à suivre. De bons points de départ :</p>
+<ul>
+<li><strong>Le sport :</strong> groupes de running, padel, foot ou cours de fitness. Notre guide des <a href="../../dubai/clubs-de-running/">clubs de running à Dubaï</a> explique quels formats chercher.</li>
+<li><strong>Les ateliers pratiques :</strong> cuisine, dessin, danse ou photo, où l’animateur parle surtout au début.</li>
+<li><strong>Les jeux :</strong> les soirées jeux de société, où les règles donnent à tout le monde le même script.</li>
+<li><strong>Le bénévolat :</strong> travailler côte à côte sur une tâche, avec des pauses naturelles pour discuter.</li>
+</ul>
+<p>Pour d’autres idées, regarde notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe à Dubaï</a>. Les petits groupes aident aussi : à quatre, tu suis chaque mot ; à douze, impossible.</p>`,
+      },
+      {
+        h2: 'Quelques phrases qui simplifient tout',
+        html: `<p>Les moments stressants sont presque toujours les mêmes, alors prépare tes mots à l’avance. Quand tu as raté quelque chose : « Sorry, could you say that again? » ou « I didn’t catch that, what was the name? » Quand tu as besoin de temps : « Give me a second, I’m looking for the word. » Pour relancer sans longue phrase : « How did you start doing this? » ou « Have you been coming here for long? » Les questions sont tes alliées : l’autre parle, et tu apprends comment les gens s’expriment ici. Dire une fois, simplement, que l’anglais n’est pas ta langue maternelle aide souvent : les gens ralentissent et deviennent plus patients. Pour d’autres façons de lancer la discussion, lis <a href="../quoi-dire-pour-lancer-une-conversation-activite/">quoi dire pour lancer une conversation à une activité</a>.</p>`,
+      },
+      {
+        h2: 'Alterne le français et l’anglais',
+        html: `<p>Passer du temps avec des francophones n’est pas un échec : ça te repose, te fait rire et te donne un petit air de chez toi, ce dont tu as besoin quand tout le reste est nouveau. Notre guide pour <a href="../../dubai/rencontrer-des-francais/">rencontrer des Français à Dubaï</a> te montre par où commencer. Le seul risque, c’est d’y rester pour toujours. Un rythme simple marche pour beaucoup de gens : une sortie par semaine en français, une en anglais. Un échange linguistique fait un bon pont, parce que tout le monde est là pour apprendre et que les erreurs sont attendues. Avec le temps, les sorties en anglais ne te demandent plus d’effort, et des amis des deux côtés finissent par se rencontrer.</p>`,
+      },
+      {
+        h2: 'Prendre confiance, semaine après semaine',
+        html: `<p>La confiance vient de la répétition plus que des cours. Revenir chaque semaine à la même activité, c’est retrouver les mêmes visages, le même vocabulaire, et avoir moins à décoder à chaque fois ; au bout d’un mois, tu sais à côté de qui t’asseoir. Après une bonne discussion, un message court vaut mieux qu’un long : « Nice to meet you today, see you next week? » suffit. Si tu écris plus facilement que tu ne parles, un chat de groupe te laisse prendre ton temps et garde le lien entre deux rencontres. Et si la solitude te pèse pendant des semaines, en parler à un professionnel peut t’aider ; notre guide sur la <a href="../../dubai/solitude/">solitude à Dubaï</a> en dit plus. La vue d’ensemble est dans <a href="../../dubai/se-faire-des-amis/">comment se faire des amis à Dubaï</a>.</p>`,
+      },
+      {
+        h2: 'Trouver du monde avec IRLY',
+        html: `<p>IRLY est une option parmi d’autres. Ton profil peut indiquer les langues que tu parles, tu choisis tes centres d’intérêt et rejoins des communautés autour d’eux, et chaque activité a son propre chat, pour écrire avant de vous voir. Tu peux aussi créer une activité toi-même, comme une balade ou une soirée jeux, choisir qui peut la voir et combien de personnes peuvent venir. L’app existe en français et en anglais, et elle est réservée aux plus de 18 ans.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Faut-il bien parler anglais pour se faire des amis à Dubaï ?', a: 'Non. Beaucoup de gens à Dubaï parlent anglais comme deuxième langue, et les erreurs sont normales dans les groupes mixtes. Ce qui aide le plus, c’est de revenir à la même activité : les gens s’habituent à ton accent, et toi au leur.' },
+      { q: 'Est-ce mal de rester surtout avec des francophones ?', a: 'Non, ça te soutient pendant que tu t’installes. Ajoute simplement une sortie en anglais chaque semaine pour que ton cercle s’élargisse.' },
+      { q: 'Que faire quand je ne suis pas une conversation de groupe ?', a: 'Pose une question courte comme « sorry, what was that? », ou tourne-toi vers une personne pour parler à deux. Les petits groupes sont plus faciles à suivre.' },
+      { q: 'Faut-il prendre des cours d’anglais avant de chercher à rencontrer du monde ?', a: 'Pas besoin d’attendre. Les cours aident, et un cours en groupe est aussi un endroit pour rencontrer des gens, mais revenir à une activité régulière fait progresser ton anglais du quotidien plus vite que d’attendre de te sentir prêt ou prête.' },
+    ],
+    cta: { title: 'Envie de sorties où l’on partage plus que des mots ?', body: 'Rejoins une communauté autour de ce que tu aimes, ou crée une activité toi-même, et rencontre des gens en vrai.', label: 'Trouver mes gens' },
+    related: [
+      { label: 'Quoi dire pour lancer une conversation à une activité', path: 'fr/blog/quoi-dire-pour-lancer-une-conversation-activite/' },
+      { label: 'Rencontrer des Français à Dubaï', path: 'fr/dubai/rencontrer-des-francais/' },
+      { label: 'Activités de groupe à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+      { label: 'Clubs de running à Dubaï', path: 'fr/dubai/clubs-de-running/' },
+      { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+    ],
+  },
 ];
