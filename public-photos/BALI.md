@@ -16,7 +16,7 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **baliVilla**: by [innokurnia](https://pixabay.com/users/innokurnia-12209033/), https://pixabay.com/photos/villa-rent-bali-property-outdoor-4220677/
 - **baliVolcano**: by [Nawalescape](https://pixabay.com/users/Nawalescape-2022130/), https://pixabay.com/photos/bali-nature-mountain-pond-volcano-1674192/
 - **baliWaterfall**: by [RobertSzilagyi](https://pixabay.com/users/RobertSzilagyi-44449873/), https://pixabay.com/photos/sekumpul-bali-nature-green-forest-8838755/
-- **beachClub**: by [Peggy_Marco](https://pixabay.com/users/Peggy_Marco-1553824/), https://pixabay.com/photos/sunset-volleyball-beach-silhouette-5560658/
+- **beachClub**: by [drkisane](https://pixabay.com/users/drkisane-57336/), https://pixabay.com/photos/swimming-pool-indonesia-bali-249624/
 - **beachSunset**: by [Sushuti](https://pixabay.com/users/Sushuti-7116810/), https://pixabay.com/photos/bali-palm-trees-sunset-travel-2975787/
 - **coffee**: by [Moira1st](https://pixabay.com/users/Moira1st-4645569/), https://pixabay.com/photos/bali-breakfast-food-fruit-eggs-2097457/
 - **coffeeBar**: by [IppikiOokami](https://pixabay.com/users/IppikiOokami-1553739/), https://pixabay.com/photos/luwak-coffee-cat-coffee-2157626/
@@ -29,6 +29,7 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **family**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/bali-traffic-family-motorcycle-237205/
 - **familyBeach**: by [ZJWZPRZ](https://pixabay.com/users/ZJWZPRZ-5858920/), https://pixabay.com/photos/bali-sunset-youth-2490206/
 - **festival**: by [SZimmermann_DE](https://pixabay.com/users/SZimmermann_DE-6079540/), https://pixabay.com/photos/bali-uluwatu-dance-performance-2952052/
+- **fineDining**: by [barasa81](https://pixabay.com/users/barasa81-679813/), https://pixabay.com/photos/dinner-bali-indian-indonesia-618083/
 - **gallery**: by [StockSnap](https://pixabay.com/users/StockSnap-894430/), https://pixabay.com/photos/wall-picture-frame-display-interior-2558279/
 - **girlChill**: by [Emischoemi](https://pixabay.com/users/Emischoemi-14186303/), https://pixabay.com/photos/bali-summer-woman-palm-tree-4689382/
 - **girlClass**: by [innokurnia](https://pixabay.com/users/innokurnia-12209033/), https://pixabay.com/photos/dance-balinese-traditional-women-4271941/

@@ -41,13 +41,6 @@
   "by": "IppikiOokami",
   "byUrl": "https://pixabay.com/users/IppikiOokami-1553739/"
  },
- "beachClub": {
-  "id": "pixabay-5560658",
-  "tags": "sunset, volleyball, beach, silhouette, nature, beach volleyball, sport, playing, golden hour, sun, sunlight, coast, shore, seashore, sea, ocean, leisure, vacati",
-  "page": "https://pixabay.com/photos/sunset-volleyball-beach-silhouette-5560658/",
-  "by": "Peggy_Marco",
-  "byUrl": "https://pixabay.com/users/Peggy_Marco-1553824/"
- },
  "beachSunset": {
   "id": "pixabay-2975787",
   "tags": "bali, sunset, palm, silhouette, reflection, pool, resort, tropical, beach, seascape, dusk, twilight, travel, vacation, indonesia, horizon, sky, tranquil, paradi",
@@ -376,5 +369,19 @@
   "page": "https://pixabay.com/photos/bali-beach-travel-boats-vacations-237196/",
   "by": "keulefm",
   "byUrl": "https://pixabay.com/users/keulefm-122060/"
+ },
+ "beachClub": {
+  "id": "pixabay-249624",
+  "tags": "swimming-pool, poolside, resort, hotel, vacation, relaxation, sunbed, umbrella, tropical, outdoor, water, luxury, leisure, travel, garden, palm, terrace, sunny,",
+  "page": "https://pixabay.com/photos/swimming-pool-indonesia-bali-249624/",
+  "by": "drkisane",
+  "byUrl": "https://pixabay.com/users/drkisane-57336/"
+ },
+ "fineDining": {
+  "id": "pixabay-618083",
+  "tags": "restaurant, interior, dining, bar, lounge, chandelier, mirror, ceiling, wooden, luxury, elegant, hospitality, waiter, staff, evening, warm, ambient, indonesia, ",
+  "page": "https://pixabay.com/photos/dinner-bali-indian-indonesia-618083/",
+  "by": "barasa81",
+  "byUrl": "https://pixabay.com/users/barasa81-679813/"
  }
 }
