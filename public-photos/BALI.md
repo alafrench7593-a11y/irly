@@ -20,7 +20,6 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **beachSunset**: by [Sushuti](https://pixabay.com/users/Sushuti-7116810/), https://pixabay.com/photos/bali-palm-trees-sunset-travel-2975787/
 - **coffee**: by [Moira1st](https://pixabay.com/users/Moira1st-4645569/), https://pixabay.com/photos/bali-breakfast-food-fruit-eggs-2097457/
 - **coffeeBar**: by [IppikiOokami](https://pixabay.com/users/IppikiOokami-1553739/), https://pixabay.com/photos/luwak-coffee-cat-coffee-2157626/
-- **comedy**: by [SZimmermann_DE](https://pixabay.com/users/SZimmermann_DE-6079540/), https://pixabay.com/photos/hands-bali-uluwatu-2952054/
 - **dance**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/bali-legong-dance-bali-dance-301462/
 - **dinner**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/meal-snack-yummy-kitchen-585681/
 - **dinnerGroup**: by [qimono](https://pixabay.com/users/qimono-1962238/), https://pixabay.com/photos/fish-food-thai-thailand-dinner-2105233/
@@ -46,7 +45,6 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **lounge**: by [mrsvickyaltaie](https://pixabay.com/users/mrsvickyaltaie-5621291/), https://pixabay.com/photos/seminyak-bali-indonesia-holiday-2407835/
 - **luxury**: by [thibaultjugain](https://pixabay.com/users/thibaultjugain-15674965/), https://pixabay.com/photos/real-estate-luxury-villa-vacation-4955086/
 - **meditation**: by [jovanel](https://pixabay.com/users/jovanel-5936313/), https://pixabay.com/photos/indonesia-bali-statue-temple-2687929/
-- **momBaby**: by [hhach](https://pixabay.com/users/hhach-146898/), https://pixabay.com/photos/bali-ape-child-monkey-child-1969975/
 - **momYoga**: by [palinska](https://pixabay.com/users/palinska-16234155/), https://pixabay.com/photos/bali-uluwatu-surfing-indonesia-5111131/
 - **music**: by [u_ju3xxfbm56](https://pixabay.com/users/u_ju3xxfbm56-52210479/), https://pixabay.com/photos/gamelan-indonesian-culture-10402878/
 - **nature**: by [Rudy1412](https://pixabay.com/users/Rudy1412-16923700/), https://pixabay.com/photos/cliff-coast-beach-island-coastline-5954980/
