@@ -18,6 +18,7 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **baliWaterfall**: by [RobertSzilagyi](https://pixabay.com/users/RobertSzilagyi-44449873/), https://pixabay.com/photos/sekumpul-bali-nature-green-forest-8838755/
 - **beachClub**: by [drkisane](https://pixabay.com/users/drkisane-57336/), https://pixabay.com/photos/swimming-pool-indonesia-bali-249624/
 - **beachSunset**: by [Sushuti](https://pixabay.com/users/Sushuti-7116810/), https://pixabay.com/photos/bali-palm-trees-sunset-travel-2975787/
+- **cinema**: by [mermyhh](https://pixabay.com/users/mermyhh-48700/), https://pixabay.com/photos/movie-theater-canvas-steamed-2093264/
 - **coffee**: by [Moira1st](https://pixabay.com/users/Moira1st-4645569/), https://pixabay.com/photos/bali-breakfast-food-fruit-eggs-2097457/
 - **coffeeBar**: by [IppikiOokami](https://pixabay.com/users/IppikiOokami-1553739/), https://pixabay.com/photos/luwak-coffee-cat-coffee-2157626/
 - **dance**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/bali-legong-dance-bali-dance-301462/
@@ -51,7 +52,7 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **nature**: by [Rudy1412](https://pixabay.com/users/Rudy1412-16923700/), https://pixabay.com/photos/cliff-coast-beach-island-coastline-5954980/
 - **nightMarket**: by [drkisane](https://pixabay.com/users/drkisane-57336/), https://pixabay.com/photos/bali-indonesia-local-shopping-asia-242946/
 - **photography**: by [terrier_ticket](https://pixabay.com/users/terrier_ticket-13385774/), https://pixabay.com/photos/sanur-indonesia-bali-asia-beach-4459975/
-- **rooftopNeon**: by [innokurnia](https://pixabay.com/users/innokurnia-12209033/), https://pixabay.com/photos/sunset-city-architecture-cityscape-4296611/
+- **rooftop**: by [innokurnia](https://pixabay.com/users/innokurnia-12209033/), https://pixabay.com/photos/sunset-city-architecture-cityscape-4296611/
 - **sailing**: by [Kanenori](https://pixabay.com/users/Kanenori-4749850/), https://pixabay.com/photos/landscape-sea-volcano-4737334/
 - **sauna**: by [Ann-ChristinJ](https://pixabay.com/users/Ann-ChristinJ-3856080/), https://pixabay.com/photos/to-travel-bali-indonesia-vacations-1866200/
 - **snorkel**: by [putusuardiana](https://pixabay.com/users/putusuardiana-6317474/), https://pixabay.com/photos/bali-beach-suardiana-ocean-sea-2698078/

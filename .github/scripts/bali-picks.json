@@ -376,5 +376,19 @@
   "page": "https://pixabay.com/photos/dinner-bali-indian-indonesia-618083/",
   "by": "barasa81",
   "byUrl": "https://pixabay.com/users/barasa81-679813/"
+ },
+ "rooftop": {
+  "id": "pixabay-4296611",
+  "tags": "sunset, city, architecture, cityscape, urban, nature, tourism, travel, landmark, buildings, panorama, bali, hostel, rooftop, modern",
+  "page": "https://pixabay.com/photos/sunset-city-architecture-cityscape-4296611/",
+  "by": "innokurnia",
+  "byUrl": "https://pixabay.com/users/innokurnia-12209033/"
+ },
+ "cinema": {
+  "id": "pixabay-2093264",
+  "tags": "cinema, theater, auditorium, seat, armchair, curtain, screen, stage, interior, empty, red, velvet, row, movie, film, entertainment, projection, venue, hall, per",
+  "page": "https://pixabay.com/photos/movie-theater-canvas-steamed-2093264/",
+  "by": "mermyhh",
+  "byUrl": "https://pixabay.com/users/mermyhh-48700/"
  }
 }
