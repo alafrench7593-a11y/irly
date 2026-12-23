@@ -1,0 +1,1085 @@
+{
+ "_note": "Bali photos (bali-media.mjs): query, subject words; every photo must name Bali in its tags or page. Generated from dubai-queries.json, plus Bali landmarks.",
+ "football": [
+  "Bali football",
+  [
+   "football",
+   "soccer"
+  ]
+ ],
+ "gym": [
+  "Bali gym fitness",
+  [
+   "gym",
+   "fitness",
+   "workout",
+   "weights",
+   "dumbbell",
+   "dumbbells"
+  ]
+ ],
+ "kayak": [
+  "Bali kayak",
+  [
+   "kayak",
+   "paddle",
+   "canoe"
+  ]
+ ],
+ "dinner": [
+  "Bali restaurant dinner",
+  [
+   "restaurant",
+   "dinner",
+   "dining",
+   "table",
+   "food"
+  ]
+ ],
+ "dinnerGroup": [
+  "Bali restaurant dinner",
+  [
+   "dinner",
+   "restaurant",
+   "dining"
+  ]
+ ],
+ "rooftop": [
+  "Bali rooftop bar",
+  [
+   "rooftop",
+   "terrace",
+   "rooftop bar"
+  ]
+ ],
+ "rooftopNeon": [
+  "Bali rooftop bar night",
+  [
+   "bar",
+   "rooftop",
+   "night",
+   "lounge"
+  ]
+ ],
+ "djSunset": [
+  "Bali beach sunset party",
+  [
+   "sunset",
+   "party",
+   "beach",
+   "dj"
+  ]
+ ],
+ "brunch": [
+  "Bali brunch breakfast",
+  [
+   "brunch",
+   "breakfast",
+   "pancakes",
+   "eggs"
+  ]
+ ],
+ "yacht": [
+  "Bali yacht",
+  [
+   "yacht",
+   "boat"
+  ]
+ ],
+ "coffee": [
+  "Bali coffee",
+  [
+   "coffee",
+   "latte",
+   "espresso",
+   "cappuccino"
+  ]
+ ],
+ "coffeeBar": [
+  "Bali cafe",
+  [
+   "cafe",
+   "coffee",
+   "barista"
+  ]
+ ],
+ "beachClub": [
+  "Bali beach club",
+  [
+   "beach",
+   "pool",
+   "lounger",
+   "club"
+  ]
+ ],
+ "beachSunset": [
+  "Bali beach sunset",
+  [
+   "beach",
+   "sunset"
+  ]
+ ],
+ "gallery": [
+  "Bali art gallery",
+  [
+   "art",
+   "gallery",
+   "museum",
+   "exhibition",
+   "painting"
+  ]
+ ],
+ "nightMarket": [
+  "Bali night market",
+  [
+   "market",
+   "stall",
+   "night market",
+   "bazaar",
+   "global village"
+  ]
+ ],
+ "coworking": [
+  "Bali coworking",
+  [
+   "coworking",
+   "laptop",
+   "workspace",
+   "desk"
+  ]
+ ],
+ "founders": [
+  "Bali business meeting",
+  [
+   "meeting",
+   "business people",
+   "businessman",
+   "conference",
+   "team"
+  ]
+ ],
+ "meeting": [
+  "Bali business meeting",
+  [
+   "meeting",
+   "business people",
+   "conference",
+   "team"
+  ]
+ ],
+ "office": [
+  "Bali office",
+  [
+   "office",
+   "building",
+   "business",
+   "work"
+  ]
+ ],
+ "apartment": [
+  "Bali apartment interior",
+  [
+   "apartment",
+   "interior",
+   "living room",
+   "bedroom"
+  ]
+ ],
+ "villa": [
+  "Bali villa",
+  [
+   "villa",
+   "house",
+   "pool",
+   "home"
+  ]
+ ],
+ "car": [
+  "Bali car",
+  [
+   "car",
+   "road",
+   "highway"
+  ]
+ ],
+ "newHome": [
+  "Bali apartment interior",
+  [
+   "apartment",
+   "interior",
+   "home",
+   "living room"
+  ]
+ ],
+ "girlFriends": [
+  "Bali women friends",
+  [
+   [
+    "women",
+    "girls",
+    "woman",
+    "girl"
+   ],
+   [
+    "friends",
+    "friendship",
+    "together"
+   ]
+  ]
+ ],
+ "girlSunset": [
+  "Bali woman sunset",
+  [
+   [
+    "woman",
+    "girl"
+   ],
+   [
+    "sunset"
+   ]
+  ]
+ ],
+ "girlShopping": [
+  "Bali woman shopping",
+  [
+   [
+    "woman",
+    "girl"
+   ],
+   [
+    "shopping",
+    "shopper",
+    "shopping bags",
+    "boutique"
+   ]
+  ]
+ ],
+ "girlSpa": [
+  "Bali spa",
+  [
+   "spa",
+   "massage",
+   "wellness"
+  ]
+ ],
+ "girlChill": [
+  "Bali woman relaxing",
+  [
+   "woman",
+   "relax",
+   "pool",
+   "beach"
+  ]
+ ],
+ "girlClass": [
+  "Bali women class",
+  [
+   "class",
+   "women",
+   "workshop"
+  ]
+ ],
+ "girlCoffee": [
+  "Bali woman coffee",
+  [
+   "woman",
+   "coffee",
+   "cafe"
+  ]
+ ],
+ "girlCafe": [
+  "Bali women cafe",
+  [
+   "cafe",
+   "women",
+   "coffee"
+  ]
+ ],
+ "girlWork": [
+  "Bali woman working laptop",
+  [
+   [
+    "woman",
+    "girl",
+    "businesswoman"
+   ],
+   [
+    "laptop",
+    "office",
+    "working",
+    "computer"
+   ]
+  ]
+ ],
+ "girlLaptop": [
+  "Bali woman laptop",
+  [
+   "woman",
+   "laptop"
+  ]
+ ],
+ "girlHike": [
+  "Bali woman hiking",
+  [
+   [
+    "woman",
+    "girl"
+   ],
+   [
+    "hiking",
+    "hike",
+    "trekking",
+    "mountain"
+   ]
+  ]
+ ],
+ "girlTravel": [
+  "Bali woman travel",
+  [
+   "woman",
+   "travel",
+   "tourist"
+  ]
+ ],
+ "girlFitness": [
+  "Bali woman fitness",
+  [
+   "woman",
+   "fitness",
+   "workout",
+   "gym"
+  ]
+ ],
+ "girlSurf": [
+  "Bali woman beach",
+  [
+   "woman",
+   "beach",
+   "surf"
+  ]
+ ],
+ "girlDinner": [
+  "Bali women dinner",
+  [
+   "dinner",
+   "women",
+   "restaurant",
+   "friends"
+  ]
+ ],
+ "momBaby": [
+  "Bali mother baby",
+  [
+   "mother",
+   "baby",
+   "mom"
+  ]
+ ],
+ "momBeach": [
+  "Bali mother kids beach",
+  [
+   [
+    "mother",
+    "mom",
+    "family",
+    "kids",
+    "children"
+   ],
+   [
+    "beach"
+   ]
+  ]
+ ],
+ "momPlaydate": [
+  "Bali kids playground",
+  [
+   "kids",
+   "children",
+   "playground"
+  ]
+ ],
+ "momYoga": [
+  "Bali yoga",
+  [
+   "yoga"
+  ]
+ ],
+ "familyBeach": [
+  "Bali family beach",
+  [
+   [
+    "family",
+    "children",
+    "kids",
+    "child"
+   ],
+   [
+    "beach",
+    "sea"
+   ]
+  ]
+ ],
+ "arcade": [
+  "Bali arcade games",
+  [
+   "arcade",
+   "video game",
+   "video games",
+   "gaming"
+  ]
+ ],
+ "archery": [
+  "Bali archery",
+  [
+   "archery",
+   "archer",
+   "bow and arrow"
+  ]
+ ],
+ "badminton": [
+  "Bali badminton",
+  [
+   "badminton"
+  ]
+ ],
+ "bakery": [
+  "Bali bakery",
+  [
+   "bakery",
+   "bread",
+   "pastry"
+  ]
+ ],
+ "bbq": [
+  "Bali barbecue grill",
+  [
+   "bbq",
+   "barbecue",
+   "grill",
+   "grilling"
+  ]
+ ],
+ "beauty": [
+  "Bali beauty salon",
+  [
+   "beauty",
+   "salon",
+   "makeup",
+   "nails"
+  ]
+ ],
+ "bowling": [
+  "Bali bowling",
+  [
+   "bowling"
+  ]
+ ],
+ "burger": [
+  "Bali burger",
+  [
+   "burger",
+   "hamburger",
+   "cheeseburger"
+  ]
+ ],
+ "cinema": [
+  "Bali cinema",
+  [
+   "cinema",
+   "movie theater",
+   "movie theatre"
+  ]
+ ],
+ "climbing": [
+  "Bali climbing",
+  [
+   "climbing",
+   "climber",
+   "wall"
+  ]
+ ],
+ "comedy": [
+  "Bali stage show",
+  [
+   "stage",
+   "show",
+   "microphone",
+   "audience"
+  ]
+ ],
+ "concert": [
+  "Bali concert",
+  [
+   "concert",
+   "live music",
+   "band",
+   "festival stage"
+  ]
+ ],
+ "cooking": [
+  "Bali cooking class",
+  [
+   "cooking",
+   "kitchen",
+   "chef"
+  ]
+ ],
+ "cricket": [
+  "Bali cricket",
+  [
+   "cricket"
+  ]
+ ],
+ "dance": [
+  "Bali dance",
+  [
+   "dance",
+   "dancer",
+   "dancing"
+  ]
+ ],
+ "designWork": [
+  "Bali designer working",
+  [
+   "designer",
+   "graphic design",
+   "sketch",
+   "drawing"
+  ]
+ ],
+ "dessert": [
+  "Bali dessert",
+  [
+   "dessert",
+   "cake",
+   "sweets",
+   "pastry",
+   "ice cream",
+   "chocolate",
+   "kunafa",
+   "baklava"
+  ]
+ ],
+ "developer": [
+  "Bali programmer",
+  [
+   "code",
+   "programmer",
+   "laptop",
+   "developer"
+  ]
+ ],
+ "diving": [
+  "Bali diving",
+  [
+   "diving",
+   "diver",
+   "underwater"
+  ]
+ ],
+ "dogPark": [
+  "Bali dog",
+  [
+   "dog"
+  ]
+ ],
+ "education": [
+  "Bali university",
+  [
+   "university",
+   "student",
+   "campus",
+   "class"
+  ]
+ ],
+ "family": [
+  "Bali family",
+  [
+   "family",
+   "parents",
+   "children"
+  ]
+ ],
+ "fashion": [
+  "Bali fashion boutique",
+  [
+   [
+    "fashion",
+    "boutique",
+    "clothes",
+    "clothing",
+    "dress",
+    "style",
+    "outfit"
+   ]
+  ]
+ ],
+ "festival": [
+  "Bali festival",
+  [
+   "festival",
+   "lights",
+   "event",
+   "fireworks"
+  ]
+ ],
+ "fineDining": [
+  "Bali fine dining",
+  [
+   "dining",
+   "restaurant",
+   "dish",
+   "plate"
+  ]
+ ],
+ "golf": [
+  "Bali golf",
+  [
+   "golf"
+  ]
+ ],
+ "healthyFood": [
+  "Bali healthy food",
+  [
+   "salad",
+   "bowl",
+   "healthy",
+   "food"
+  ]
+ ],
+ "homeDecor": [
+  "Bali interior design",
+  [
+   "interior",
+   "living room",
+   "decor"
+  ]
+ ],
+ "indianFood": [
+  "Bali indian food",
+  [
+   "indian food",
+   "curry",
+   "biryani",
+   "thali",
+   "naan"
+  ]
+ ],
+ "italianFood": [
+  "Bali italian food pasta",
+  [
+   "pasta",
+   "italian food",
+   "spaghetti",
+   "risotto",
+   "lasagna"
+  ]
+ ],
+ "japaneseFood": [
+  "Bali japanese restaurant",
+  [
+   "japanese",
+   "sushi",
+   "ramen"
+  ]
+ ],
+ "jbr": [
+  "Bali JBR beach Marina",
+  [
+   [
+    "beach"
+   ],
+   [
+    "marina",
+    "jbr",
+    "skyline",
+    "jumeirah"
+   ]
+  ]
+ ],
+ "karaoke": [
+  "Bali karaoke",
+  [
+   "karaoke",
+   "microphone",
+   "singing"
+  ]
+ ],
+ "karting": [
+  "Bali karting",
+  [
+   "kart",
+   "karting",
+   "race"
+  ]
+ ],
+ "kids": [
+  "Bali kids",
+  [
+   "kids",
+   "children",
+   "child"
+  ]
+ ],
+ "kitesurf": [
+  "Bali kitesurf",
+  [
+   "kite",
+   "kitesurf"
+  ]
+ ],
+ "koreanFood": [
+  "Bali korean food",
+  [
+   "korean",
+   "food",
+   "bbq"
+  ]
+ ],
+ "liveMusic": [
+  "Bali live music",
+  [
+   "music",
+   "band",
+   "guitar",
+   "concert"
+  ]
+ ],
+ "lounge": [
+  "Bali lounge",
+  [
+   "lounge",
+   "bar",
+   "night"
+  ]
+ ],
+ "luxury": [
+  "Bali luxury",
+  [
+   "luxury",
+   "hotel",
+   "gold"
+  ]
+ ],
+ "massage": [
+  "Bali spa massage",
+  [
+   "massage",
+   "spa"
+  ]
+ ],
+ "meditation": [
+  "Bali meditation",
+  [
+   "meditation",
+   "meditate",
+   "yoga"
+  ]
+ ],
+ "music": [
+  "Bali music",
+  [
+   "music",
+   "musician",
+   "guitar"
+  ]
+ ],
+ "nature": [
+  "Bali nature",
+  [
+   "nature",
+   "mountain",
+   "desert",
+   "mangrove"
+  ]
+ ],
+ "photography": [
+  "Bali photographer",
+  [
+   "photographer",
+   "camera",
+   "photography"
+  ]
+ ],
+ "picnic": [
+  "Bali picnic park",
+  [
+   "picnic"
+  ]
+ ],
+ "pizza": [
+  "Bali pizza",
+  [
+   "pizza"
+  ]
+ ],
+ "playground": [
+  "Bali playground",
+  [
+   "playground",
+   "kids",
+   "children"
+  ]
+ ],
+ "realEstate": [
+  "Bali real estate",
+  [
+   "building",
+   "tower",
+   "apartment",
+   "real estate"
+  ]
+ ],
+ "rollerblade": [
+  "Bali skating",
+  [
+   "skate",
+   "roller",
+   "skating"
+  ]
+ ],
+ "sailing": [
+  "Bali sailing",
+  [
+   "sail",
+   "sailing",
+   "boat"
+  ]
+ ],
+ "sauna": [
+  "Bali spa",
+  [
+   "spa",
+   "sauna",
+   "pool",
+   "wellness"
+  ]
+ ],
+ "skate": [
+  "Bali skateboard",
+  [
+   "skate",
+   "skateboard",
+   "skateboarding"
+  ]
+ ],
+ "sneakers": [
+  "Bali sneakers",
+  [
+   "sneakers",
+   "sneaker",
+   "shoes",
+   "trainers"
+  ]
+ ],
+ "snorkel": [
+  "Bali snorkeling",
+  [
+   "snorkel",
+   "underwater",
+   "sea"
+  ]
+ ],
+ "spa": [
+  "Bali spa",
+  [
+   "spa",
+   "wellness",
+   "pool"
+  ]
+ ],
+ "startup": [
+  "Bali startup office",
+  [
+   "office",
+   "startup",
+   "team",
+   "laptop"
+  ]
+ ],
+ "steak": [
+  "Bali steak restaurant",
+  [
+   "steak",
+   "meat",
+   "grill"
+  ]
+ ],
+ "streetFood": [
+  "Bali street food",
+  [
+   "street food",
+   "food",
+   "shawarma",
+   "stall"
+  ]
+ ],
+ "sushi": [
+  "Bali sushi",
+  [
+   "sushi"
+  ]
+ ],
+ "tableTennis": [
+  "Bali table tennis",
+  [
+   "table tennis",
+   "ping pong"
+  ]
+ ],
+ "theatre": [
+  "Bali Opera",
+  [
+   "opera",
+   "theatre",
+   "theater",
+   "stage"
+  ]
+ ],
+ "themePark": [
+  "Bali theme park",
+  [
+   "theme park",
+   "roller coaster",
+   "ride"
+  ]
+ ],
+ "vr": [
+  "Bali virtual reality",
+  [
+   "virtual reality",
+   "vr",
+   "headset"
+  ]
+ ],
+ "writing": [
+  "Bali writing cafe",
+  [
+   "writing",
+   "notebook",
+   "journal"
+  ]
+ ],
+ "baliRice": [
+  "Bali rice terrace",
+  [
+   "rice",
+   "terrace",
+   "terraces",
+   "paddy",
+   "field"
+  ]
+ ],
+ "baliBeach": [
+  "Bali beach",
+  [
+   "beach",
+   "sea",
+   "ocean",
+   "coast",
+   "sand"
+  ]
+ ],
+ "baliNight": [
+  "Bali night",
+  [
+   "night",
+   "evening",
+   "lights",
+   "sunset"
+  ]
+ ],
+ "baliSunset": [
+  "Bali sunset",
+  [
+   "sunset",
+   "dusk",
+   "evening"
+  ]
+ ],
+ "baliTemplePura": [
+  "Bali temple",
+  [
+   "temple",
+   "pura",
+   "shrine"
+  ]
+ ],
+ "baliJungle": [
+  "Bali jungle",
+  [
+   "jungle",
+   "forest",
+   "tropical",
+   "palm"
+  ]
+ ],
+ "baliWaterfall": [
+  "Bali waterfall",
+  [
+   "waterfall",
+   "falls"
+  ]
+ ],
+ "baliVolcano": [
+  "Bali volcano hike",
+  [
+   "volcano",
+   "mountain",
+   "batur",
+   "agung",
+   "hike",
+   "hiking",
+   "trek"
+  ]
+ ],
+ "baliScooter": [
+  "Bali scooter road",
+  [
+   "scooter",
+   "motorbike",
+   "road",
+   "motorcycle"
+  ]
+ ],
+ "baliVilla": [
+  "Bali villa pool",
+  [
+   "villa",
+   "pool"
+  ]
+ ],
+ "baliMarket": [
+  "Bali market",
+  [
+   "market",
+   "bazaar",
+   "stall"
+  ]
+ ],
+ "baliCanggu": [
+  "Canggu Bali",
+  [
+   "canggu",
+   "beach",
+   "surf",
+   "cafe"
+  ]
+ ],
+ "baliUbud": [
+  "Ubud Bali",
+  [
+   "ubud"
+  ]
+ ],
+ "baliBoat": [
+  "Bali boat",
+  [
+   "boat",
+   "fishing",
+   "jukung",
+   "harbour",
+   "harbor"
+  ]
+ ]
+}

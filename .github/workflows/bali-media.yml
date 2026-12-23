@@ -1,0 +1,41 @@
+name: Bali photos
+
+# Bali photos for the app's photo library (what IRLY Bali shows instead of
+# the Dubai photo of the same subject), from Pixabay (PIXABAY_API_KEY, free key: https://pixabay.com/api/docs/)
+# or Pexels (PEXELS_API_KEY). Commits the files and the contact sheets.
+
+on:
+  push:
+    branches: [claude/confident-ride-1o2o3x]
+    paths: ['.github/scripts/bali-*', '.github/workflows/bali-media.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bali-media
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update >/dev/null && sudo apt-get install -y imagemagick >/dev/null
+      # A queued run starts from an older commit: take the latest choices
+      # first, so photos provided by IRLY meanwhile are kept.
+      - run: git pull --ff-only origin "${GITHUB_REF_NAME}"
+      - run: node .github/scripts/bali-media.mjs
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      - name: Commit
+        run: |
+          git config user.name irly-bot
+          git config user.email bot@irly.app
+          git add public-photos src/data/baliKeys.ts .github/scripts/bali-picks.json
+          git diff --cached --quiet || (git commit -m "Bali photos" && for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i * 10)); done)
