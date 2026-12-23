@@ -364,25 +364,25 @@
   "byUrl": "https://pixabay.com/users/keulefm-122060/"
  },
  "beachClub": {
-  "id": "pixabay-249624",
-  "tags": "swimming-pool, poolside, resort, hotel, vacation, relaxation, sunbed, umbrella, tropical, outdoor, water, luxury, leisure, travel, garden, palm, terrace, sunny,",
-  "page": "https://pixabay.com/photos/swimming-pool-indonesia-bali-249624/",
-  "by": "drkisane",
-  "byUrl": "https://pixabay.com/users/drkisane-57336/"
+  "id": "owner-1",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
  },
  "fineDining": {
-  "id": "pixabay-618083",
-  "tags": "restaurant, interior, dining, bar, lounge, chandelier, mirror, ceiling, wooden, luxury, elegant, hospitality, waiter, staff, evening, warm, ambient, indonesia, ",
-  "page": "https://pixabay.com/photos/dinner-bali-indian-indonesia-618083/",
-  "by": "barasa81",
-  "byUrl": "https://pixabay.com/users/barasa81-679813/"
+  "id": "owner-3",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
  },
  "rooftop": {
-  "id": "pixabay-4296611",
-  "tags": "sunset, city, architecture, cityscape, urban, nature, tourism, travel, landmark, buildings, panorama, bali, hostel, rooftop, modern",
-  "page": "https://pixabay.com/photos/sunset-city-architecture-cityscape-4296611/",
-  "by": "innokurnia",
-  "byUrl": "https://pixabay.com/users/innokurnia-12209033/"
+  "id": "owner-2",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
  },
  "cinema": {
   "id": "pixabay-2093264",
@@ -390,5 +390,54 @@
   "page": "https://pixabay.com/photos/movie-theater-canvas-steamed-2093264/",
   "by": "mermyhh",
   "byUrl": "https://pixabay.com/users/mermyhh-48700/"
+ },
+ "rooftopNeon": {
+  "id": "owner-2",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
+ },
+ "baliAtv": {
+  "id": "owner-4",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
+ },
+ "padel": {
+  "id": "owner-5",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
+ },
+ "yoga": {
+  "id": "owner-6",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
+ },
+ "coworking": {
+  "id": "owner-7",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
+ },
+ "founders": {
+  "id": "owner-7",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
+ },
+ "meeting": {
+  "id": "owner-7",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
  }
 }

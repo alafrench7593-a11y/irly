@@ -41,14 +41,6 @@
    "dining"
   ]
  ],
- "rooftop": [
-  "Bali rooftop bar",
-  [
-   "rooftop",
-   "terrace",
-   "rooftop bar"
-  ]
- ],
  "djSunset": [
   "Bali beach sunset party",
   [
@@ -91,24 +83,6 @@
    "barista"
   ]
  ],
- "beachClub": [
-  "Bali beach club pool",
-  [
-   [
-    "beach",
-    "pool"
-   ],
-   [
-    "club",
-    "bar",
-    "resort",
-    "party",
-    "loungers",
-    "sunbed",
-    "sunbeds"
-   ]
-  ]
- ],
  "beachSunset": [
   "Bali beach sunset",
   [
@@ -134,36 +108,6 @@
    "night market",
    "bazaar",
    "global village"
-  ]
- ],
- "coworking": [
-  "Bali coworking",
-  [
-   "coworking",
-   "laptop",
-   "work",
-   "working",
-   "office"
-  ]
- ],
- "founders": [
-  "Bali digital nomad laptop",
-  [
-   "laptop",
-   "nomad",
-   "work",
-   "working",
-   "computer"
-  ]
- ],
- "meeting": [
-  "Bali coworking laptop",
-  [
-   "laptop",
-   "coworking",
-   "work",
-   "working",
-   "computer"
   ]
  ],
  "office": [
@@ -603,15 +547,6 @@
    "lights",
    "event",
    "fireworks"
-  ]
- ],
- "fineDining": [
-  "Bali restaurant",
-  [
-   "restaurant",
-   "dining",
-   "dinner",
-   "cafe"
   ]
  ],
  "golf": [
@@ -1062,29 +997,6 @@
    "jukung",
    "harbour",
    "harbor"
-  ]
- ],
- "baliAtv": [
-  "Bali ATV quad",
-  [
-   "atv",
-   "quad",
-   "buggy",
-   "offroad"
-  ]
- ],
- "padel": [
-  "Bali padel",
-  [
-   "padel",
-   "tennis",
-   "court"
-  ]
- ],
- "yoga": [
-  "Bali yoga",
-  [
-   "yoga"
   ]
  ]
 }
