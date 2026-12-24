@@ -1437,6 +1437,7 @@ export const POSTS = [
     path: 'blog/start-small-group-weekly-walk-book-club/',
     city: 'Dubai',
     published: '2026-11-10',
+    updated: '2026-12-24',
     title: 'How to Start a Small Group: A Weekly Walk or Book Club | IRLY',
     description: 'No group fits your interests or schedule? How to start a small one yourself, like a weekly walk or a book club: the details, the first invite, the first months.',
     h1: 'How to start a small group yourself: a weekly walk or a book club',
@@ -1468,9 +1469,25 @@ export const POSTS = [
 </ul>`,
       },
       {
+        h2: 'Walk or book club: which one to start',
+        html: `<p>A walk asks almost nothing of anyone. There is nothing to prepare, people can join any week without catching up, and talking side by side while moving is often easier for shy people than sitting face to face. The weak point is the weather: from late spring to early autumn, only early mornings or late evenings are manageable outdoors, and even those can be hot and humid, so say in the invite what happens on very hot days.</p>
+<p>A book club meets less often, usually once a month, and the conversations go deeper because everyone arrives with something to say. It needs two things a walk does not: a book chosen well in advance, and a place where a group can talk for an hour. If you use a café, ask the staff before the first session and order something. Start with short, easy books; a long novel in the first month is the quickest way to lose half the group.</p>`,
+      },
+      {
+        h2: 'If nobody comes, or too many people do',
+        html: `<p>An empty first session is common and says little about the idea, and nothing about you. Before the next one, message two or three people personally the day before rather than posting again in a group. If the slot is the problem, ask one person directly which time suits them, and change only one thing at a time so you can see what worked.</p>
+<p>Growth brings a different problem: past a certain size, one conversation can no longer hold everyone and newcomers end up on the edge. On a walk, pair people up and swap the pairs halfway. In a book club, split into two tables or keep a waiting list. A group of six who all talk is better than twenty who only nod.</p>`,
+      },
+      {
         h2: 'Keep it going past the first month',
         html: `<p>The first weeks decide whether the group lasts. Keep the same slot even if only two people come; regulars count more than numbers, and a small group is often where people talk most. Create a group chat and send a short reminder the day before. After a few sessions, ask someone to help: choosing the next book, leading the walk when you travel. Shared roles make the group belong to everyone, not only to you. Do not take a quiet week personally: schedules change, and people come back when the slot stays reliable. For what comes next, read <a href="../gym-class-acquaintance-to-friend/">how to turn a class acquaintance into a friend</a> and <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
       },
+    ],
+    faq: [
+      { q: 'How many people do you need to start a group?', a: 'Two is enough. A walk or a book club with two regulars is already a group, and it is easier to invite a third person to something that exists than to something that is only an idea.' },
+      { q: 'Can I meet in a park or a café with a group in Dubai?', a: 'Check with the place first, whether it is a park, a mall or a café, and ask if group meetups or bookings need permission. If you are not sure, pick another spot rather than guess.' },
+      { q: 'How should a book club choose its books?', a: 'Decide the next book before the end of each session, so everyone leaves knowing what to read. Taking turns to pick, from a short list the group agrees on, avoids one person always choosing.' },
+      { q: 'What if I am too shy to host?', a: 'Ask a friend to co-host the first sessions. Hosting is mostly greeting people and introducing them to each other, and having someone beside you makes that much easier.' },
     ],
     cta: { title: 'Ready to start your own plan?', body: 'Create a small activity around what you like and invite people who want to meet too, in real life.', label: 'Create a plan' },
     related: [
@@ -1488,6 +1505,7 @@ export const POSTS = [
     path: 'fr/blog/creer-un-petit-groupe-balade-club-lecture/',
     city: 'Dubaï',
     published: '2026-11-10',
+    updated: '2026-12-24',
     title: 'Lancer ton petit groupe : balade ou club de lecture | IRLY',
     description: 'Aucun groupe ne colle à tes envies ? Comment lancer le tien, une balade chaque semaine ou un club de lecture : les détails, la première invitation, la suite.',
     h1: 'Lancer ton propre petit groupe : une balade chaque semaine, un club de lecture',
@@ -1519,9 +1537,25 @@ export const POSTS = [
 </ul>`,
       },
       {
+        h2: 'Balade ou club de lecture : lequel lancer',
+        html: `<p>Une balade ne demande presque rien à personne. Il n’y a rien à préparer, on peut arriver n’importe quelle semaine sans avoir de retard à rattraper, et parler côte à côte en marchant est souvent plus facile pour les timides que d’être assis face à face. Son point faible, c’est la météo : de la fin du printemps au début de l’automne, seuls le petit matin ou la fin de soirée sont supportables dehors, et même là il peut faire chaud et humide, alors précise dans l’invitation ce qui se passe les jours de très forte chaleur.</p>
+<p>Un club de lecture se réunit moins souvent, en général une fois par mois, et les conversations vont plus loin parce que chacun arrive avec quelque chose à dire. Il lui faut deux choses dont une balade se passe : un livre choisi bien à l’avance, et un endroit où un groupe peut parler pendant une heure. Si tu choisis un café, demande à l’équipe avant la première séance et prends une consommation. Commence par des livres courts et faciles : un long roman le premier mois, c’est le moyen le plus rapide de perdre la moitié du groupe.</p>`,
+      },
+      {
+        h2: 'Si personne ne vient, ou si trop de monde vient',
+        html: `<p>Il arrive souvent que personne ne vienne à la première séance : ça ne dit pas grand-chose de ton idée, et rien de toi. Avant la suivante, écris personnellement à deux ou trois personnes la veille plutôt que de reposter dans un groupe. Si c’est le créneau qui coince, demande directement à une personne quelle heure lui convient, et ne change qu’une chose à la fois pour savoir ce qui a marché.</p>
+<p>Quand le groupe grandit, le problème change : au-delà d’une certaine taille, une seule conversation ne tient plus tout le monde et les nouveaux restent en marge. Pendant une balade, forme des binômes et change-les à mi-parcours. Dans un club de lecture, répartis le groupe sur deux tables ou tiens une liste d’attente. Mieux vaut six personnes qui parlent toutes que vingt qui hochent la tête.</p>`,
+      },
+      {
         h2: 'Fais-le durer au-delà du premier mois',
         html: `<p>Tout se joue dans les premières semaines. Garde le même créneau même si vous n’êtes que deux : les habitués comptent plus que le nombre, et c’est souvent en petit comité qu’on parle le plus. Crée un groupe de discussion et envoie un petit rappel la veille. Après quelques séances, demande à quelqu’un de t’aider : choisir le prochain livre, mener la balade quand tu voyages. Partager les rôles fait du groupe celui de tout le monde, pas seulement le tien. Ne prends pas personnellement une semaine creuse : les emplois du temps bougent, et les gens reviennent quand le créneau reste fiable. Pour la suite, lis <a href="../connaissance-sport-cours-devenir-ami/">comment faire d’une connaissance de cours un ami</a> et notre guide pour <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>.</p>`,
       },
+    ],
+    faq: [
+      { q: 'Combien de personnes faut-il pour lancer un groupe ?', a: 'Deux suffisent. Une balade ou un club de lecture avec deux habitués est déjà un groupe, et il est plus facile d’inviter une troisième personne à quelque chose qui existe qu’à une simple idée.' },
+      { q: 'Peut-on se retrouver en groupe dans un parc ou un café à Dubaï ?', a: 'Renseigne-toi d’abord auprès du lieu, que ce soit un parc, un centre commercial ou un café, et demande si une rencontre de groupe ou une réservation demande une autorisation. Dans le doute, choisis un autre endroit plutôt que de deviner.' },
+      { q: 'Comment un club de lecture choisit-il ses livres ?', a: 'Choisis le prochain livre avec le groupe avant la fin de chaque séance, pour que chacun reparte en sachant quoi lire. Proposer chacun son tour, dans une courte liste validée par le groupe, évite que ce soit toujours la même personne.' },
+      { q: 'Et si je suis trop timide pour animer ?', a: 'Demande à un ami d’animer avec toi les premières séances. Animer, c’est surtout accueillir les gens et les présenter les uns aux autres, et c’est bien plus simple à deux.' },
     ],
     cta: { title: 'Prêt à lancer ton propre plan ?', body: 'Crée une petite activité autour de ce que tu aimes et invite des gens qui veulent aussi se rencontrer, en vrai.', label: 'Créer un plan' },
     related: [
