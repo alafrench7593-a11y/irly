@@ -4073,4 +4073,110 @@ export const POSTS = [
       { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-student-intern-dubai',
+    path: 'blog/make-friends-dubai-student-intern/',
+    city: 'Dubai',
+    published: '2026-12-25',
+    title: 'Make Friends in Dubai as a Student or Intern | IRLY',
+    description: 'Making friends in Dubai as a student or intern: use your campus or office first, plans on a small budget, and how to build a circle when your stay is short.',
+    h1: 'Making friends in Dubai as a student or intern',
+    lead: 'As a student or intern in Dubai, your campus or office is the fastest place to start: say yes to the first invitations, join one club or group and suggest simple plans yourself. Add one activity outside your course or company, keep plans cheap so you can go often, and start early, because a semester or a six-month internship passes quickly.',
+    sections: [
+      {
+        h2: 'What makes it different for students and interns',
+        html: `<p>Three things change the usual advice. Your time is limited: a semester, a year or a few months of internship, so waiting until you feel settled costs you a large share of your stay. Your budget is often small, which rules out a city full of expensive brunches and makes cheap, repeatable plans more useful. And you arrive with a ready-made group, your class or your intern cohort, who are new too and usually just as keen to make plans. That last point is your biggest advantage, and it fades after the first weeks, once everyone has found their people.</p>`,
+      },
+      {
+        h2: 'Start with your campus or your office',
+        html: `<p>The first weeks are when people are most open, so use them. Say yes to welcome events, even the slightly awkward ones, and stay for the drink or the coffee afterwards, which is where conversations happen. Join one student club or society and go every time for a month rather than trying five once. Study groups turn classmates into friends faster than lectures, because you work on something together.</p>
+<p>As an intern, eat lunch with the other interns or your team rather than at your desk, and suggest one simple plan in the first fortnight: “A few of us are going for dinner on Thursday, want to come?” Colleagues may be at a different stage of life, but they know the city. Our guide to <a href="../make-friends-at-work-dubai/">making friends at work in Dubai</a> covers how to turn colleagues into friends without making it awkward.</p>`,
+      },
+      {
+        h2: 'Plans that fit a student budget',
+        html: `<p>The plans that build friendships are the ones you can repeat, and cheap plans are the easiest to repeat. A few that work well: a walk or a run at the same time each week, a beach evening with everyone bringing food, a picnic in a park when the weather allows, a board game evening at someone’s flat, or cooking together and sharing the cost. Free events in the city, such as some exhibitions, markets and community sports, are a good way to try something new as a group. Our list of <a href="../../dubai/free-social-activities/">free social activities in Dubai</a> has more ideas. When a plan does cost money, say so in the invitation, so nobody has to ask.</p>`,
+      },
+      {
+        h2: 'Meeting people beyond your course or company',
+        html: `<p>Friends only from your class or office can feel limited, and they often leave when you do. One regular activity outside that circle gives you people of other ages and backgrounds: a sport, a language exchange, a class or <a href="../volunteering-meet-people-dubai/">volunteering</a>, which also looks good on a CV. Choose something weekly at a fixed time, so you see the same faces; our piece on <a href="../weekly-routine-see-same-people-again/">building a weekly routine</a> explains why that matters more than the activity itself. For a wider list, see <a href="../../dubai/group-activities/">group activities in Dubai</a>.</p>`,
+      },
+      {
+        h2: 'When your stay is short',
+        html: `<p>A short stay means you cannot rely on time alone, so be the one who proposes. Suggest a plan in your first month, not your third; exchange numbers on the day you meet someone you get on with; and follow up within a few days. Do not hold back because you are leaving: many friendships from a semester abroad or an internship last for years, through visits and messages. If loneliness grows despite your efforts, or starts to affect your studies or sleep, talk to someone: if you are enrolled, ask your university's student services whether they offer counselling, and a doctor or a mental health professional can help too; it is a normal step.</p>`,
+      },
+      {
+        h2: 'Finding people through IRLY',
+        html: `<p>IRLY is one option among others, for people aged 18 and over. You choose your interests, join communities around them and see activities that other members create; each activity has its own chat, so you can write before you meet. You can also create one yourself, such as a walk or a game night, and choose who can see it and how many people can come. Use it alongside your campus, your workplace and local groups, not instead of them.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Should I only make friends with students from my own country?', a: 'Starting there is natural, and a shared language helps in the first weeks. Add one activity with people from elsewhere, so your circle does not depend on one group.' },
+      { q: 'Is it hard to make friends as an intern in Dubai?', a: 'It can feel that way, because colleagues already have their lives set up. Other interns are the easiest place to start, and one weekly activity outside work widens your circle.' },
+      { q: 'How do I turn down expensive plans without being left out?', a: 'Say it simply and suggest something cheaper: “I will skip the brunch, but I am up for a walk on Saturday.” Others on a tight budget are often relieved.' },
+      { q: 'How do I stay in touch with friends after my semester or internship ends?', a: 'Before you leave, start a group chat with the people you see most and agree on a first call or a visit. A date in the diary keeps a friendship going better than a vague promise.' },
+    ],
+    cta: { title: 'Want to meet people outside your class or office?', body: 'Join a community around what you enjoy, or create a simple plan yourself, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'Making friends at work in Dubai', path: 'blog/make-friends-at-work-dubai/' },
+      { label: 'Free social activities in Dubai', path: 'dubai/free-social-activities/' },
+      { label: 'Volunteering to meet people in Dubai', path: 'blog/volunteering-meet-people-dubai/' },
+      { label: 'Group activities in Dubai', path: 'dubai/group-activities/' },
+      { label: 'Feeling lonely in Dubai', path: 'dubai/lonely/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-student-intern-dubai',
+    path: 'fr/blog/se-faire-des-amis-dubai-etudiant-stagiaire/',
+    city: 'Dubaï',
+    published: '2026-12-25',
+    title: 'Se faire des amis à Dubaï, étudiant ou stagiaire | IRLY',
+    description: 'Étudiant ou stagiaire à Dubaï ? Commence par ton campus ou ton bureau, choisis des sorties à petit budget et crée ton cercle vite, même pour un séjour court.',
+    h1: 'Se faire des amis à Dubaï quand on est étudiant ou stagiaire',
+    lead: 'Étudiant ou stagiaire à Dubaï, c’est ton campus ou ton bureau qui te fera rencontrer du monde le plus vite : dis oui aux premières invitations, rejoins un club ou un groupe et propose toi-même des sorties simples. Ajoute une activité hors de ta formation ou de ton entreprise, garde des plans pas chers pour pouvoir y aller souvent, et commence tôt, car un semestre ou un stage de six mois passe vite.',
+    sections: [
+      {
+        h2: 'Ce qui change quand on est étudiant ou stagiaire',
+        html: `<p>Trois choses changent les conseils habituels. Ton temps est compté : un semestre, une année ou quelques mois de stage, donc attendre d’avoir trouvé tes marques te coûte une bonne partie de ton séjour. Ton budget est souvent serré, ce qui exclut les brunchs chers et rend plus utiles les sorties bon marché qu’on peut refaire. Et tu arrives avec un groupe tout trouvé, ta promo ou les autres stagiaires, nouveaux eux aussi et en général tout aussi partants. C’est ton meilleur atout, et il s’efface après les premières semaines, une fois que chacun a trouvé sa bande.</p>`,
+      },
+      {
+        h2: 'Commence par ton campus ou ton bureau',
+        html: `<p>Les premières semaines sont celles où les gens sont le plus ouverts, alors profites-en. Dis oui aux événements d’accueil, même un peu gênants, et reste pour le verre ou le café d’après, c’est là que les conversations commencent. Rejoins un club ou une association étudiante et vas-y à chaque fois pendant un mois, plutôt que d’en essayer cinq une seule fois. Les groupes de travail transforment les camarades en amis plus vite que les cours, parce que vous faites quelque chose ensemble.</p>
+<p>En stage, déjeune avec les autres stagiaires ou ton équipe plutôt qu’à ton bureau, et propose une sortie simple dans les quinze premiers jours : « On va dîner à quelques-uns jeudi, tu viens ? » Tes collègues n’en sont peut-être pas au même moment de leur vie, mais ils connaissent la ville. Notre article pour <a href="../amis-au-travail-dubai/">se faire des amis au travail à Dubaï</a> explique comment passer de collègue à ami sans que ce soit gênant.</p>`,
+      },
+      {
+        h2: 'Des sorties qui tiennent dans un budget étudiant',
+        html: `<p>Les sorties qui créent des amitiés sont celles qu’on peut refaire, et les moins chères sont les plus faciles à refaire. Quelques idées qui marchent : une balade ou un footing à la même heure chaque semaine, une fin de journée à la plage où chacun apporte à manger, un pique-nique dans un parc quand la météo le permet, une soirée jeux de société chez quelqu’un, ou cuisiner ensemble en partageant les frais. Les événements gratuits de la ville, comme certaines expositions, marchés et activités sportives ouvertes à tous, permettent d’essayer du nouveau en groupe. Notre liste d’<a href="../../dubai/activites-gratuites/">activités gratuites à Dubaï</a> donne d’autres idées. Quand une sortie coûte de l’argent, dis-le dans l’invitation, pour que personne n’ait à demander.</p>`,
+      },
+      {
+        h2: 'Rencontrer du monde au-delà de ta promo ou de ton entreprise',
+        html: `<p>Des amis seulement dans ta promo ou ton bureau, c’est vite limité, et ils partent souvent en même temps que toi. Une activité régulière en dehors de ce cercle te fait rencontrer des gens d’autres âges et d’autres horizons : un sport, un échange linguistique, un cours ou le <a href="../benevolat-rencontrer-du-monde-dubai/">bénévolat</a>, qui fait aussi bien sur un CV. Choisis quelque chose chaque semaine, à heure fixe, pour revoir les mêmes têtes ; notre article sur <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">la routine hebdomadaire</a> explique pourquoi ça compte plus que l’activité elle-même. Pour une liste plus large, jette un œil aux <a href="../../dubai/activites-de-groupe/">activités de groupe à Dubaï</a>.</p>`,
+      },
+      {
+        h2: 'Quand ton séjour est court',
+        html: `<p>Avec un séjour court, tu ne peux pas compter sur le temps qui passe, alors sois celui ou celle qui propose. Propose une sortie dès ton premier mois, pas le troisième ; échange ton numéro le jour où tu rencontres quelqu’un avec qui le courant passe ; et relance dans les jours qui suivent. Ne te retiens pas parce que tu vas partir : beaucoup d’amitiés nées pendant un semestre à l’étranger ou un stage durent des années, entre visites et messages. Si la solitude s’installe malgré tes efforts, ou commence à peser sur tes études ou ton sommeil, parles-en : si tu es inscrit dans une université, demande au service de la vie étudiante s’il propose un accompagnement psychologique, et un médecin ou un professionnel de santé mentale peut aussi t’aider ; c’est une démarche normale.</p>`,
+      },
+      {
+        h2: 'Trouver du monde avec IRLY',
+        html: `<p>IRLY est une option parmi d’autres, pour les personnes de 18 ans et plus. Tu choisis tes centres d’intérêt, tu rejoins des communautés autour d’eux et tu vois les activités créées par d’autres membres ; chaque activité a sa discussion, pour écrire avant de se voir. Tu peux aussi en créer une toi-même, comme une balade ou une soirée jeux, et choisir qui peut la voir et combien de personnes peuvent venir. Utilise-la en plus de ton campus, de ton travail et des groupes locaux, pas à leur place.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Faut-il se faire des amis seulement avec des étudiants de son pays ?', a: 'Commencer par là est naturel, et une langue commune aide les premières semaines. Ajoute une activité avec des gens d’ailleurs, pour que ton cercle ne dépende pas d’un seul groupe.' },
+      { q: 'Est-ce difficile de se faire des amis en stage à Dubaï ?', a: 'On peut le ressentir, parce que les collègues ont déjà leur vie. Les autres stagiaires sont le point de départ le plus simple, et une activité par semaine en dehors du travail élargit ton cercle.' },
+      { q: 'Comment refuser une sortie trop chère sans être mis de côté ?', a: 'Dis-le simplement et propose une option moins chère : « Je ne viendrai pas au brunch, mais je suis partant pour une balade samedi. » Ceux qui ont un petit budget sont souvent soulagés.' },
+      { q: 'Comment garder le contact après la fin du semestre ou du stage ?', a: 'Avant de partir, crée un groupe avec les personnes que tu vois le plus et fixe avec eux un premier appel ou une visite. Une date dans l’agenda entretient mieux une amitié qu’une vague promesse.' },
+    ],
+    cta: { title: 'Envie de rencontrer du monde hors de ta promo ou de ton bureau ?', body: 'Rejoins une communauté autour de ce que tu aimes, ou crée toi-même une sortie simple, et rencontre des gens en vrai.', label: 'Trouver mon groupe' },
+    related: [
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Se faire des amis au travail à Dubaï', path: 'fr/blog/amis-au-travail-dubai/' },
+      { label: 'Activités gratuites à Dubaï', path: 'fr/dubai/activites-gratuites/' },
+      { label: 'Le bénévolat pour rencontrer du monde à Dubaï', path: 'fr/blog/benevolat-rencontrer-du-monde-dubai/' },
+      { label: 'Activités de groupe à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+      { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
+    ],
+  },
 ];
