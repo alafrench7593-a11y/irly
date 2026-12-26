@@ -932,7 +932,7 @@ export const STRATEGIC = [
         h2: 'Volunteering, language exchanges and free meetups',
         html: `<ul>
 <li><strong>Volunteering.</strong> You work next to the same people for a few hours, which makes conversation easy. The UAE has a national volunteering platform, volunteers.ae, where organisations list opportunities; charities and community groups also look for regular helpers.</li>
-<li><strong>Language exchanges.</strong> You practise a language with someone who wants to practise yours. Groups usually meet in a café, where you only pay for your own drink.</li>
+<li><strong>Language exchanges.</strong> You practise a language with someone who wants to practise yours. Groups usually meet in a café, where you only pay for your own drink. If English is not your first language, <a href="../../blog/make-friends-dubai-english-not-first-language/">making friends in Dubai when English is not your first language</a> has phrases that help in group conversations.</li>
 <li><strong>Free community meetups.</strong> Book clubs, board game evenings, talks, newcomer coffees, professional meetups. Many are free; read the announcement, because some ask for a contribution or a minimum order.</li>
 <li><strong>Cultural events.</strong> Exhibition openings, talks and festivals are often open to all, and give you an easy topic of conversation.</li>
 </ul>
@@ -944,7 +944,7 @@ export const STRATEGIC = [
 <ol>
 <li><strong>Choose something simple.</strong> A beach walk, a run, a picnic, a game of volleyball.</li>
 <li><strong>Fix a day, a time and a public place,</strong> and keep them the same every week.</li>
-<li><strong>Invite the people you already know a little:</strong> a colleague, a neighbour, someone from a class.</li>
+<li><strong>Invite the people you already know a little:</strong> a colleague, a neighbour, someone from a class. Studying or interning? Your course mates and fellow interns are the easiest people to start with, as <a href="../../blog/make-friends-dubai-student-intern/">making friends in Dubai as a student or intern</a> explains.</li>
 <li><strong>Say clearly that it is free</strong> and what to bring.</li>
 <li><strong>Carry on even with two people.</strong> Regularity makes a group grow.</li>
 </ol>
@@ -1016,7 +1016,7 @@ export const STRATEGIC = [
         h2: 'Bénévolat, échanges linguistiques et meetups gratuits',
         html: `<ul>
 <li><strong>Le bénévolat.</strong> Tu passes quelques heures à côté des mêmes personnes, ce qui facilite la conversation. Les Émirats ont une plateforme nationale de bénévolat, volunteers.ae, où les organisations publient leurs missions ; les associations caritatives et les groupes locaux cherchent aussi des bénévoles réguliers.</li>
-<li><strong>Les échanges linguistiques.</strong> Tu pratiques une langue avec quelqu’un qui veut pratiquer la tienne. Les groupes se retrouvent le plus souvent dans un café, où tu ne paies que ta consommation.</li>
+<li><strong>Les échanges linguistiques.</strong> Tu pratiques une langue avec quelqu’un qui veut pratiquer la tienne. Les groupes se retrouvent le plus souvent dans un café, où tu ne paies que ta consommation. Si tu n’es pas encore à l’aise en anglais, <a href="../../blog/se-faire-des-amis-dubai-sans-parler-bien-anglais/">se faire des amis à Dubaï sans très bien parler anglais</a> donne des phrases utiles dans les conversations de groupe.</li>
 <li><strong>Les meetups gratuits.</strong> Clubs de lecture, soirées jeux de société, conférences, cafés d’accueil, rencontres professionnelles. Beaucoup sont gratuits ; lis l’annonce, car certains demandent une participation ou une consommation minimum.</li>
 <li><strong>Les événements culturels.</strong> Vernissages, conférences et festivals sont souvent ouverts à tous, et offrent un sujet de conversation tout trouvé.</li>
 </ul>
@@ -1028,7 +1028,7 @@ export const STRATEGIC = [
 <ol>
 <li><strong>Choisis quelque chose de simple.</strong> Une marche sur la plage, un footing, un pique-nique, une partie de volley.</li>
 <li><strong>Fixe un jour, une heure et un lieu public,</strong> et garde les mêmes chaque semaine.</li>
-<li><strong>Invite les personnes que tu connais déjà un peu :</strong> un collègue, une voisine, quelqu’un d’un cours.</li>
+<li><strong>Invite les personnes que tu connais déjà un peu :</strong> un collègue, une voisine, quelqu’un d’un cours. Étudiant ou stagiaire ? Tes camarades de promo et les autres stagiaires sont les plus simples à inviter en premier, comme l’explique <a href="../../blog/se-faire-des-amis-dubai-etudiant-stagiaire/">se faire des amis à Dubaï quand on est étudiant ou stagiaire</a>.</li>
 <li><strong>Précise que c’est gratuit</strong> et ce qu’il faut apporter.</li>
 <li><strong>Continue même à deux.</strong> C’est la régularité qui fait grandir un groupe.</li>
 </ol>
