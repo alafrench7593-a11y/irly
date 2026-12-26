@@ -93,7 +93,7 @@ export const ARTICLES = [
       },
       {
         h2: 'Meeting people who speak your language',
-        html: `<p>It helps to have people who share your language and culture, especially at the start. Look for national and language communities, cultural associations and their events. Our guide to <a href="../expat-communities/">expat communities in Dubai</a> explains how to choose one. Then make sure you also join mixed groups: Dubai is international, and that mix is one of the best things about living here.</p>`,
+        html: `<p>It helps to have people who share your language and culture, especially at the start. Look for national and language communities, cultural associations and their events. Our guide to <a href="../expat-communities/">expat communities in Dubai</a> explains how to choose one. Then make sure you also join mixed groups: Dubai is international, and that mix is one of the best things about living here. If you feel less at ease in English, <a href="../../blog/make-friends-dubai-english-not-first-language/">making friends when English is not your first language</a> shows plans where language matters less.</p>`,
       },
       {
         h2: 'Meeting new people safely',
@@ -181,7 +181,7 @@ export const ARTICLES = [
       },
       {
         h2: 'Rencontrer des francophones',
-        html: `<p>Au début, ça aide d’avoir des personnes qui partagent ta langue et ta culture. Cherche les associations et communautés francophones et leurs événements. Les portes d’entrée sont détaillées dans <a href="../rencontrer-des-francais/">comment rencontrer des Français à Dubaï</a>. Puis rejoins aussi des groupes mixtes : Dubaï est internationale, et ce mélange fait partie de ce qu’il y a de mieux ici.</p>`,
+        html: `<p>Au début, ça aide d’avoir des personnes qui partagent ta langue et ta culture. Cherche les associations et communautés francophones et leurs événements. Les portes d’entrée sont détaillées dans <a href="../rencontrer-des-francais/">comment rencontrer des Français à Dubaï</a>. Puis rejoins aussi des groupes mixtes : Dubaï est internationale, et ce mélange fait partie de ce qu’il y a de mieux ici. Si tu n’es pas à l’aise en anglais, <a href="../../blog/se-faire-des-amis-dubai-sans-parler-bien-anglais/">se faire des amis quand on parle mal anglais</a> montre les sorties où la langue compte moins.</p>`,
       },
       {
         h2: 'Rencontrer de nouvelles personnes en sécurité',
@@ -918,7 +918,7 @@ export const ARTICLES = [
       {
         h2: 'Classes and creative groups',
         html: `<ol start="9">
-<li><strong>Language classes and language exchanges.</strong> Learning Arabic or another language puts you in a room of people who also chose to stay a while.</li>
+<li><strong>Language classes and language exchanges.</strong> Learning Arabic or another language puts you in a room of people who also chose to stay a while. If it is your English you want to feel more confident in, see <a href="../../blog/make-friends-dubai-english-not-first-language/">making friends in Dubai with English as a second language</a>.</li>
 <li><strong>Cooking classes.</strong> You cook together, then eat together: a natural way to talk.</li>
 <li><strong>Dance classes.</strong> Salsa, bachata and other social dances rotate partners, so you meet everyone in the class.</li>
 <li><strong>Photography walks and art workshops.</strong> A shared eye for the city, and something to show each other afterwards.</li>
@@ -1009,7 +1009,7 @@ export const ARTICLES = [
       {
         h2: 'Cours et groupes créatifs',
         html: `<ol start="9">
-<li><strong>Les cours de langue et les échanges linguistiques.</strong> Apprendre l’arabe ou une autre langue te met dans une salle de gens qui ont aussi choisi de rester un moment.</li>
+<li><strong>Les cours de langue et les échanges linguistiques.</strong> Apprendre l’arabe ou une autre langue te met dans une salle de gens qui ont aussi choisi de rester un moment. Si c’est en anglais que tu veux prendre confiance, lis <a href="../../blog/se-faire-des-amis-dubai-sans-parler-bien-anglais/">se faire des amis à Dubaï quand l’anglais n’est pas ta langue</a>.</li>
 <li><strong>Les cours de cuisine.</strong> On cuisine ensemble, puis on mange ensemble : une façon naturelle de discuter.</li>
 <li><strong>Les cours de danse.</strong> La salsa, la bachata et les autres danses de couple font tourner les partenaires, donc tu rencontres tout le cours.</li>
 <li><strong>Les balades photo et les ateliers d’art.</strong> Un regard partagé sur la ville, et quelque chose à se montrer ensuite.</li>
