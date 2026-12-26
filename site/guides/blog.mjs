@@ -223,7 +223,7 @@ export const POSTS = [
       },
       {
         h2: 'Say no to the loud plan, and suggest a quieter one',
-        html: `<p>Sooner or later someone invites you to the thing you dread: a brunch for thirty, a packed night out. Saying yes to everything wears you down; answer with a bare no several times in a row and the invitations stop. The useful answer comes in two parts: a clear no to the format, and a yes to the person.</p>
+        html: `<p>Sooner or later someone invites you to the thing you dread: a brunch for thirty, a packed night out. Saying yes to everything wears you down; answer with a bare no several times in a row and the invitations stop. The useful answer comes in two parts: a clear no to the format, and a yes to the person. If what you dread is mostly the drinking, <a href="../make-friends-without-drinking-dubai/">making friends in Dubai when you don’t drink</a> covers plans built around something else.</p>
 <ul>
 <li>“Big nights out are not my thing, but I would love a coffee this week. Thursday after work?”</li>
 <li>“I will sit the party out. Are you coming to the class on Tuesday? We could get something to eat after.”</li>
@@ -304,7 +304,7 @@ export const POSTS = [
       },
       {
         h2: 'Dis non au plan bruyant, et propose plus calme',
-        html: `<p>Tôt ou tard, on t’invite à ce que tu redoutes : un brunch à trente, une soirée bondée. Dire oui à tout t’use ; réponds non tout court plusieurs fois de suite, et les invitations s’arrêtent. La réponse utile tient en deux temps : un non clair au format, un oui à la personne.</p>
+        html: `<p>Tôt ou tard, on t’invite à ce que tu redoutes : un brunch à trente, une soirée bondée. Dire oui à tout t’use ; réponds non tout court plusieurs fois de suite, et les invitations s’arrêtent. La réponse utile tient en deux temps : un non clair au format, un oui à la personne. Si c’est surtout l’alcool qui te freine, <a href="../se-faire-des-amis-sans-alcool-dubai/">se faire des amis à Dubaï sans boire</a> propose des plans construits autour d’autre chose.</p>
 <ul>
 <li>« Les grosses soirées, ce n’est pas mon truc, mais un café cette semaine me ferait plaisir. Jeudi après le travail ? »</li>
 <li>« Je passe mon tour pour la fête. Tu viens au cours mardi ? On pourrait manger un morceau après. »</li>
@@ -371,7 +371,7 @@ export const POSTS = [
         h2: 'Choose plans that suit a mixed team',
         html: `<p>Teams in Dubai often bring together many nationalities, religions and family situations. A plan that works for one group can quietly exclude another.</p>
 <ul>
-<li><strong>Do not make it only about drinks.</strong> A coffee, a meal or an activity includes colleagues who do not drink.</li>
+<li><strong>Do not make it only about drinks.</strong> A coffee, a meal or an activity includes colleagues who do not drink. Our guide to <a href="../make-friends-without-drinking-dubai/">making friends without drinking</a> has more ideas.</li>
 <li><strong>Vary the hour.</strong> Parents are rarely free in the evening; a weekend morning or a lunch suits them better.</li>
 <li><strong>Mind the calendar.</strong> During Ramadan, colleagues who fast may prefer to skip a daytime lunch, and an evening meal after sunset can be a good moment to share instead. Ask rather than assume.</li>
 <li><strong>Keep the cost low.</strong> Not everyone on a team earns the same, and nobody likes to say so.</li>
@@ -389,7 +389,7 @@ export const POSTS = [
       {
         h2: 'If your workplace makes it hard',
         html: `<p>Some jobs give little to work with: a very small team, shifts that do not overlap, colleagues much older or younger, or a culture where everyone leaves at six without a word. That says something about the place, not about you.</p>
-<p>Look one step wider. People in the same building, the same business centre or the same profession are often easier to meet than your own team: a shared lunch spot, an industry meetup, a class nearby after work. <a href="../../dubai/networking/">Networking in Dubai</a> lists where professionals meet, and a contact made there can become a friend like any other. No office at all? <a href="../working-from-home-dubai-isolated/">Working from home in Dubai and feeling isolated</a> covers that case.</p>`,
+<p>Look one step wider. People in the same building, the same business centre or the same profession are often easier to meet than your own team: a shared lunch spot, an industry meetup, a class nearby after work. <a href="../../dubai/networking/">Networking in Dubai</a> lists where professionals meet, and a contact made there can become a friend like any other. No office at all? <a href="../working-from-home-dubai-isolated/">Working from home in Dubai and feeling isolated</a> covers that case. Here on an internship? <a href="../make-friends-dubai-student-intern/">Making friends in Dubai as a student or intern</a> shows how to build a circle fast when your stay is short.</p>`,
       },
       {
         h2: 'Widen your circle from there',
@@ -449,7 +449,7 @@ export const POSTS = [
         h2: 'Choisis des plans qui conviennent à une équipe mélangée',
         html: `<p>À Dubaï, les équipes réunissent souvent beaucoup de nationalités, de religions et de situations familiales. Un plan qui convient à un groupe peut en exclure un autre sans bruit.</p>
 <ul>
-<li><strong>Ne fais pas tout tourner autour d’un verre.</strong> Un café, un repas ou une activité incluent les collègues qui ne boivent pas d’alcool.</li>
+<li><strong>Ne fais pas tout tourner autour d’un verre.</strong> Un café, un repas ou une activité incluent les collègues qui ne boivent pas d’alcool. Notre article pour <a href="../se-faire-des-amis-sans-alcool-dubai/">se faire des amis sans boire d’alcool</a> donne d’autres idées.</li>
 <li><strong>Varie les horaires.</strong> Les parents sont rarement libres le soir ; un matin de week-end ou un déjeuner leur convient mieux.</li>
 <li><strong>Tiens compte du calendrier.</strong> Pendant le ramadan, les collègues qui jeûnent préféreront peut-être éviter un déjeuner, et un repas le soir, après le coucher du soleil, peut être un bon moment à partager. Demande plutôt que de supposer.</li>
 <li><strong>Garde un budget modeste.</strong> Tout le monde ne gagne pas la même chose dans une équipe, et personne n’aime le dire.</li>
@@ -467,7 +467,7 @@ export const POSTS = [
       {
         h2: 'Si ton lieu de travail s’y prête mal',
         html: `<p>Certains postes offrent peu de prises : une toute petite équipe, des horaires décalés qui ne se croisent pas, des collègues bien plus âgés ou plus jeunes, ou une culture où chacun part à 18 h sans un mot. Cela dit quelque chose du lieu, pas de toi.</p>
-<p>Regarde un cran plus large. Les gens du même immeuble, du même centre d’affaires ou du même métier sont souvent plus faciles à rencontrer que ta propre équipe : une cantine partagée, une rencontre professionnelle, un cours à côté après le travail. <a href="../../dubai/networking/">Networking à Dubaï</a> indique où les professionnels se retrouvent, et un contact noué là peut devenir un ami comme un autre. Pas de bureau du tout ? <a href="../teletravail-dubai-isolement/">Télétravail à Dubaï : quand on se sent isolé</a> traite ce cas.</p>`,
+<p>Regarde un cran plus large. Les gens du même immeuble, du même centre d’affaires ou du même métier sont souvent plus faciles à rencontrer que ta propre équipe : une cantine partagée, une rencontre professionnelle, un cours à côté après le travail. <a href="../../dubai/networking/">Networking à Dubaï</a> indique où les professionnels se retrouvent, et un contact noué là peut devenir un ami comme un autre. Pas de bureau du tout ? <a href="../teletravail-dubai-isolement/">Télétravail à Dubaï : quand on se sent isolé</a> traite ce cas. Tu es en stage ? <a href="../se-faire-des-amis-dubai-etudiant-stagiaire/">Se faire des amis à Dubaï quand on est étudiant ou stagiaire</a> montre comment créer ton cercle vite quand ton séjour est court.</p>`,
       },
       {
         h2: 'Élargis ton cercle à partir de là',
@@ -3403,7 +3403,7 @@ export const POSTS = [
       },
       {
         h2: 'Choosing what suits you',
-        html: `<p>Pick something you would do even if you met nobody: that is what keeps you going back when motivation drops. Think about your time honestly; a modest commitment you keep is worth more than an ambitious one you drop after a month. Mornings at weekends suit people with office jobs; weekday slots suit people with more free time, and are often a good way to meet others in the same situation. If you have a skill people often need, such as languages, design, accounting or teaching, mention it: skilled roles tend to be regular and put you in a small, steady team. If a role turns out not to suit you, say so to the organisers and try another; it is normal to need a couple of attempts. For other free ideas, see <a href="../../dubai/free-social-activities/">free social activities in Dubai</a>.</p>`,
+        html: `<p>Pick something you would do even if you met nobody: that is what keeps you going back when motivation drops. Think about your time honestly; a modest commitment you keep is worth more than an ambitious one you drop after a month. Mornings at weekends suit people with office jobs; weekday slots suit people with more free time, and are often a good way to meet others in the same situation. If you have a skill people often need, such as languages, design, accounting or teaching, mention it: skilled roles tend to be regular and put you in a small, steady team. If a role turns out not to suit you, say so to the organisers and try another; it is normal to need a couple of attempts. For other free ideas, see <a href="../../dubai/free-social-activities/">free social activities in Dubai</a>. Students and interns will find more ideas for a short stay in <a href="../make-friends-dubai-student-intern/">making friends as a student or intern</a>.</p>`,
       },
       {
         h2: 'Alongside volunteering',
@@ -3462,7 +3462,7 @@ export const POSTS = [
       },
       {
         h2: 'Choisir ce qui te convient',
-        html: `<p>Choisis quelque chose que tu ferais même sans rencontrer personne : c’est ce qui te fera revenir quand la motivation baisse. Sois honnête sur ton temps ; un petit engagement que tu tiens vaut plus qu’un grand que tu abandonnes au bout d’un mois. Les matinées du week-end conviennent à ceux qui travaillent au bureau ; les créneaux en semaine conviennent à ceux qui ont plus de temps libre, et permettent souvent de rencontrer des gens dans la même situation. Si tu as une compétence souvent recherchée, comme les langues, le graphisme, la comptabilité ou l’enseignement, dis-le : ces rôles sont souvent réguliers et te placent dans une petite équipe stable. Si un rôle ne te va pas, dis-le aux organisateurs et essaie-en un autre : il est normal de devoir s’y reprendre à deux fois. Pour d’autres idées gratuites, jette un œil aux <a href="../../dubai/activites-gratuites/">activités gratuites pour rencontrer du monde à Dubaï</a>.</p>`,
+        html: `<p>Choisis quelque chose que tu ferais même sans rencontrer personne : c’est ce qui te fera revenir quand la motivation baisse. Sois honnête sur ton temps ; un petit engagement que tu tiens vaut plus qu’un grand que tu abandonnes au bout d’un mois. Les matinées du week-end conviennent à ceux qui travaillent au bureau ; les créneaux en semaine conviennent à ceux qui ont plus de temps libre, et permettent souvent de rencontrer des gens dans la même situation. Si tu as une compétence souvent recherchée, comme les langues, le graphisme, la comptabilité ou l’enseignement, dis-le : ces rôles sont souvent réguliers et te placent dans une petite équipe stable. Si un rôle ne te va pas, dis-le aux organisateurs et essaie-en un autre : il est normal de devoir s’y reprendre à deux fois. Pour d’autres idées gratuites, jette un œil aux <a href="../../dubai/activites-gratuites/">activités gratuites pour rencontrer du monde à Dubaï</a>. Étudiant ou stagiaire, tu trouveras d’autres idées pour un séjour court dans <a href="../se-faire-des-amis-dubai-etudiant-stagiaire/">se faire des amis quand on est étudiant ou stagiaire</a>.</p>`,
       },
       {
         h2: 'À côté du bénévolat',
@@ -4095,7 +4095,7 @@ export const POSTS = [
       },
       {
         h2: 'Plans that fit a student budget',
-        html: `<p>The plans that build friendships are the ones you can repeat, and cheap plans are the easiest to repeat. A few that work well: a walk or a run at the same time each week, a beach evening with everyone bringing food, a picnic in a park when the weather allows, a board game evening at someone’s flat, or cooking together and sharing the cost. Free events in the city, such as some exhibitions, markets and community sports, are a good way to try something new as a group. Our list of <a href="../../dubai/free-social-activities/">free social activities in Dubai</a> has more ideas. When a plan does cost money, say so in the invitation, so nobody has to ask.</p>`,
+        html: `<p>The plans that build friendships are the ones you can repeat, and cheap plans are the easiest to repeat. A few that work well: a walk or a run at the same time each week, a beach evening with everyone bringing food, a picnic in a park when the weather allows, a board game evening at someone’s flat, or cooking together and sharing the cost. Free events in the city, such as some exhibitions, markets and community sports, are a good way to try something new as a group. Our list of <a href="../../dubai/free-social-activities/">free social activities in Dubai</a> has more ideas. When a plan does cost money, say so in the invitation, so nobody has to ask. If you do not drink alcohol, <a href="../make-friends-without-drinking-dubai/">making friends without alcohol</a> lists plans that do not revolve around a bar.</p>`,
       },
       {
         h2: 'Meeting people beyond your course or company',
@@ -4148,7 +4148,7 @@ export const POSTS = [
       },
       {
         h2: 'Des sorties qui tiennent dans un budget étudiant',
-        html: `<p>Les sorties qui créent des amitiés sont celles qu’on peut refaire, et les moins chères sont les plus faciles à refaire. Quelques idées qui marchent : une balade ou un footing à la même heure chaque semaine, une fin de journée à la plage où chacun apporte à manger, un pique-nique dans un parc quand la météo le permet, une soirée jeux de société chez quelqu’un, ou cuisiner ensemble en partageant les frais. Les événements gratuits de la ville, comme certaines expositions, marchés et activités sportives ouvertes à tous, permettent d’essayer du nouveau en groupe. Notre liste d’<a href="../../dubai/activites-gratuites/">activités gratuites à Dubaï</a> donne d’autres idées. Quand une sortie coûte de l’argent, dis-le dans l’invitation, pour que personne n’ait à demander.</p>`,
+        html: `<p>Les sorties qui créent des amitiés sont celles qu’on peut refaire, et les moins chères sont les plus faciles à refaire. Quelques idées qui marchent : une balade ou un footing à la même heure chaque semaine, une fin de journée à la plage où chacun apporte à manger, un pique-nique dans un parc quand la météo le permet, une soirée jeux de société chez quelqu’un, ou cuisiner ensemble en partageant les frais. Les événements gratuits de la ville, comme certaines expositions, marchés et activités sportives ouvertes à tous, permettent d’essayer du nouveau en groupe. Notre liste d’<a href="../../dubai/activites-gratuites/">activités gratuites à Dubaï</a> donne d’autres idées. Quand une sortie coûte de l’argent, dis-le dans l’invitation, pour que personne n’ait à demander. Si tu ne bois pas d’alcool, <a href="../se-faire-des-amis-sans-alcool-dubai/">se faire des amis à Dubaï quand on ne boit pas</a> propose des sorties qui ne tournent pas autour d’un bar.</p>`,
       },
       {
         h2: 'Rencontrer du monde au-delà de ta promo ou de ton entreprise',
