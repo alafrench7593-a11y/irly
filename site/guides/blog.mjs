@@ -4179,4 +4179,122 @@ export const POSTS = [
       { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-shift-work-social-life',
+    path: 'blog/shift-work-social-life-dubai/',
+    city: 'Dubai',
+    published: '2026-12-28',
+    title: 'Shift Work and a Social Life in Dubai: Meeting People | IRLY',
+    description: 'Shift work in Dubai and no social life? Build friendships around your hours: people on your rota, daytime and late plans, and one regular slot you protect.',
+    h1: 'Shift work and a social life in Dubai: meeting people on odd hours',
+    lead: 'On shifts, most social plans happen while you are working or sleeping, so stop chasing the standard evening and weekend slots. Build around your own hours: the people on your rota, daytime and late plans that suit your days off, and one regular activity you protect when the rota comes out. A few friends who share your rhythm are worth more than a full calendar you can never join.',
+    sections: [
+      {
+        h2: 'Why shifts make it harder',
+        html: `<p>The usual advice assumes a nine-to-five: an after-work drink, a Saturday brunch, a weekly class on Tuesday evening. On rotating shifts you miss half of these, and the ones you make you often reach tired. Invitations stop after a few refusals, because people assume you are never free. The problem is rarely you; it is that the city’s social calendar runs on a timetable you do not keep. That changes the strategy: instead of fitting into other people’s plans, you make plans that fit your week, and you tell people when you are actually free.</p>`,
+      },
+      {
+        h2: 'Start with the people on your rota',
+        html: `<p>The people who share your hours are the easiest friends to make, because their free time matches yours. The break, the handover and the walk to the car or the metro after a shift are when people talk about something other than work. Suggest small plans that follow the shift naturally: breakfast after a night, a coffee before a late start, a meal on the day off you share. Keep it light and specific: “A few of us are getting breakfast after Thursday’s night shift, want to come?” Our guide to <a href="../make-friends-at-work-dubai/">making friends at work in Dubai</a> covers how to do this without making it awkward, and what to watch across a reporting line.</p>`,
+      },
+      {
+        h2: 'Plans that fit odd hours',
+        html: `<p>Plenty of things happen outside the evening and the weekend, and some suit shift workers better than anyone:</p>
+<ul>
+<li><strong>Early mornings.</strong> Walking and running groups often meet before work; if you finish a night or start late, you can join them.</li>
+<li><strong>Weekday daytime.</strong> Classes, gyms and sports sessions are quieter during the day, and the regulars at those hours are often shift workers, parents or freelancers with the same gap to fill.</li>
+<li><strong>Late evenings.</strong> In the cooler months especially, beaches, parks and some sports courts stay busy after dark, which suits a late finish or a day off before a night.</li>
+<li><strong>Your own plan.</strong> If nothing exists at your hours, create it: a Wednesday-morning walk or a game of padel on your usual day off. Others on unusual hours are often looking for exactly that.</li>
+</ul>
+<p>For more ideas by type of activity, see <a href="../../dubai/group-activities/">group activities in Dubai</a>.</p>`,
+      },
+      {
+        h2: 'Protect one regular slot',
+        html: `<p>Friendships grow from seeing the same people again, which is the hardest thing on a changing rota. Pick one slot that you can keep most weeks, such as the morning after your last night or the first day of your days off, and attach one activity to it. When the rota comes out, put that slot in first, the way you would a doctor’s appointment. Our piece on <a href="../weekly-routine-see-same-people-again/">building a weekly routine that brings the same faces back</a> explains why regularity matters more than the activity itself.</p>
+<p>With friends who work standard hours, share your rota or your next free days rather than waiting to be asked. “I am free Tuesday and Wednesday next week, does either work for lunch?” gets a real answer; “let me know when you are free” rarely does.</p>`,
+      },
+      {
+        h2: 'Look after sleep and energy',
+        html: `<p>Seeing people on no sleep does neither you nor the friendship any good, and cancelling at the last minute again and again wears down an invitation faster than a clear no. Plan social time where it costs the least: after a proper sleep, not between two nights. Short plans count: a coffee or a walk keeps a friendship going between longer meetings. If the isolation of shift work starts to weigh on your mood, or your sleep stays poor for weeks, talk to a doctor or a mental health professional; it is a normal step, and our guide to <a href="../../dubai/lonely/">feeling lonely in Dubai</a> lists where to start.</p>`,
+      },
+      {
+        h2: 'Finding people through IRLY',
+        html: `<p>IRLY is one option among others, for people aged 18 and over. You choose your interests, join communities around them and see activities that other members create, each with its date and time, so you can pick the ones that fit your days off. You can also create an activity yourself at the hour that suits you, such as a morning walk, and choose who can see it and how many people can come; each activity has its own chat, so you can write before you meet.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is it safe to meet new people very early or late at night?', a: 'Pick busy public places, tell someone where you are going, and arrange your own way home before you go. If something feels wrong, you can leave without explaining.' },
+      { q: 'How do I stay in touch when our hours never match?', a: 'Send a message or a voice note when it suits you and let them answer when it suits them. A short exchange between meetings keeps the link until you can see each other.' },
+      { q: 'Should I only make friends with people who work shifts too?', a: 'They are the easiest to see often, so start there. Keep one or two friends on standard hours too, so your circle does not depend on one rota.' },
+      { q: 'Can I bring a colleague to an activity with people I do not know?', a: 'Yes, going with someone from your shift makes the first time easier. Just make sure you both talk to other people, not only to each other.' },
+    ],
+    cta: { title: 'Free when everyone else is at work?', body: 'Find activities at the hours that suit you, or create your own, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'Making friends at work in Dubai', path: 'blog/make-friends-at-work-dubai/' },
+      { label: 'A weekly routine that brings the same faces back', path: 'blog/weekly-routine-see-same-people-again/' },
+      { label: 'Group activities in Dubai', path: 'dubai/group-activities/' },
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'Feeling lonely in Dubai', path: 'dubai/lonely/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-shift-work-social-life',
+    path: 'fr/blog/horaires-decales-vie-sociale-dubai/',
+    city: 'Dubaï',
+    published: '2026-12-28',
+    title: 'Horaires décalés à Dubaï : garder une vie sociale | IRLY',
+    description: 'Horaires décalés à Dubaï et plus de vie sociale ? Construis tes amitiés autour de tes horaires : collègues d’équipe, sorties en journée et un créneau protégé.',
+    h1: 'Horaires décalés et vie sociale à Dubaï : rencontrer du monde à contretemps',
+    lead: 'En horaires décalés, la plupart des sorties ont lieu pendant que tu travailles ou que tu dors : arrête de viser le soir et le week-end classiques. Construis autour de tes propres horaires : les gens de ton équipe, des sorties en journée ou tard qui collent à tes jours de repos, et une activité régulière que tu protèges dès que le planning tombe. Quelques amis qui partagent ton rythme valent mieux qu’un agenda plein auquel tu ne peux jamais participer.',
+    sections: [
+      {
+        h2: 'Pourquoi les horaires décalés compliquent tout',
+        html: `<p>Les conseils habituels supposent des horaires de bureau : un verre après le travail, un brunch le samedi, un cours le mardi soir. En horaires tournants, tu en rates la moitié, et ceux que tu attrapes, tu les vis avec la fatigue du service. Les invitations s’arrêtent après quelques refus, parce que les gens pensent que tu n’es jamais libre. Le problème vient rarement de toi : le calendrier social de la ville suit un rythme qui n’est pas le tien. Ça change la stratégie : au lieu de te caler sur les plans des autres, tu proposes des plans qui collent à ta semaine, et tu dis clairement quand tu es libre.</p>`,
+      },
+      {
+        h2: 'Commence par les gens de ton équipe',
+        html: `<p>Ceux qui ont les mêmes horaires que toi sont les amis les plus faciles à se faire, parce que leur temps libre tombe en même temps que le tien. La pause, la relève et le trajet jusqu’à la voiture ou au métro après le service sont les moments où l’on parle d’autre chose que du travail. Propose de petits plans qui suivent naturellement le service : un petit-déjeuner après une nuit, un café avant une prise de poste tardive, un repas le jour de repos que vous avez en commun. Reste léger et précis : « On va prendre un petit-déj à quelques-uns après la nuit de jeudi, tu viens ? » Notre article pour <a href="../amis-au-travail-dubai/">se faire des amis au travail à Dubaï</a> explique comment s’y prendre sans que ce soit gênant, et à quoi faire attention dans une ligne hiérarchique.</p>`,
+      },
+      {
+        h2: 'Des sorties qui collent aux horaires décalés',
+        html: `<p>Beaucoup de choses se passent en dehors du soir et du week-end, et certaines conviennent mieux aux horaires décalés qu’à n’importe qui :</p>
+<ul>
+<li><strong>Tôt le matin.</strong> Les groupes de marche et de course se retrouvent souvent avant le travail ; si tu sors d’une nuit ou commences tard, tu peux les rejoindre.</li>
+<li><strong>En journée, en semaine.</strong> Les cours, les salles de sport et les séances sportives sont plus calmes en journée, et les habitués de ces heures-là sont souvent eux aussi en horaires décalés, parents ou indépendants, avec le même vide à combler.</li>
+<li><strong>Tard le soir.</strong> Surtout pendant les mois plus frais, plages, parcs et certains terrains de sport restent animés après la tombée de la nuit, ce qui convient à une fin de service tardive ou à un jour de repos avant une nuit.</li>
+<li><strong>Ton propre plan.</strong> Si rien n’existe à tes horaires, crée-le : une balade le mercredi matin ou un padel pendant ton jour de repos habituel. D’autres personnes aux horaires inhabituels cherchent souvent exactement ça.</li>
+</ul>
+<p>Pour d’autres idées par type d’activité, jette un œil aux <a href="../../dubai/activites-de-groupe/">activités de groupe à Dubaï</a>.</p>`,
+      },
+      {
+        h2: 'Protège un créneau régulier',
+        html: `<p>Les amitiés naissent en revoyant les mêmes personnes, et c’est justement ce qui est le plus dur avec un planning qui change. Choisis un créneau que tu peux garder la plupart des semaines, comme le matin après ta dernière nuit ou le premier de tes jours de repos, et associes-y une activité. Quand le planning tombe, place ce créneau en premier, comme un rendez-vous chez le médecin. Notre article sur <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">la routine qui fait revoir les mêmes personnes</a> explique pourquoi la régularité compte plus que l’activité elle-même.</p>
+<p>Avec tes amis aux horaires classiques, partage ton planning ou tes prochains jours libres au lieu d’attendre qu’on te le demande. « Je suis libre mardi et mercredi la semaine prochaine, un déjeuner, ça te dit ? » appelle une vraie réponse ; « dis-moi quand tu es dispo » en obtient rarement une.</p>`,
+      },
+      {
+        h2: 'Prends soin de ton sommeil et de ton énergie',
+        html: `<p>Voir du monde sans avoir dormi ne fait du bien ni à toi ni à l’amitié, et annuler au dernier moment, encore et encore, use une invitation plus vite qu’un non clair. Place tes moments sociaux là où ils coûtent le moins : après une vraie nuit de sommeil, pas entre deux nuits de travail. Les plans courts comptent aussi : un café ou une balade entretient une amitié entre deux rencontres plus longues. Si l’isolement des horaires décalés commence à peser sur ton moral, ou si ton sommeil reste mauvais pendant des semaines, parles-en à un médecin ou à un professionnel de santé mentale ; c’est une démarche normale, et notre guide sur <a href="../../dubai/solitude/">la solitude à Dubaï</a> indique par où commencer.</p>`,
+      },
+      {
+        h2: 'Trouver du monde avec IRLY',
+        html: `<p>IRLY est une option parmi d’autres, pour les personnes de 18 ans et plus. Tu choisis tes centres d’intérêt, tu rejoins des communautés autour d’eux et tu vois les activités créées par d’autres membres, chacune avec sa date et son heure, pour choisir celles qui tombent sur tes jours de repos. Tu peux aussi créer une activité à l’heure qui te convient, comme une balade le matin, et choisir qui peut la voir et combien de personnes peuvent venir ; chaque activité a sa discussion, pour écrire avant de se voir.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Est-ce prudent de rencontrer du monde très tôt ou tard le soir ?', a: 'Choisis des lieux publics fréquentés, dis à quelqu’un où tu vas et prévois ton retour avant de partir. Si quelque chose te met mal à l’aise, tu peux partir sans te justifier.' },
+      { q: 'Comment garder le contact quand nos horaires ne collent jamais ?', a: 'Envoie un message ou un vocal quand ça t’arrange, et laisse l’autre répondre quand ça l’arrange. Un petit échange entre deux rencontres entretient le lien jusqu’à la prochaine fois.' },
+      { q: 'Faut-il se faire des amis seulement parmi les gens en horaires décalés ?', a: 'Ce sont les plus faciles à voir souvent, alors commence par eux. Garde aussi un ou deux amis aux horaires classiques, pour que ton cercle ne dépende pas d’un seul planning.' },
+      { q: 'Je peux venir avec un collègue à une activité où je ne connais personne ?', a: 'Oui, venir avec quelqu’un de ton équipe rend la première fois plus facile. Veille juste à parler tous les deux à d’autres personnes, pas seulement entre vous.' },
+    ],
+    cta: { title: 'Libre quand tout le monde travaille ?', body: 'Trouve des activités aux heures qui te conviennent, ou crée la tienne, et rencontre des gens en vrai.', label: 'Trouver mon groupe' },
+    related: [
+      { label: 'Se faire des amis au travail à Dubaï', path: 'fr/blog/amis-au-travail-dubai/' },
+      { label: 'Une routine qui fait revoir les mêmes personnes', path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/' },
+      { label: 'Activités de groupe à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
+    ],
+  },
 ];
