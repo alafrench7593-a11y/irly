@@ -10,7 +10,7 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **baliMarket**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/indonesia-bali-market-bananas-570657/
 - **baliNight**: by [mario-k](https://pixabay.com/users/mario-k-8530336/), https://pixabay.com/photos/sunrise-heaven-nature-dawn-volcano-3283434/
 - **baliRice**: by [DaFranzos](https://pixabay.com/users/DaFranzos-2911074/), https://pixabay.com/photos/rice-rice-terrace-terraces-1514141/
-- **baliScooter**: by [AgungAtmaja](https://pixabay.com/users/AgungAtmaja-27318655/), https://pixabay.com/photos/bali-raining-children-scooter-7195528/
+- **baliScooter**: by [IRLY](), 
 - **baliSunset**: by [Njaj](https://pixabay.com/users/Njaj-13630466/), https://pixabay.com/photos/sunset-temple-bali-cloud-spiritual-4477583/
 - **baliTemplePura**: by [MY_SHOT](https://pixabay.com/users/MY_SHOT-56893212/), https://pixabay.com/photos/bali-temple-statue-architecture-10400105/
 - **baliUbud**: by [Michelle-Maria](https://pixabay.com/users/Michelle-Maria-165491/), https://pixabay.com/photos/ubud-indonesia-temple-bali-history-277349/
@@ -41,7 +41,7 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **girlSpa**: by [huey3800](https://pixabay.com/users/huey3800-2632105/), https://pixabay.com/photos/lebar-cm-island-spa-vacation-2419082/
 - **girlSunset**: by [Olgaozik](https://pixabay.com/users/Olgaozik-11540328/), https://pixabay.com/photos/bali-girl-pose-meditates-relax-4033394/
 - **girlSurf**: by [robinsonawang](https://pixabay.com/users/robinsonawang-4878975/), https://pixabay.com/photos/sunrise-girl-bali-sun-2162874/
-- **girlTravel**: by [keulefm](https://pixabay.com/users/keulefm-122060/), https://pixabay.com/photos/indonesia-bali-woman-pray-temple-570661/
+- **girlTravel**: by [IRLY](), 
 - **homeDecor**: by [thibaultjugain](https://pixabay.com/users/thibaultjugain-15674965/), https://pixabay.com/photos/real-estate-luxury-villa-vacation-4955089/
 - **indianFood**: by [mcthrissur](https://pixabay.com/users/mcthrissur-5631244/), https://pixabay.com/photos/breakfast-idli-indian-foods-2408818/
 - **kids**: by [traveLink](https://pixabay.com/users/traveLink-1561933/), https://pixabay.com/photos/bali-indonesia-amed-beach-children-1083941/
@@ -64,4 +64,5 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **snorkel**: by [putusuardiana](https://pixabay.com/users/putusuardiana-6317474/), https://pixabay.com/photos/bali-beach-suardiana-ocean-sea-2698078/
 - **streetFood**: by [alitdesign](https://pixabay.com/users/alitdesign-4593555/), https://pixabay.com/photos/satay-bali-balinese-food-asian-2916255/
 - **villa**: by [innokurnia](https://pixabay.com/users/innokurnia-12209033/), https://pixabay.com/photos/villa-property-bedroom-house-4555818/
+- **welcomeTropic**: by [IRLY](), 
 - **yoga**: by [IRLY](), 
