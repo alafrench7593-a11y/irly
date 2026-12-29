@@ -25,8 +25,8 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **gallery**: by [NguyenDo](https://pixabay.com/users/NguyenDo-16137250/), https://pixabay.com/photos/travel-destination-architecture-art-5098257/
 - **girlChill**: by [Jonny_Joka](https://pixabay.com/users/Jonny_Joka-4913008/), https://pixabay.com/photos/chiang-rai-thailand-infinity-pool-2445218/
 - **girlClass**: by [Sunriseforever](https://pixabay.com/users/Sunriseforever-6314823/), https://pixabay.com/photos/thailand-east-national-thai-clothes-4601970/
-- **girlCoffee**: by [danramirez](https://pixabay.com/users/danramirez-2800795/), https://pixabay.com/photos/coffee-grains-mature-farming-plant-1474601/
-- **girlDinner**: by [ppkpichch](https://pixabay.com/users/ppkpichch-3530159/), https://pixabay.com/photos/shrimp-prawn-seafood-food-cooked-1743374/
+- **girlCoffee**: by [lotusdigitals6](https://pixabay.com/users/lotusdigitals6-18463656/), https://pixabay.com/photos/coffee-plant-seeds-buds-grains-6350849/
+- **girlDinner**: by [photosforyou](https://pixabay.com/users/photosforyou-124319/), https://pixabay.com/photos/food-fish-seafood-connoisseur-3180077/
 - **girlShopping**: by [Thailand_becausewecan](https://pixabay.com/users/Thailand_becausewecan-18908516/), https://pixabay.com/photos/road-street-market-women-people-5948665/
 - **girlSunset**: by [RichardMc](https://pixabay.com/users/RichardMc-1834381/), https://pixabay.com/photos/evening-sunshine-sunset-relaxing-3137457/
 - **girlSurf**: by [Andy_Bay](https://pixabay.com/users/Andy_Bay-1006510/), https://pixabay.com/photos/elephant-woman-sea-young-woman-2095772/

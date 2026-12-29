@@ -503,13 +503,6 @@
   "by": "RichardMc",
   "byUrl": "https://pixabay.com/users/RichardMc-1834381/"
  },
- "girlCoffee": {
-  "id": "pixabay-1474601",
-  "tags": "coffee, coffee-cherry, coffee-bean, arabica, plant, branch, fruit, berry, ripe, unripe, red, green, agriculture, plantation, crop, harvest, tropical, farm, caff",
-  "page": "https://pixabay.com/photos/coffee-grains-mature-farming-plant-1474601/",
-  "by": "danramirez",
-  "byUrl": "https://pixabay.com/users/danramirez-2800795/"
- },
  "girlTravel": {
   "id": "pixabay-2436193",
   "tags": "thailand, phang-nga, island, karst, limestone, seascape, bay, tourism, travel, vacation, woman, hat, viewpoint, nature, cliff, rock, ocean, summer, tropical, la",
@@ -517,18 +510,25 @@
   "by": "Walkerssk",
   "byUrl": "https://pixabay.com/users/Walkerssk-1409366/"
  },
- "girlDinner": {
-  "id": "pixabay-1743374",
-  "tags": "shrimp, prawn, seafood, grilled, cooked, roasted, shellfish, appetizer, meal, dish, protein, savory, orange, closeup, plate, restaurant, buffet, dinner, marinat",
-  "page": "https://pixabay.com/photos/shrimp-prawn-seafood-food-cooked-1743374/",
-  "by": "ppkpichch",
-  "byUrl": "https://pixabay.com/users/ppkpichch-3530159/"
- },
  "cooking": {
   "id": "pixabay-4900849",
   "tags": "woman, job, business, people, market, women, restaurant, eat, kitchen, cook, waitress, boat, hat, old, nature, old woman, thai, river, fltante, water, travel, a",
   "page": "https://pixabay.com/photos/woman-job-business-people-market-4900849/",
   "by": "Daniel_Nebreda",
   "byUrl": "https://pixabay.com/users/Daniel_Nebreda-3841176/"
+ },
+ "girlCoffee": {
+  "id": "pixabay-6350849",
+  "tags": "coffee, plant, seeds, buds, nature, grains, plantation, cultive",
+  "page": "https://pixabay.com/photos/coffee-plant-seeds-buds-grains-6350849/",
+  "by": "lotusdigitals6",
+  "byUrl": "https://pixabay.com/users/lotusdigitals6-18463656/"
+ },
+ "girlDinner": {
+  "id": "pixabay-3180077",
+  "tags": "fish, mackerel, seafood, grilled, fried, roasted, food, meal, dinner, fresh, market, street-food, closeup, crispy, golden, protein, cooking, thai, thailand, rac",
+  "page": "https://pixabay.com/photos/food-fish-seafood-connoisseur-3180077/",
+  "by": "photosforyou",
+  "byUrl": "https://pixabay.com/users/photosforyou-124319/"
  }
 }
