@@ -1,0 +1,1111 @@
+{
+ "_note": "Thailand photos (thai-media.mjs): query, subject words; every photo must name Thailand or a place of Thailand in its tags or page. Subjects from bali-queries.json, plus Thai landmarks and one view per IRLY Thailand city.",
+ "football": [
+  "Thailand football",
+  [
+   "football",
+   "soccer"
+  ]
+ ],
+ "gym": [
+  "Thailand gym fitness",
+  [
+   "gym",
+   "fitness",
+   "workout"
+  ]
+ ],
+ "kayak": [
+  "Thailand kayak",
+  [
+   "kayak",
+   "paddle",
+   "canoe"
+  ]
+ ],
+ "dinner": [
+  "Thailand restaurant dinner",
+  [
+   "restaurant",
+   "dinner",
+   "dining",
+   "table",
+   "food"
+  ]
+ ],
+ "dinnerGroup": [
+  "Thailand restaurant dinner",
+  [
+   "dinner",
+   "restaurant",
+   "dining"
+  ]
+ ],
+ "djSunset": [
+  "Thailand beach sunset party",
+  [
+   "sunset",
+   "party",
+   "beach",
+   "dj"
+  ]
+ ],
+ "brunch": [
+  "Thailand brunch breakfast",
+  [
+   "brunch",
+   "breakfast",
+   "pancakes",
+   "eggs"
+  ]
+ ],
+ "yacht": [
+  "Thailand yacht",
+  [
+   "yacht",
+   "boat"
+  ]
+ ],
+ "coffee": [
+  "Thailand coffee",
+  [
+   "coffee",
+   "latte",
+   "espresso",
+   "cappuccino"
+  ]
+ ],
+ "coffeeBar": [
+  "Thailand cafe",
+  [
+   "cafe",
+   "coffee",
+   "barista"
+  ]
+ ],
+ "beachSunset": [
+  "Thailand beach sunset",
+  [
+   "beach",
+   "sunset"
+  ]
+ ],
+ "gallery": [
+  "Thailand art gallery",
+  [
+   "art",
+   "gallery",
+   "museum",
+   "exhibition",
+   "painting"
+  ]
+ ],
+ "nightMarket": [
+  "Thailand night market",
+  [
+   "market",
+   "stall",
+   "night market",
+   "bazaar",
+   "global village"
+  ]
+ ],
+ "office": [
+  "Thailand office",
+  [
+   "office",
+   "building",
+   "business",
+   "work"
+  ]
+ ],
+ "apartment": [
+  "Thailand apartment interior",
+  [
+   "apartment",
+   "interior",
+   "living room",
+   "bedroom"
+  ]
+ ],
+ "villa": [
+  "Thailand villa",
+  [
+   "villa",
+   "house",
+   "pool",
+   "home"
+  ]
+ ],
+ "car": [
+  "Thailand car",
+  [
+   "car",
+   "road",
+   "highway"
+  ]
+ ],
+ "newHome": [
+  "Thailand apartment interior",
+  [
+   "apartment",
+   "interior",
+   "home",
+   "living room"
+  ]
+ ],
+ "girlFriends": [
+  "Thailand women friends",
+  [
+   [
+    "women",
+    "girls",
+    "woman",
+    "girl"
+   ],
+   [
+    "friends",
+    "friendship",
+    "together"
+   ]
+  ]
+ ],
+ "girlSunset": [
+  "Thailand woman sunset",
+  [
+   [
+    "woman",
+    "girl"
+   ],
+   [
+    "sunset"
+   ]
+  ]
+ ],
+ "girlShopping": [
+  "Thailand woman shopping",
+  [
+   [
+    "woman",
+    "girl"
+   ],
+   [
+    "shopping",
+    "shopper",
+    "shopping bags",
+    "boutique"
+   ]
+  ]
+ ],
+ "girlSpa": [
+  "Thailand spa",
+  [
+   "spa",
+   "massage",
+   "wellness"
+  ]
+ ],
+ "girlChill": [
+  "Thailand woman relaxing",
+  [
+   "woman",
+   "relax",
+   "pool",
+   "beach"
+  ]
+ ],
+ "girlClass": [
+  "Thailand women class",
+  [
+   "class",
+   "women",
+   "workshop"
+  ]
+ ],
+ "girlCoffee": [
+  "Thailand woman coffee",
+  [
+   "woman",
+   "coffee",
+   "cafe"
+  ]
+ ],
+ "girlCafe": [
+  "Thailand women cafe",
+  [
+   "cafe",
+   "women",
+   "coffee"
+  ]
+ ],
+ "girlWork": [
+  "Thailand woman working laptop",
+  [
+   [
+    "woman",
+    "girl",
+    "businesswoman"
+   ],
+   [
+    "laptop",
+    "office",
+    "working",
+    "computer"
+   ]
+  ]
+ ],
+ "girlLaptop": [
+  "Thailand woman laptop",
+  [
+   "woman",
+   "laptop"
+  ]
+ ],
+ "girlHike": [
+  "Thailand woman hiking",
+  [
+   [
+    "woman",
+    "girl"
+   ],
+   [
+    "hiking",
+    "hike",
+    "trekking",
+    "mountain"
+   ]
+  ]
+ ],
+ "girlTravel": [
+  "Thailand woman travel",
+  [
+   "woman",
+   "travel",
+   "tourist"
+  ]
+ ],
+ "girlFitness": [
+  "Thailand woman fitness",
+  [
+   "woman",
+   "fitness",
+   "workout",
+   "gym"
+  ]
+ ],
+ "girlSurf": [
+  "Thailand woman beach",
+  [
+   "woman",
+   "beach",
+   "surf"
+  ]
+ ],
+ "girlDinner": [
+  "Thailand women dinner",
+  [
+   "dinner",
+   "women",
+   "restaurant",
+   "friends"
+  ]
+ ],
+ "momBeach": [
+  "Thailand mother kids beach",
+  [
+   [
+    "mother",
+    "mom",
+    "family",
+    "kids",
+    "children"
+   ],
+   [
+    "beach"
+   ]
+  ]
+ ],
+ "momPlaydate": [
+  "Thailand kids playground",
+  [
+   "kids",
+   "children",
+   "playground"
+  ]
+ ],
+ "momYoga": [
+  "Thailand yoga",
+  [
+   "yoga"
+  ]
+ ],
+ "familyBeach": [
+  "Thailand family beach",
+  [
+   [
+    "family",
+    "children",
+    "kids",
+    "child"
+   ],
+   [
+    "beach",
+    "sea"
+   ]
+  ]
+ ],
+ "arcade": [
+  "Thailand arcade games",
+  [
+   "arcade",
+   "video game",
+   "video games",
+   "gaming"
+  ]
+ ],
+ "archery": [
+  "Thailand archery",
+  [
+   "archery",
+   "archer",
+   "bow and arrow"
+  ]
+ ],
+ "badminton": [
+  "Thailand badminton",
+  [
+   "badminton"
+  ]
+ ],
+ "bakery": [
+  "Thailand bakery",
+  [
+   "bakery",
+   "bread",
+   "pastry"
+  ]
+ ],
+ "bbq": [
+  "Thailand barbecue grill",
+  [
+   "bbq",
+   "barbecue",
+   "grill",
+   "grilling"
+  ]
+ ],
+ "beauty": [
+  "Thailand beauty salon",
+  [
+   "beauty",
+   "salon",
+   "makeup",
+   "nails"
+  ]
+ ],
+ "bowling": [
+  "Thailand bowling",
+  [
+   "bowling"
+  ]
+ ],
+ "burger": [
+  "Thailand burger",
+  [
+   "burger",
+   "hamburger",
+   "cheeseburger"
+  ]
+ ],
+ "cinema": [
+  "Thailand cinema",
+  [
+   "cinema",
+   "movie theater",
+   "movie theatre"
+  ]
+ ],
+ "climbing": [
+  "Thailand climbing",
+  [
+   "climbing",
+   "climber",
+   "wall"
+  ]
+ ],
+ "concert": [
+  "Thailand concert",
+  [
+   "concert",
+   "live music",
+   "band",
+   "festival stage"
+  ]
+ ],
+ "cooking": [
+  "Thailand cooking class",
+  [
+   "cooking",
+   "kitchen",
+   "chef"
+  ]
+ ],
+ "cricket": [
+  "Thailand cricket",
+  [
+   "cricket"
+  ]
+ ],
+ "dance": [
+  "Thailand dance",
+  [
+   "dance",
+   "dancer",
+   "dancing"
+  ]
+ ],
+ "designWork": [
+  "Thailand designer working",
+  [
+   "designer",
+   "graphic design",
+   "sketch",
+   "drawing"
+  ]
+ ],
+ "dessert": [
+  "Thailand dessert",
+  [
+   "dessert",
+   "cake",
+   "sweets",
+   "pastry",
+   "ice cream",
+   "chocolate",
+   "kunafa",
+   "baklava"
+  ]
+ ],
+ "developer": [
+  "Thailand programmer",
+  [
+   "code",
+   "programmer",
+   "laptop",
+   "developer"
+  ]
+ ],
+ "diving": [
+  "Thailand diving",
+  [
+   "diving",
+   "diver",
+   "underwater"
+  ]
+ ],
+ "dogPark": [
+  "Thailand dog",
+  [
+   "dog"
+  ]
+ ],
+ "education": [
+  "Thailand university",
+  [
+   "university",
+   "student",
+   "campus",
+   "class"
+  ]
+ ],
+ "family": [
+  "Thailand family",
+  [
+   "family",
+   "parents",
+   "children"
+  ]
+ ],
+ "fashion": [
+  "Thailand fashion boutique",
+  [
+   [
+    "fashion",
+    "boutique",
+    "clothes",
+    "clothing",
+    "dress",
+    "style",
+    "outfit"
+   ]
+  ]
+ ],
+ "festival": [
+  "Thailand festival",
+  [
+   "festival",
+   "lights",
+   "event",
+   "fireworks"
+  ]
+ ],
+ "golf": [
+  "Thailand golf",
+  [
+   "golf"
+  ]
+ ],
+ "healthyFood": [
+  "Thailand healthy food",
+  [
+   "salad",
+   "bowl",
+   "healthy",
+   "food"
+  ]
+ ],
+ "homeDecor": [
+  "Thailand interior design",
+  [
+   "interior",
+   "living room",
+   "decor"
+  ]
+ ],
+ "indianFood": [
+  "Thailand indian food",
+  [
+   "indian food",
+   "curry",
+   "biryani",
+   "thali",
+   "naan"
+  ]
+ ],
+ "italianFood": [
+  "Thailand italian food pasta",
+  [
+   "pasta",
+   "italian food",
+   "spaghetti",
+   "risotto",
+   "lasagna"
+  ]
+ ],
+ "japaneseFood": [
+  "Thailand japanese restaurant",
+  [
+   "japanese",
+   "sushi",
+   "ramen"
+  ]
+ ],
+ "jbr": [
+  "Thailand JBR beach Marina",
+  [
+   [
+    "beach"
+   ],
+   [
+    "marina",
+    "jbr",
+    "skyline",
+    "jumeirah"
+   ]
+  ]
+ ],
+ "karaoke": [
+  "Thailand karaoke",
+  [
+   "karaoke",
+   "microphone",
+   "singing"
+  ]
+ ],
+ "karting": [
+  "Thailand karting",
+  [
+   "kart",
+   "karting",
+   "race"
+  ]
+ ],
+ "kids": [
+  "Thailand kids",
+  [
+   "kids",
+   "children",
+   "child"
+  ]
+ ],
+ "kitesurf": [
+  "Thailand kitesurf",
+  [
+   "kite",
+   "kitesurf"
+  ]
+ ],
+ "koreanFood": [
+  "Thailand korean food",
+  [
+   "korean",
+   "food",
+   "bbq"
+  ]
+ ],
+ "liveMusic": [
+  "Thailand live music",
+  [
+   "music",
+   "band",
+   "guitar",
+   "concert"
+  ]
+ ],
+ "lounge": [
+  "Thailand lounge",
+  [
+   "lounge",
+   "bar",
+   "night"
+  ]
+ ],
+ "luxury": [
+  "Thailand luxury",
+  [
+   "luxury",
+   "hotel",
+   "gold"
+  ]
+ ],
+ "massage": [
+  "Thailand spa massage",
+  [
+   "massage",
+   "spa"
+  ]
+ ],
+ "meditation": [
+  "Thailand meditation",
+  [
+   "meditation",
+   "meditate",
+   "yoga"
+  ]
+ ],
+ "music": [
+  "Thailand music",
+  [
+   "music",
+   "musician",
+   "guitar"
+  ]
+ ],
+ "nature": [
+  "Thailand nature",
+  [
+   "nature",
+   "mountain",
+   "desert",
+   "mangrove"
+  ]
+ ],
+ "photography": [
+  "Thailand photographer",
+  [
+   "photographer",
+   "camera",
+   "photography"
+  ]
+ ],
+ "picnic": [
+  "Thailand picnic park",
+  [
+   "picnic"
+  ]
+ ],
+ "pizza": [
+  "Thailand pizza",
+  [
+   "pizza"
+  ]
+ ],
+ "playground": [
+  "Thailand playground",
+  [
+   "playground",
+   "kids",
+   "children"
+  ]
+ ],
+ "realEstate": [
+  "Thailand real estate",
+  [
+   "building",
+   "tower",
+   "apartment",
+   "real estate"
+  ]
+ ],
+ "rollerblade": [
+  "Thailand skating",
+  [
+   "skate",
+   "roller",
+   "skating"
+  ]
+ ],
+ "sailing": [
+  "Thailand sailing",
+  [
+   "sail",
+   "sailing",
+   "boat"
+  ]
+ ],
+ "sauna": [
+  "Thailand spa",
+  [
+   "spa",
+   "sauna",
+   "pool",
+   "wellness"
+  ]
+ ],
+ "skate": [
+  "Thailand skateboard",
+  [
+   "skate",
+   "skateboard",
+   "skateboarding"
+  ]
+ ],
+ "sneakers": [
+  "Thailand sneakers",
+  [
+   "sneakers",
+   "sneaker",
+   "shoes",
+   "trainers"
+  ]
+ ],
+ "snorkel": [
+  "Thailand snorkeling",
+  [
+   "snorkel",
+   "underwater",
+   "sea"
+  ]
+ ],
+ "spa": [
+  "Thailand spa",
+  [
+   "spa",
+   "wellness",
+   "pool"
+  ]
+ ],
+ "startup": [
+  "Thailand startup office",
+  [
+   "office",
+   "startup",
+   "team",
+   "laptop"
+  ]
+ ],
+ "steak": [
+  "Thailand steak restaurant",
+  [
+   "steak",
+   "meat",
+   "grill"
+  ]
+ ],
+ "streetFood": [
+  "Thailand street food",
+  [
+   "street food",
+   "food",
+   "shawarma",
+   "stall"
+  ]
+ ],
+ "sushi": [
+  "Thailand sushi",
+  [
+   "sushi"
+  ]
+ ],
+ "tableTennis": [
+  "Thailand table tennis",
+  [
+   "table tennis",
+   "ping pong"
+  ]
+ ],
+ "theatre": [
+  "Thailand Opera",
+  [
+   "opera",
+   "theatre",
+   "theater",
+   "stage"
+  ]
+ ],
+ "themePark": [
+  "Thailand theme park",
+  [
+   "theme park",
+   "roller coaster",
+   "ride"
+  ]
+ ],
+ "vr": [
+  "Thailand virtual reality",
+  [
+   "virtual reality",
+   "vr",
+   "headset"
+  ]
+ ],
+ "writing": [
+  "Thailand writing cafe",
+  [
+   "writing",
+   "notebook",
+   "journal"
+  ]
+ ],
+ "thaiBangkok": [
+  "Bangkok skyline",
+  [
+   "bangkok",
+   "skyline",
+   "city",
+   "cityscape"
+  ]
+ ],
+ "thaiTemple": [
+  "Thailand temple",
+  [
+   "temple",
+   "wat",
+   "buddha",
+   "pagoda"
+  ]
+ ],
+ "thaiBeach": [
+  "Thailand beach",
+  [
+   "beach",
+   "sea",
+   "ocean",
+   "coast",
+   "sand",
+   "island"
+  ]
+ ],
+ "thaiIsland": [
+  "Thailand island longtail boat",
+  [
+   "island",
+   "longtail",
+   "boat",
+   "bay"
+  ]
+ ],
+ "thaiLongtail": [
+  "Thailand longtail boat",
+  [
+   "longtail",
+   "boat"
+  ]
+ ],
+ "thaiNightMarket": [
+  "Thailand night market",
+  [
+   "market",
+   "night",
+   "stall",
+   "food"
+  ]
+ ],
+ "thaiMarket": [
+  "Thailand floating market",
+  [
+   "market",
+   "floating",
+   "bazaar",
+   "stall"
+  ]
+ ],
+ "thaiNight": [
+  "Bangkok night",
+  [
+   "night",
+   "evening",
+   "lights"
+  ]
+ ],
+ "thaiSunset": [
+  "Thailand sunset",
+  [
+   "sunset",
+   "dusk",
+   "evening"
+  ]
+ ],
+ "thaiJungle": [
+  "Thailand jungle",
+  [
+   "jungle",
+   "forest",
+   "rainforest"
+  ]
+ ],
+ "thaiWaterfall": [
+  "Thailand waterfall",
+  [
+   "waterfall",
+   "falls"
+  ]
+ ],
+ "thaiMountain": [
+  "Chiang Mai mountain",
+  [
+   "mountain",
+   "mountains",
+   "hills",
+   "valley",
+   "doi"
+  ]
+ ],
+ "thaiTuktuk": [
+  "Bangkok tuk tuk",
+  [
+   "tuk",
+   "tuktuk",
+   "rickshaw"
+  ]
+ ],
+ "thaiScooter": [
+  "Thailand scooter road",
+  [
+   "scooter",
+   "motorbike",
+   "road",
+   "motorcycle"
+  ]
+ ],
+ "thaiVilla": [
+  "Thailand villa pool",
+  [
+   "villa",
+   "pool",
+   "resort"
+  ]
+ ],
+ "thaiMuayThai": [
+  "Muay Thai",
+  [
+   "muay",
+   "boxing",
+   "boxer",
+   "fight"
+  ]
+ ],
+ "thaiStreetFood": [
+  "Thailand street food",
+  [
+   "food",
+   "street",
+   "noodles",
+   "pad"
+  ]
+ ],
+ "bangkok": [
+  "Bangkok",
+  [
+   "bangkok",
+   "city",
+   "skyline",
+   "temple",
+   "river"
+  ]
+ ],
+ "phuket": [
+  "Phuket",
+  [
+   "phuket",
+   "beach",
+   "bay",
+   "sea"
+  ]
+ ],
+ "pattaya": [
+  "Pattaya",
+  [
+   "pattaya",
+   "beach",
+   "bay",
+   "city"
+  ]
+ ],
+ "chiangmai": [
+  "Chiang Mai",
+  [
+   "chiang",
+   "temple",
+   "mountain",
+   "city"
+  ]
+ ],
+ "kohsamui": [
+  "Koh Samui",
+  [
+   "samui",
+   "beach",
+   "island",
+   "sea"
+  ]
+ ],
+ "huahin": [
+  "Hua Hin",
+  [
+   "hua",
+   "beach",
+   "sea",
+   "station"
+  ]
+ ],
+ "kohphangan": [
+  "Koh Phangan",
+  [
+   "phangan",
+   "beach",
+   "island",
+   "sea"
+  ]
+ ],
+ "krabi": [
+  "Krabi",
+  [
+   "krabi",
+   "railay",
+   "beach",
+   "cliff",
+   "island"
+  ]
+ ],
+ "kohtao": [
+  "Koh Tao",
+  [
+   "tao",
+   "island",
+   "beach",
+   "diving",
+   "sea"
+  ]
+ ]
+}
