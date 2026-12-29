@@ -95,7 +95,11 @@ export const HomeBackdrop = memo(function HomeBackdrop({ city, now, scrollY, her
  * the Burj Khalifa (736 px only: IRLY needs a larger original for very dense
  * screens). Wide screens keep the city's HD photo (2400 px).
  */
-const OWN_DAY: Partial<Record<City['id'], { mixte: PhotoKey; girl: PhotoKey }>> = { dubai: { mixte: 'burjArabSunset', girl: 'poolGirl' } };
+const OWN_DAY: Partial<Record<City['id'], { mixte: PhotoKey; girl: PhotoKey }>> = {
+  dubai: { mixte: 'burjArabSunset', girl: 'poolGirl' },
+  // The owner's photos of Bali: scooters through the palms (roadtrip: bali_baliScooter), a woman above Kelingking (bali_girlTravel).
+  bali: { mixte: 'roadtrip', girl: 'girlTravel' },
+};
 const OWN_NIGHT: Partial<Record<City['id'], { mixte: PhotoKey }>> = { dubai: { mixte: 'burjNight' } };
 
 /**

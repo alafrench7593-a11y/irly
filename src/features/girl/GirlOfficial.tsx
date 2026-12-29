@@ -109,7 +109,7 @@ function OfficialCard({ c, index, width, onOpen }: { c: GirlOfficialCommunity; i
   return (
     <Animated.View entering={reduced ? undefined : enter.rise(index)} layout={reduced ? undefined : LinearTransition.springify().damping(18)} style={width ? { width } : undefined}>
       <PressableScale haptic="select" scaleTo={0.98} onPress={onOpen} style={styles.card} accessibilityRole="link" accessibilityLabel={tx('{name}, {n} members', { name: c.name, n: members })}>
-        <Photo pinned tint={GIRL_TINT} visual={{ photo: PHOTO[c.topic] ?? communityPhoto(c.topic, null, c.name), uri: uri ?? undefined }} light="dubai" scrim="strong" style={StyleSheet.absoluteFill} width={700} recyclingKey={`gof-${c.id}-${c.coverPath ?? 'app'}`} />
+        <Photo pinned tint={GIRL_TINT} visual={{ photo: communityPhoto(c.topic, null, c.name) ?? PHOTO[c.topic], uri: uri ?? undefined }} light="dubai" scrim="strong" style={StyleSheet.absoluteFill} width={700} recyclingKey={`gof-${c.id}-${c.coverPath ?? 'app'}`} />
         <View style={styles.inner}>
           <View style={styles.top}>
             <View style={styles.badge}>

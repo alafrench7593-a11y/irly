@@ -105,6 +105,10 @@ const ids = {
 export const LIBRARY = [
   // Provided by IRLY
   'marathon',
+  // The owner's: the welcome community of Bali and Phuket (bali_/thai_ files too).
+  'welcomeTropic',
+  // The owner's island photos: snorkelling, Maya Bay, longtail boats, a villa turned coworking.
+  'islandSnorkel', 'islandBay', 'islandBoats', 'islandWork',
   // IRLY Girl and IRLY Mom Community
   'girlFriends',
   'girlSunset',
@@ -411,6 +415,9 @@ export function variantsOf(key: string, girl = false): readonly string[] {
  */
 let inBali = false;
 let inThailand = false;
+/** In Bali or in Thailand (the islands): for the subjects they show differently from Dubai. */
+export const inIslands = (): boolean => inBali || inThailand;
+export const inThailandPhotos = (): boolean => inThailand;
 /** The destination shown: Bali photos in IRLY Bali, Thai photos in IRLY Thailand. */
 export function setPhotoPlace(destinationId: string | null | undefined): void {
   inBali = destinationId === 'bali';

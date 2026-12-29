@@ -7,7 +7,7 @@ import { supabase } from '@/lib/supabase';
 import { rpcInSpace } from '@/features/universe/spaceRpc';
 import { useAppSpace } from '@/state/appSpace';
 import { CATEGORY_BY_ID, photoForText, type CategoryKey } from '@/data/catalog/categories';
-import type { PhotoKey } from '@/data/photos';
+import { inIslands, inThailandPhotos, type PhotoKey } from '@/data/photos';
 import { girlPhotoFor } from '@/features/girl/photos';
 import { useStore, type Profile } from '@/state/store';
 import { displayCommunityName } from './name';
@@ -211,8 +211,37 @@ export const NETWORK_OFFICIAL_TOPICS: readonly (string | null)[] = ['network', '
 /** Category photos that were not taken in Dubai, and the Dubai photo a community shows instead. */
 const DUBAI_INSTEAD = { gallery: 'souk', concert: 'festival', dogPark: 'nature', family: 'waterPark', education: 'office' } as Record<string, PhotoKey>;
 
+/**
+ * Bali and Phuket: the owner's photos on their official communities (bali /
+ * thai; a topic without one keeps its usual photo there). Phuket's: thai_phuket
+ * (the letters), boxing (Muay Thai), girlTravel (the girls arriving), beachClub,
+ * dubaiNight (the street at night), fineDining (lunch under the cliffs).
+ */
+const ISLAND_PHOTO: Record<string, { bali?: PhotoKey; thai?: PhotoKey }> = {
+  newcomers: { bali: 'welcomeTropic', thai: 'welcomeTropic' },
+  expats: { bali: 'welcomeTropic', thai: 'welcomeTropic' },
+  lifestyle: { bali: 'islandSnorkel', thai: 'islandSnorkel' },
+  network: { bali: 'islandWork', thai: 'islandWork' },
+  nomads: { thai: 'islandWork' },
+  entrepreneurs: { bali: 'islandWork' },
+  trip: { bali: 'roadtrip', thai: 'islandBay' },
+  francais_ville: { bali: 'welcomeTropic', thai: 'islandBoats' },
+  francais: { thai: 'phuket' },
+  colocation: { thai: 'beachClub' },
+  sport: { thai: 'boxing' },
+  girl_newcomers: { thai: 'girlTravel' },
+  girl_activity: { thai: 'beachClub' },
+  girl_trip: { thai: 'islandBay' },
+  girl_francaise: { thai: 'girlTravel' },
+  girl_network: { thai: 'islandWork' },
+  girl_sport: { thai: 'islandSnorkel' },
+};
+
 /** A community's photo: its IRLY topic, else its category (a Dubai photo either way), else none. */
 export function communityPhoto(topic: string | null | undefined, categoryId: string | null | undefined, name?: string | null): PhotoKey {
+  // Bali and Phuket: the owner's photos for their official communities.
+  const island = topic && inIslands() ? ISLAND_PHOTO[topic]?.[inThailandPhotos() ? 'thai' : 'bali'] : undefined;
+  if (island) return island;
   // IRLY Girl's official communities: their own photo, whatever their name says.
   const official = topic ? GIRL_OFFICIAL_PHOTO[topic] : undefined;
   if (official) return official;

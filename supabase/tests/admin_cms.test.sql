@@ -206,11 +206,14 @@ select pg_temp.check(pg_temp.why($q$select public.admin_news_publish((select id 
 -- ───────── Publishing: who sees what, notified once ─────────
 select (public.admin_news_publish(id)) from ids where name in ('both', 'girl', 'mixte');
 select pg_temp.as_admin();
-select pg_temp.check(pg_temp.news_notes((select id::text from ids where name = 'both')) = (select count(*) from public.profiles where deleted_at is null)
+select pg_temp.check(pg_temp.news_notes((select id::text from ids where name = 'both')) = (select count(*) from public.profiles p where p.deleted_at is null and coalesce(p.region_id, private.country_of(p.city_id), 'ae') = 'ae')
   and (select bool_and(pg_temp.noted(u, (select id::text from ids where name = 'both')) = 1) from unnest(array['c0c50000-0000-0000-0000-000000000001', 'c0c50000-0000-0000-0000-000000000002',
     'c0c50000-0000-0000-0000-000000000003', 'c0c50000-0000-0000-0000-000000000004', 'c0c50000-0000-0000-0000-000000000005', 'c0c50000-0000-0000-0000-000000000006',
-    'c0c50000-0000-0000-0000-000000000007']::uuid[]) u), 'both: every member is notified, once');
-select pg_temp.check(pg_temp.news_notes((select id::text from ids where name = 'girl')) = (select count(*) from public.profiles p where private.girl_eligible_unchecked(p.id))
+    'c0c50000-0000-0000-0000-000000000007']::uuid[]) u), 'both: every member of its destination (IRLY Dubai, 20261229200000) is notified, once');
+select pg_temp.check(not exists (select 1 from public.notifications n join public.profiles p on p.id = n.user_id
+    where n.kind = 'IRLY_NEWS' and n.payload ->> 'news_id' = (select id::text from ids where name = 'both') and not (coalesce(p.region_id, private.country_of(p.city_id), 'ae') = 'ae')),
+  'nobody outside its destination is notified');
+select pg_temp.check(pg_temp.news_notes((select id::text from ids where name = 'girl')) = (select count(*) from public.profiles p where private.girl_eligible_unchecked(p.id) and coalesce(p.region_id, private.country_of(p.city_id), 'ae') = 'ae')
   and pg_temp.noted('c0c50000-0000-0000-0000-000000000005', (select id::text from ids where name = 'girl')) = 0
   and pg_temp.noted('c0c50000-0000-0000-0000-000000000006', (select id::text from ids where name = 'girl')) = 0
   and pg_temp.noted('c0c50000-0000-0000-0000-000000000004', (select id::text from ids where name = 'girl')) = 1,
@@ -267,8 +270,8 @@ select public.admin_news_publish((select id from ids where name = 'both'));
 select public.admin_news_publish((select id from ids where name = 'girl'));
 select pg_temp.as_admin();
 select private.news_go_live();
-select pg_temp.check(pg_temp.news_notes((select id::text from ids where name = 'both')) = (select count(*) from public.profiles where deleted_at is null)
-  and pg_temp.news_notes((select id::text from ids where name = 'girl')) = (select count(*) from public.profiles p where private.girl_eligible_unchecked(p.id)),
+select pg_temp.check(pg_temp.news_notes((select id::text from ids where name = 'both')) = (select count(*) from public.profiles p where p.deleted_at is null and coalesce(p.region_id, private.country_of(p.city_id), 'ae') = 'ae')
+  and pg_temp.news_notes((select id::text from ids where name = 'girl')) = (select count(*) from public.profiles p where private.girl_eligible_unchecked(p.id) and coalesce(p.region_id, private.country_of(p.city_id), 'ae') = 'ae'),
   'republished and published again: nobody is notified twice');
 select pg_temp.check(private.news_send((select id from ids where name = 'both')) = 0, 'sending again by hand does nothing (notified_at)');
 select pg_temp.check(pg_temp.fails($q$insert into public.notifications (user_id, kind, payload) values ('c0c50000-0000-0000-0000-000000000005', 'IRLY_NEWS', jsonb_build_object('news_id', (select id::text from ids where name = 'both')))$q$) = '23505',
@@ -300,7 +303,7 @@ update public.irly_news set publish_at = now() - interval '1 minute' where id = 
 select pg_temp.as_user('c0c50000-0000-0000-0000-000000000005');
 select pg_temp.check(pg_temp.feed_news('mixte') @> array[(select id::text from ids where name = 'later')], 'its time come, it shows without any job (publish_at <= now())');
 select pg_temp.as_admin();
-select pg_temp.check(private.news_go_live() = (select count(*) from public.profiles where deleted_at is null) and private.news_go_live() = 0
+select pg_temp.check(private.news_go_live() = (select count(*) from public.profiles p where p.deleted_at is null and coalesce(p.region_id, private.country_of(p.city_id), 'ae') = 'ae') and private.news_go_live() = 0
   and pg_temp.noted('c0c50000-0000-0000-0000-000000000005', (select id::text from ids where name = 'later')) = 1, 'the minute job notifies it once, and only once');
 
 -- Deleted (soft): out of every list, kept in the table.

@@ -88,7 +88,7 @@ function Row({ n, index, busy, onUp, onDown }: { n: AdminNews; index: number; bu
             <View style={adminStyles.row}>
               <NewsStatePill state={n.state} at={n.publish_at} />
               <Text variant="caption" tone="secondary">
-                {`${tx(AUDIENCE_LABEL[n.audience])} · ${tx(NEWS_CATEGORY_LABEL[n.category])}`}
+                {`${n.country === 'id' ? 'Bali' : n.country === 'th' ? 'Phuket' : 'Dubai'} · ${tx(AUDIENCE_LABEL[n.audience])} · ${tx(NEWS_CATEGORY_LABEL[n.category])}`}
               </Text>
               {n.notify ? <Icon name="bell" size={14} color={n.notified_at ? t.c.textTertiary : t.c.brand} /> : null}
             </View>

@@ -3,10 +3,13 @@ import { useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { create } from 'zustand';
 import { DEMO, storageName } from '@/config/app';
+import type { CityId } from '@/data/types';
 import { useAccount } from '@/features/auth/account';
+import { regionOfCity } from '@/features/region/region';
 import { useRefreshOn } from '@/features/server/sync';
 import { supabase } from '@/lib/supabase';
 import type { AppSpace } from '@/state/appSpace';
+import { useCityId } from '@/state/store';
 import { checkLayout, type LayoutEntry } from './layout';
 import { cleanFeed, cleanNews, cleanPoll, type HomeFeed, type NewsArticle, type NewsCard, type NewsPoll } from './model';
 
@@ -23,18 +26,25 @@ export * from './model';
  * wakes up, at most once a minute (STALE_MS), one request at a time per
  * flavour: no polling.
  */
-const STORE = storageName('irly.homeFeed.v1');
+// v2: one feed per space and destination (IRLY Dubai, Bali and Phuket each have their own news).
+const STORE = storageName('irly.homeFeed.v2');
 export const STALE_MS = 60_000;
 
 type Entry = { feed: HomeFeed; at: number };
-const useFeeds = create<{ feeds: Partial<Record<AppSpace, Entry>> }>(() => ({ feeds: {} }));
+/** space|country, e.g. mixte|ae, girl|id, mixte|th. */
+type FeedKey = `${AppSpace}|${string}`;
+const useFeeds = create<{ feeds: Partial<Record<FeedKey, Entry>> }>(() => ({ feeds: {} }));
+
+/** The city on screen: its destination's news (set by useHomeFeed). */
+let shownCity: CityId = 'dubai';
+const keyOf = (space: AppSpace, city: CityId = shownCity): FeedKey => `${space}|${regionOfCity(city) ?? 'ae'}`;
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-async function fetchFeed(space: AppSpace): Promise<unknown> {
+async function fetchFeed(space: AppSpace, city: CityId): Promise<unknown> {
   if (DEMO && !supabase) return (await import('./demo')).demoCms('home_feed', { p_space: space });
   if (!supabase) throw new Error('Not connected');
-  const { data, error } = await supabase.rpc('home_feed', { p_space: space });
+  const { data, error } = await supabase.rpc('home_feed_in', { p_space: space, p_city: city });
   if (error) throw new Error(error.message);
   return data;
 }
@@ -44,12 +54,14 @@ function hydrate(): Promise<void> {
   hydrated ??= AsyncStorage.getItem(STORE)
     .then((raw) => {
       if (!raw) return;
-      const saved = JSON.parse(raw) as Partial<Record<AppSpace, unknown>>;
-      const feeds: Partial<Record<AppSpace, Entry>> = {};
-      for (const space of ['mixte', 'girl'] as const) {
-        const f = cleanFeed(saved[space], space);
+      const saved = JSON.parse(raw) as Record<string, unknown>;
+      const feeds: Partial<Record<FeedKey, Entry>> = {};
+      for (const [k, v] of Object.entries(saved)) {
+        const [space, country] = k.split('|');
+        if ((space !== 'mixte' && space !== 'girl') || !country) continue;
+        const f = cleanFeed(v, space);
         // Known from an earlier visit: shown at once, read again on the first look (at: 0).
-        if (f) feeds[space] = { feed: f, at: 0 };
+        if (f) feeds[`${space}|${country}`] = { feed: f, at: 0 };
       }
       // The server's answer, if it came first, wins.
       useFeeds.setState((s) => ({ feeds: { ...feeds, ...s.feeds } }));
@@ -59,12 +71,12 @@ function hydrate(): Promise<void> {
 }
 
 function persist() {
-  const out: Partial<Record<AppSpace, HomeFeed>> = {};
-  for (const [k, v] of Object.entries(useFeeds.getState().feeds)) if (v) out[k as AppSpace] = v.feed;
+  const out: Record<string, HomeFeed> = {};
+  for (const [k, v] of Object.entries(useFeeds.getState().feeds)) if (v) out[k] = v.feed;
   AsyncStorage.setItem(STORE, JSON.stringify(out)).catch(() => undefined);
 }
 
-const inflight = new Map<AppSpace, Promise<void>>();
+const inflight = new Map<FeedKey, Promise<void>>();
 /** Counts the wipes (clearHomeFeed): an answer read before the last one is dropped. */
 let wiped = 0;
 
@@ -73,27 +85,28 @@ let wiped = 0;
  * minute ago (force: now). Joins a request already on its way. A failure
  * keeps what is shown.
  */
-export function refreshHomeFeed(space: AppSpace, force = false): Promise<void> {
-  const running = inflight.get(space);
+export function refreshHomeFeed(space: AppSpace, force = false, city: CityId = shownCity): Promise<void> {
+  const key = keyOf(space, city);
+  const running = inflight.get(key);
   if (running) return running;
-  const at = useFeeds.getState().feeds[space]?.at ?? 0;
+  const at = useFeeds.getState().feeds[key]?.at ?? 0;
   if (!force && Date.now() - at < STALE_MS) return Promise.resolve();
   const p = (async () => {
     const round = wiped;
     try {
       await hydrate();
-      const feed = cleanFeed(await fetchFeed(space), space);
+      const feed = cleanFeed(await fetchFeed(space, city), space);
       if (!feed || round !== wiped) return;
-      useFeeds.setState((s) => ({ feeds: { ...s.feeds, [space]: { feed, at: Date.now() } } }));
+      useFeeds.setState((s) => ({ feeds: { ...s.feeds, [key]: { feed, at: Date.now() } } }));
       persist();
     } catch {
       // Offline, server unreachable: the last good feed stays on screen.
     } finally {
       // After a wipe, the map may already hold the next account's request.
-      if (round === wiped) inflight.delete(space);
+      if (round === wiped) inflight.delete(key);
     }
   })();
-  inflight.set(space, p);
+  inflight.set(key, p);
   return p;
 }
 
@@ -119,20 +132,23 @@ let lastUid: string | null | undefined;
 /** The flavour's feed (null until known): from the phone first, then the server, again on focus and on wake-up. */
 export function useHomeFeed(space: AppSpace): HomeFeed | null {
   const uid = useAccount()?.userId ?? null;
-  const entry = useFeeds((s) => s.feeds[space]);
+  const city = useCityId();
+  const entry = useFeeds((s) => s.feeds[keyOf(space, city)]);
   useEffect(() => {
+    // The back office's refresh (api.ts) reads the destination last shown.
+    shownCity = city;
     void hydrate();
     // Another account (signed in or out): what it may see differs, read now.
     const changed = lastUid !== undefined && lastUid !== uid;
     lastUid = uid;
-    void refreshHomeFeed(space, changed);
-  }, [space, uid]);
+    void refreshHomeFeed(space, changed, city);
+  }, [space, uid, city]);
   useFocusEffect(
     useCallback(() => {
-      void refreshHomeFeed(space);
-    }, [space]),
+      void refreshHomeFeed(space, false, city);
+    }, [space, city]),
   );
-  useRefreshOn(['communities'], () => void refreshHomeFeed(space));
+  useRefreshOn(['communities'], () => void refreshHomeFeed(space, false, city));
   return entry?.feed ?? null;
 }
 
