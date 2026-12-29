@@ -349,6 +349,8 @@ export type Conversation = {
   refCategory?: string;
   refSub?: string;
   refPlace?: string;
+  /** The destination of a community or activity chat (ae: Emirates, id: Bali, th: Thailand). undefined: a private chat, or a server that does not say: every destination. */
+  country?: string;
 };
 
 /** Everything IRLY knows about one city. */
