@@ -24,7 +24,7 @@ begin
   raise notice 'ok  %', label;
 end $$;
 create or replace function pg_temp.inbox() returns text[] language sql as $$
-  select coalesce(array(select title || ':' || coalesce(ref_country, '-') from public.my_conversations() order by title), '{}')
+  select coalesce(array(select title || ':' || coalesce(ref_country, '-') from public.my_conversations() order by title collate "C"), '{}')
 $$;
 
 select pg_temp.as_admin();
