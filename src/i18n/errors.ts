@@ -314,6 +314,15 @@ export const SERVER_ERRORS: Record<string, string> = {
   'unknown audience': GENERIC,
   // Each destination its own news (20261229200000_irly_news_country).
   'unknown destination': GENERIC,
+  // Checks run inside migrations (IRLY Thailand, Bali): never a member's action.
+  'Thailand city registry conflict': GENERIC,
+  'a Thai community still reads Dubai or the Emirates': GENERIC,
+  'IRLY Thailand: Phuket must be the only open Thai city': GENERIC,
+  'IRLY Thailand: a Thai city went missing': GENERIC,
+  'IRLY Thailand: an official community is listed outside Phuket': GENERIC,
+  'Les Français à Bali was not created': GENERIC,
+  'the four official communities of Bali are not all open': GENERIC,
+  'the opening news of Bali and Phuket were not written': GENERIC,
   'this news item was already sent to its members': 'This news item was already sent to its members: its destination can no longer change',
   'unknown category': GENERIC,
   'unknown placement': GENERIC,

@@ -57,6 +57,8 @@ type InboxRow = {
   ref_category?: string | null;
   ref_sub?: string | null;
   ref_place?: string | null;
+  // From migration 20261229220000_irly_chat_destination: the chat's destination (ae, id, th); null for a private chat.
+  ref_country?: string | null;
 };
 
 const KIND: Record<InboxRow['kind'], Conversation['kind']> = {
@@ -386,6 +388,7 @@ export function useServerInbox(): { conversations: Conversation[]; refresh: () =
       refCategory: r.ref_category ?? undefined,
       refSub: r.ref_sub ?? undefined,
       refPlace: r.ref_place ?? undefined,
+      country: r.ref_country ?? undefined,
       messages: r.last_body
         ? [{ id: `${r.conversation_id}-last`, from: r.last_sender === uid ? 'me' : r.last_sender ? 'member' : 'irly', text: shownBody(r.last_body), minAgo: 0, at: Date.parse(r.last_at) }]
         : [],

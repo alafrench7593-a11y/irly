@@ -25,6 +25,7 @@ import { allMessages, cityConversations, localChatUniverse, minutesAgo, senderNa
 import { UNIVERSE_NAME, UniverseBadge } from '@/features/messages/UniverseBadge';
 import { universesForSpace, type Universe } from '@/features/universe/universe';
 import { communityPhoto } from '@/features/community/official';
+import { regionOfCity } from '@/features/region/region';
 import { CATEGORY_BY_ID, ideaPhoto, type CategoryKey } from '@/data/catalog/categories';
 import { useAppSpace, type AppSpace } from '@/state/appSpace';
 import { ConversationView } from '@/features/messages/ConversationView';
@@ -71,6 +72,10 @@ const EMPTY: Record<Tab, string> = {
 };
 
 /** The universe shown: the one picked in this app space, else the space's own (Mixte, or Girl). */
+/** Destinations a chat can belong to, by their region id (features/region). */
+const PLACE_NAME: Record<string, string> = { ae: 'Dubai', id: 'Bali', th: 'Phuket' };
+type Place = 'all' | string;
+
 const pickUniverse = (picked: { space: AppSpace; universe: Universe } | null, space: AppSpace): Universe => {
   const list = universesForSpace(space);
   return picked && picked.space === space && list.includes(picked.universe) ? picked.universe : list[0];
@@ -137,6 +142,8 @@ function Messages() {
   const universe = pickUniverse(picked, appSpace);
   const [tab, setTab] = useState<Tab>('recent');
   const [q, setQ] = useState('');
+  // The destination shown: every one by default, so a chat from Dubai is never out of reach in Bali.
+  const [place, setPlace] = useState<Place>('all');
   // Archived chats live in their own list, never in the tabs.
   const [archivedView, setArchivedView] = useState(false);
   const [menu, setMenu] = useState<Conversation | null>(null);
@@ -176,7 +183,26 @@ function Messages() {
 
   const unreadOf = useCallback((c: Conversation) => (isServerId(c.id) ? c.unread : read[c.id] ? 0 : c.unread), [read]);
   // The chosen universe: its community and activity chats, and every private chat (archived ones: all of the space).
-  const inUniverse = useMemo(() => (showArchived ? all : all.filter((c) => !c.universe || c.universe === universe)), [all, showArchived, universe]);
+  // The destinations of your chats, yours first: shown as chips once there are two or more.
+  const here = regionOfCity(cityId) ?? 'ae';
+  const places = useMemo(() => {
+    const found = new Set<string>([here]);
+    for (const c of all) if (c.country && PLACE_NAME[c.country]) found.add(c.country);
+    return [...found].sort((a, b) => (a === here ? -1 : b === here ? 1 : a.localeCompare(b)));
+  }, [all, here]);
+  const placeWaiting = useMemo(() => {
+    const out = new Set<string>();
+    for (const c of all) if (c.country && !c.archived && unreadOf(c)) out.add(c.country);
+    return out;
+  }, [all, unreadOf]);
+  const byPlace = places.length > 1;
+  // A destination that no longer has a chat: all of them.
+  const shownPlace: Place = place !== 'all' && places.includes(place) ? place : 'all';
+  const inUniverse = useMemo(
+    () => (showArchived ? all : all.filter((c) => (!c.universe || c.universe === universe) && (shownPlace === 'all' || !c.country || c.country === shownPlace))),
+    [all, showArchived, universe, shownPlace],
+  );
+
   // A dot on a universe whose own chats (not the shared private ones) have unread messages.
   const waiting = useMemo(() => {
     const out = new Set<Universe>();
@@ -277,6 +303,35 @@ function Messages() {
                   {UNIVERSE_NAME[u]}
                 </Text>
                 {waiting.has(u) ? <View style={[styles.universeDot, { backgroundColor: t.c.brand }]} /> : null}
+              </PressableScale>
+            );
+          })}
+        </View>
+      )}
+      {showArchived || !byPlace ? null : (
+        <View style={[styles.pad, styles.universes]}>
+          {(['all', ...places] as Place[]).map((p) => {
+            const on = p === shownPlace && !needle;
+            const name = p === 'all' ? tx('All destinations') : PLACE_NAME[p];
+            return (
+              <PressableScale
+                key={p}
+                haptic="select"
+                scaleTo={0.96}
+                onPress={() => {
+                  setPlace(p);
+                  setQ('');
+                }}
+                accessibilityRole="tab"
+                accessibilityState={{ selected: on }}
+                accessibilityLabel={p !== 'all' && placeWaiting.has(p) ? tx('Destination: {name}, unread messages', { name }) : tx('Destination: {name}', { name })}
+                style={[styles.universe, { borderColor: on ? t.c.brand : t.c.line, backgroundColor: on ? t.c.brandSoft : 'transparent' }]}
+              >
+                <Icon name="pin" size={13} color={on ? t.c.text : t.c.textSecondary} />
+                <Text variant="label" color={on ? t.c.text : t.c.textSecondary} raw>
+                  {name}
+                </Text>
+                {p !== 'all' && placeWaiting.has(p) ? <View style={[styles.universeDot, { backgroundColor: t.c.brand }]} /> : null}
               </PressableScale>
             );
           })}
@@ -397,7 +452,7 @@ function Messages() {
         ) : shown.length ? (
           shown.map((c, i) => (
             <Animated.View key={c.id} entering={reduced ? undefined : enter.rise(Math.min(i, 8), 30)} exiting={reduced ? undefined : FadeOut.duration(120)} layout={reduced ? undefined : LinearTransition.springify(420).dampingRatio(0.9)}>
-              <Row c={c} onOpen={open} onLong={openMenu} lit={highlight === c.id} selected={split && current === c.id} unread={unreadOf(c)} picture={c.photoPath ? pictures[c.photoPath] : undefined} appPhoto={c.refId ? appPhotos[c.refId] : undefined} />
+              <Row c={c} placeName={byPlace && shownPlace === 'all' && c.country ? PLACE_NAME[c.country] : undefined} onOpen={open} onLong={openMenu} lit={highlight === c.id} selected={split && current === c.id} unread={unreadOf(c)} picture={c.photoPath ? pictures[c.photoPath] : undefined} appPhoto={c.refId ? appPhotos[c.refId] : undefined} />
             </Animated.View>
           ))
         ) : (
@@ -503,7 +558,7 @@ function subjectPhoto(c: Conversation, kind: Kind): PhotoKey | undefined {
   return undefined;
 }
 
-const Row = memo(function Row({ c, lit, selected, unread, picture, appPhoto, onOpen, onLong }: { c: Conversation; lit: boolean; selected: boolean; unread: number; picture?: string; appPhoto?: PhotoKey; onOpen: (c: Conversation) => void; onLong: (c: Conversation) => void }) {
+const Row = memo(function Row({ c, placeName, lit, selected, unread, picture, appPhoto, onOpen, onLong }: { c: Conversation; placeName?: string; lit: boolean; selected: boolean; unread: number; picture?: string; appPhoto?: PhotoKey; onOpen: (c: Conversation) => void; onLong: (c: Conversation) => void }) {
   const t = useTheme();
   const sent = useStore((s) => s.sent);
   const last = allMessages(c, sent).at(-1);
@@ -551,6 +606,11 @@ const Row = memo(function Row({ c, lit, selected, unread, picture, appPhoto, onO
           <Text variant="titleS" numberOfLines={1} style={{ flex: 1 }} raw={isServerId(c.id)}>
             {c.title}
           </Text>
+          {placeName ? (
+            <Text variant="caption" tone="tertiary" raw>
+              {placeName}
+            </Text>
+          ) : null}
           {c.universe ? <UniverseBadge universe={c.universe} /> : null}
           <Text variant="caption" tone={unread ? 'primary' : 'tertiary'}>
             {last ? timeAgo(minutesAgo(last)) : tx('new')}
