@@ -338,6 +338,10 @@ expect(lib.surprise([], []) === null, 'surprise with no photo answers nothing');
   if (thai.has('thaiMuayThai')) expect(photo('boxing' as never, 500).includes('/thai_thaiMuayThai-'), 'Thailand: boxing is Muay Thai', photo('boxing' as never, 500));
   const dubaiOwn = OWN.filter((k) => !k.endsWith('Girl') && photo(k, 500).includes('/own/'));
   expect(dubaiOwn.length === 0 || !thai.size, 'Thailand: no photo IRLY took in Dubai', dubaiOwn);
+  // Phuket: the owner's photos (beach club, night out, restaurant, trip, Muay Thai, IRLY Girl).
+  for (const [key, file] of [['beachClub', 'beachClub'], ['nightDinner', 'thaiNight'], ['fineDining', 'fineDining'], ['islands', 'thaiIsland'], ['boxing', 'thaiMuayThai'], ['girlTravel', 'girlTravel'], ['palmAerial', 'thaiBeach']] as const) {
+    if (thai.has(file)) expect(photo(key as never, 500).includes(`/thai_${file}-`), `Phuket: ${key} shows the owner's photo`, photo(key as never, 500));
+  }
   setPhotoPlace('emirates');
   expect(!photo('padelMix', 500).includes('/thai_') && !photo('beach' as never, 500).includes('/thai_'), 'Emirates: no Thai photo', photo('padelMix', 500));
 }

@@ -98,9 +98,21 @@ export const HomeBackdrop = memo(function HomeBackdrop({ city, now, scrollY, her
 const OWN_DAY: Partial<Record<City['id'], { mixte: PhotoKey; girl: PhotoKey }>> = { dubai: { mixte: 'burjArabSunset', girl: 'poolGirl' } };
 const OWN_NIGHT: Partial<Record<City['id'], { mixte: PhotoKey }>> = { dubai: { mixte: 'burjNight' } };
 
+/**
+ * Phuket: the owner's photos take turns behind the Home, a new one every three
+ * hours (one still photo each time, no loop); IRLY Girl opens on the girls
+ * arriving in Phuket every other turn; by night, the street at night.
+ */
+// Keys whose Thai photos are the owner's (thai_<key>, or through THAI_SWAP: palmAerial, islands, boxing).
+const PHUKET_DAY: readonly PhotoKey[] = ['phuket', 'palmAerial', 'beachClub', 'islands', 'fineDining', 'boxing', 'girlTravel'];
+
 /** The Home background: IRLY's own photo first where it fits the screen, else the city's (by night, the city at night). */
 export function backdropPhoto(city: City, now: number, tall: boolean, girl: boolean): PhotoKey {
   const key = heroPhoto(city, now);
+  if (city.id === 'phuket' && key === city.photo) {
+    const turn = Math.floor(now / (3 * 3600 * 1000));
+    return girl && turn % 2 === 0 ? 'girlTravel' : PHUKET_DAY[turn % PHUKET_DAY.length];
+  }
   if (!tall) return key;
   if (key === city.photo) return OWN_DAY[city.id]?.[girl ? 'girl' : 'mixte'] ?? key;
   return (!girl && OWN_NIGHT[city.id]?.mixte) || key;

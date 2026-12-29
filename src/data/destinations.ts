@@ -40,12 +40,13 @@ export const DESTINATIONS: Record<DestinationId, Destination> = {
     shortName: 'Thailand',
     flag: '🇹🇭',
     country: 'Thailand',
-    tagline: 'Bangkok, Phuket & the islands',
+    tagline: 'Phuket & the islands',
     status: 'live',
     light: 'thailand',
     photo: 'thailand',
-    cities: ['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao'],
-    defaultCity: 'bangkok',
+    // Phuket first (the owner, 2026-12-29); the other Thai cities stay defined below, closed.
+    cities: ['phuket'],
+    defaultCity: 'phuket',
   },
   singapore: {
     id: 'singapore',
