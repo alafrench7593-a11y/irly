@@ -93,7 +93,7 @@ select pg_temp.check(exists (select 1 from public.community_members m join publi
     where m.user_id = auth.uid() and c.topic = 'expats' and c.city_id = 'dubai'), 'Theo keeps his Dubai community');
 select pg_temp.check((select array_agg(distinct city_id) from public.community_recommend('phuket', array['lang:fr', 'newcomer', 'type:expat'], 20)) <@ array['bangkok', 'phuket'],
   'in Phuket, recommendations are Thailand''s');
-select pg_temp.check((select array_agg(name order by name) from public.community_recommend('phuket', array['lang:fr'], 20))
+select pg_temp.check((select array_agg(name order by name collate "C") from public.community_recommend('phuket', array['lang:fr'], 20))
   = array['Les Français en Thaïlande', 'Les Français à Phuket'], 'a French speaker in Phuket: Les Français en Thaïlande and à Phuket');
 select pg_temp.check(not exists (select 1 from public.communities where girl_only and official and city_id = 'bangkok'), 'Theo sees no women-only community');
 select pg_temp.check(pg_temp.fails($q$select * from public.girl_official_communities_in('bangkok')$q$) = '42501', 'IRLY Girl''s list is refused to a man');
