@@ -51,7 +51,9 @@ insert into public.profiles (id, first_name, birthdate, gender, city_id) values
 -- The featured official communities: official, not retired, top level.
 create temp view featured as
   select c.id, c.topic, c.name, c.city_id, c.girl_only from public.communities c
-  where c.official and c.retired_at is null and c.parent_id is null and c.deleted_at is null;
+  where c.official and c.retired_at is null and c.parent_id is null and c.deleted_at is null
+    -- Dubai's (IRLY Thailand's, since 20261229120000, are checked in thailand.test.sql).
+    and c.city_id = 'dubai';
 
 -- ───────── 1. The exact official set of each space ─────────
 -- Since 20261108200000 (owner's list of 2026-11-06): Dubai only, IRLY's
@@ -97,7 +99,7 @@ select pg_temp.check(exists (select 1 from public.communities c join public.conv
   join public.messages m on m.conversation_id = v.id
   where c.official and c.topic = 'girl_network' and c.name = 'Girl CEO' and m.body like 'Welcome to IRLY Girl Networking %'),
   'Girl CEO is the former IRLY Girl Networking (same row, same chat)');
-select pg_temp.check((select count(*) from public.communities where official and topic = 'girl_newcomers' and name = 'Girl Expat' and deleted_at is null) = 1,
+select pg_temp.check((select count(*) from public.communities where official and topic = 'girl_newcomers' and name = 'Girl Expat' and deleted_at is null and city_id = 'dubai') = 1,
   'Girl Expat is the former IRLY Nouvelle Arrivante, once');
 select pg_temp.check(exists (select 1 from public.communities c join public.conversations v on v.community_id = c.id
   join public.messages m on m.conversation_id = v.id

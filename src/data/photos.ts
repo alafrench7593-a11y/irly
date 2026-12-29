@@ -1,5 +1,6 @@
 import { PixelRatio } from 'react-native';
 import { BALI_KEYS } from './baliKeys';
+import { THAI_KEYS } from './thaiKeys';
 import { DUBAI_KEYS } from './dubaiKeys';
 import { KEY_FILMS, VARIANTS } from './photoVariants';
 /**
@@ -32,6 +33,16 @@ const ids = {
   baliRoad: '1711658450992-3c17ed5fd72b',
   tanahLot: '1518548419970-58e3b4079ab2',
   thailand: '1563492065599-3520f775eeed',
+  // IRLY Thailand's cities: their photo comes from the photo library (thai_<key>, THAI_KEYS); this view of Thailand until then.
+  bangkok: '1563492065599-3520f775eeed',
+  phuket: '1563492065599-3520f775eeed',
+  pattaya: '1563492065599-3520f775eeed',
+  chiangmai: '1563492065599-3520f775eeed',
+  kohsamui: '1563492065599-3520f775eeed',
+  huahin: '1563492065599-3520f775eeed',
+  kohphangan: '1563492065599-3520f775eeed',
+  krabi: '1563492065599-3520f775eeed',
+  kohtao: '1563492065599-3520f775eeed',
   singapore: '1525625293386-3f8f99389edd',
   london: '1543832923-44667a44c804',
   paris: '1502602898657-3e91760cbb34',
@@ -273,8 +284,8 @@ const FILMS: Partial<Record<string, string>> = {
 const OWN_FILM = new Set(KEY_FILMS);
 /** The film for a photo key, if there is one: its own clip first, never one shared with another subject. */
 export const filmFor = (key: string): string | undefined =>
-  // A photo the IRLY team put instead (back office) is shown as it is, without the film. The films are of Dubai: none in Bali.
-  overrides[key] || inBali ? undefined : OWN_FILM.has(key) ? `${FILM_BASE}/k-${key}.mp4` : FILMS[key] ? `${FILM_BASE}/${FILMS[key]}.mp4` : undefined;
+  // A photo the IRLY team put instead (back office) is shown as it is, without the film. The films are of Dubai: none in Bali or Thailand.
+  overrides[key] || inBali || inThailand ? undefined : OWN_FILM.has(key) ? `${FILM_BASE}/k-${key}.mp4` : FILMS[key] ? `${FILM_BASE}/${FILMS[key]}.mp4` : undefined;
 
 /** The Home hero film of a city: Dubai and Abu Dhabi have theirs, by day and by night. */
 export const cityFilm = (cityId: string, heroKey: string): string | undefined => (cityId === 'dubai' || cityId === 'abudhabi' ? filmFor(heroKey) : undefined);
@@ -399,9 +410,11 @@ export function variantsOf(key: string, girl = false): readonly string[] {
  * of Bali. Sports photos taken anywhere stay as they are.
  */
 let inBali = false;
-/** The destination shown: Bali photos in IRLY Bali. */
+let inThailand = false;
+/** The destination shown: Bali photos in IRLY Bali, Thai photos in IRLY Thailand. */
 export function setPhotoPlace(destinationId: string | null | undefined): void {
   inBali = destinationId === 'bali';
+  inThailand = destinationId === 'thailand';
 }
 const BALI_SET = new Set<string>(BALI_KEYS);
 /** Keys whose photos are of Bali already. */
@@ -458,6 +471,58 @@ function baliView(key: string, px: number, seed: string | undefined): string {
 }
 
 /**
+ * IRLY Thailand: the same rules as Bali, with the photos of Thailand
+ * (.github/scripts/thai-media.mjs, served as thai_<key>). A city of IRLY
+ * Thailand shows its own view wherever it appears, in any destination.
+ */
+const THAI_SET = new Set<string>(THAI_KEYS);
+const THAI_CITIES = new Set<string>(['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao']);
+/** Bali's subjects, as their Thai counterparts. */
+const THAI_OF_BALI: Partial<Record<string, string>> = {
+  baliRice: 'thaiBangkok', baliCanggu: 'thaiBangkok', baliBeach: 'thaiBeach', baliMarket: 'thaiNightMarket', baliJungle: 'thaiJungle',
+  baliSunset: 'thaiSunset', baliNight: 'thaiNight', baliBoat: 'thaiLongtail', baliTemplePura: 'thaiTemple', baliVolcano: 'thaiMountain',
+  baliWaterfall: 'thaiWaterfall', baliAtv: 'thaiJungle', baliScooter: 'thaiScooter', baliVilla: 'thaiVilla',
+};
+const THAI_SWAP: Partial<Record<string, string>> = {
+  ...Object.fromEntries(Object.entries(BALI_SWAP).map(([k, v]) => [k, v ? (THAI_OF_BALI[v] ?? v) : v])),
+  automotive: 'thaiTuktuk', boxing: 'thaiMuayThai', streetFood: 'thaiStreetFood', nightMarket: 'thaiNightMarket',
+};
+/** Views of Thailand, for a key that has nothing of Thailand. */
+const THAI_VIEWS = ['thaiBeach', 'thaiTemple', 'thaiIsland', 'thaiBangkok', 'thaiSunset', 'thaiJungle'];
+/** Keys whose photos are of Thailand already. */
+const THAI_OWN = new Set<string>(['thailand']);
+const thaiFile = (key: string, px: number) => `${LIBRARY_BASE}/thai_${key}-${px <= 600 ? 480 : 1200}.jpg`;
+
+/** In Thailand: the photo to show for a key, or undefined to keep the usual rules (the key's photos are not of Dubai). */
+function thaiPhoto(key: string, px: number, seed: string | undefined, girl: boolean): string | undefined {
+  if (THAI_OWN.has(key)) return undefined;
+  if (THAI_SET.has(key)) return thaiFile(key, px);
+  const swap = THAI_SWAP[key];
+  if (swap && THAI_SET.has(swap)) return thaiFile(swap, px);
+  if (ANYWHERE.has(key)) return undefined;
+  if (OWN_SET.has(key) && !swap) {
+    // IRLY Girl keeps IRLY's own photos of women; elsewhere their subject's photos.
+    if (girl && key.endsWith('Girl')) return undefined;
+    const plain = COUNTERPART[key];
+    if (plain) return THAI_SET.has(plain) ? thaiFile(plain, px) : ANYWHERE.has(plain) ? photo(plain as PhotoKey, Math.round(px / Math.min(3, PixelRatio.get())), seed) : thaiView(key, px, seed);
+  }
+  if (swap || OWN_SET.has(key)) return thaiView(key, px, seed);
+  // A subject without a Thai photo: one of its other photos (searched anywhere), never the one taken in Dubai.
+  if (DUBAI_SET.has(key)) {
+    const others = variantsOf(key, girl);
+    return others.length ? sized(others[pick(key, others.length, seed)], px) : thaiView(key, px, seed);
+  }
+  return undefined;
+}
+function thaiView(key: string, px: number, seed: string | undefined): string {
+  const views = THAI_VIEWS.filter((k) => THAI_SET.has(k));
+  if (!views.length) return photo('thailand', px, seed);
+  return thaiFile(views[pick(`thailand|${key}`, views.length, seed)], px);
+}
+/** A city of IRLY Thailand: its own view, in every destination. */
+const thaiCityPhoto = (key: string, px: number) => (THAI_CITIES.has(key) && THAI_SET.has(key) ? thaiFile(key, px) : undefined);
+
+/**
  * With `pinned`, always the key's first picture: for Dubai keys, the photo taken in Dubai (variants may be from anywhere).
  * `girl`: shown in IRLY Girl, where a key of women keeps its own photo.
  */
@@ -465,9 +530,15 @@ export function photo(key: PhotoKey, width = 900, seed?: string, pinned = false,
   const own = overrides[key];
   if (own) return own;
   const px = pixels(width);
+  const city = thaiCityPhoto(key, px);
+  if (city) return city;
   if (inBali) {
     const bali = baliPhoto(key, px, seed, girl);
     if (bali) return bali;
+  }
+  if (inThailand) {
+    const thai = thaiPhoto(key, px, seed, girl);
+    if (thai) return thai;
   }
   const variants = variantsOf(key, girl);
   if (pinned && !SHARED_PRIMARY.has(key)) return primary(key, px);
@@ -486,9 +557,15 @@ export function bestPhoto(key: PhotoKey, width: number): string {
   const own = overrides[key];
   if (own) return own;
   const px = pixels(width);
+  const city = thaiCityPhoto(key, px);
+  if (city) return city;
   if (inBali) {
     const bali = baliPhoto(key, px, undefined, false);
     if (bali) return bali;
+  }
+  if (inThailand) {
+    const thai = thaiPhoto(key, px, undefined, false);
+    if (thai) return thai;
   }
   if (OWN_SET.has(key)) return primary(key, px);
   const hd = VARIANTS[key];

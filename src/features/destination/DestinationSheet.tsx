@@ -79,7 +79,7 @@ export function DestinationSheet({ visible, onClose }: Props) {
                   {destId === 'bali' ? '🌴' : dest.flag}  {tx(dest.shortName)}
                 </Text>
                 <Text variant="caption" tone="tertiary">
-                  {dest.cities.length > 1 ? tx('{n} emirates', { n: dest.cities.length }) : tx(dest.country)}
+                  {dest.cities.length > 1 ? tx(destId === 'thailand' ? '{n} cities' : '{n} emirates', { n: dest.cities.length }) : tx(dest.country)}
                 </Text>
               </View>
               {dest.cities.map((id) => {

@@ -19,7 +19,7 @@ import { useStore } from '@/state/store';
  * The region is the server's country id of the destination. A destination
  * opened later only needs its line here and its cities on the server.
  */
-export const REGION_OF: Partial<Record<DestinationId, string>> = { emirates: 'ae', bali: 'id' };
+export const REGION_OF: Partial<Record<DestinationId, string>> = { emirates: 'ae', bali: 'id', thailand: 'th' };
 
 export const regionOfCity = (cityId: CityId | null | undefined): string | null => (cityId && CITIES[cityId] ? (REGION_OF[CITIES[cityId].destinationId] ?? null) : null);
 

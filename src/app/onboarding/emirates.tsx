@@ -28,8 +28,9 @@ export default function ChooseEmirate() {
   const frame = useFrame();
   const setDestination = useStore((s) => s.setDestination);
   const { overlay, expand, reset } = useExpand();
-  const dest = DESTINATIONS.emirates;
-  const cities = citiesOf('emirates');
+  const thailand = useStore((s) => s.destinationId === 'thailand');
+  const dest = thailand ? DESTINATIONS.thailand : DESTINATIONS.emirates;
+  const cities = citiesOf(dest.id);
   const [featured, ...others] = cities;
   const colW = (frame.width - space.gutter * 2 - 12) / 2;
 
@@ -41,14 +42,14 @@ export default function ChooseEmirate() {
 
   const pick = (city: City, ref: RefObject<View | null>) => {
     haptic('press');
-    setDestination('emirates', city.id);
+    setDestination(dest.id, city.id);
     // A sign-up left halfway continues at its first unanswered step (Back reaches the others).
     expand(ref, { photo: city.photo }, city.light, () => router.push(SIGNUP_ROUTES[signupStep(useStore.getState().profile)] as never));
   };
 
   return (
     <View style={styles.root}>
-      <Photo visual={{ photo: dest.photo }} light="dubai" scrim="full" width={1200} style={StyleSheet.absoluteFill} />
+      <Photo visual={{ photo: dest.photo }} light={dest.light} scrim="full" width={1200} style={StyleSheet.absoluteFill} />
       <Animated.View entering={FadeIn.duration(500)} style={StyleSheet.absoluteFill}>
         <LinearGradient colors={['rgba(0,0,0,0.55)', 'rgba(0,0,0,0.92)', '#000000']} locations={[0, 0.35, 0.7]} style={StyleSheet.absoluteFill} />
       </Animated.View>
@@ -59,13 +60,13 @@ export default function ChooseEmirate() {
       >
         <Animated.View entering={enter.rise(0, 80)} style={styles.head}>
           <Text variant="overline" color="rgba(255,255,255,0.7)">
-            {dest.flag}  IRLY Emirates
+            {dest.flag}  {tx(dest.name)}
           </Text>
           <Text variant="displayL" tone="onDark">
-            Choose your emirate
+            {thailand ? tx('Choose your city') : tx('Choose your emirate')}
           </Text>
           <Text variant="body" color="rgba(255,255,255,0.62)">
-            Dubai is live first. The other emirates open with their founding members.
+            {thailand ? tx('You can switch cities at any time.') : tx('Dubai is live first. The other emirates open with their founding members.')}
           </Text>
         </Animated.View>
 
@@ -130,11 +131,11 @@ function FeaturedCard({ city, onPick }: { city: City; onPick: (c: City, ref: Ref
             <Icon name="arrowRight" size={20} color="#000000" strokeWidth={2.4} />
           </View>
         </View>
-        <Glass dark style={styles.stats}>
+        {city.destinationId !== 'thailand' && <Glass dark style={styles.stats}>
           <Stat value={city.stats.communities} label={tx('communities')} />
           <Stat value={city.stats.activities} label={tx('activities')} />
           <Stat value={city.stats.events} label="events this week" />
-        </Glass>
+        </Glass>}
       </View>
     </PressableScale>
   );
@@ -146,14 +147,14 @@ function EmirateCard({ city, width, onPick }: { city: City; width: number; onPic
     <PressableScale ref={ref} haptic={false} onPress={() => onPick(city, ref)} style={[styles.small, { width }]} accessibilityLabel={city.name}>
       <Photo visual={{ photo: city.photo }} light={city.light} scrim="strong" width={500} style={StyleSheet.absoluteFill} />
       <View style={{ padding: 12 }}>
-        <Badge kind="neutral" onDark label="Early access" />
+        {city.destinationId !== 'thailand' && <Badge kind="neutral" onDark label="Early access" />}
       </View>
       <View style={{ padding: 14, gap: 2 }}>
         <Text variant="titleM" tone="onDark" numberOfLines={1}>
           {city.name}
         </Text>
         <Text variant="caption" color="rgba(255,255,255,0.7)" numberOfLines={1}>
-          {tx('{c} communities · {e} events', { c: city.stats.communities, e: city.stats.events })}
+          {city.destinationId === 'thailand' ? city.tagline : tx('{c} communities · {e} events', { c: city.stats.communities, e: city.stats.events })}
         </Text>
       </View>
     </PressableScale>

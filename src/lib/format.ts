@@ -10,7 +10,7 @@ export function formatPrice(amount: number, currency: City['currency']): string 
     }
     return `IDR ${Math.round(amount / 1000)}K`;
   }
-  return `AED ${formatNumber(amount)}`;
+  return `${currency} ${formatNumber(amount)}`;
 }
 
 /**

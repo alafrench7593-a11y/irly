@@ -40,6 +40,9 @@ import { GlassLayer } from '@/components/ui/GlassLayer';
 import { enter } from '@/motion/enter';
 import { SpaceFlavor } from '@/theme/space';
 
+/** An example number in the country shown (the code is typed with the number). */
+const PHONE_EXAMPLE: Partial<Record<string, string>> = { emirates: '+971 50 123 4567', bali: '+62 812 3456 7890', thailand: '+66 81 234 5678' };
+
 const PHONE = /^\+?\d[\d\s-]{7,16}$/;
 
 type Mode = 'choose' | 'email' | 'link' | 'code' | 'forgot' | 'phone' | 'phoneCode' | 'reset';
@@ -66,6 +69,7 @@ function AccountScreen() {
   const account = useAccount();
   const onboarded = useStore((s) => s.onboarded);
   const cityId = useStore((s) => s.cityId);
+  const destinationId = useStore((s) => s.destinationId);
   const params = useLocalSearchParams<{ reset?: string; from?: string }>();
   const fromOnboarding = params.from === 'onboarding';
   const [mode, setMode] = useState<Mode>(params.reset ? 'reset' : 'choose');
@@ -379,7 +383,7 @@ function AccountScreen() {
 
         {mode === 'phone' ? (
           <>
-            <TextInput value={phone} onChangeText={setPhone} placeholder="+971 50 123 4567" placeholderTextColor={t.c.textTertiary} keyboardType="phone-pad" autoComplete="tel" textContentType="telephoneNumber" style={input} accessibilityLabel={a11y('Phone number')} />
+            <TextInput value={phone} onChangeText={setPhone} placeholder={(destinationId && PHONE_EXAMPLE[destinationId]) || '+971 50 123 4567'} placeholderTextColor={t.c.textTertiary} keyboardType="phone-pad" autoComplete="tel" textContentType="telephoneNumber" style={input} accessibilityLabel={a11y('Phone number')} />
             <Button
               label="Text me a code"
               icon="send"

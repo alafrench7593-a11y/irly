@@ -9,7 +9,7 @@ import { useAppSpace } from '@/state/appSpace';
 import { CATEGORY_BY_ID, photoForText, type CategoryKey } from '@/data/catalog/categories';
 import type { PhotoKey } from '@/data/photos';
 import { girlPhotoFor } from '@/features/girl/photos';
-import type { Profile } from '@/state/store';
+import { useStore, type Profile } from '@/state/store';
 import { displayCommunityName } from './name';
 
 /**
@@ -129,12 +129,12 @@ export async function joinCommunities(ids: string[]): Promise<number> {
 export const TOPIC_GROUPS: Record<string, string[]> = {
   sports: ['sport', 'padel', 'football', 'running', 'beach', 'girl_sport', 'girl_padel', 'girl_running', 'mom_sport', 'mom_padel', 'mom_running'],
   fitness: ['gym', 'running', 'wellness'],
-  networking: ['network', 'entrepreneurs', 'tech', 'ai', 'ecom', 'girl_network', 'mom_network'],
-  business: ['entrepreneurs', 'ecom', 'network'],
+  networking: ['network', 'entrepreneurs', 'tech', 'ai', 'ecom', 'girl_network', 'mom_network', 'nomads'],
+  business: ['entrepreneurs', 'ecom', 'network', 'nomads'],
   travel: ['trip', 'beach', 'girl_trip', 'mom_trip'],
   food: ['food', 'nights'],
   culture: ['culture', 'nights'],
-  lifestyle: ['newcomers', 'expats', 'francais', 'lifestyle', 'girls', 'moms', 'families', 'food', 'beach', 'shopping', 'nights',
+  lifestyle: ['newcomers', 'expats', 'francais', 'francais_ville', 'colocation', 'lifestyle', 'girls', 'moms', 'families', 'food', 'beach', 'shopping', 'nights',
     'girl_newcomers', 'girl_activity', 'girl_trip', 'girl_francaise', 'mom_expat', 'mom_activity', 'mom_trip', 'mom_francaise'],
 };
 
@@ -169,6 +169,10 @@ export const TOPIC_PHOTO = {
   help: 'dubai',
   // IRLY Activité (the former IRLY Lifestyle): a table with a view.
   lifestyle: 'dinnerView',
+  // IRLY Thailand (20261229120000): Les Français à …, a shared home, a coworking.
+  francais_ville: 'dinnerMix',
+  colocation: 'villa',
+  nomads: 'coworking',
 } as Record<string, PhotoKey>;
 
 /**
@@ -284,7 +288,8 @@ export function introDraft(p: Profile, cityName: string, interestLabels: string[
 /**
  * IRLY Girl's official communities since 2026-11-06 (girl_official_communities
  * on the server, migration 20261109000000): IRLY's list for women, in Dubai,
- * in this order. Girl CEO is in IRLY Network; the general IRLY Girl community
+ * in this order; in IRLY Thailand, Thailand's (girl_official_communities_in,
+ * 20261229120000). Girl CEO is in IRLY Network; the general IRLY Girl community
  * (girls) is retired, still open to its members from « Mine »; the
  * communities members create stay listed as theirs.
  */
@@ -303,6 +308,7 @@ export type GirlOfficialCommunity = { id: string; topic: GirlOfficialTopic; name
 
 export function useGirlOfficialCommunities(enabled = true) {
   const uid = useAccount()?.userId;
+  const cityId = useStore((s) => s.cityId);
   const [list, setList] = useState<GirlOfficialCommunity[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const version = useCommunitiesVersion();
@@ -311,7 +317,12 @@ export function useGirlOfficialCommunities(enabled = true) {
   useEffect(() => {
     if (!supabase || !uid || !enabled) return;
     let alive = true;
-    supabase.rpc('girl_official_communities').then(({ data, error: e }) => {
+    const sb = supabase;
+    // The country shown: IRLY Thailand's Girl communities in Thailand, Dubai's elsewhere (20261229120000).
+    // A server without the per-city list yet answers with the one list.
+    sb.rpc('girl_official_communities_in', { p_city: cityId })
+      .then((r) => (r.error && /girl_official_communities_in|PGRST202|42883/.test(`${r.error.code} ${r.error.message}`) ? sb.rpc('girl_official_communities') : r))
+      .then(({ data, error: e }) => {
       if (!alive) return;
       if (e) {
         setError(e.message);
@@ -340,6 +351,6 @@ export function useGirlOfficialCommunities(enabled = true) {
     return () => {
       alive = false;
     };
-  }, [uid, version, n, enabled]);
+  }, [uid, version, n, enabled, cityId]);
   return { list: uid ? list : NONE, loading: Boolean(uid) && enabled && list === null, error, refresh, signedIn: Boolean(uid) };
 }

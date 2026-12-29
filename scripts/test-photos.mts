@@ -326,6 +326,22 @@ expect(lib.surprise([], []) === null, 'surprise with no photo answers nothing');
   expect(variantsOf('footballMix', true).length > 0, 'Girl: a mixed key still varies (not a key of women)');
 }
 
+// IRLY Thailand: Thai photos in Thailand, never IRLY's own Dubai photos; Dubai unchanged.
+{
+  const { photo, setPhotoPlace, OWN } = await import('../src/data/photos.ts');
+  const { THAI_KEYS } = await import('../src/data/thaiKeys.ts');
+  const thai = new Set<string>(THAI_KEYS);
+  setPhotoPlace('thailand');
+  for (const city of ['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao'] as const) {
+    if (thai.has(city)) expect(photo(city, 500).includes(`/thai_${city}-`), `Thailand: ${city} shows its own photo`, photo(city, 500));
+  }
+  if (thai.has('thaiMuayThai')) expect(photo('boxing' as never, 500).includes('/thai_thaiMuayThai-'), 'Thailand: boxing is Muay Thai', photo('boxing' as never, 500));
+  const dubaiOwn = OWN.filter((k) => !k.endsWith('Girl') && photo(k, 500).includes('/own/'));
+  expect(dubaiOwn.length === 0 || !thai.size, 'Thailand: no photo IRLY took in Dubai', dubaiOwn);
+  setPhotoPlace('emirates');
+  expect(!photo('padelMix', 500).includes('/thai_') && !photo('beach' as never, 500).includes('/thai_'), 'Emirates: no Thai photo', photo('padelMix', 500));
+}
+
 if (failed) {
   console.error(`\n${failed} failed`);
   process.exit(1);

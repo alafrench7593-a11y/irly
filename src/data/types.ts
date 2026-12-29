@@ -6,7 +6,8 @@ import type { PhotoKey } from './photos';
 
 export type DestinationId = 'emirates' | 'bali' | 'thailand' | 'singapore' | 'london' | 'paris';
 
-export type CityId = 'dubai' | 'abudhabi' | 'sharjah' | 'ajman' | 'rak' | 'fujairah' | 'uaq' | 'bali';
+export type ThaiCityId = 'bangkok' | 'phuket' | 'pattaya' | 'chiangmai' | 'kohsamui' | 'huahin' | 'kohphangan' | 'krabi' | 'kohtao';
+export type CityId = ThaiCityId | 'dubai' | 'abudhabi' | 'sharjah' | 'ajman' | 'rak' | 'fujairah' | 'uaq' | 'bali';
 
 /** Normalised position on a city's map canvas (0..1 on both axes). */
 export type MapPoint = { x: number; y: number };
@@ -48,13 +49,13 @@ export type City = {
   name: string;
   region: string;
   tagline: string;
-  /** Hours from UTC, used for greetings and day/night. No DST in UAE or Bali. */
+  /** Hours from UTC, used for greetings and day/night. No DST in the UAE, Bali or Thailand. */
   utcOffset: number;
   light: LightId;
   photo: PhotoKey;
   launch?: boolean;
   coordinates: string;
-  currency: 'AED' | 'IDR';
+  currency: 'AED' | 'IDR' | 'THB';
   temperature: number;
   stats: { communities: number; activities: number; events: number };
   areas: Area[];
