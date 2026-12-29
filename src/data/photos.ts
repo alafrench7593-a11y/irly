@@ -105,6 +105,10 @@ const ids = {
 export const LIBRARY = [
   // Provided by IRLY
   'marathon',
+  // The owner's: the welcome community of Bali and Phuket (bali_/thai_ files too).
+  'welcomeTropic',
+  // The owner's island photos: snorkelling, Maya Bay, longtail boats, a villa turned coworking.
+  'islandSnorkel', 'islandBay', 'islandBoats', 'islandWork',
   // IRLY Girl and IRLY Mom Community
   'girlFriends',
   'girlSunset',
@@ -411,6 +415,9 @@ export function variantsOf(key: string, girl = false): readonly string[] {
  */
 let inBali = false;
 let inThailand = false;
+/** In Bali or in Thailand (the islands): for the subjects they show differently from Dubai. */
+export const inIslands = (): boolean => inBali || inThailand;
+export const inThailandPhotos = (): boolean => inThailand;
 /** The destination shown: Bali photos in IRLY Bali, Thai photos in IRLY Thailand. */
 export function setPhotoPlace(destinationId: string | null | undefined): void {
   inBali = destinationId === 'bali';
@@ -479,16 +486,18 @@ const THAI_SET = new Set<string>(THAI_KEYS);
 const THAI_CITIES = new Set<string>(['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao']);
 /** Bali's subjects, as their Thai counterparts. */
 const THAI_OF_BALI: Partial<Record<string, string>> = {
-  baliRice: 'thaiBangkok', baliCanggu: 'thaiBangkok', baliBeach: 'thaiBeach', baliMarket: 'thaiNightMarket', baliJungle: 'thaiJungle',
+  baliRice: 'thaiBeach', baliCanggu: 'thaiBeach', baliBeach: 'thaiBeach', baliMarket: 'thaiNightMarket', baliJungle: 'thaiJungle',
   baliSunset: 'thaiSunset', baliNight: 'thaiNight', baliBoat: 'thaiLongtail', baliTemplePura: 'thaiTemple', baliVolcano: 'thaiMountain',
   baliWaterfall: 'thaiWaterfall', baliAtv: 'thaiJungle', baliScooter: 'thaiScooter', baliVilla: 'thaiVilla',
 };
 const THAI_SWAP: Partial<Record<string, string>> = {
   ...Object.fromEntries(Object.entries(BALI_SWAP).map(([k, v]) => [k, v ? (THAI_OF_BALI[v] ?? v) : v])),
   automotive: 'thaiTuktuk', boxing: 'thaiMuayThai', streetFood: 'thaiStreetFood', nightMarket: 'thaiNightMarket',
+  // Phuket: a night out is the street at night; a trip, the islands.
+  nightDinner: 'thaiNight', islands: 'thaiIsland', dhow: 'thaiIsland', marinaYachtGirl: 'thaiIsland',
 };
 /** Views of Thailand, for a key that has nothing of Thailand. */
-const THAI_VIEWS = ['thaiBeach', 'thaiTemple', 'thaiIsland', 'thaiBangkok', 'thaiSunset', 'thaiJungle'];
+const THAI_VIEWS = ['thaiBeach', 'thaiIsland', 'beachClub', 'thaiSunset', 'thaiTemple', 'thaiJungle'];
 /** Keys whose photos are of Thailand already. */
 const THAI_OWN = new Set<string>(['thailand']);
 const thaiFile = (key: string, px: number) => `${LIBRARY_BASE}/thai_${key}-${px <= 600 ? 480 : 1200}.jpg`;

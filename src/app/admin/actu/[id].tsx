@@ -14,6 +14,8 @@ import {
   pickCmsVideo,
   publishNews,
   saveNews,
+  setNewsCountry,
+  type NewsCountry,
   unpublishNews,
   uploadCmsFile,
   type AdminNews,
@@ -31,6 +33,8 @@ import { radius, space } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
 
 const AUDIENCES: CmsAudience[] = ['both', 'mixte', 'girl'];
+const COUNTRIES: NewsCountry[] = ['ae', 'id', 'th'];
+const COUNTRY_LABEL: Record<NewsCountry, string> = { ae: 'IRLY Dubai', id: 'IRLY Bali', th: 'IRLY Phuket' };
 
 /**
  * Back office › one news item: write, preview, save as a draft, publish now
@@ -82,6 +86,7 @@ type Form = {
   body: string;
   category: AdminNews['category'];
   audience: CmsAudience;
+  country: NewsCountry;
   cover_path: string | null;
   cover_key: string | null;
   gallery_paths: string[];
@@ -100,6 +105,7 @@ const formOf = (n: AdminNews | null): Form => ({
   body: n?.body ?? '',
   category: n?.category ?? 'news',
   audience: n?.audience ?? 'both',
+  country: n?.country ?? 'ae',
   cover_path: n?.cover_path ?? null,
   cover_key: n?.cover_key ?? null,
   gallery_paths: n?.gallery_paths ?? [],
@@ -165,6 +171,8 @@ function Editor({ n, reload }: { n: AdminNews | null; reload: () => void }) {
     try {
       const saved = await saveNews(id, draftOf(f, pollFixed));
       setId(saved);
+      // Each destination has its own news: set where it belongs before anything is published.
+      if ((n?.country ?? 'ae') !== f.country) await setNewsCountry(saved, f.country);
       if (action) await action(saved);
       toast(done, 'check', 'brand');
       if (!id) router.replace(`/admin/actu/${saved}`);
@@ -261,6 +269,11 @@ function Editor({ n, reload }: { n: AdminNews | null; reload: () => void }) {
             </Card>
 
             <Card>
+              <Text variant="label">Destination</Text>
+              <Choice options={COUNTRIES} value={f.country} onChange={(v) => set('country', v)} labels={COUNTRY_LABEL} />
+              <Text variant="caption" tone="tertiary">
+                Shown, and notified, in this destination only: IRLY Dubai, IRLY Bali and IRLY Phuket each have their own news.
+              </Text>
               <Text variant="label">Who sees it</Text>
               <Choice options={AUDIENCES} value={f.audience} onChange={(v) => set('audience', v)} labels={AUDIENCE_LABEL} />
               <Text variant="caption" tone="tertiary">

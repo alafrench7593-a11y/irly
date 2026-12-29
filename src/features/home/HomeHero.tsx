@@ -25,7 +25,8 @@ import { space, type } from '@/theme/tokens';
 import { useTheme } from '@/theme/useTheme';
 
 /** After dark the hero shows the city at night where we have the photo. */
-const NIGHT: Partial<Record<CityId, PhotoKey>> = { dubai: 'dubaiNight', abudhabi: 'abudhabiSkyline' };
+// Phuket by night: dubaiNight is the street at night there (THAI_SWAP).
+const NIGHT: Partial<Record<CityId, PhotoKey>> = { dubai: 'dubaiNight', abudhabi: 'abudhabiSkyline', phuket: 'dubaiNight' };
 
 export function heroPhoto(city: City, now: number): PhotoKey {
   const h = cityHour(city, now);

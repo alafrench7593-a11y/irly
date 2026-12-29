@@ -197,7 +197,7 @@ export function parseCommand(input: string, geo: GeoIndex): Command {
   for (const [alias, id] of Object.entries(CITY_ALIASES)) if (t.includes(plain(alias))) e.cityId = id;
   if (!e.cityId) for (const c of geo.cities) if (new RegExp(`\\b${plain(c.name.toLowerCase())}\\b`).test(t)) e.cityId = c.id;
   // "Je suis en Thaïlande" without a city: IRLY Thailand's first city, Bangkok.
-  if (!e.cityId && geo.cities.some((c) => c.id === 'bangkok') && /\bthai?land[e]?\b/.test(t)) e.cityId = 'bangkok';
+  if (!e.cityId && geo.cities.some((c) => c.id === 'phuket') && /\bthai?land[e]?\b/.test(t)) e.cityId = 'phuket';
   const areas = [...geo.areas].sort((a, b) => b.name.length - a.name.length);
   for (const a of areas) {
     const names = [plain(a.name.toLowerCase()), a.id];

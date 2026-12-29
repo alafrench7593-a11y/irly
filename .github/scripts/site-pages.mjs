@@ -462,12 +462,13 @@ fs.writeFileSync(
   `${OUT}/llms.txt`,
   `# IRLY
 
-> IRLY (app name: IRLY — Make Friends IRL) is an app to meet people who share your interests and do things together in real life: communities, activities and group chats. It starts in Dubai, its launch city; the other emirates of the UAE are opening in early access; Bali is announced and coming soon. It is in English and French. It is not a dating app. IRLY Girl is a space reserved for women.
+> IRLY (app name: IRLY — Make Friends IRL) is an app to meet people who share your interests and do things together in real life: communities, activities and group chats. It started in Dubai, its launch city; the other emirates of the UAE are opening in early access; it is also live in Bali and in Phuket, Thailand. It is in English and French. It is not a dating app. IRLY Girl is a space reserved for women.
 
 ## Facts
 
 - Official website: ${SITE}
 - Main city: Dubai, United Arab Emirates
+- Also live: Bali, Indonesia, and Phuket, Thailand
 - What it does: discover activities, create an activity, join communities built around an interest, a language or a neighbourhood, and talk in group chats before meeting in person
 - Who it is for: newcomers and expatriates, French speakers in Dubai, the international community, women looking for women-only communities, people who do sport, entrepreneurs and professionals, anyone who wants a wider circle of friends
 - IRLY Girl: communities and activities reserved for women
