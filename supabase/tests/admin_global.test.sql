@@ -230,11 +230,11 @@ select pg_temp.as_admin();
 select private.ensure_official_communities();
 select pg_temp.check((select count(*) from public.communities where official) = (select n from e_before), 'E: no official community created twice');
 select pg_temp.check(not exists (select 1 from public.communities where official and topic = 'sport' and parent_id is null and deleted_at is null
-    and city_id <> 'bangkok'
+    and city_id <> 'phuket'
     and (description <> 'Find sports partners, plan sessions and train with people who share your goals.' or tagline <> 'Train together in Dubai.')),
   'E: the new texts reach every city and survive the official sync');
 select pg_temp.check((select tagline = 'Play, train and stay active together in Thailand.' from public.communities
-    where official and topic = 'sport' and city_id = 'bangkok' and parent_id is null and deleted_at is null),
+    where official and topic = 'sport' and city_id = 'phuket' and parent_id is null and deleted_at is null),
   'E: … except a city with its own words (IRLY Thailand, 20261229120000), kept through the sync');
 select pg_temp.check((select count(*) from private.admin_audit where action = 'official.reordered' and actor = 'd0a00000-0000-0000-0000-000000000004') = 1,
   'E: the reorder is journaled once (the repeat changed nothing)');

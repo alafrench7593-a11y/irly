@@ -2165,6 +2165,7 @@ export const fr: Record<string, string> = {
   'Dubai, Abu Dhabi & UAE': 'Dubaï, Abou Dhabi et les Émirats',
   'Discover, connect & belong in Bali': 'Découvre, rencontre et trouve ta place à Bali',
   'Bangkok, Phuket & the islands': 'Bangkok, Phuket et les îles',
+  'Phuket & the islands': 'Phuket et les îles',
   'The garden city': 'La ville jardin',
   'Thirty-two boroughs, one circle': 'Trente-deux quartiers, un seul cercle',
   'Twenty arrondissements, real life': 'Vingt arrondissements, la vraie vie',
