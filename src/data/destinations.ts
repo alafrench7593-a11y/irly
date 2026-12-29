@@ -41,10 +41,11 @@ export const DESTINATIONS: Record<DestinationId, Destination> = {
     flag: '🇹🇭',
     country: 'Thailand',
     tagline: 'Bangkok, Phuket & the islands',
-    status: 'soon',
+    status: 'live',
     light: 'thailand',
     photo: 'thailand',
-    cities: [],
+    cities: ['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin'],
+    defaultCity: 'bangkok',
   },
   singapore: {
     id: 'singapore',
@@ -108,7 +109,7 @@ export function cityOpen(id: CityId | null | undefined): boolean {
   return !!id && destinationOpen(CITIES[id]?.destinationId);
 }
 
-export const LIVE_DESTINATIONS: DestinationId[] = (['emirates', 'bali'] as DestinationId[]).filter(destinationOpen);
+export const LIVE_DESTINATIONS: DestinationId[] = (['emirates', 'bali', 'thailand'] as DestinationId[]).filter(destinationOpen);
 export const UPCOMING_DESTINATIONS: DestinationId[] = (
   ['bali', 'thailand', 'singapore', 'london', 'paris'] as DestinationId[]
 ).filter((d) => !destinationOpen(d));
@@ -147,6 +148,21 @@ const CITY_SECTIONS: City['homeSections'] = [
   'communities',
   'discover',
 ];
+
+function thaiCity(id: import('./types').ThaiCityId, name: string, region: string, coordinates: string, areas: City['areas'], coastal: boolean): City {
+  return {
+    id, name, region, coordinates, areas, destinationId: 'thailand',
+    tagline: areas.slice(0, 3).map(a => a.name).join(' · '),
+    utcOffset: 7, currency: 'THB', light: 'thailand', photo: 'thailand',
+    launch: true, temperature: 28, map: 'coast',
+    stats: { communities: 0, activities: 0, events: 0 },
+    homeSections: ['forYou', 'nearby', 'meet', 'activities', 'events', 'places', 'communities', 'business', 'discover'],
+    activityKinds: [coastal ? 'beach' : 'cycling', 'running', 'gym', 'yoga', 'padel', 'football', 'networking'],
+    serviceCategories: ['housing', 'relocation', 'visa', 'coworking', 'transport', 'local'],
+    businessTopics: ['visa', 'setup', 'networking', 'founders', 'freelancers'],
+    discoverTitle: name,
+  };
+}
 
 export const CITIES: Record<CityId, City> = {
   dubai: {
@@ -451,6 +467,45 @@ export const CITIES: Record<CityId, City> = {
     businessTopics: EMIRATES_BUSINESS,
     discoverTitle: 'Discover Umm Al Quwain',
   },
+  bangkok: thaiCity('bangkok', 'Bangkok', 'Bangkok', '13.756° N · 100.502° E', [
+    { id: 'asok', name: 'Asok', point: { x: 0.57, y: 0.66 } },
+    { id: 'thonglor', name: 'Thong Lor', point: { x: 0.84, y: 0.72 } },
+    { id: 'sathon', name: 'Sathon', point: { x: 0.16, y: 0.84 } },
+    { id: 'silom', name: 'Silom', point: { x: 0.23, y: 0.77 } },
+    { id: 'ari', name: 'Ari', point: { x: 0.34, y: 0.16 } },
+  ], false),
+  phuket: thaiCity('phuket', 'Phuket', 'Phuket', '7.95° N · 98.34° E', [
+    { id: 'rawai', name: 'Rawai', point: { x: 0.39, y: 0.84 } },
+    { id: 'chalong', name: 'Chalong', point: { x: 0.49, y: 0.62 } },
+    { id: 'bangtao', name: 'Bang Tao', point: { x: 0.16, y: 0.16 } },
+    { id: 'patong', name: 'Patong', point: { x: 0.18, y: 0.46 } },
+    { id: 'oldtown', name: 'Phuket Old Town', point: { x: 0.84, y: 0.49 } },
+  ], true),
+  pattaya: thaiCity('pattaya', 'Pattaya', 'Chon Buri', '12.93° N · 100.88° E', [
+    { id: 'jomtien', name: 'Jomtien', point: { x: 0.39, y: 0.84 } },
+    { id: 'pratumnak', name: 'Pratumnak', point: { x: 0.16, y: 0.66 } },
+    { id: 'central', name: 'Central Pattaya', point: { x: 0.50, y: 0.49 } },
+    { id: 'naklua', name: 'Na Kluea', point: { x: 0.84, y: 0.16 } },
+  ], true),
+  chiangmai: thaiCity('chiangmai', 'Chiang Mai', 'Chiang Mai', '18.788° N · 98.985° E', [
+    { id: 'nimman', name: 'Nimman', point: { x: 0.16, y: 0.44 } },
+    { id: 'oldcity', name: 'Old City', point: { x: 0.47, y: 0.84 } },
+    { id: 'santitham', name: 'Santitham', point: { x: 0.35, y: 0.16 } },
+    { id: 'watket', name: 'Wat Ket', point: { x: 0.84, y: 0.68 } },
+  ], false),
+  kohsamui: thaiCity('kohsamui', 'Koh Samui', 'Surat Thani', '9.51° N · 100.01° E', [
+    { id: 'lamai', name: 'Lamai', point: { x: 0.74, y: 0.84 } },
+    { id: 'bophut', name: 'Bo Phut', point: { x: 0.67, y: 0.23 } },
+    { id: 'chaweng', name: 'Chaweng', point: { x: 0.84, y: 0.42 } },
+    { id: 'maenam', name: 'Mae Nam', point: { x: 0.48, y: 0.16 } },
+    { id: 'nathon', name: 'Nathon', point: { x: 0.16, y: 0.38 } },
+  ], true),
+  huahin: thaiCity('huahin', 'Hua Hin', 'Prachuap Khiri Khan', '12.57° N · 99.96° E', [
+    { id: 'centre', name: 'Hua Hin Centre', point: { x: 0.52, y: 0.17 } },
+    { id: 'nongkae', name: 'Nong Kae', point: { x: 0.62, y: 0.61 } },
+    { id: 'khaotakiab', name: 'Khao Takiab', point: { x: 0.84, y: 0.84 } },
+    { id: 'hinlekfai', name: 'Hin Lek Fai', point: { x: 0.16, y: 0.16 } },
+  ], true),
   bali: {
     id: 'bali',
     destinationId: 'bali',

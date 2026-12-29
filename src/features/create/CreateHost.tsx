@@ -55,7 +55,8 @@ const BUTTON = 52;
 const clockNow = () => Date.now();
 
 /** Suggested prices in the destination's currency. */
-const PRICES: Record<'AED' | 'IDR', number[]> = {
+const PRICES: Record<'AED' | 'IDR' | 'THB', number[]> = {
+  THB: [100, 200, 350, 500, 1000],
   AED: [25, 50, 80, 150, 300],
   IDR: [50_000, 100_000, 250_000, 500_000, 1_000_000],
 };

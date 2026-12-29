@@ -209,7 +209,7 @@ export function activityColumns(plan: Omit<MyPlan, 'id' | 'createdAt'>, at?: Dat
     area_id: plan.areaId,
     place_name: plan.place ?? null,
     starts_at: (at ?? startsAt(plan.day, plan.time, new Date(), CITIES[plan.cityId as CityId]?.utcOffset)).toISOString(),
-    timezone: CITIES[plan.cityId as CityId]?.utcOffset === 8 ? 'Asia/Makassar' : 'Asia/Dubai',
+    timezone: CITIES[plan.cityId as CityId]?.destinationId === 'thailand' ? 'Asia/Bangkok' : CITIES[plan.cityId as CityId]?.utcOffset === 8 ? 'Asia/Makassar' : 'Asia/Dubai',
     price_minor: Math.max(0, Math.round((plan.price ?? 0) * 100)),
     // The city's own currency (IDR in Bali) when the plan names none.
     currency: plan.currency ?? CITIES[plan.cityId as CityId]?.currency ?? 'AED',
