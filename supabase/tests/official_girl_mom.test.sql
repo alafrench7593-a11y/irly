@@ -86,8 +86,8 @@ select pg_temp.check((select array_agg(c.name order by t.sort) from public.commu
   = array['Mom Expat', 'Mom Activité', 'Mom Sport', 'Mom Running Club', 'Mom Padel Club', 'Mom Trip', 'Mom CEO', 'Les Mamans françaises à Dubaï'],
   'IRLY Mom Community: the owner''s names');
 select pg_temp.check(not exists (select 1 from public.communities where official and parent_id is null and deleted_at is null and retired_at is null
-    and city_id not in ('dubai', 'bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao')),
-  'every listed official community is in Dubai (or IRLY Thailand, 20261229120000)');
+    and city_id not in ('dubai', 'bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao', 'bali')),
+  'every listed official community is in Dubai (or IRLY Thailand, 20261229120000, or Bali, 20261229200000)');
 select pg_temp.check((select count(*) from public.communities where official and parent_id is null and deleted_at is null and retired_at is null and city_id = 'dubai') = 24,
   'one row per topic, 24 in all (Dubai)');
 select pg_temp.check((select bool_and(c.girl_only) from public.communities c join public.community_topics t using (topic)

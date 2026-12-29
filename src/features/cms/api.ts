@@ -30,6 +30,8 @@ export type AdminNews = {
   state: NewsState;
   publish_at: string | null;
   audience: CmsAudience;
+  /** Its destination (migration 20261229200000_irly_news_country): ae (IRLY Dubai), id (IRLY Bali), th (IRLY Phuket). */
+  country?: NewsCountry;
   position: number;
   cta_label: string | null;
   cta_url: string | null;
@@ -40,6 +42,7 @@ export type AdminNews = {
   /** The poll with its counts (migration 20261101000000_irly_news_polls), null when there is none. */
   poll: { question: string; options: string[]; counts: number[]; total: number } | null;
 };
+export type NewsCountry = 'ae' | 'id' | 'th';
 /** A poll as the team writes it: a question and 2 to 6 answers (null removes it; fixed once someone voted). */
 export type NewsPollDraft = { question: string; options: string[] };
 export type NewsDraft = Partial<Pick<AdminNews, 'title' | 'subtitle' | 'body' | 'cover_path' | 'cover_key' | 'gallery_paths' | 'video_path' | 'category' | 'audience' | 'cta_label' | 'cta_url' | 'notify'>> & {
@@ -92,6 +95,7 @@ async function touched<T>(p: Promise<T>): Promise<T> {
 export const loadAdminNews = () => call<AdminNews[]>('admin_news_list');
 export const loadAdminNewsItem = (id: string) => call<AdminNews>('admin_news_get', { p_id: id });
 export const saveNews = (id: string | null, draft: NewsDraft) => touched(call<string>('admin_news_save', { p_id: id, p_news: draft }));
+export const setNewsCountry = (id: string, country: NewsCountry) => touched(call<void>('admin_news_set_country', { p_id: id, p_country: country }));
 export const publishNews = (id: string, at: Date | null = null) => touched(call<AdminNews>('admin_news_publish', { p_id: id, p_at: at ? at.toISOString() : null }));
 export const unpublishNews = (id: string) => touched(call<AdminNews>('admin_news_unpublish', { p_id: id }));
 export const deleteNews = (id: string) => touched(call<void>('admin_news_delete', { p_id: id }));

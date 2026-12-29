@@ -312,6 +312,9 @@ export const SERVER_ERRORS: Record<string, string> = {
   'invalid value': GENERIC,
   'unknown field': GENERIC,
   'unknown audience': GENERIC,
+  // Each destination its own news (20261229200000_irly_news_country).
+  'unknown destination': GENERIC,
+  'this news item was already sent to its members': 'This news item was already sent to its members: its destination can no longer change',
   'unknown category': GENERIC,
   'unknown placement': GENERIC,
   'unknown flavour': GENERIC,
