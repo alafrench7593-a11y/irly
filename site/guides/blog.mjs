@@ -1693,8 +1693,9 @@ export const POSTS = [
     path: 'blog/how-often-see-someone-become-friend/',
     city: 'Dubai',
     published: '2026-11-11',
+    updated: '2026-12-29',
     title: 'How Often to See Someone Before They Become a Friend | IRLY',
-    description: 'There is no magic number, but a rhythm helps. How often to meet a new person, what kind of time counts, and how to keep it going when life gets busy.',
+    description: 'There is no magic number, but a rhythm helps. How often to meet a new person, what time counts, the signs it is working, and what to do when it slows.',
     h1: 'How often to see someone before they become a friend',
     lead: 'There is no fixed number of meetings that turns someone into a friend. What helps most is a steady rhythm: seeing the same person again and again over a few months, rather than one long evening followed by silence. Short and regular usually works better than rare and intense.',
     sections: [
@@ -1719,9 +1720,32 @@ export const POSTS = [
 <p>If you met at a class, the step from classmate to friend is covered in <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a>.</p>`,
       },
       {
+        h2: 'Book the next meeting before you part',
+        html: `<p>Once you have met a few times, the risk is no longer the first message but the drift between meetings. Many new connections stall not because either person lost interest, but because nobody named the next date. The simplest habit is to agree on it before you part, while you are both still enjoying yourselves: “Same walk next Saturday?” or “I’m going to that market on Friday, want to come?” Agreeing face to face saves a round of messages later, and if the day does not suit them, offering another one on the spot keeps the rhythm going.</p>
+<p>Make the next plan close to the last one in effort. If you met over coffee, the next step is another coffee or a walk, not a weekend away. As you see each other more, you can stretch it: a longer meal, an evening with each other’s friends, an outing that takes half a day. If you have not yet had a second meeting, <a href="../follow-up-message-after-meeting-someone/">following up after meeting someone</a> covers that first message.</p>`,
+      },
+      {
+        h2: 'Signs a friendship is taking hold',
+        html: `<p>You rarely notice the moment someone becomes a friend, but a few signs tell you it is happening:</p>
+<ul>
+<li>they suggest plans too, not only you;</li>
+<li>you can cancel or move a plan without a long apology, and so can they;</li>
+<li>you talk about things outside the place where you met, such as family, work or worries;</li>
+<li>you have small references only the two of you understand;</li>
+<li>you think of telling them when something happens to you.</li>
+</ul>
+<p>Once two or three of these are true, you can relax the rhythm a little; a friendship that has taken hold survives a busy month. Before that, a long gap costs more, so it is worth protecting the regular slot.</p>`,
+      },
+      {
         h2: 'When it slows down',
         html: `<p>In a city where many people travel and work long hours, gaps are normal. A slow reply or a cancelled plan is rarely a verdict on you. Suggest another date once or twice, and keep it light. If the other person never proposes anything in return after several tries, put your energy elsewhere without bitterness: you need a few people who meet you halfway, not everyone. Keep meeting new people in parallel, so that one quiet connection does not leave your whole week empty. If months have passed and nothing has stuck yet, <a href="../still-no-friends-after-6-months-dubai/">still no friends after six months in Dubai</a> helps you see what to change. The pillar guide on <a href="../../dubai/make-friends/">making friends in Dubai</a> gives a wider plan.</p>`,
       },
+    ],
+    faq: [
+      { q: 'Can you become friends with someone you only see once a month?', a: 'Yes, it usually just takes longer. Leave room to really talk when you do meet, and if you can, add something you both do more often, such as the same class or a regular walk.' },
+      { q: 'Do I need to tell someone I would like to be friends?', a: 'No. Suggesting the next plan says it for you. If it feels natural, a simple “I really enjoy these walks” is enough; there is no need for a bigger conversation.' },
+      { q: 'How long does it take before someone feels like a real friend?', a: 'It varies a lot from person to person. For many people it takes a few months of regular meetings, sooner if you see each other often or go through something together.' },
+      { q: 'Is it normal to feel nervous before seeing a new friend again?', a: 'Yes, many people do, especially in the first weeks. Small, familiar plans help. If the worry lasts for days or makes you cancel plans you want to keep, talk to a doctor or a mental health professional; it is a normal step.' },
     ],
     cta: { title: 'Want a rhythm that is already there?', body: 'Join a small activity that comes back every week, and see the same faces again, in real life.', label: 'Find an activity' },
     related: [
@@ -1739,8 +1763,9 @@ export const POSTS = [
     path: 'fr/blog/combien-de-fois-se-voir-pour-devenir-amis/',
     city: 'Dubaï',
     published: '2026-11-11',
+    updated: '2026-12-29',
     title: 'Combien de fois se voir avant de devenir amis ? | IRLY',
-    description: 'Pas de chiffre magique, mais un rythme aide. À quelle fréquence revoir une nouvelle personne, quel temps compte vraiment, et comment tenir dans la durée.',
+    description: 'Pas de chiffre magique, mais un rythme aide : à quelle fréquence revoir quelqu’un, quel temps compte, les signes que ça prend et quoi faire si ça ralentit.',
     h1: 'Combien de fois faut-il se voir avant de devenir amis ?',
     lead: 'Il n’existe pas de nombre de rencontres qui transforme quelqu’un en ami. Ce qui aide le plus, c’est un rythme régulier : revoir la même personne encore et encore pendant quelques mois, plutôt qu’une longue soirée suivie d’un silence. Court et régulier marche en général mieux que rare et intense.',
     sections: [
@@ -1765,9 +1790,32 @@ export const POSTS = [
 <p>Si vous vous êtes rencontrés dans un cours, le passage de simple connaissance à ami est détaillé dans <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a>.</p>`,
       },
       {
+        h2: 'Fixer la prochaine fois avant de se quitter',
+        html: `<p>Une fois que vous vous êtes vus quelques fois, le risque n’est plus le premier message, mais la dérive entre deux rencontres. Beaucoup de nouvelles relations s’arrêtent non pas parce que l’un des deux s’en désintéresse, mais parce que personne n’a fixé la date suivante. L’habitude la plus simple : convenir de la prochaine avant de vous quitter, pendant que vous passez encore un bon moment. « Même balade samedi prochain ? » ou « Je vais à ce marché vendredi, tu viens ? » Vous mettre d’accord sur place t’évite un échange de messages plus tard, et si la date ne lui convient pas, proposer tout de suite un autre jour garde le rythme.</p>
+<p>Pour la fois suivante, reste sur un effort comparable. Si vous vous êtes vus autour d’un café, l’étape d’après est un autre café ou une balade, pas un week-end ensemble. À mesure que vous vous voyez plus souvent, tu peux élargir : un repas plus long, une soirée avec vos amis respectifs, une sortie d’une demi-journée. Si vous n’en êtes pas encore à la deuxième rencontre, <a href="../message-apres-rencontre-relancer/">relancer quelqu’un après une rencontre</a> t’aide à écrire ce premier message.</p>`,
+      },
+      {
+        h2: 'Les signes qu’une amitié est en train de naître',
+        html: `<p>On remarque rarement le moment où quelqu’un devient un ami, mais quelques signes montrent que c’est en train d’arriver :</p>
+<ul>
+<li>l’autre propose aussi des sorties, pas seulement toi ;</li>
+<li>tu peux annuler ou décaler sans longues excuses, et l’autre aussi ;</li>
+<li>vous parlez de choses qui sortent du lieu où vous vous êtes rencontrés, comme la famille, le travail ou ce qui vous inquiète ;</li>
+<li>vous avez de petites références que vous seuls comprenez ;</li>
+<li>quand il t’arrive quelque chose, tu as envie de le lui raconter.</li>
+</ul>
+<p>Quand deux ou trois de ces signes sont là, tu peux desserrer un peu le rythme : une amitié bien installée survit à un mois chargé. Avant, une longue pause coûte plus cher, alors ça vaut la peine de protéger le créneau régulier.</p>`,
+      },
+      {
         h2: 'Quand ça ralentit',
         html: `<p>Dans une ville où beaucoup de gens voyagent et ont de longues journées de travail, les creux sont normaux. Une réponse lente ou un plan annulé est rarement un jugement sur toi. Propose une autre date une ou deux fois, sans en faire une affaire. Si l’autre ne propose jamais rien en retour après plusieurs essais, mets ton énergie ailleurs, sans amertume : tu as besoin de quelques personnes qui font la moitié du chemin, pas de tout le monde. Continue à rencontrer de nouvelles personnes en parallèle, pour qu’un lien en sommeil ne vide pas toute ta semaine. Si des mois ont passé sans que rien ne prenne, <a href="../toujours-pas-d-amis-apres-6-mois-dubai/">toujours pas d’amis après six mois à Dubaï</a> t’aide à voir ce qui peut changer. Le guide principal <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> propose un plan plus large.</p>`,
       },
+    ],
+    faq: [
+      { q: 'Peut-on devenir amis en se voyant une fois par mois ?', a: 'Oui, mais ça prend en général plus de temps. Garde du temps pour vraiment parler quand vous vous voyez et, si tu peux, ajoute quelque chose que vous faites plus souvent ensemble, comme le même cours ou une balade régulière.' },
+      { q: 'Faut-il dire à quelqu’un qu’on aimerait devenir amis ?', a: 'Non. Proposer la prochaine sortie le dit pour toi. Si ça vient naturellement, un simple « j’aime bien ces balades » suffit ; pas besoin d’une grande conversation.' },
+      { q: 'Combien de temps avant qu’une personne devienne un vrai ami ?', a: 'Ça varie beaucoup d’une personne à l’autre. Pour beaucoup, il faut quelques mois de rencontres régulières, moins si vous vous voyez souvent ou traversez quelque chose ensemble.' },
+      { q: 'Est-ce normal d’être nerveux avant de revoir un nouvel ami ?', a: 'Oui, c’est fréquent, surtout les premières semaines. Des sorties courtes et familières aident. Si l’appréhension dure des jours ou te fait annuler des plans que tu voulais garder, parles-en à un médecin ou à un professionnel de santé mentale : c’est une démarche normale.' },
     ],
     cta: { title: 'Envie d’un rythme déjà en place ?', body: 'Rejoins une petite activité qui revient chaque semaine et retrouve les mêmes visages, en vrai.', label: 'Trouver une activité' },
     related: [
