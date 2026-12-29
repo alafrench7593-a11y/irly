@@ -150,10 +150,11 @@ select pg_temp.check((select count(*) from public.community_members where commun
 
 -- IRLY Girl's five official communities: five, once each, same ids after a re-run.
 select pg_temp.as_admin();
-create temp table five as select topic, id from public.communities where official and deleted_at is null and topic in ('girl_newcomers', 'girl_network', 'girl_francophone', 'girl_trip', 'girl_activity');
+create temp table five as select topic, id from public.communities where official and deleted_at is null and city_id = 'dubai'
+  and topic in ('girl_newcomers', 'girl_network', 'girl_francophone', 'girl_trip', 'girl_activity');
 select pg_temp.check((select count(*) from five) = 5 and (select count(distinct topic) from five) = 5, 'the five official IRLY Girl communities exist once each');
 select private.ensure_official_communities();
-select pg_temp.check((select count(*) from public.communities c join five f using (topic) where c.official and c.deleted_at is null) = 5
+select pg_temp.check((select count(*) from public.communities c join five f using (topic) where c.official and c.deleted_at is null and c.city_id = 'dubai') = 5
   and not exists (select 1 from five f where not exists (select 1 from public.communities c where c.id = f.id and c.deleted_at is null)), 're-seeding keeps their ids and adds none');
 select pg_temp.check((select count(*) from public.conversations v join five f on f.id = v.community_id) = 5, 'one chat each');
 select pg_temp.as_user('c9900000-0000-0000-0000-0000000000a1');

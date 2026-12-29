@@ -69,8 +69,11 @@ const AREAS: Record<CityId, Record<string, [number, number]>> = {
   bangkok: {
     asok: [13.737, 100.561],
     thonglor: [13.731, 100.582],
+    ekkamai: [13.7196, 100.5853],
     sathon: [13.721, 100.53],
     silom: [13.727, 100.535],
+    siam: [13.7456, 100.534],
+    riverside: [13.7236, 100.5145],
     ari: [13.78, 100.544],
   },
   phuket: {
@@ -78,6 +81,7 @@ const AREAS: Record<CityId, Record<string, [number, number]>> = {
     chalong: [7.842, 98.339],
     bangtao: [7.993, 98.293],
     patong: [7.896, 98.296],
+    kata: [7.82, 98.298],
     oldtown: [7.885, 98.389],
   },
   pattaya: {
@@ -104,6 +108,25 @@ const AREAS: Record<CityId, Record<string, [number, number]>> = {
     nongkae: [12.535, 99.964],
     khaotakiab: [12.517, 99.978],
     hinlekfai: [12.57, 99.935],
+  },
+  kohphangan: {
+    thongsala: [9.7135, 99.991],
+    srithanu: [9.757, 99.97],
+    haadrin: [9.673, 100.0645],
+    baantai: [9.7095, 100.03],
+    chaloklum: [9.788, 100.03],
+  },
+  krabi: {
+    aonang: [8.032, 98.825],
+    railay: [8.011, 98.838],
+    krabitown: [8.0863, 98.9063],
+    klongmuang: [8.056, 98.76],
+  },
+  kohtao: {
+    sairee: [10.0985, 99.827],
+    maehaad: [10.088, 99.8235],
+    chalok: [10.06, 99.832],
+    tanote: [10.087, 99.856],
   },
   bali: {
     ubud: [-8.5069, 115.2625],

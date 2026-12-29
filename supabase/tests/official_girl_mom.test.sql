@@ -47,6 +47,8 @@ create or replace function pg_temp.listed(p_space text) returns text[] language 
   from public.communities c join public.community_topics t on t.topic = c.topic
   where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null
     and private.topic_space(t.topic, t.girl_only) = p_space
+    -- Dubai's (IRLY Thailand's, since 20261229120000, are checked in thailand.test.sql).
+    and c.city_id = 'dubai'
 $$;
 
 select pg_temp.as_admin();
@@ -74,17 +76,20 @@ select pg_temp.check(pg_temp.listed('mom')
     = array['mom_expat', 'mom_activity', 'mom_sport', 'mom_running', 'mom_padel', 'mom_trip', 'mom_network', 'mom_francaise'],
   'IRLY Mom Community: its eight, Mom CEO included');
 select pg_temp.check((select array_agg(c.name order by t.sort) from public.communities c join public.community_topics t using (topic)
-    where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null and private.topic_space(t.topic, t.girl_only) = 'girl')
+    where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null and private.topic_space(t.topic, t.girl_only) = 'girl'
+      and c.city_id = 'dubai')
   = array['Girl Expat', 'Girl Activité', 'Girl Sport', 'Girl Running Club', 'Girl Padel Club', 'Girl Trip', 'Girl CEO', 'Les Françaises à Dubaï'],
   'IRLY Girl: the owner''s names');
 select pg_temp.check((select array_agg(c.name order by t.sort) from public.communities c join public.community_topics t using (topic)
-    where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null and private.topic_space(t.topic, t.girl_only) = 'mom')
+    where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null and private.topic_space(t.topic, t.girl_only) = 'mom'
+      and c.city_id = 'dubai')
   = array['Mom Expat', 'Mom Activité', 'Mom Sport', 'Mom Running Club', 'Mom Padel Club', 'Mom Trip', 'Mom CEO', 'Les Mamans françaises à Dubaï'],
   'IRLY Mom Community: the owner''s names');
-select pg_temp.check(not exists (select 1 from public.communities where official and parent_id is null and deleted_at is null and retired_at is null and city_id <> 'dubai'),
-  'every listed official community is in Dubai');
-select pg_temp.check((select count(*) from public.communities where official and parent_id is null and deleted_at is null and retired_at is null) = 24,
-  'one row per topic, 24 in all');
+select pg_temp.check(not exists (select 1 from public.communities where official and parent_id is null and deleted_at is null and retired_at is null
+    and city_id not in ('dubai', 'bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao')),
+  'every listed official community is in Dubai (or IRLY Thailand, 20261229120000)');
+select pg_temp.check((select count(*) from public.communities where official and parent_id is null and deleted_at is null and retired_at is null and city_id = 'dubai') = 24,
+  'one row per topic, 24 in all (Dubai)');
 select pg_temp.check((select bool_and(c.girl_only) from public.communities c join public.community_topics t using (topic)
     where c.official and c.parent_id is null and private.topic_space(t.topic, t.girl_only) in ('girl', 'mom')),
   'every Girl and Mom official community is women only');
@@ -92,7 +97,8 @@ select pg_temp.check((select bool_and(description is not null and tagline is not
     where official and parent_id is null and deleted_at is null and retired_at is null and topic <> 'girl_network'),
   'each one has its tagline and description');
 select pg_temp.check((select count(*) from public.conversations v join public.communities c on c.id = v.community_id
-    where c.official and c.parent_id is null and c.retired_at is null and (c.topic like 'mom\_%' or c.topic in ('girl_running', 'girl_padel', 'girl_francaise'))) = 11,
+    where c.official and c.parent_id is null and c.retired_at is null and c.city_id = 'dubai'
+      and (c.topic like 'mom\_%' or c.topic in ('girl_running', 'girl_padel', 'girl_francaise'))) = 11,
   'each new one has its chat');
 -- The Girl four came back: same rows as before (made once, no second one).
 select pg_temp.check((select count(*) from public.communities where official and parent_id is null and deleted_at is null
@@ -248,9 +254,9 @@ select pg_temp.check(exists (select 1 from public.community_feed(:'girls_id') wh
 
 -- ───────── 8. Kim, content staff: each space orders its own ─────────
 select pg_temp.as_user('d0c10000-0000-0000-0000-0000000000a6');
-select pg_temp.check((select count(*) from public.admin_official_topics() where space = 'mixte') = 8
+select pg_temp.check((select count(*) from public.admin_official_topics() where space = 'mixte') = 11
   and (select count(*) from public.admin_official_topics() where space = 'girl') = 8
-  and (select count(*) from public.admin_official_topics() where space = 'mom') = 8, 'Kim: eight per space');
+  and (select count(*) from public.admin_official_topics() where space = 'mom') = 8, 'Kim: eight per space (IRLY: and IRLY Thailand''s three, 20261229120000)');
 select pg_temp.check((select array_agg(topic order by topic) from public.admin_official_topics() where in_network) = array['girl_network', 'mom_network', 'network'],
   'Kim: IRLY Network, Girl CEO and Mom CEO live in IRLY Network');
 select pg_temp.check(pg_temp.fails($q$select public.admin_official_reorder('mom', array['mom_expat'], 'Only one')$q$) = '22023', 'Kim: a Mom order needs all eight');

@@ -44,7 +44,7 @@ export const DESTINATIONS: Record<DestinationId, Destination> = {
     status: 'live',
     light: 'thailand',
     photo: 'thailand',
-    cities: ['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin'],
+    cities: ['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao'],
     defaultCity: 'bangkok',
   },
   singapore: {
@@ -149,15 +149,31 @@ const CITY_SECTIONS: City['homeSections'] = [
   'discover',
 ];
 
-function thaiCity(id: import('./types').ThaiCityId, name: string, region: string, coordinates: string, areas: City['areas'], coastal: boolean): City {
+/**
+ * IRLY Thailand's cities: the same sections as the Emirates, in Thai time
+ * (UTC+7) and baht. Their stats start at zero and are never shown as
+ * counters (no invented numbers): real communities, activities and events
+ * come from the server.
+ */
+function thaiCity(
+  id: import('./types').ThaiCityId,
+  name: string,
+  region: string,
+  coordinates: string,
+  areas: City['areas'],
+  options: { coastal: boolean; map: City['map']; photo: City['photo'] },
+): City {
   return {
     id, name, region, coordinates, areas, destinationId: 'thailand',
-    tagline: areas.slice(0, 3).map(a => a.name).join(' · '),
-    utcOffset: 7, currency: 'THB', light: 'thailand', photo: 'thailand',
-    launch: true, temperature: 28, map: 'coast',
+    tagline: areas.slice(0, 3).map((a) => a.name).join(' · '),
+    utcOffset: 7, currency: 'THB', light: 'thailand', photo: options.photo,
+    launch: true, temperature: 30, map: options.map,
     stats: { communities: 0, activities: 0, events: 0 },
     homeSections: ['forYou', 'nearby', 'meet', 'activities', 'events', 'places', 'communities', 'business', 'discover'],
-    activityKinds: [coastal ? 'beach' : 'cycling', 'running', 'gym', 'yoga', 'padel', 'football', 'networking'],
+    // Muay Thai is boxing; diving and snorkelling, swimming; hikes in the hills.
+    activityKinds: options.coastal
+      ? ['beach', 'boxing', 'swimming', 'kayak', 'yoga', 'gym', 'padel', 'football', 'running', 'networking']
+      : ['boxing', 'hiking', 'yoga', 'gym', 'padel', 'football', 'running', 'cycling', 'networking'],
     serviceCategories: ['housing', 'relocation', 'visa', 'coworking', 'transport', 'local'],
     businessTopics: ['visa', 'setup', 'networking', 'founders', 'freelancers'],
     discoverTitle: name,
@@ -468,44 +484,67 @@ export const CITIES: Record<CityId, City> = {
     discoverTitle: 'Discover Umm Al Quwain',
   },
   bangkok: thaiCity('bangkok', 'Bangkok', 'Bangkok', '13.756° N · 100.502° E', [
-    { id: 'asok', name: 'Asok', point: { x: 0.57, y: 0.66 } },
-    { id: 'thonglor', name: 'Thong Lor', point: { x: 0.84, y: 0.72 } },
-    { id: 'sathon', name: 'Sathon', point: { x: 0.16, y: 0.84 } },
-    { id: 'silom', name: 'Silom', point: { x: 0.23, y: 0.77 } },
-    { id: 'ari', name: 'Ari', point: { x: 0.34, y: 0.16 } },
-  ], false),
+    { id: 'asok', name: 'Asok', point: { x: 0.61, y: 0.62 } },
+    { id: 'thonglor', name: 'Thong Lor', point: { x: 0.81, y: 0.68 } },
+    { id: 'ekkamai', name: 'Ekkamai', point: { x: 0.84, y: 0.79 } },
+    { id: 'sathon', name: 'Sathon', point: { x: 0.31, y: 0.78 } },
+    { id: 'silom', name: 'Silom', point: { x: 0.36, y: 0.72 } },
+    { id: 'siam', name: 'Siam', point: { x: 0.35, y: 0.54 } },
+    { id: 'riverside', name: 'Riverside', point: { x: 0.16, y: 0.75 } },
+    { id: 'ari', name: 'Ari', point: { x: 0.44, y: 0.21 } },
+  ], { coastal: false, map: 'coast', photo: 'bangkok' }),
   phuket: thaiCity('phuket', 'Phuket', 'Phuket', '7.95° N · 98.34° E', [
-    { id: 'rawai', name: 'Rawai', point: { x: 0.39, y: 0.84 } },
+    { id: 'rawai', name: 'Rawai', point: { x: 0.45, y: 0.84 } },
     { id: 'chalong', name: 'Chalong', point: { x: 0.49, y: 0.62 } },
-    { id: 'bangtao', name: 'Bang Tao', point: { x: 0.16, y: 0.16 } },
-    { id: 'patong', name: 'Patong', point: { x: 0.18, y: 0.46 } },
-    { id: 'oldtown', name: 'Phuket Old Town', point: { x: 0.84, y: 0.49 } },
-  ], true),
+    { id: 'bangtao', name: 'Bang Tao', point: { x: 0.35, y: 0.16 } },
+    { id: 'patong', name: 'Patong', point: { x: 0.36, y: 0.46 } },
+    { id: 'kata', name: 'Kata', point: { x: 0.37, y: 0.69 } },
+    { id: 'oldtown', name: 'Phuket Old Town', point: { x: 0.65, y: 0.49 } },
+  ], { coastal: true, map: 'bali', photo: 'phuket' }),
   pattaya: thaiCity('pattaya', 'Pattaya', 'Chon Buri', '12.93° N · 100.88° E', [
-    { id: 'jomtien', name: 'Jomtien', point: { x: 0.39, y: 0.84 } },
-    { id: 'pratumnak', name: 'Pratumnak', point: { x: 0.16, y: 0.66 } },
-    { id: 'central', name: 'Central Pattaya', point: { x: 0.50, y: 0.49 } },
-    { id: 'naklua', name: 'Na Kluea', point: { x: 0.84, y: 0.16 } },
-  ], true),
+    { id: 'jomtien', name: 'Jomtien', point: { x: 0.44, y: 0.84 } },
+    { id: 'pratumnak', name: 'Pratumnak', point: { x: 0.32, y: 0.66 } },
+    { id: 'central', name: 'Central Pattaya', point: { x: 0.5, y: 0.49 } },
+    { id: 'naklua', name: 'Na Kluea', point: { x: 0.68, y: 0.16 } },
+  ], { coastal: true, map: 'coast', photo: 'pattaya' }),
   chiangmai: thaiCity('chiangmai', 'Chiang Mai', 'Chiang Mai', '18.788° N · 98.985° E', [
-    { id: 'nimman', name: 'Nimman', point: { x: 0.16, y: 0.44 } },
-    { id: 'oldcity', name: 'Old City', point: { x: 0.47, y: 0.84 } },
-    { id: 'santitham', name: 'Santitham', point: { x: 0.35, y: 0.16 } },
-    { id: 'watket', name: 'Wat Ket', point: { x: 0.84, y: 0.68 } },
-  ], false),
+    { id: 'nimman', name: 'Nimman', point: { x: 0.16, y: 0.47 } },
+    { id: 'oldcity', name: 'Old City', point: { x: 0.47, y: 0.65 } },
+    { id: 'santitham', name: 'Santitham', point: { x: 0.35, y: 0.35 } },
+    { id: 'watket', name: 'Wat Ket', point: { x: 0.84, y: 0.58 } },
+  ], { coastal: false, map: 'coast', photo: 'chiangmai' }),
   kohsamui: thaiCity('kohsamui', 'Koh Samui', 'Surat Thani', '9.51° N · 100.01° E', [
-    { id: 'lamai', name: 'Lamai', point: { x: 0.74, y: 0.84 } },
-    { id: 'bophut', name: 'Bo Phut', point: { x: 0.67, y: 0.23 } },
-    { id: 'chaweng', name: 'Chaweng', point: { x: 0.84, y: 0.42 } },
-    { id: 'maenam', name: 'Mae Nam', point: { x: 0.48, y: 0.16 } },
-    { id: 'nathon', name: 'Nathon', point: { x: 0.16, y: 0.38 } },
-  ], true),
+    { id: 'lamai', name: 'Lamai', point: { x: 0.74, y: 0.78 } },
+    { id: 'bophut', name: 'Bo Phut', point: { x: 0.67, y: 0.28 } },
+    { id: 'chaweng', name: 'Chaweng', point: { x: 0.84, y: 0.43 } },
+    { id: 'maenam', name: 'Mae Nam', point: { x: 0.48, y: 0.22 } },
+    { id: 'nathon', name: 'Nathon', point: { x: 0.16, y: 0.4 } },
+  ], { coastal: true, map: 'bali', photo: 'kohsamui' }),
   huahin: thaiCity('huahin', 'Hua Hin', 'Prachuap Khiri Khan', '12.57° N · 99.96° E', [
     { id: 'centre', name: 'Hua Hin Centre', point: { x: 0.52, y: 0.17 } },
-    { id: 'nongkae', name: 'Nong Kae', point: { x: 0.62, y: 0.61 } },
-    { id: 'khaotakiab', name: 'Khao Takiab', point: { x: 0.84, y: 0.84 } },
-    { id: 'hinlekfai', name: 'Hin Lek Fai', point: { x: 0.16, y: 0.16 } },
-  ], true),
+    { id: 'nongkae', name: 'Nong Kae', point: { x: 0.6, y: 0.61 } },
+    { id: 'khaotakiab', name: 'Khao Takiab', point: { x: 0.78, y: 0.84 } },
+    { id: 'hinlekfai', name: 'Hin Lek Fai', point: { x: 0.22, y: 0.16 } },
+  ], { coastal: true, map: 'coast', photo: 'huahin' }),
+  kohphangan: thaiCity('kohphangan', 'Koh Phangan', 'Surat Thani', '9.73° N · 100.01° E', [
+    { id: 'thongsala', name: 'Thong Sala', point: { x: 0.34, y: 0.6 } },
+    { id: 'srithanu', name: 'Srithanu', point: { x: 0.22, y: 0.34 } },
+    { id: 'haadrin', name: 'Haad Rin', point: { x: 0.78, y: 0.84 } },
+    { id: 'baantai', name: 'Baan Tai', point: { x: 0.58, y: 0.62 } },
+    { id: 'chaloklum', name: 'Chaloklum', point: { x: 0.58, y: 0.16 } },
+  ], { coastal: true, map: 'bali', photo: 'kohphangan' }),
+  krabi: thaiCity('krabi', 'Krabi', 'Krabi', '8.09° N · 98.91° E', [
+    { id: 'aonang', name: 'Ao Nang', point: { x: 0.46, y: 0.58 } },
+    { id: 'railay', name: 'Railay', point: { x: 0.52, y: 0.67 } },
+    { id: 'krabitown', name: 'Krabi Town', point: { x: 0.84, y: 0.33 } },
+    { id: 'klongmuang', name: 'Klong Muang', point: { x: 0.16, y: 0.47 } },
+  ], { coastal: true, map: 'coast', photo: 'krabi' }),
+  kohtao: thaiCity('kohtao', 'Koh Tao', 'Surat Thani', '10.10° N · 99.84° E', [
+    { id: 'sairee', name: 'Sairee', point: { x: 0.27, y: 0.16 } },
+    { id: 'maehaad', name: 'Mae Haad', point: { x: 0.21, y: 0.35 } },
+    { id: 'chalok', name: 'Chalok Baan Kao', point: { x: 0.36, y: 0.84 } },
+    { id: 'tanote', name: 'Tanote Bay', point: { x: 0.79, y: 0.36 } },
+  ], { coastal: true, map: 'bali', photo: 'kohtao' }),
   bali: {
     id: 'bali',
     destinationId: 'bali',

@@ -130,7 +130,12 @@ const norm = (s: string) =>
 /** Strip accents for area/city matching ("Abou Dhabi" ~ "abu dhabi" stays explicit below). */
 const plain = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-const CITY_ALIASES: Record<string, string> = { bali: 'bali', 'abou dhabi': 'abudhabi', 'abu dhabi': 'abudhabi', rak: 'rak', 'ras al khaimah': 'rak', uaq: 'uaq', 'umm al quwain': 'uaq', charjah: 'sharjah', dubaï: 'dubai' };
+const CITY_ALIASES: Record<string, string> = {
+  bali: 'bali', 'abou dhabi': 'abudhabi', 'abu dhabi': 'abudhabi', rak: 'rak', 'ras al khaimah': 'rak', uaq: 'uaq', 'umm al quwain': 'uaq', charjah: 'sharjah', dubaï: 'dubai',
+  // IRLY Thailand's cities, as people write them.
+  'chiang mai': 'chiangmai', chiangmai: 'chiangmai', 'koh samui': 'kohsamui', samui: 'kohsamui',
+  'hua hin': 'huahin', 'koh phangan': 'kohphangan', 'ko phangan': 'kohphangan', phangan: 'kohphangan', 'koh tao': 'kohtao', 'ko tao': 'kohtao', 'ao nang': 'krabi',
+};
 
 export function parseCommand(input: string, geo: GeoIndex): Command {
   const text = norm(input);
@@ -191,6 +196,8 @@ export function parseCommand(input: string, geo: GeoIndex): Command {
   // City, then area (longest name first so "Dubai Marina" beats "Dubai").
   for (const [alias, id] of Object.entries(CITY_ALIASES)) if (t.includes(plain(alias))) e.cityId = id;
   if (!e.cityId) for (const c of geo.cities) if (new RegExp(`\\b${plain(c.name.toLowerCase())}\\b`).test(t)) e.cityId = c.id;
+  // "Je suis en Thaïlande" without a city: IRLY Thailand's first city, Bangkok.
+  if (!e.cityId && geo.cities.some((c) => c.id === 'bangkok') && /\bthai?land[e]?\b/.test(t)) e.cityId = 'bangkok';
   const areas = [...geo.areas].sort((a, b) => b.name.length - a.name.length);
   for (const a of areas) {
     const names = [plain(a.name.toLowerCase()), a.id];

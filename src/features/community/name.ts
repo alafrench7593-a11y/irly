@@ -71,6 +71,9 @@ const TOPIC_LABEL: Record<string, string> = {
   lifestyle: 'Lifestyle',
   nights: 'Nights out',
   help: 'Help & Questions',
+  francais_ville: 'Les Français',
+  colocation: 'Colocation',
+  nomads: 'Entrepreneurs & Digital Nomads',
 };
 
 const words = (slug: string) => slug.replace(/[_-]+/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()).trim();

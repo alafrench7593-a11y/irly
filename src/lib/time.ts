@@ -111,7 +111,9 @@ export function isHappeningNow(when: When, city: Pick<City, 'utcOffset'>, now = 
 }
 
 const HOUR_MS = 60 * 60 * 1000;
-export const offsetOf = (cityId: string | null | undefined) => (cityId === 'bali' ? 8 : cityId && ['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin'].includes(cityId) ? 7 : 4);
+/** IRLY Thailand's cities: Thai time, UTC+7 (src/data/destinations.ts). */
+const THAI_CITIES = new Set(['bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao']);
+export const offsetOf = (cityId: string | null | undefined) => (cityId === 'bali' ? 8 : cityId && THAI_CITIES.has(cityId) ? 7 : 4);
 
 /**
  * A server timestamp written as the city's wall clock ("Sat 12 Oct, 19:00"
