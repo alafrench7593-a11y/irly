@@ -1,5 +1,7 @@
 -- IRLY's official communities in Dubai only, the owner's list of 2026-11-06
--- (migration 20261108200000_irly_official_communities_dubai).
+-- (migration 20261108200000_irly_official_communities_dubai). Since
+-- 20261229120000 IRLY Thailand has its own too: every check below is on
+-- Dubai, and nothing official exists outside Dubai and Thailand.
 \set ON_ERROR_STOP 1
 
 create or replace function pg_temp.check(ok boolean, label text) returns void language plpgsql as $$
@@ -10,21 +12,23 @@ end $$;
 
 create or replace function pg_temp.listed() returns text[] language sql as $$
   select coalesce(array_agg(c.topic order by c.topic), '{}') from public.communities c
-  where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null
+  where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null and c.city_id = 'dubai'
 $$;
 
 select pg_temp.check(
   (select array_agg(topic order by topic) from public.community_topics where active)
-    = array['expats', 'francais', 'girl_activity', 'girl_francaise', 'girl_network', 'girl_newcomers', 'girl_padel', 'girl_running', 'girl_sport', 'girl_trip', 'lifestyle', 'mom_activity', 'mom_expat', 'mom_francaise', 'mom_network', 'mom_padel', 'mom_running', 'mom_sport', 'mom_trip', 'network', 'padel', 'running', 'sport', 'trip'],
-  'active topics are exactly the owner''s list: IRLY, IRLY Girl and IRLY Mom Community (20261109000000)');
-select pg_temp.check(not exists (select 1 from public.community_topics where active and cities <> '{dubai}'),
-  'every active topic runs in Dubai only');
+    = array['colocation', 'expats', 'francais', 'francais_ville', 'girl_activity', 'girl_francaise', 'girl_network', 'girl_newcomers', 'girl_padel', 'girl_running', 'girl_sport', 'girl_trip', 'lifestyle', 'mom_activity', 'mom_expat', 'mom_francaise', 'mom_network', 'mom_padel', 'mom_running', 'mom_sport', 'mom_trip', 'network', 'nomads', 'padel', 'running', 'sport', 'trip'],
+  'active topics are exactly the owner''s list: IRLY, IRLY Girl and IRLY Mom Community (20261109000000), IRLY Thailand''s three (20261229120000)');
+select pg_temp.check(not exists (select 1 from public.community_topics where active and not (cities <@ array['dubai', 'bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao']))
+    and not exists (select 1 from public.community_topics where active and topic not in ('colocation', 'francais_ville', 'nomads') and not ('dubai' = any (cities)))
+    and not exists (select 1 from public.community_topics where active and topic in ('colocation', 'francais_ville', 'nomads') and 'dubai' = any (cities)),
+  'every active topic runs in Dubai (and IRLY Thailand), Thailand''s three in Thailand only');
 select pg_temp.check(pg_temp.listed()
     = array['expats', 'francais', 'girl_activity', 'girl_francaise', 'girl_network', 'girl_newcomers', 'girl_padel', 'girl_running', 'girl_sport', 'girl_trip', 'lifestyle', 'mom_activity', 'mom_expat', 'mom_francaise', 'mom_network', 'mom_padel', 'mom_running', 'mom_sport', 'mom_trip', 'network', 'padel', 'running', 'sport', 'trip'],
-  'listed official communities: one per topic of the list');
+  'listed official communities: one per topic of the list (Dubai)');
 select pg_temp.check(not exists (select 1 from public.communities c
-    where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null and c.city_id <> 'dubai'),
-  'no official community is listed outside Dubai');
+    where c.official and c.parent_id is null and c.deleted_at is null and c.retired_at is null and c.city_id not in ('dubai', 'bangkok', 'phuket', 'pattaya', 'chiangmai', 'kohsamui', 'huahin', 'kohphangan', 'krabi', 'kohtao')),
+  'no official community is listed outside Dubai and IRLY Thailand');
 select pg_temp.check((select name from public.communities where official and topic = 'running' and city_id = 'dubai' and parent_id is null) = 'IRLY Running Club',
   'IRLY Running is renamed IRLY Running Club');
 select pg_temp.check((select name from public.communities where official and topic = 'padel' and city_id = 'dubai' and parent_id is null and retired_at is null) = 'IRLY Padel Club',

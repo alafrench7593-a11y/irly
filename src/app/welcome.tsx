@@ -1,7 +1,7 @@
 import { useFocusEffect, useRouter } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useCallback, useEffect, useRef, useState, type RefObject } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { ScrollView, StyleSheet, View } from 'react-native';
 import Animated, {
   FadeIn,
   useAnimatedStyle,
@@ -20,7 +20,7 @@ import { Glass } from '@/components/ui/Glass';
 import { Icon } from '@/components/ui/Icon';
 import { Text } from '@/components/ui/Text';
 import { Photo } from '@/components/visual/Photo';
-import { DESTINATIONS, UPCOMING_DESTINATIONS, destinationOpen } from '@/data/destinations';
+import { DESTINATIONS, LIVE_DESTINATIONS, UPCOMING_DESTINATIONS, destinationOpen } from '@/data/destinations';
 import type { Destination } from '@/data/types';
 import { SIGNUP_ROUTES, signupStep } from '@/features/auth/signup';
 import { IrlyStory, STORY_VERSION } from '@/features/onboarding/IrlyStory';
@@ -120,7 +120,7 @@ export default function Welcome() {
     setDestination(dest.id);
     expand(ref, { photo: dest.photo }, dest.light, () => {
       // A sign-up left halfway continues at its first unanswered step (the answers are kept on the phone).
-      router.push((dest.id === 'emirates' ? '/onboarding/emirates' : SIGNUP_ROUTES[signupStep(useStore.getState().profile)]) as never);
+      router.push((dest.cities.length > 1 ? '/onboarding/emirates' : SIGNUP_ROUTES[signupStep(useStore.getState().profile)]) as never);
     });
   };
 
@@ -167,13 +167,13 @@ export default function Welcome() {
               Each IRLY is for the people who live there. Choosing one says that you live there; if you move, you ask to change region in your settings.
             </Text>
           </Animated.View>
-          <View style={styles.cards}>
-            {(['emirates', 'bali'] as const).map((id, i) => (
-              <Animated.View key={id} entering={enter.rise(i + 1, 180)} style={{ flex: 1 }}>
+          <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.cards}>
+            {LIVE_DESTINATIONS.map((id, i) => (
+              <Animated.View key={id} entering={enter.rise(i + 1, 180)} style={{ flexGrow: 1, minHeight: 174 }}>
                 <DestinationCard dest={DESTINATIONS[id]} index={i} parallax={parallax} onChoose={choose} />
               </Animated.View>
             ))}
-          </View>
+          </ScrollView>
           <Animated.View entering={FadeIn.delay(850).duration(500)} style={{ alignItems: 'center' }}>
             <PressableScale haptic="select" onPress={() => router.push('/account')} accessibilityRole="link" accessibilityLabel="Already have an account? Sign in" hitSlop={8}>
               <Text variant="bodyS" color="rgba(255,255,255,0.75)">
@@ -232,17 +232,17 @@ function DestinationCard({
       </Animated.View>
       <View style={styles.cardTop}>
         <Glass dark style={styles.flag}>
-          <Text style={{ fontSize: 20 }}>{isEmirates ? dest.flag : '🌴'}</Text>
+          <Text style={{ fontSize: 20 }}>{dest.id === 'bali' ? '🌴' : dest.flag}</Text>
         </Glass>
-        {open ? <Badge kind="live" onDark label={isEmirates ? '7 emirates · live' : 'Island-wide · live'} /> : <SoonPill />}
+        {open ? <Badge kind="live" onDark label={isEmirates ? '7 emirates · live' : dest.id === 'thailand' ? tx('{n} cities', { n: dest.cities.length }) : 'Island-wide · live'} /> : <SoonPill />}
       </View>
       <Glass dark style={styles.cardPanel} intensity={30}>
         <View style={{ flex: 1 }}>
           <Text variant="displayM" tone="onDark">
-            {dest.name}
+            {tx(dest.name)}
           </Text>
           <Text variant="bodyS" color="rgba(255,255,255,0.72)" numberOfLines={1}>
-            {dest.tagline}
+            {tx(dest.tagline)}
           </Text>
         </View>
         {open ? (
@@ -259,7 +259,7 @@ const styles = StyleSheet.create({
   root: { flex: 1, overflow: 'hidden' },
   center: { ...StyleSheet.absoluteFill, alignItems: 'center', justifyContent: 'center' },
   choose: { flex: 1 },
-  cards: { flex: 1, gap: 14, paddingHorizontal: space.gutter, paddingTop: space[6], paddingBottom: space[5] },
+  cards: { flexGrow: 1, gap: 10, paddingHorizontal: space.gutter, paddingTop: space[6], paddingBottom: space[5] },
   card: { flex: 1, borderRadius: radius.xl, overflow: 'hidden', justifyContent: 'space-between' },
   cardTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: 14 },
   flag: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },

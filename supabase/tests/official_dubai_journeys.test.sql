@@ -190,7 +190,8 @@ select pg_temp.check((select array_agg(name order by ord) from public.girl_offic
 -- ───────── Cleo, content staff: the official order per space ─────────
 select pg_temp.as_user('d0b10000-0000-0000-0000-0000000000a6');
 select pg_temp.check((select array_agg(topic order by sort) from public.admin_official_topics() where space = 'mixte')
-  = array['expats', 'lifestyle', 'sport', 'running', 'padel', 'trip', 'network', 'francais'], 'Cleo: IRLY Mixte, the eight in order');
+  = array['expats', 'lifestyle', 'sport', 'running', 'padel', 'trip', 'network', 'francais', 'francais_ville', 'colocation', 'nomads'],
+  'Cleo: IRLY Mixte, the eight in order, then IRLY Thailand''s three (20261229120000)');
 select pg_temp.check((select array_agg(topic order by sort) from public.admin_official_topics() where space = 'girl')
   = array['girl_newcomers', 'girl_activity', 'girl_sport', 'girl_running', 'girl_padel', 'girl_trip', 'girl_network', 'girl_francaise'],
   'Cleo: IRLY Girl, the mirror of IRLY in order (Girl CEO where IRLY Network is)');
@@ -203,7 +204,7 @@ select pg_temp.check((select array_agg(topic order by sort) from public.admin_of
   = array['mom_activity', 'mom_expat', 'mom_sport', 'mom_running', 'mom_padel', 'mom_trip', 'mom_network', 'mom_francaise'], 'Cleo: IRLY Mom Community''s order saves');
 select pg_temp.check(pg_temp.fails($q$select public.admin_official_reorder('girl', array['mom_expat', 'girl_newcomers', 'girl_activity', 'girl_sport', 'girl_running', 'girl_padel', 'girl_trip', 'girl_network', 'girl_francaise'], 'Mix')$q$) = '22023',
   'Cleo: a Mom community cannot be ordered in IRLY Girl');
-select public.admin_official_reorder('mixte', array['francais', 'padel', 'running', 'expats', 'lifestyle', 'sport', 'trip', 'network'], 'French first this week');
+select public.admin_official_reorder('mixte', array['francais', 'padel', 'running', 'expats', 'lifestyle', 'sport', 'trip', 'network', 'francais_ville', 'colocation', 'nomads'], 'French first this week');
 select pg_temp.check((select topic from public.community_list('dubai') where official and not girl_only limit 1) = 'francais', 'Cleo: the list follows the new order');
 select public.admin_official_reorder('girl', array['girl_network', 'girl_newcomers', 'girl_activity', 'girl_sport', 'girl_running', 'girl_padel', 'girl_trip', 'girl_francaise'], 'CEO first');
 select pg_temp.check((select topic from public.admin_official_topics() where space = 'girl' order by sort limit 1) = 'girl_network', 'Cleo: IRLY Girl''s order saves');

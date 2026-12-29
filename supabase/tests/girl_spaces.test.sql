@@ -123,10 +123,12 @@ select pg_temp.as_admin();
 select pg_temp.check((select count(*) from public.irl_posts where id::text like 'c9300000-%') = 3, 'none of his tries wrote a Live');
 
 -- ───────── 3. The five official IRLY Girl communities ─────────
-select pg_temp.check((select count(*) from public.communities where official and deleted_at is null and topic in ('girl_newcomers', 'girl_network', 'girl_francophone', 'girl_trip', 'girl_activity')) = 5, 'five official IRLY Girl communities');
+select pg_temp.check((select count(*) from public.communities where official and deleted_at is null and city_id = 'dubai'
+  and topic in ('girl_newcomers', 'girl_network', 'girl_francophone', 'girl_trip', 'girl_activity')) = 5, 'five official IRLY Girl communities (Dubai)');
 select pg_temp.check((select bool_and(girl_only) from public.communities where topic like 'girl\_%' and official), '… all women only');
 select private.ensure_official_communities();
-select pg_temp.check((select count(*) from public.communities where official and deleted_at is null and topic in ('girl_newcomers', 'girl_network', 'girl_francophone', 'girl_trip', 'girl_activity')) = 5, '… making them again creates no duplicate');
+select pg_temp.check((select count(*) from public.communities where official and deleted_at is null and city_id = 'dubai'
+  and topic in ('girl_newcomers', 'girl_network', 'girl_francophone', 'girl_trip', 'girl_activity')) = 5, '… making them again creates no duplicate');
 
 select pg_temp.as_user('c9300000-0000-0000-0000-0000000000a1');
 select pg_temp.check((select array_agg(name order by ord) from public.girl_official_communities() with ordinality as g(id, topic, name, tagline, emoji, members, is_member, city_id, cover_path, ord))

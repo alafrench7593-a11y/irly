@@ -20,7 +20,7 @@ import { dubai } from './dubai';
  * professionals) are reused because they serve every emirate.
  */
 
-type RegionalCityId = Exclude<CityId, 'dubai' | 'bali'>;
+type RegionalCityId = Exclude<CityId, 'dubai' | 'bali' | import('../types').ThaiCityId>;
 
 type PersonSeed = {
   name: string;
@@ -230,7 +230,15 @@ const FLAVORS: Record<RegionalCityId, Flavor> = {
 
 const cache = new Map<RegionalCityId, CityContent>();
 
-export function regionalContent(cityId: RegionalCityId): CityContent {
+const emptyThailand: CityContent = {
+  people: [], sessions: [], events: [], places: [], communities: [], services: [],
+  guides: [], professionals: [], feed: [], editorials: [], conversations: [],
+};
+
+export function regionalContent(id: Exclude<CityId, 'dubai' | 'bali'>): CityContent {
+  // Thai cities start with server content only, without UAE demo data.
+  if (CITIES[id].destinationId === 'thailand') return emptyThailand;
+  const cityId = id as RegionalCityId;
   const hit = cache.get(cityId);
   if (hit) return hit;
 

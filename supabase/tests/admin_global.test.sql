@@ -196,14 +196,15 @@ begin
   perform pg_temp.as_user('d0a00000-0000-0000-0000-000000000004');
   select array_agg(topic order by sort, topic) into mixte from public.admin_official_topics() where space = 'mixte';
   -- The owner's list of 2026-11-06 (20261108200000).
-  perform pg_temp.check(mixte = array['expats', 'lifestyle', 'sport', 'running', 'padel', 'trip', 'network', 'francais'], 'E: IRLY''s eight, in the owner''s order');
+  perform pg_temp.check(mixte = array['expats', 'lifestyle', 'sport', 'running', 'padel', 'trip', 'network', 'francais', 'francais_ville', 'colocation', 'nomads'],
+    'E: IRLY''s eight, in the owner''s order, then IRLY Thailand''s three (20261229120000)');
   perform pg_temp.check((select array_agg(topic order by sort) from public.admin_official_topics() where space = 'girl')
     = array['girl_newcomers', 'girl_activity', 'girl_sport', 'girl_running', 'girl_padel', 'girl_trip', 'girl_network', 'girl_francaise'],
     'E: IRLY Girl mirrors IRLY (20261109000000), Girl CEO inside IRLY Network');
   perform pg_temp.check((select array_agg(topic order by sort) from public.admin_official_topics() where space = 'mom')
     = array['mom_expat', 'mom_activity', 'mom_sport', 'mom_running', 'mom_padel', 'mom_trip', 'mom_network', 'mom_francaise'],
     'E: IRLY Mom Community mirrors IRLY (20261109000000), Mom CEO inside IRLY Network');
-  rev := array['lifestyle', 'francais', 'network', 'trip', 'padel', 'running', 'sport', 'expats'];
+  rev := array['lifestyle', 'francais', 'network', 'trip', 'padel', 'running', 'sport', 'expats', 'nomads', 'colocation', 'francais_ville'];
   perform pg_temp.check(pg_temp.fails($q$select public.admin_official_reorder('mixte', array['lifestyle', 'lifestyle', 'sport', 'expats'], 'New order')$q$) = '22023', 'E: a duplicate is refused');
   perform pg_temp.check(pg_temp.fails($q$select public.admin_official_reorder('mixte', array['lifestyle', 'sport', 'expats'], 'New order')$q$) = '22023', 'E: a missing community is refused');
   perform pg_temp.check(pg_temp.fails($q$select public.admin_official_reorder('mixte', array['lifestyle', 'network', 'sport', 'expats', 'ghost'], 'New order')$q$) = '22023', 'E: an unknown one is refused');
@@ -229,8 +230,12 @@ select pg_temp.as_admin();
 select private.ensure_official_communities();
 select pg_temp.check((select count(*) from public.communities where official) = (select n from e_before), 'E: no official community created twice');
 select pg_temp.check(not exists (select 1 from public.communities where official and topic = 'sport' and parent_id is null and deleted_at is null
+    and city_id <> 'bangkok'
     and (description <> 'Find sports partners, plan sessions and train with people who share your goals.' or tagline <> 'Train together in Dubai.')),
   'E: the new texts reach every city and survive the official sync');
+select pg_temp.check((select tagline = 'Play, train and stay active together in Thailand.' from public.communities
+    where official and topic = 'sport' and city_id = 'bangkok' and parent_id is null and deleted_at is null),
+  'E: … except a city with its own words (IRLY Thailand, 20261229120000), kept through the sync');
 select pg_temp.check((select count(*) from private.admin_audit where action = 'official.reordered' and actor = 'd0a00000-0000-0000-0000-000000000004') = 1,
   'E: the reorder is journaled once (the repeat changed nothing)');
 select pg_temp.check(exists (select 1 from private.admin_audit where action = 'official.texts_edited' and details ->> 'topic' = 'sport'), 'E: the text edit is journaled');

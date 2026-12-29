@@ -69,7 +69,7 @@ expect(belongsToSpace(womenClub, 'girl') && !belongsToSpace(womenClub, 'mixte') 
 
 // Every community list the app reads returns each community's own photo (cover_path): the latest
 // definition of each list RPC called in src/ (migrations in order) has it in its result.
-const COMMUNITY_LISTS = ['community_list', 'community_directory', 'community_recommend', 'member_communities', 'girl_official_communities', 'mom_official_communities'];
+const COMMUNITY_LISTS = ['community_list', 'community_directory', 'community_recommend', 'member_communities', 'girl_official_communities', 'girl_official_communities_in', 'mom_official_communities'];
 const root = new URL('..', import.meta.url).pathname;
 const sources: string[] = [];
 const walk = (dir: string) => {
