@@ -2,16 +2,14 @@
 
 From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://www.pexels.com/license/): free for commercial use, no attribution required. Credited with thanks.
 
-- **apartment**: by [setthayos](https://pixabay.com/users/setthayos-6827185/), https://pixabay.com/photos/pray-buddha-statue-measure-religion-5183171/
 - **bangkok**: by [Pexels](https://pixabay.com/users/Pexels-2286921/), https://pixabay.com/photos/city-aerial-view-illuminated-2178705/
 - **bbq**: by [darkness_s](https://pixabay.com/users/darkness_s-9359670/), https://pixabay.com/photos/chiangmai-market-night-thailand-5308180/
 - **beachSunset**: by [nextvoyage](https://pixabay.com/users/nextvoyage-5275305/), https://pixabay.com/photos/thailand-sunset-island-ocean-8580212/
 - **car**: by [viarami](https://pixabay.com/users/viarami-13458823/), https://pixabay.com/photos/road-asia-thailand-bangkok-7425079/
 - **chiangmai**: by [Michelle-Maria](https://pixabay.com/users/Michelle-Maria-165491/), https://pixabay.com/photos/temple-architecture-building-facade-1670926/
-- **climbing**: by [NaiyDeen](https://pixabay.com/users/NaiyDeen-7722100/), https://pixabay.com/photos/ant-animal-insect-red-ant-nature-3389963/
 - **coffee**: by [Ellein](https://pixabay.com/users/Ellein-4768130/), https://pixabay.com/photos/thailand-coffee-nature-coffee-2128974/
 - **coffeeBar**: by [StockSnap](https://pixabay.com/users/StockSnap-894430/), https://pixabay.com/photos/cappuccino-froth-coffee-espresso-2583512/
-- **cooking**: by [sasint](https://pixabay.com/users/sasint-3639875/), https://pixabay.com/photos/adventure-backpack-bag-boy-scout-1807495/
+- **cooking**: by [Daniel_Nebreda](https://pixabay.com/users/Daniel_Nebreda-3841176/), https://pixabay.com/photos/woman-job-business-people-market-4900849/
 - **dance**: by [sasint](https://pixabay.com/users/sasint-3639875/), https://pixabay.com/photos/actor-bangkok-asia-arts-ancient-1807557/
 - **dessert**: by [sarunya](https://pixabay.com/users/sarunya-2878717/), https://pixabay.com/photos/bananas-with-sticky-rice-khao-tom-mat-2376741/
 - **dinner**: by [qimono](https://pixabay.com/users/qimono-1962238/), https://pixabay.com/photos/fish-food-thai-thailand-dinner-2105233/
@@ -24,25 +22,21 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **familyBeach**: by [Michelle-Maria](https://pixabay.com/users/Michelle-Maria-165491/), https://pixabay.com/photos/man-son-people-person-family-3717770/
 - **fashion**: by [viarami](https://pixabay.com/users/viarami-13458823/), https://pixabay.com/photos/shopping-market-thailand-women-7434068/
 - **festival**: by [sasint](https://pixabay.com/users/sasint-3639875/), https://pixabay.com/photos/asia-dance-bangkok-cambodia-1807558/
-- **gallery**: by [99mimimi](https://pixabay.com/users/99mimimi-11658968/), https://pixabay.com/photos/girl-woman-beautiful-model-art-4373806/
+- **gallery**: by [NguyenDo](https://pixabay.com/users/NguyenDo-16137250/), https://pixabay.com/photos/travel-destination-architecture-art-5098257/
 - **girlChill**: by [Jonny_Joka](https://pixabay.com/users/Jonny_Joka-4913008/), https://pixabay.com/photos/chiang-rai-thailand-infinity-pool-2445218/
 - **girlClass**: by [Sunriseforever](https://pixabay.com/users/Sunriseforever-6314823/), https://pixabay.com/photos/thailand-east-national-thai-clothes-4601970/
-- **girlCoffee**: by [sasint](https://pixabay.com/users/sasint-3639875/), https://pixabay.com/photos/ramayana-festival-dancer-woman-1807516/
-- **girlDinner**: by [photosforyou](https://pixabay.com/users/photosforyou-124319/), https://pixabay.com/photos/pike-food-barbecue-kebab-3196409/
-- **girlFitness**: by [judithscharnowski](https://pixabay.com/users/judithscharnowski-1826923/), https://pixabay.com/photos/thailand-woman-culture-tribal-1161812/
-- **girlLaptop**: by [Daniel_Nebreda](https://pixabay.com/users/Daniel_Nebreda-3841176/), https://pixabay.com/photos/people-portrait-adult-old-woman-3190181/
+- **girlCoffee**: by [danramirez](https://pixabay.com/users/danramirez-2800795/), https://pixabay.com/photos/coffee-grains-mature-farming-plant-1474601/
+- **girlDinner**: by [ppkpichch](https://pixabay.com/users/ppkpichch-3530159/), https://pixabay.com/photos/shrimp-prawn-seafood-food-cooked-1743374/
 - **girlShopping**: by [Thailand_becausewecan](https://pixabay.com/users/Thailand_becausewecan-18908516/), https://pixabay.com/photos/road-street-market-women-people-5948665/
-- **girlSpa**: by [weareaway](https://pixabay.com/users/weareaway-285443/), https://pixabay.com/photos/thai-massage-massage-wellness-2371842/
-- **girlSunset**: by [terimakasih0](https://pixabay.com/users/terimakasih0-624267/), https://pixabay.com/photos/thailand-women-river-water-female-1385492/
+- **girlSunset**: by [RichardMc](https://pixabay.com/users/RichardMc-1834381/), https://pixabay.com/photos/evening-sunshine-sunset-relaxing-3137457/
 - **girlSurf**: by [Andy_Bay](https://pixabay.com/users/Andy_Bay-1006510/), https://pixabay.com/photos/elephant-woman-sea-young-woman-2095772/
-- **girlTravel**: by [judithscharnowski](https://pixabay.com/users/judithscharnowski-1826923/), https://pixabay.com/photos/thailand-longneck-woman-travel-1161813/
+- **girlTravel**: by [Walkerssk](https://pixabay.com/users/Walkerssk-1409366/), https://pixabay.com/photos/thailand-the-sea-person-sea-view-2436193/
 - **golf**: by [tourmandarin](https://pixabay.com/users/tourmandarin-2457176/), https://pixabay.com/photos/notice-golf-thailand-game-play-1353534/
 - **gym**: by [christopherwchiu](https://pixabay.com/users/christopherwchiu-10934115/), https://pixabay.com/photos/phuket-thailand-muay-thai-3863143/
 - **healthyFood**: by [anan2523](https://pixabay.com/users/anan2523-1227551/), https://pixabay.com/photos/seed-seeds-plant-bean-sprout-bean-945877/
 - **homeDecor**: by [analogicus](https://pixabay.com/users/analogicus-8164369/), https://pixabay.com/photos/lamps-lantern-light-multicoloured-7997033/
 - **huahin**: by [MustangJoe](https://pixabay.com/users/MustangJoe-2162920/), https://pixabay.com/photos/sunrise-beach-thailand-ocean-coast-1378851/
 - **indianFood**: by [photosforyou](https://pixabay.com/users/photosforyou-124319/), https://pixabay.com/photos/food-market-traditional-sale-stock-3177460/
-- **japaneseFood**: by [Foundry](https://pixabay.com/users/Foundry-923783/), https://pixabay.com/photos/bar-thai-asia-chinese-lettering-839577/
 - **kayak**: by [qimono](https://pixabay.com/users/qimono-1962238/), https://pixabay.com/photos/tourists-canoe-travel-nature-2129565/
 - **kids**: by [Josch13](https://pixabay.com/users/Josch13-48777/), https://pixabay.com/photos/children-boy-girl-to-play-185981/
 - **kohphangan**: by [AnjaStreng](https://pixabay.com/users/AnjaStreng-4794931/), https://pixabay.com/photos/sunset-sea-dusk-mood-2137067/
@@ -53,7 +47,6 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **luxury**: by [RichardMc](https://pixabay.com/users/RichardMc-1834381/), https://pixabay.com/photos/luxury-resort-ranong-thailand-3115234/
 - **massage**: by [unserekleinemaus](https://pixabay.com/users/unserekleinemaus-151475/), https://pixabay.com/photos/asia-thailand-koh-chang-massage-1532212/
 - **meditation**: by [sasint](https://pixabay.com/users/sasint-3639875/), https://pixabay.com/photos/monk-buddha-statue-sculpture-1782432/
-- **momYoga**: by [terimakasih0](https://pixabay.com/users/terimakasih0-624267/), https://pixabay.com/photos/thai-yoga-statues-spiritual-practice-1383550/
 - **music**: by [torresq226](https://pixabay.com/users/torresq226-8645294/), https://pixabay.com/photos/music-walking-street-chiang-mai-3634358/
 - **nature**: by [sasint](https://pixabay.com/users/sasint-3639875/), https://pixabay.com/photos/boy-monk-river-buddhist-water-1807518/
 - **nightMarket**: by [Michelle-Maria](https://pixabay.com/users/Michelle-Maria-165491/), https://pixabay.com/photos/phuket-thailand-asia-people-market-3255511/
@@ -64,7 +57,6 @@ From Pixabay (https://pixabay.com/service/license-summary/) and Pexels (https://
 - **pizza**: by [pasrasaa](https://pixabay.com/users/pasrasaa-806587/), https://pixabay.com/photos/food-pizza-pizza-restaurant-tasty-1344262/
 - **realEstate**: by [pixelRaw](https://pixabay.com/users/pixelRaw-153960/), https://pixabay.com/photos/buildings-skyscrapers-structure-5532830/
 - **sailing**: by [FonthipWard](https://pixabay.com/users/FonthipWard-119618/), https://pixabay.com/photos/beach-white-sand-thailand-holiday-261572/
-- **sauna**: by [Almi](https://pixabay.com/users/Almi-205352/), https://pixabay.com/photos/frangipani-thailand-exotic-flower-1317030/
 - **snorkel**: by [Simon](https://pixabay.com/users/Simon-3/), https://pixabay.com/photos/dive-moray-eel-giant-moray-among-464/
 - **streetFood**: by [terimakasih0](https://pixabay.com/users/terimakasih0-624267/), https://pixabay.com/photos/bangkok-thailand-floating-market-1020850/
 - **thaiBangkok**: by [sasint](https://pixabay.com/users/sasint-3639875/), https://pixabay.com/photos/grand-palace-bangkok-temple-night-1822487/
