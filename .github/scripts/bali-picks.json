@@ -98,11 +98,11 @@
   "byUrl": "https://pixabay.com/users/AgungAtmaja-27318655/"
  },
  "girlTravel": {
-  "id": "pixabay-570661",
-  "tags": "bali, indonesia, temple, prayer, offering, woman, balinese, tradition, culture, religion, ritual, shrine, statue, architecture, heritage, ceremony, spiritual, t",
-  "page": "https://pixabay.com/photos/indonesia-bali-woman-pray-temple-570661/",
-  "by": "keulefm",
-  "byUrl": "https://pixabay.com/users/keulefm-122060/"
+  "id": "owner-1",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
  },
  "girlSurf": {
   "id": "pixabay-2162874",
@@ -322,11 +322,11 @@
   "byUrl": "https://pixabay.com/users/Nawalescape-2022130/"
  },
  "baliScooter": {
-  "id": "pixabay-7195528",
-  "tags": "bali, raining, children, scooter, culture, tradition, ritual, traditional clothing, traditional fashion, night, evening, bali, bali, bali, bali, bali, scooter",
-  "page": "https://pixabay.com/photos/bali-raining-children-scooter-7195528/",
-  "by": "AgungAtmaja",
-  "byUrl": "https://pixabay.com/users/AgungAtmaja-27318655/"
+  "id": "owner-2",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
  },
  "baliVilla": {
   "id": "pixabay-4220677",
@@ -435,6 +435,13 @@
  },
  "meeting": {
   "id": "owner-7",
+  "tags": "photo supplied by the IRLY owner, who holds the rights",
+  "page": "",
+  "by": "IRLY",
+  "byUrl": ""
+ },
+ "welcomeTropic": {
+  "id": "owner-3",
   "tags": "photo supplied by the IRLY owner, who holds the rights",
   "page": "",
   "by": "IRLY",
