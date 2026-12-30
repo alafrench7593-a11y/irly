@@ -4345,4 +4345,124 @@ export const POSTS = [
       { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-new-parents-friends',
+    path: 'blog/new-parents-make-friends-dubai/',
+    city: 'Dubai',
+    published: '2026-12-30',
+    title: 'New Parents in Dubai: Making Friends After a Baby | IRLY',
+    description: 'New parent in Dubai and feeling cut off? Meet other parents at baby classes and parks, keep old friends close, and protect one hour a week that is yours.',
+    h1: 'New parents in Dubai: making friends after a baby',
+    lead: 'A baby changes your social life overnight: evenings disappear, old friends drift to a different rhythm, and your days fill with feeds and naps. The fastest way back is other parents at the same stage, met where you already go with the baby, plus one regular hour that belongs to you. Small, repeated contact matters far more than big plans you can no longer make.',
+    sections: [
+      {
+        h2: 'Why the first year can feel lonely',
+        html: `<p>Before the baby, your social life probably ran on evenings, weekends and spontaneity. All three vanish at once. If you moved to Dubai not long ago, there is often no family nearby to share the load, and friends without children keep the old timetable: brunches that start at nap time, dinners that end after bedtime. Parental leave often gives one parent long days at home with an adult conversation or two, while the other goes back to work and sees the change mostly at night. None of this means anything is wrong with you. It means the way you used to meet people no longer fits your day, and you need a new one.</p>`,
+      },
+      {
+        h2: 'Meet parents at the same stage',
+        html: `<p>The people who understand your week best are those with a baby of the same age. Their naps, their worries and their free hours look like yours, so plans are easy to make. You meet them where babies already take you:</p>
+<ul>
+<li><strong>Baby classes.</strong> Music, swimming, sensory play or baby yoga: the same group every week, which is exactly what turns a face into a friend.</li>
+<li><strong>Parks and play areas at the same hour.</strong> Go at a regular time and you will see the same parents again; a question about sleep or a pram is an easy opener.</li>
+<li><strong>Antenatal and parent groups.</strong> People you met before the birth are now going through the same weeks; a group chat that stays active is worth keeping.</li>
+<li><strong>Your building or neighbourhood.</strong> Lifts, lobbies and pools often have parents who live minutes away, the easiest kind of friend to see often.</li>
+</ul>
+<p>Our guide to <a href="../../dubai/make-friends/">making friends in Dubai</a> covers the wider picture, from communities to first messages.</p>`,
+      },
+      {
+        h2: 'Turn a nice chat into a second meeting',
+        html: `<p>Most parent conversations end with “see you around”, and then nobody does. Make the next step concrete before you leave: “We are at the park again on Thursday morning, want to join?” or “Shall we get a coffee after class next week?” Plans built around the baby’s routine are the ones that happen: a walk with prams, a coffee where a feed is no problem, a play date at home. Swap numbers on the spot, and send a short message the same day so the link does not fade. Seeing the same people regularly is what makes a friendship stick, as our piece on <a href="../weekly-routine-see-same-people-again/">a weekly routine that brings the same faces back</a> explains.</p>`,
+      },
+      {
+        h2: 'Keep your old friends, on new terms',
+        html: `<p>Friends without children often hold back because they do not want to intrude or do not know what you can manage. Tell them. Suggest what works now: a walk with the pram, a lunch near your home, an hour at your place while the baby sleeps. Accept that late nights are paused rather than gone. Keep asking about their lives too, so the friendship stays about both of you and not only the baby. If you are raising your child alone, our guide to <a href="../single-parent-make-friends-dubai/">making friends as a single parent in Dubai</a> looks at the extra challenges of doing it solo.</p>`,
+      },
+      {
+        h2: 'One hour that belongs to you',
+        html: `<p>Between work, feeds and sleep, social time without the baby rarely happens by chance. Agree with your partner, or someone you trust, on one regular slot each week when you are off duty: a sport, a class, a coffee with a friend. It does not need to be long; it needs to come back every week. It also gives you a life outside parenthood, which most new parents miss more than they expect.</p>
+<p>Feeling low after a birth is common, for mothers and fathers. If sadness, anxiety or exhaustion last for more than a couple of weeks, or you find it hard to enjoy anything, talk to your doctor, your midwife or a mental health professional; it is a normal step, and support exists for exactly this. Our guide to <a href="../../dubai/lonely/">feeling lonely in Dubai</a> lists where to start.</p>
+<p>If you are in danger or think about harming yourself or your baby, call the emergency services straight away: <strong>999</strong> (police) or <strong>998</strong> (ambulance) in the UAE.</p>`,
+      },
+      {
+        h2: 'Finding people through IRLY',
+        html: `<p>IRLY is one option among others, for people aged 18 and over. You choose your interests, join communities around them and see activities that other members create, each with its date and time, so you can pick the ones that fit around naps. You can also create an activity yourself, such as a morning walk, and choose who can see it and how many people can come; each activity has its own chat, so you can write before you meet.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Can I bring my baby when I meet new people?', a: 'Yes, and with other parents it is usually expected. Choose places where a pram fits and a feed or a nappy change is easy, and keep the first meeting short.' },
+      { q: 'What if I do not have much in common with other parents apart from the baby?', a: 'The baby is a starting point, not the whole friendship. Keep meeting a few people; with some of them you will soon talk about everything else too.' },
+      { q: 'Is it awkward to message a parent I have met only once?', a: 'Not at all; most are hoping someone will. Mention where you met, suggest one simple plan that fits around naps, and leave it there if they do not reply.' },
+      { q: 'How do I meet people if I work full time again?', a: 'Use the times you already have: weekend classes for the baby, the park on your days off, and one regular evening or weekend hour for yourself.' },
+    ],
+    cta: { title: 'New to parenthood, and to the city?', body: 'Find activities that fit around naps, or create your own, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'Making friends in Dubai as a single parent', path: 'blog/single-parent-make-friends-dubai/' },
+      { label: 'A weekly routine that brings the same faces back', path: 'blog/weekly-routine-see-same-people-again/' },
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'Group activities in Dubai', path: 'dubai/group-activities/' },
+      { label: 'Feeling lonely in Dubai', path: 'dubai/lonely/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-new-parents-friends',
+    path: 'fr/blog/jeunes-parents-se-faire-des-amis-dubai/',
+    city: 'Dubaï',
+    published: '2026-12-30',
+    title: 'Jeunes parents à Dubaï : se faire des amis après bébé | IRLY',
+    description: 'Jeune parent à Dubaï et la vie sociale en pause ? Rencontre d’autres parents aux activités bébé et au parc, garde tes amis et protège une heure par semaine.',
+    h1: 'Jeunes parents à Dubaï : se faire des amis après l’arrivée de bébé',
+    lead: 'Un bébé change ta vie sociale du jour au lendemain : les soirées disparaissent, tes amis gardent un autre rythme et tes journées se remplissent de biberons ou de tétées et de siestes. Le plus rapide pour retrouver du lien, ce sont d’autres parents au même stade, rencontrés là où tu vas déjà avec bébé, et une heure régulière rien qu’à toi. De petits contacts répétés comptent bien plus que de grands projets que tu ne peux plus faire.',
+    sections: [
+      {
+        h2: 'Pourquoi la première année peut isoler',
+        html: `<p>Avant bébé, ta vie sociale tenait sans doute aux soirées, aux week-ends et à l’imprévu. Les trois disparaissent d’un coup. Si tu viens d’arriver à Dubaï, il n’y a souvent pas de famille à côté pour souffler, et les amis sans enfants gardent leur rythme : des brunchs à l’heure de la sieste, des dîners qui finissent après le coucher. Pendant le congé, l’un des parents passe de longues journées à la maison avec une ou deux conversations d’adulte, pendant que l’autre reprend le travail et vit surtout le changement le soir. Tout ça ne veut pas dire que quelque chose cloche chez toi : ta façon de rencontrer du monde ne colle plus à tes journées, et il t’en faut une nouvelle.</p>`,
+      },
+      {
+        h2: 'Rencontrer des parents au même stade',
+        html: `<p>Les personnes qui comprennent le mieux ta semaine sont celles qui ont un bébé du même âge. Leurs siestes, leurs inquiétudes et leurs moments libres ressemblent aux tiens, alors les plans se font facilement. Tu les croises là où les bébés t’emmènent déjà :</p>
+<ul>
+<li><strong>Les activités bébé.</strong> Éveil musical, bébés nageurs, motricité ou yoga parent-bébé : le même groupe chaque semaine, exactement ce qui transforme un visage familier en amitié.</li>
+<li><strong>Les parcs et aires de jeux, à la même heure.</strong> Va-y à heure fixe et tu reverras les mêmes parents ; une question sur le sommeil ou une poussette suffit pour lancer la conversation.</li>
+<li><strong>Les groupes de préparation et de parents.</strong> Les personnes rencontrées avant la naissance traversent les mêmes semaines que toi ; un groupe de discussion qui reste actif vaut la peine d’être gardé.</li>
+<li><strong>Ton immeuble ou ton quartier.</strong> Ascenseurs, halls et piscines voient souvent passer des parents qui vivent à quelques minutes, le genre d’amis le plus facile à revoir.</li>
+</ul>
+<p>Notre guide pour <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> donne la vue d’ensemble, des communautés aux premiers messages.</p>`,
+      },
+      {
+        h2: 'Transformer une bonne discussion en deuxième rencontre',
+        html: `<p>La plupart des échanges entre parents finissent par « on se recroise », et personne ne relance. Propose une suite précise avant de partir : « On revient au parc jeudi matin, tu viens ? » ou « Un café après l’activité la semaine prochaine ? » Les plans qui suivent le rythme de bébé sont ceux qui se font : une balade en poussette, un café où donner à manger ne pose aucun problème, un moment de jeu à la maison. Échange ton numéro sur place et envoie un petit message le jour même pour que le lien ne retombe pas. C’est en revoyant les mêmes personnes qu’une amitié s’installe, comme l’explique notre article sur <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui fait revoir les mêmes personnes</a>.</p>`,
+      },
+      {
+        h2: 'Garder tes amis, autrement',
+        html: `<p>Les amis sans enfants se mettent souvent en retrait parce qu’ils ne veulent pas déranger ou ne savent pas ce que tu peux faire. Dis-le-leur. Propose ce qui marche maintenant : une balade avec la poussette, un déjeuner près de chez toi, une heure chez toi pendant la sieste. Les soirées tardives sont en pause, pas terminées. Continue de t’intéresser à leur vie, pour que l’amitié parle de vous deux et pas seulement de bébé. Si tu élèves ton enfant en solo, notre guide pour <a href="../parent-solo-se-faire-des-amis-dubai/">se faire des amis à Dubaï en parent solo</a> aborde ce que ça change en plus.</p>`,
+      },
+      {
+        h2: 'Une heure rien qu’à toi',
+        html: `<p>Entre le travail, les repas de bébé et le sommeil, le temps social sans bébé n’arrive presque jamais par hasard. Mets-toi d’accord avec ton ou ta partenaire, ou une personne de confiance, sur un créneau fixe chaque semaine où tu n’es pas de garde : un sport, un cours, un café entre amis. Pas besoin qu’il soit long ; il faut qu’il revienne chaque semaine. Il te garde aussi une vie en dehors du rôle de parent, ce qui manque à la plupart des jeunes parents plus qu’ils ne l’imaginent.</p>
+<p>Avoir le moral en baisse après une naissance est fréquent, chez les mères comme chez les pères. Si la tristesse, l’anxiété ou l’épuisement durent plus de deux semaines, ou si tu as du mal à profiter de quoi que ce soit, parles-en à ton médecin, à ta sage-femme ou à un professionnel de santé mentale : c’est une démarche normale, et il existe un accompagnement pour ça. Notre guide <a href="../../dubai/solitude/">se sentir seul à Dubaï</a> indique par où commencer.</p>
+<p>Si tu es en danger ou si tu penses à te faire du mal ou à faire du mal à ton bébé, appelle tout de suite les secours : <strong>999</strong> (police) ou <strong>998</strong> (ambulance) aux Émirats.</p>`,
+      },
+      {
+        h2: 'Trouver du monde avec IRLY',
+        html: `<p>IRLY est une option parmi d’autres, pour les personnes de 18 ans et plus. Tu choisis tes centres d’intérêt, tu rejoins des communautés autour d’eux et tu vois les activités créées par d’autres membres, chacune avec sa date et son heure, pour choisir celles qui tombent entre deux siestes. Tu peux aussi créer une activité toi-même, comme une balade le matin, et choisir qui peut la voir et combien de personnes peuvent venir ; chaque activité a sa discussion, pour échanger avant de se retrouver.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Je peux venir avec mon bébé quand je rencontre de nouvelles personnes ?', a: 'Oui, et entre parents c’est même attendu. Choisis un endroit où la poussette passe et où donner à manger ou changer une couche est simple, et garde la première rencontre courte.' },
+      { q: 'Et si je n’ai pas grand-chose en commun avec les autres parents, à part le bébé ?', a: 'Le bébé est un point de départ, pas toute l’amitié. Continue de voir quelques personnes : avec certaines, vous parlerez vite de tout le reste aussi.' },
+      { q: 'C’est gênant d’écrire à un parent croisé une seule fois ?', a: 'Pas du tout : la plupart espèrent que quelqu’un le fasse. Rappelle où vous vous êtes vus, propose un plan simple qui tombe entre deux siestes, et n’insiste pas sans réponse.' },
+      { q: 'Comment rencontrer du monde si j’ai repris le travail à plein temps ?', a: 'Sers-toi du temps que tu as déjà : les activités bébé du week-end, le parc les jours de repos, et une heure régulière pour toi le soir ou le week-end.' },
+    ],
+    cta: { title: 'Parent depuis peu, et dans une nouvelle ville ?', body: 'Trouve des activités qui tombent entre deux siestes, ou crée la tienne, et rencontre des gens en vrai.', label: 'Trouver mon groupe' },
+    related: [
+      { label: 'Se faire des amis à Dubaï en parent solo', path: 'fr/blog/parent-solo-se-faire-des-amis-dubai/' },
+      { label: 'Une routine qui fait revoir les mêmes personnes', path: 'fr/blog/routine-hebdomadaire-revoir-les-memes-personnes/' },
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Activités de groupe à Dubaï', path: 'fr/dubai/activites-de-groupe/' },
+      { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
+    ],
+  },
 ];
