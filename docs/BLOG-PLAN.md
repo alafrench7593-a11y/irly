@@ -50,7 +50,7 @@ The blog posts run 700 to 1,000 words, in English and French, in `site/guides/bl
 - [x] Making friends in Dubai when English is not your first language (2026-12-23, /blog/make-friends-dubai-english-not-first-language/)
 - [x] Making friends as a student or intern in Dubai (2026-12-25, /blog/make-friends-dubai-student-intern/)
 - [x] Shift work and a social life: meeting people on odd hours (2026-12-28, /blog/shift-work-social-life-dubai/)
-- [ ] New parents in Dubai: making friends after a baby
+- [x] New parents in Dubai: making friends after a baby
 - [ ] Hosting a first small dinner at home for people you just met
 - [ ] Joining a hobby as a complete beginner to meet people
 - [ ] Rebuilding a social life after a hard year or burnout
