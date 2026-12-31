@@ -1833,6 +1833,7 @@ export const POSTS = [
     path: 'blog/lonely-even-with-people-around/',
     city: 'Dubai',
     published: '2026-11-11',
+    updated: '2026-12-31',
     title: 'Feeling Lonely Even With People Around You | IRLY',
     description: 'You have colleagues, flatmates or a busy calendar and still feel alone? Why it happens, how to tell what is missing, and small steps towards closer ties.',
     h1: 'Feeling lonely even with people around you',
@@ -1858,9 +1859,23 @@ export const POSTS = [
         html: `<p>Pick one or two people you already like and give those connections more room. Suggest a one-to-one coffee instead of another group outing. Ask a real question (“how are you finding life here, honestly?”) and answer it truthfully yourself when it comes back. Sharing something small and real, such as a doubt or a bad week, often gives the other person permission to do the same. Not everyone will follow, and that is fine. See the same people regularly: closeness needs repetition, as explained in <a href="../how-often-see-someone-become-friend/">how often to see someone before they become a friend</a>. The guide on <a href="../../dubai/make-friends/">making friends in Dubai</a> covers where to meet people in the first place.</p>`,
       },
       {
-        h2: 'When the feeling does not lift',
-        html: `<p>Feeling lonely from time to time is part of life, especially far from home. If it lasts for weeks, weighs on your sleep, your appetite or your work, or comes with a sense that nothing will change, talk to a doctor or a mental health professional. It is a normal step, not a failure, and it can sit alongside everything above. Staying in touch with people who know you well back home also helps while new ties grow. Our guide on <a href="../../dubai/lonely/">feeling lonely in Dubai</a> goes further, including where to turn for urgent help.</p>`,
+        h2: 'Let a group you already belong to know you better',
+        html: `<p>You may not need new people at all. A sports team, a class or a regular group of colleagues can become closer if you change how you show up. Arrive a few minutes early or stay a little after, when conversations are less hurried. Take on a small role, such as booking the court or starting the group chat, so people get used to talking to you. Sit with the same two or three people each time rather than circling the whole room. And when someone mentions something that matters to them, a move, an exam or a parent who is ill, ask about it the next time. Being remembered is how acquaintances start to feel like friends. Our list of <a href="../../dubai/group-activities/">group activities in Dubai</a> helps if you have no regular group yet.</p>`,
       },
+      {
+        h2: 'When it happens at home, with a partner or flatmates',
+        html: `<p>Loneliness inside a relationship or a shared flat is common and rarely talked about. You share a space, but the time together is often parallel: two screens, two schedules, conversations about bills and groceries. Name it gently and specifically (“I miss talking properly, can we have dinner without phones on Thursday?”) rather than as a complaint. Protect one shared plan a week that is not a chore. It also helps not to make one person your only source of closeness: a partner can be your closest person without being your only one, especially if you <a href="../moved-for-partner-job-dubai-own-circle/">moved to Dubai for your partner’s job</a>. If you and a partner keep feeling distant despite trying, a couples counsellor can help you both talk about it.</p>`,
+      },
+      {
+        h2: 'When the feeling does not lift',
+        html: `<p>Feeling lonely from time to time is part of life, especially far from home. If it lasts for weeks, weighs on your sleep, your appetite or your work, or comes with a sense that nothing will change, talk to a doctor or a mental health professional. It is a normal step, not a failure, and it can sit alongside everything above. Staying in touch with people who know you well back home also helps while new ties grow. Our guide on <a href="../../dubai/lonely/">feeling lonely in Dubai</a> goes further. If you are in danger, feel unsafe at home or think about harming yourself, call the emergency services: <strong>999</strong> (police) or <strong>998</strong> (ambulance) in the UAE.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is feeling lonely around people a sign of depression?', a: 'Not on its own: loneliness is a common feeling, not a diagnosis, and only a doctor or a mental health professional can assess your mood. If low mood, poor sleep or a loss of interest last for weeks, book an appointment.' },
+      { q: 'Should I tell the people around me that I feel lonely?', a: 'You do not owe it to everyone, but telling one person you trust, in plain words, often helps. Many people have felt the same, and saying it can bring you closer.' },
+      { q: 'What if people do not seem to want to get closer?', a: 'Keep the lighter ties; they still count. Try with one or two other people, or in a setting that repeats every week, where seeing the same faces does part of the work.' },
+      { q: 'Will moving to a new place or job fix it?', a: 'Rarely on its own. The same habits tend to follow you; building one or two closer ties where you are now usually helps more than a change of scene.' },
     ],
     cta: { title: 'Looking for closer connections?', body: 'Small activities with a few people make it easier to really talk. IRLY is one way to find them, in real life.', label: 'Find an activity' },
     related: [
@@ -1878,6 +1893,7 @@ export const POSTS = [
     path: 'fr/blog/se-sentir-seul-meme-entoure/',
     city: 'Dubaï',
     published: '2026-11-11',
+    updated: '2026-12-31',
     title: 'Se sentir seul même entouré : pourquoi, et quoi faire | IRLY',
     description: 'Des collègues, un agenda plein, et pourtant tu te sens seul ? Pourquoi ça arrive, comment savoir ce qui manque, et comment créer des liens plus proches.',
     h1: 'Se sentir seul même quand on est entouré',
@@ -1903,9 +1919,23 @@ export const POSTS = [
         html: `<p>Choisis une ou deux personnes que tu apprécies déjà et donne plus de place à ces liens. Propose un café à deux plutôt qu’une sortie de groupe de plus. Pose une vraie question (« franchement, tu la vis comment, la vie ici ? ») et réponds-y sincèrement quand elle te revient. Confier quelque chose de petit mais vrai, un doute ou une mauvaise semaine, donne souvent à l’autre la permission d’en faire autant. Tout le monde ne suivra pas, et ce n’est pas grave. Revois les mêmes personnes régulièrement : la proximité demande de la répétition, comme on l’explique dans <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>. Le guide <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a> détaille où rencontrer des gens au départ.</p>`,
       },
       {
-        h2: 'Quand le sentiment ne passe pas',
-        html: `<p>Se sentir seul de temps en temps fait partie de la vie, surtout loin de chez soi. Si ça dure des semaines, que ça pèse sur ton sommeil, ton appétit ou ton travail, ou que tu as l’impression que rien ne changera, parles-en à un médecin ou à un professionnel de santé mentale. C’est une démarche normale, pas un échec, et elle peut s’ajouter à tout ce qui précède. Garder le contact avec ceux qui te connaissent bien, restés au pays, aide aussi le temps que de nouveaux liens se créent. Notre guide <a href="../../dubai/solitude/">se sentir seul à Dubaï</a> va plus loin, y compris pour savoir vers qui te tourner en cas d’urgence.</p>`,
+        h2: 'Laisse un groupe que tu fréquentes déjà mieux te connaître',
+        html: `<p>Tu n’as peut-être pas besoin de nouvelles personnes. Une équipe de sport, un cours ou un petit groupe de collègues peut devenir plus proche si tu changes ta façon d’être là. Arrive quelques minutes plus tôt ou reste un peu après, quand les conversations sont moins pressées. Prends un petit rôle, comme réserver le terrain ou lancer la discussion de groupe, pour que les gens prennent l’habitude de te parler. Assieds-toi avec les deux ou trois mêmes personnes à chaque fois plutôt que de faire le tour de la salle. Et quand quelqu’un évoque quelque chose qui lui tient à cœur, un déménagement, un examen ou un parent malade, reviens-y la fois suivante. C’est en se souvenant des gens que des connaissances deviennent des amis. Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe à Dubaï</a> aide si tu n’as pas encore de groupe régulier.</p>`,
       },
+      {
+        h2: 'Quand ça arrive à la maison, en couple ou en colocation',
+        html: `<p>La solitude dans un couple ou une colocation est fréquente, et on en parle peu. Vous partagez un espace, mais le temps passé ensemble est souvent parallèle : deux écrans, deux emplois du temps, des conversations sur les factures et les courses. Dis-le avec douceur et précision (« Ça me manque de vraiment discuter, on dîne sans téléphone jeudi ? ») plutôt que comme un reproche. Protège un moment partagé par semaine qui ne soit pas une corvée. Évite aussi de faire d’une seule personne ta seule source de proximité : ton ou ta partenaire peut être la personne la plus proche de toi sans être la seule, surtout si tu as <a href="../suivre-partenaire-dubai-ton-propre-cercle/">suivi ton ou ta partenaire à Dubaï</a>. Si la distance reste là malgré vos efforts, une thérapie de couple peut vous aider à en parler ensemble.</p>`,
+      },
+      {
+        h2: 'Quand le sentiment ne passe pas',
+        html: `<p>Se sentir seul de temps en temps fait partie de la vie, surtout loin de chez soi. Si ça dure des semaines, que ça pèse sur ton sommeil, ton appétit ou ton travail, ou que tu as l’impression que rien ne changera, parles-en à un médecin ou à un professionnel de santé mentale. C’est une démarche normale, pas un échec, et elle peut s’ajouter à tout ce qui précède. Garder le contact avec ceux qui te connaissent bien, restés au pays, aide aussi le temps que de nouveaux liens se créent. Notre guide <a href="../../dubai/solitude/">se sentir seul à Dubaï</a> va plus loin. Si tu es en danger, si tu ne te sens pas en sécurité chez toi ou si tu penses à te faire du mal, appelle les secours : le <strong>999</strong> (police) ou le <strong>998</strong> (ambulance) aux Émirats.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Se sentir seul entouré de monde, c’est un signe de dépression ?', a: 'Pas en soi : la solitude est un sentiment courant, pas un diagnostic, et seul un médecin ou un professionnel de santé mentale peut évaluer ton moral. Si le moral bas, le mauvais sommeil ou la perte d’envie durent des semaines, prends rendez-vous.' },
+      { q: 'Faut-il dire aux gens autour de moi que je me sens seul ?', a: 'Tu ne le dois pas à tout le monde, mais le dire simplement à une personne de confiance aide souvent. Beaucoup ont déjà ressenti la même chose, et en parler peut vous rapprocher.' },
+      { q: 'Et si les autres ne semblent pas vouloir se rapprocher ?', a: 'Garde les liens plus légers : ils comptent aussi. Essaie avec une ou deux autres personnes, ou dans un cadre qui revient chaque semaine, où revoir les mêmes visages fait une partie du travail.' },
+      { q: 'Changer de ville ou de travail va régler le problème ?', a: 'Rarement à lui seul. Les mêmes habitudes ont tendance à suivre ; créer un ou deux liens plus proches là où tu es aide en général davantage qu’un changement de décor.' },
     ],
     cta: { title: 'Envie de liens plus proches ?', body: 'Les petites activités à quelques personnes facilitent les vraies conversations. IRLY est une façon parmi d’autres d’en trouver, en vrai.', label: 'Trouver une activité' },
     related: [
