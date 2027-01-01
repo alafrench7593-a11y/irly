@@ -4495,4 +4495,120 @@ export const POSTS = [
       { label: 'Se sentir seul à Dubaï', path: 'fr/dubai/solitude/' },
     ],
   },
+  {
+    lang: 'en',
+    pair: 'blog-host-first-dinner',
+    path: 'blog/host-first-dinner-new-friends-dubai/',
+    city: 'Dubai',
+    published: '2027-01-01',
+    title: 'Hosting a First Dinner for New Friends in Dubai | IRLY',
+    description: 'Met a few people and want to see them again? Host a small dinner at home: who to invite, simple food, easy conversation and a safe, relaxed evening.',
+    h1: 'Hosting a first small dinner at home for people you just met',
+    lead: 'A small dinner at home can turn people you have met two or three times into friends faster than another evening out, because you finally talk without noise or a bill. Keep it small, four to six people, simple food and a clear start and end time. Nobody expects a restaurant; they expect to be welcomed.',
+    sections: [
+      {
+        h2: 'Why a dinner at home works',
+        html: `<p>Bars, brunches and big group outings are good for meeting people, but hard for getting to know them. It is loud, the group keeps changing and the evening ends with splitting the bill. At home, the same people sit together for a few hours and the conversation can go somewhere. Inviting someone into your space also says something simple: I would like to know you better. In a city where many people live far from family, a home-cooked meal shared with others can mean a lot.</p>`,
+      },
+      {
+        h2: 'Who and how many to invite',
+        html: `<p>Four to six people, you included, is enough for one conversation at the table and small enough for a first try. Mix people who already know each other a little with one or two newer faces, so nobody is the only stranger. A good rule is that each guest should know at least one other person there, even if that person is you.</p>
+<ul>
+<li><strong>Invite people you have met more than once</strong>, from a class, a sports group or work, rather than someone you met briefly last night.</li>
+<li><strong>Prefer a group to a one-to-one</strong> the first time you host someone you do not know well. It is more relaxed for everyone, and safer.</li>
+<li><strong>Send the address only to the people who are coming</strong>, in a short message or a small group chat, not in a large public one.</li>
+<li><strong>Give a date, a time and an end</strong>: “Dinner at mine on Friday, from 7.30 to around 10.” A clear frame makes it easier to say yes.</li>
+</ul>
+<p>If the people you want to invite are still only names in a big chat, start with our guide on <a href="../group-chat-to-real-meetup/">turning a group chat into a real meetup</a>.</p>`,
+      },
+      {
+        h2: 'Keep the food simple',
+        html: `<p>One main dish you can cook without stress, something to share at the start and a simple dessert are plenty. Cook what you know rather than something impressive you have never tried. Ask about what people do not eat when you invite them, because in a city as mixed as Dubai your table may include people who eat halal, vegetarians, or guests with allergies; a dish that works for everyone saves you cooking three. Have good drinks without alcohol on the table whatever else you serve, so everyone has something they enjoy. When someone asks what they can bring, say yes and be specific: bread, a dessert or ice. People like to contribute, and it takes work off you.</p>`,
+      },
+      {
+        h2: 'The evening itself',
+        html: `<p>Be ready ten minutes early, so the first guest does not find you still cooking. Introduce people to each other with a detail, not only a name: “This is Sam, who also just started padel.” A detail gives two people something to talk about straight away. At the table, ask open questions that anyone can answer, such as how people ended up in Dubai or what they miss from home, and make sure the quietest guest gets a turn. You do not have to fill every silence; a little quiet over good food is normal. When the time you gave comes, let the evening end naturally, without pressure to stay later. Ending on a good note is better than stretching it.</p>`,
+      },
+      {
+        h2: 'After the dinner',
+        html: `<p>The next day, send a short message to the group or to each guest: thanks for coming, and something you enjoyed. It is the moment to suggest what comes next, a walk, a game night or the next dinner at someone else’s place. Hosting once often makes others want to host too, and that is how a group of acquaintances becomes a circle. Our guide to <a href="../follow-up-message-after-meeting-someone/">the follow-up message after meeting someone</a> helps with the wording, and <a href="../../dubai/things-to-do-with-friends/">things to do with friends in Dubai</a> gives ideas for the next plan. For the wider picture, see <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
+      },
+      {
+        h2: 'Finding people through IRLY',
+        html: `<p>IRLY is one option among others, for people aged 18 and over. You choose your interests, join communities around them and see activities that other members create, each with its date and time. Seeing the same people at a few activities is a good way to get to the point where a dinner invitation feels natural. You can also create an activity yourself, choose who can see it and how many people can come; each activity has its own chat, so you can write before you meet.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'Is it too soon to invite people I have only met a couple of times?', a: 'No, as long as it is a small group and the invitation is easy to decline. Most people are glad to be asked, even if they cannot make it this time.' },
+      { q: 'My flat is small. Can I still host?', a: 'Yes. A sofa, a coffee table and food that people can serve themselves work fine. People come for the company, not the space.' },
+      { q: 'What if someone cancels at the last minute?', a: 'It happens, and the evening still works with one person fewer. Do not take it personally; invite them again next time.' },
+      { q: 'What if someone I am thinking of inviting makes me uneasy?', a: 'Trust that feeling. You do not owe anyone an invitation to your home; you can meet them again in a café or at an activity first, and only invite people you feel comfortable with. If you met them on IRLY, you can also block or report them.' },
+    ],
+    cta: { title: 'Ready to see the same faces again?', body: 'Find small activities with people who share your interests, or create your own, and meet people in real life.', label: 'Find my people' },
+    related: [
+      { label: 'From a group chat to a real meetup', path: 'blog/group-chat-to-real-meetup/' },
+      { label: 'The follow-up message after meeting someone', path: 'blog/follow-up-message-after-meeting-someone/' },
+      { label: 'Things to do with friends in Dubai', path: 'dubai/things-to-do-with-friends/' },
+      { label: 'How to make friends in Dubai', path: 'dubai/make-friends/' },
+      { label: 'Saying yes to invitations without burning out', path: 'blog/say-yes-invitations-without-burning-out/' },
+    ],
+  },
+  {
+    lang: 'fr',
+    pair: 'blog-host-first-dinner',
+    path: 'fr/blog/premier-diner-a-la-maison-nouveaux-amis-dubai/',
+    city: 'Dubaï',
+    published: '2027-01-01',
+    title: 'Premier dîner à la maison avec de nouveaux amis à Dubaï | IRLY',
+    description: 'Tu as croisé quelques personnes et tu veux les revoir ? Organise un petit dîner chez toi : qui inviter, un repas simple, des échanges faciles et sereins.',
+    h1: 'Organiser un premier petit dîner chez toi avec des gens rencontrés récemment',
+    lead: 'Un petit dîner à la maison peut transformer des personnes vues deux ou trois fois en amis plus vite qu’une sortie de plus, parce que vous parlez enfin sans bruit ni addition. Reste petit, quatre à six personnes, un repas simple et une heure de début et de fin claires. Personne n’attend un restaurant : on attend un bon accueil.',
+    sections: [
+      {
+        h2: 'Pourquoi un dîner chez soi marche',
+        html: `<p>Les bars, les brunchs et les grandes sorties de groupe sont parfaits pour rencontrer du monde, mais pas pour apprendre à se connaître. C’est bruyant, le groupe change sans arrêt et la soirée se termine par le partage de l’addition. À la maison, les mêmes personnes restent ensemble quelques heures et la conversation peut aller quelque part. Inviter quelqu’un chez toi dit aussi une chose simple : j’aimerais mieux te connaître. Dans une ville où beaucoup vivent loin de leur famille, un repas fait maison partagé avec d’autres peut compter beaucoup.</p>`,
+      },
+      {
+        h2: 'Qui inviter, et combien',
+        html: `<p>Quatre à six personnes en te comptant suffisent pour une seule conversation à table et restent assez peu nombreuses pour un premier essai. Mélange des gens qui se connaissent déjà un peu avec une ou deux nouvelles têtes, pour que personne n’arrive sans connaître quelqu’un. Une bonne règle : chaque personne invitée connaît au moins une autre personne présente, même si c’est toi.</p>
+<ul>
+<li><strong>Invite des gens vus plus d’une fois</strong>, à un cours, au sport ou au travail, plutôt que quelqu’un croisé rapidement la veille.</li>
+<li><strong>Préfère un groupe à un tête-à-tête</strong> la première fois que tu reçois quelqu’un que tu connais peu. C’est plus détendu pour tout le monde, et plus sûr.</li>
+<li><strong>Envoie l’adresse seulement aux personnes qui viennent</strong>, dans un message court ou un petit groupe, pas dans une grande discussion ouverte.</li>
+<li><strong>Donne une date, une heure et une fin</strong> : « Dîner chez moi vendredi, de 19 h 30 à 22 h environ. » Un cadre clair aide à dire oui.</li>
+</ul>
+<p>Si les personnes que tu veux inviter ne sont encore que des noms dans un grand groupe, commence par notre guide pour <a href="../groupe-whatsapp-passer-a-une-vraie-rencontre/">passer d’un groupe WhatsApp à une vraie rencontre</a>.</p>`,
+      },
+      {
+        h2: 'Un repas simple',
+        html: `<p>Un plat principal que tu maîtrises, quelque chose à partager au début et un dessert simple, c’est largement assez. Cuisine ce que tu connais plutôt qu’un plat impressionnant jamais essayé. Demande ce que les gens ne mangent pas au moment d’inviter : dans une ville aussi mélangée que Dubaï, ta table peut réunir des personnes qui mangent halal, végétariennes ou allergiques, et un plat qui convient à tout le monde t’évite d’en cuisiner trois. Prévois de bonnes boissons sans alcool sur la table, quoi que tu serves d’autre, pour que chacun ait de quoi se faire plaisir. Quand quelqu’un demande quoi apporter, dis oui et donne une idée précise : du pain, un dessert ou de la glace. Les gens aiment participer, et ça t’enlève du travail.</p>`,
+      },
+      {
+        h2: 'La soirée elle-même',
+        html: `<p>Vise d’avoir tout prêt dix minutes avant, pour que la première personne arrivée ne te trouve pas encore aux fourneaux. Présente les gens entre eux avec un détail, pas seulement un prénom : « Voici Sam, qui vient aussi de se mettre au padel. » Un détail donne tout de suite un sujet à deux personnes. À table, pose des questions ouvertes auxquelles tout le monde peut répondre, comme la façon dont chacun a atterri à Dubaï ou ce qui manque de là d’où on vient, et veille à ce que la personne la plus discrète ait la parole. Pas besoin de combler chaque silence : un peu de calme autour d’un bon repas, c’est normal. Quand l’heure annoncée arrive, laisse la soirée se terminer naturellement, sans insister pour que les gens restent. Mieux vaut finir sur une bonne note que l’étirer.</p>`,
+      },
+      {
+        h2: 'Après le dîner',
+        html: `<p>Le lendemain, envoie un petit message au groupe ou à chaque personne invitée : merci pour la soirée, et un moment que tu as aimé. C’est le bon moment pour proposer la suite : une balade, une soirée jeux ou le prochain dîner chez quelqu’un d’autre. Recevoir une fois donne souvent envie aux autres de recevoir à leur tour, et c’est ainsi qu’un groupe de connaissances devient un cercle. Notre guide sur <a href="../message-apres-rencontre-relancer/">le message à envoyer après une rencontre</a> aide pour les mots, et <a href="../../dubai/sorties-entre-amis/">les sorties entre amis à Dubaï</a> donne des idées pour la suite. Pour la vue d’ensemble, lis <a href="../../dubai/se-faire-des-amis/">comment se faire des amis à Dubaï</a>.</p>`,
+      },
+      {
+        h2: 'Trouver du monde avec IRLY',
+        html: `<p>IRLY est une option parmi d’autres, pour les personnes de 18 ans et plus. Tu choisis tes centres d’intérêt, tu rejoins des communautés autour d’eux et tu vois les activités créées par d’autres membres, chacune avec sa date et son heure. Revoir les mêmes personnes à quelques activités est une bonne façon d’arriver au moment où une invitation à dîner paraît naturelle. Tu peux aussi créer une activité toi-même, choisir qui peut la voir et combien de personnes peuvent venir ; chaque activité a sa discussion, pour échanger avant de se retrouver.</p>`,
+      },
+    ],
+    faq: [
+      { q: 'C’est trop tôt pour inviter des gens vus seulement deux fois ?', a: 'Non, tant que c’est un petit groupe et qu’on peut refuser facilement. La plupart des gens sont contents qu’on pense à eux, même s’ils ne peuvent pas venir cette fois.' },
+      { q: 'Mon appartement est petit. Je peux quand même recevoir ?', a: 'Oui. Un canapé, une table basse et un repas où chacun se sert font très bien l’affaire. Les gens viennent pour la compagnie, pas pour la place.' },
+      { q: 'Et si quelqu’un annule au dernier moment ?', a: 'Ça arrive, et la soirée marche aussi avec une personne de moins. Ne le prends pas pour toi ; réinvite-la la fois suivante.' },
+      { q: 'Et si une personne que j’envisage d’inviter me met mal à l’aise ?', a: 'Fie-toi à ce ressenti. Tu ne dois une invitation chez toi à personne : tu peux d’abord la revoir dans un café ou à une activité, et n’inviter que des gens avec qui tu te sens bien. Si vous vous êtes rencontrés sur IRLY, tu peux aussi la bloquer ou la signaler.' },
+    ],
+    cta: { title: 'Envie de revoir les mêmes visages ?', body: 'Trouve de petites activités avec des gens qui partagent tes centres d’intérêt, ou crée la tienne, et rencontre des gens en vrai.', label: 'Trouver mon groupe' },
+    related: [
+      { label: 'Passer d’un groupe WhatsApp à une vraie rencontre', path: 'fr/blog/groupe-whatsapp-passer-a-une-vraie-rencontre/' },
+      { label: 'Le message à envoyer après une rencontre', path: 'fr/blog/message-apres-rencontre-relancer/' },
+      { label: 'Sorties entre amis à Dubaï', path: 'fr/dubai/sorties-entre-amis/' },
+      { label: 'Se faire des amis à Dubaï', path: 'fr/dubai/se-faire-des-amis/' },
+      { label: 'Dire oui aux invitations sans s’épuiser', path: 'fr/blog/dire-oui-aux-invitations-sans-s-epuiser/' },
+    ],
+  },
 ];
