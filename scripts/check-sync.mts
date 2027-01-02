@@ -39,7 +39,7 @@ const STUBS: Record<string, string> = {
   '@/features/moderation/moderation': stub(`const list = []; export const useBlocked = () => ({ list, refresh() {} });`),
   // chat.ts translates the text of a share whose content was removed (the dictionary needs the device locale).
   '@/i18n': stub(`export const t = (s) => s;`),
-  './media': stub(`export const uploadChatPhoto = async () => 'p';`),
+  './media': stub(`export const uploadChatPhoto = async () => 'p';\nexport const uploadChatVideo = async () => 'v';`),
   './faces': stub(`export const primeFaces = () => undefined;`),
   // chat.ts keeps undelivered messages on the phone: an in-memory store stands for it here.
   '@react-native-async-storage/async-storage': stub(

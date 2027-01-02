@@ -102,7 +102,7 @@ export function useReactions(conversationId: string, messageIds: string[], uid: 
 }
 
 /** A quoted message, as the bubble that answers it shows it. */
-export type Quoted = { id: string; senderId: string | null; text: string; photo: boolean; gone?: boolean };
+export type Quoted = { id: string; senderId: string | null; text: string; photo: boolean; video?: boolean; gone?: boolean };
 
 /**
  * Quoted messages that are not in what the phone holds (older than the
@@ -138,7 +138,7 @@ export function useQuotedOutside(conversationId: string, missing: string[]): Rec
         const rows = (data as { id: string; sender_id: string | null; kind: string; body: string }[] | null) ?? [];
         const next: Record<string, Quoted> = {};
         for (const id of want) next[id] = { id, senderId: null, text: '', photo: false, gone: true };
-        for (const r of rows) next[r.id] = { id: r.id, senderId: r.sender_id, text: r.body, photo: r.kind === 'photo' };
+        for (const r of rows) next[r.id] = { id: r.id, senderId: r.sender_id, text: r.body, photo: r.kind === 'photo', video: r.kind === 'video' };
         setFound((old) => ({ ...old, ...next }));
       },
       () => {

@@ -3,6 +3,7 @@ import { Platform } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { isAvatar } from '@/features/avatar/avatar';
 import { coverThumb, faceThumb, imageBytes, imageType, prepareImage } from '@/lib/media';
+import { uploadLiveFile } from '@/features/live/liveMedia';
 import { supabase } from '@/lib/supabase';
 
 /**
@@ -312,6 +313,27 @@ export async function uploadChatPhoto(uri: string, name: string): Promise<string
     if (stored) return path;
   }
   throw new Error(/fetch|network/i.test(error.message) ? 'No connection: photo not sent' : error.message);
+}
+
+/**
+ * Uploads a chat video under "<your id>/<message id>.<mp4|mov>" in "chat-media", with
+ * progress, and returns its stored path. Like a photo, a retry re-uses the same name:
+ * a file already stored by an earlier try (its answer lost) counts as uploaded.
+ */
+export async function uploadChatVideo(uri: string, type: string, name: string, onProgress?: (p: number) => void): Promise<string> {
+  if (!supabase) throw new Error('The IRLY server is not configured');
+  const { data: session } = await supabase.auth.getSession();
+  const uid = session.session?.user.id;
+  if (!uid) throw new Error('Sign in first');
+  const path = `${uid}/${name}.${type.includes('quicktime') ? 'mov' : 'mp4'}`;
+  try {
+    await uploadLiveFile(path, uri, type, onProgress, 'chat-media');
+    return path;
+  } catch (e) {
+    const { data: stored } = await supabase.storage.from('chat-media').exists(path);
+    if (stored) return path;
+    throw e instanceof Error && /fetch|network/i.test(e.message) ? new Error('No connection: video not sent') : e;
+  }
 }
 
 /** Signed out or account deleted: every cached link (and local copy standing for an upload) is forgotten. */
