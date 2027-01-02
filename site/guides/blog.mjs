@@ -389,7 +389,7 @@ export const POSTS = [
       {
         h2: 'If your workplace makes it hard',
         html: `<p>Some jobs give little to work with: a very small team, shifts that do not overlap, colleagues much older or younger, or a culture where everyone leaves at six without a word. That says something about the place, not about you.</p>
-<p>Look one step wider. People in the same building, the same business centre or the same profession are often easier to meet than your own team: a shared lunch spot, an industry meetup, a class nearby after work. <a href="../../dubai/networking/">Networking in Dubai</a> lists where professionals meet, and a contact made there can become a friend like any other. No office at all? <a href="../working-from-home-dubai-isolated/">Working from home in Dubai and feeling isolated</a> covers that case. Here on an internship? <a href="../make-friends-dubai-student-intern/">Making friends in Dubai as a student or intern</a> shows how to build a circle fast when your stay is short.</p>`,
+<p>Look one step wider. People in the same building, the same business centre or the same profession are often easier to meet than your own team: a shared lunch spot, an industry meetup, a class nearby after work. <a href="../../dubai/networking/">Networking in Dubai</a> lists where professionals meet, and a contact made there can become a friend like any other. No office at all? <a href="../working-from-home-dubai-isolated/">Working from home in Dubai and feeling isolated</a> covers that case. Here on an internship? <a href="../make-friends-dubai-student-intern/">Making friends in Dubai as a student or intern</a> shows how to build a circle fast when your stay is short. If your hours are the problem rather than the people, see <a href="../shift-work-social-life-dubai/">keeping a social life on shift work in Dubai</a>.</p>`,
       },
       {
         h2: 'Widen your circle from there',
@@ -467,7 +467,7 @@ export const POSTS = [
       {
         h2: 'Si ton lieu de travail s’y prête mal',
         html: `<p>Certains postes offrent peu de prises : une toute petite équipe, des horaires décalés qui ne se croisent pas, des collègues bien plus âgés ou plus jeunes, ou une culture où chacun part à 18 h sans un mot. Cela dit quelque chose du lieu, pas de toi.</p>
-<p>Regarde un cran plus large. Les gens du même immeuble, du même centre d’affaires ou du même métier sont souvent plus faciles à rencontrer que ta propre équipe : une cantine partagée, une rencontre professionnelle, un cours à côté après le travail. <a href="../../dubai/networking/">Networking à Dubaï</a> indique où les professionnels se retrouvent, et un contact noué là peut devenir un ami comme un autre. Pas de bureau du tout ? <a href="../teletravail-dubai-isolement/">Télétravail à Dubaï : quand on se sent isolé</a> traite ce cas. Tu es en stage ? <a href="../se-faire-des-amis-dubai-etudiant-stagiaire/">Se faire des amis à Dubaï quand on est étudiant ou stagiaire</a> montre comment créer ton cercle vite quand ton séjour est court.</p>`,
+<p>Regarde un cran plus large. Les gens du même immeuble, du même centre d’affaires ou du même métier sont souvent plus faciles à rencontrer que ta propre équipe : une cantine partagée, une rencontre professionnelle, un cours à côté après le travail. <a href="../../dubai/networking/">Networking à Dubaï</a> indique où les professionnels se retrouvent, et un contact noué là peut devenir un ami comme un autre. Pas de bureau du tout ? <a href="../teletravail-dubai-isolement/">Télétravail à Dubaï : quand on se sent isolé</a> traite ce cas. Tu es en stage ? <a href="../se-faire-des-amis-dubai-etudiant-stagiaire/">Se faire des amis à Dubaï quand on est étudiant ou stagiaire</a> montre comment créer ton cercle vite quand ton séjour est court. Si ce sont tes horaires qui posent problème plutôt que les gens, lis <a href="../horaires-decales-vie-sociale-dubai/">garder une vie sociale avec des horaires décalés à Dubaï</a>.</p>`,
       },
       {
         h2: 'Élargis ton cercle à partir de là',
@@ -1079,7 +1079,7 @@ export const POSTS = [
 <li><strong>Do not only look for other couples.</strong> Single friends, friends with children and friends without them all bring something different, and mixed groups keep your circle open.</li>
 <li><strong>Say yes as a pair when you can,</strong> then invite them back a few weeks later so the contact does not fade.</li>
 </ul>
-<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas you can try together. Your building is a good place to start as a couple too: see <a href="../meet-neighbours-building-community-dubai/">meeting your neighbours in Dubai</a>.</p>`,
+<p>Our list of <a href="../../dubai/group-activities/">group activities to meet people in Dubai</a> has ideas you can try together. Your building is a good place to start as a couple too: see <a href="../meet-neighbours-building-community-dubai/">meeting your neighbours in Dubai</a>. If a baby arrives, <a href="../new-parents-make-friends-dubai/">making friends as new parents in Dubai</a> covers how your social life changes.</p>`,
       },
       {
         h2: 'Keep a few plans of your own',
@@ -1138,7 +1138,7 @@ export const POSTS = [
 <li><strong>Ne cherche pas que d’autres couples.</strong> Les amis célibataires, ceux qui ont des enfants et ceux qui n’en ont pas apportent chacun quelque chose de différent, et les groupes mixtes gardent votre cercle ouvert.</li>
 <li><strong>Dis oui à deux quand c’est possible,</strong> puis propose un plan à ton tour quelques semaines plus tard pour que le contact ne s’éteigne pas.</li>
 </ul>
-<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées à tester ensemble. Ton immeuble est aussi un bon point de départ à deux : lis <a href="../rencontrer-ses-voisins-dubai-immeuble-residence/">rencontrer ses voisins à Dubaï</a>.</p>`,
+<p>Notre liste d’<a href="../../dubai/activites-de-groupe/">activités de groupe pour rencontrer du monde à Dubaï</a> donne des idées à tester ensemble. Ton immeuble est aussi un bon point de départ à deux : lis <a href="../rencontrer-ses-voisins-dubai-immeuble-residence/">rencontrer ses voisins à Dubaï</a>. Si un bébé arrive, <a href="../jeunes-parents-se-faire-des-amis-dubai/">se faire des amis quand on devient parents à Dubaï</a> explique comment votre vie sociale change.</p>`,
       },
       {
         h2: 'Garde quelques plans rien qu’à toi',
@@ -1480,7 +1480,7 @@ export const POSTS = [
       },
       {
         h2: 'Keep it going past the first month',
-        html: `<p>The first weeks decide whether the group lasts. Keep the same slot even if only two people come; regulars count more than numbers, and a small group is often where people talk most. Create a group chat and send a short reminder the day before. After a few sessions, ask someone to help: choosing the next book, leading the walk when you travel. Shared roles make the group belong to everyone, not only to you. Do not take a quiet week personally: schedules change, and people come back when the slot stays reliable. For what comes next, read <a href="../gym-class-acquaintance-to-friend/">how to turn a class acquaintance into a friend</a> and <a href="../../dubai/make-friends/">how to make friends in Dubai</a>.</p>`,
+        html: `<p>The first weeks decide whether the group lasts. Keep the same slot even if only two people come; regulars count more than numbers, and a small group is often where people talk most. Create a group chat and send a short reminder the day before. After a few sessions, ask someone to help: choosing the next book, leading the walk when you travel. Shared roles make the group belong to everyone, not only to you. Do not take a quiet week personally: schedules change, and people come back when the slot stays reliable. For what comes next, read <a href="../gym-class-acquaintance-to-friend/">how to turn a class acquaintance into a friend</a> and <a href="../../dubai/make-friends/">how to make friends in Dubai</a>. When the regulars know each other well, <a href="../host-first-dinner-new-friends-dubai/">a small dinner at home</a> can take things further.</p>`,
       },
     ],
     faq: [
@@ -1548,7 +1548,7 @@ export const POSTS = [
       },
       {
         h2: 'Fais-le durer au-delà du premier mois',
-        html: `<p>Tout se joue dans les premières semaines. Garde le même créneau même si vous n’êtes que deux : les habitués comptent plus que le nombre, et c’est souvent en petit comité qu’on parle le plus. Crée un groupe de discussion et envoie un petit rappel la veille. Après quelques séances, demande à quelqu’un de t’aider : choisir le prochain livre, mener la balade quand tu voyages. Partager les rôles fait du groupe celui de tout le monde, pas seulement le tien. Ne prends pas personnellement une semaine creuse : les emplois du temps bougent, et les gens reviennent quand le créneau reste fiable. Pour la suite, lis <a href="../connaissance-sport-cours-devenir-ami/">comment faire d’une connaissance de cours un ami</a> et notre guide pour <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>.</p>`,
+        html: `<p>Tout se joue dans les premières semaines. Garde le même créneau même si vous n’êtes que deux : les habitués comptent plus que le nombre, et c’est souvent en petit comité qu’on parle le plus. Crée un groupe de discussion et envoie un petit rappel la veille. Après quelques séances, demande à quelqu’un de t’aider : choisir le prochain livre, mener la balade quand tu voyages. Partager les rôles fait du groupe celui de tout le monde, pas seulement le tien. Ne prends pas personnellement une semaine creuse : les emplois du temps bougent, et les gens reviennent quand le créneau reste fiable. Pour la suite, lis <a href="../connaissance-sport-cours-devenir-ami/">comment faire d’une connaissance de cours un ami</a> et notre guide pour <a href="../../dubai/se-faire-des-amis/">se faire des amis à Dubaï</a>. Quand les habitués se connaissent bien, <a href="../premier-diner-a-la-maison-nouveaux-amis-dubai/">un petit dîner à la maison</a> permet d’aller plus loin.</p>`,
       },
     ],
     faq: [
@@ -1986,7 +1986,8 @@ export const POSTS = [
 <li><strong>A hard stop.</strong> Decide when work ends and put something after it. If evening calls are the problem, protect two evenings a week and tell your team which ones.</li>
 <li><strong>A daily reason to go out.</strong> A walk early or after sunset, the gym, a coffee you do not make yourself. Small, and every day.</li>
 <li><strong>One plan before the weekend.</strong> After five days alone at a desk, an empty weekend is heavy. See <a href="../lonely-weekends-dubai/">lonely on weekends in Dubai: plan one thing</a>.</li>
-</ul>`,
+</ul>
+<p>If your hours change from week to week, <a href="../shift-work-social-life-dubai/">our guide to shift work and a social life</a> shows how to keep one regular slot anyway.</p>`,
       },
       {
         h2: 'What a week can look like',
@@ -2065,7 +2066,8 @@ export const POSTS = [
 <li><strong>Une heure de fin.</strong> Décide quand le travail s’arrête et place quelque chose juste après. Si ce sont les réunions du soir qui bloquent, protège deux soirs par semaine et dis à ton équipe lesquels.</li>
 <li><strong>Une raison de sortir chaque jour.</strong> Une marche tôt le matin ou après le coucher du soleil, la salle de sport, un café que tu ne prépares pas toi-même. Peu de chose, mais tous les jours.</li>
 <li><strong>Un plan avant le week-end.</strong> Après cinq jours seul devant un écran, un week-end vide pèse lourd. Lis <a href="../week-end-seul-dubai/">seul le week-end à Dubaï : prévois une chose</a>.</li>
-</ul>`,
+</ul>
+<p>Si tes horaires changent d’une semaine à l’autre, <a href="../horaires-decales-vie-sociale-dubai/">notre guide sur les horaires décalés</a> explique comment garder malgré tout un créneau régulier.</p>`,
       },
       {
         h2: 'À quoi peut ressembler une semaine',
@@ -2910,7 +2912,7 @@ export const POSTS = [
 <li><strong>Give a way out.</strong> “No worries if this week is full” makes it easier to answer honestly, whatever the answer is.</li>
 <li><strong>Meet in a public place</strong> the first few times, as with anyone new.</li>
 </ul>
-<p>The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> give formats that suit a second meeting, and <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a> covers the case where you already see each other every week. If you met in a group chat rather than face to face, <a href="../group-chat-to-real-meetup/">from group chat to a real meetup</a> covers that first step.</p>`,
+<p>The <a href="../../dubai/group-activities/">15 group activities to meet people in Dubai</a> give formats that suit a second meeting, and <a href="../gym-class-acquaintance-to-friend/">from gym or class acquaintance to friend</a> covers the case where you already see each other every week. If you met in a group chat rather than face to face, <a href="../group-chat-to-real-meetup/">from group chat to a real meetup</a> covers that first step. Once you have met a few times, the plan can also be <a href="../host-first-dinner-new-friends-dubai/">a small dinner at your place</a>.</p>`,
       },
       {
         h2: 'If there is no answer',
@@ -2984,7 +2986,7 @@ export const POSTS = [
 <li><strong>Laisse une porte de sortie.</strong> « Pas de souci si ta semaine est pleine » aide à répondre franchement, quelle que soit la réponse.</li>
 <li><strong>Retrouvez-vous dans un lieu public</strong> les premières fois, comme avec toute personne nouvelle.</li>
 </ul>
-<p>Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> donnent des formats adaptés à une deuxième rencontre, et <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> traite le cas où vous vous voyez déjà chaque semaine. Si vous vous êtes rencontrés dans un groupe de discussion plutôt qu’en vrai, <a href="../groupe-whatsapp-passer-a-une-vraie-rencontre/">passer d’un groupe WhatsApp à une vraie rencontre</a> explique comment franchir ce premier pas.</p>`,
+<p>Les <a href="../../dubai/activites-de-groupe/">15 activités de groupe pour rencontrer du monde à Dubaï</a> donnent des formats adaptés à une deuxième rencontre, et <a href="../connaissance-sport-cours-devenir-ami/">salle de sport ou cours : faire d’une connaissance un ami</a> traite le cas où vous vous voyez déjà chaque semaine. Si vous vous êtes rencontrés dans un groupe de discussion plutôt qu’en vrai, <a href="../groupe-whatsapp-passer-a-une-vraie-rencontre/">passer d’un groupe WhatsApp à une vraie rencontre</a> explique comment franchir ce premier pas. Une fois que vous vous êtes vus quelques fois, tu peux aussi proposer <a href="../premier-diner-a-la-maison-nouveaux-amis-dubai/">un petit dîner chez toi</a>.</p>`,
       },
       {
         h2: 'Si tu n’as pas de réponse',
@@ -3038,7 +3040,7 @@ export const POSTS = [
 <li><strong>A time your energy allows.</strong> If you are flat after work, take a weekend morning. If weekends fill up, take a weekday lunch.</li>
 <li><strong>A cost you can repeat.</strong> You pay for a routine every week. Something free or cheap that you keep beats a premium class you stop after a month.</li>
 </ul>
-<p>One slot kept is a good start; two is plenty. If you are tempted to fill every evening, <a href="../say-yes-invitations-without-burning-out/">saying yes to invitations without burning out</a> explains why fewer, steadier plans work better.</p>`,
+<p>One slot kept is a good start; two is plenty. If you are tempted to fill every evening, <a href="../say-yes-invitations-without-burning-out/">saying yes to invitations without burning out</a> explains why fewer, steadier plans work better. If you work on a rota, <a href="../shift-work-social-life-dubai/">shift work and a social life in Dubai</a> covers choosing a slot around it.</p>`,
       },
       {
         h2: 'Where regulars form',
@@ -3115,7 +3117,7 @@ export const POSTS = [
 <li><strong>Une heure compatible avec ton énergie.</strong> Si tu es à plat après le travail, prends un matin de week-end. Si tes week-ends se remplissent, prends un déjeuner en semaine.</li>
 <li><strong>Un coût que tu peux répéter.</strong> Une routine se paie chaque semaine. Une activité gratuite ou peu chère que tu gardes vaut mieux qu’un cours haut de gamme arrêté au bout d’un mois.</li>
 </ul>
-<p>Un créneau tenu est un bon début ; deux suffisent largement. Si tu es tenté de remplir toutes tes soirées, <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans s’épuiser</a> explique pourquoi des plans moins nombreux et plus réguliers marchent mieux.</p>`,
+<p>Un créneau tenu est un bon début ; deux suffisent largement. Si tu es tenté de remplir toutes tes soirées, <a href="../dire-oui-aux-invitations-sans-s-epuiser/">dire oui aux invitations sans s’épuiser</a> explique pourquoi des plans moins nombreux et plus réguliers marchent mieux. Si tu travailles par roulement, <a href="../horaires-decales-vie-sociale-dubai/">horaires décalés et vie sociale à Dubaï</a> explique comment choisir un créneau autour de ton planning.</p>`,
       },
       {
         h2: 'Là où naissent les habitués',
@@ -3337,7 +3339,7 @@ export const POSTS = [
 <li><strong>The residents’ group chat,</strong> if your building or community has one. Mostly practical messages, but it is where people first see your name.</li>
 <li><strong>Deliveries, parking and the building shop:</strong> small moments that repeat.</li>
 </ul>
-<p>Pick one or two of these and be there regularly. Showing up at the same hour is more useful than trying every shared space once. Outside the building, <a href="../volunteering-meet-people-dubai/">volunteering in Dubai</a> works the same way: the same people, at the same time, around a shared task.</p>`,
+<p>Pick one or two of these and be there regularly. Showing up at the same hour is more useful than trying every shared space once. Outside the building, <a href="../volunteering-meet-people-dubai/">volunteering in Dubai</a> works the same way: the same people, at the same time, around a shared task. If you have a baby, our guide for <a href="../new-parents-make-friends-dubai/">new parents in Dubai</a> has ideas for meeting other parents nearby.</p>`,
       },
       {
         h2: 'From hello to a first conversation',
@@ -3403,7 +3405,7 @@ export const POSTS = [
 <li><strong>Le groupe de discussion des résidents,</strong> si ton immeuble ou ta résidence en a un. Surtout des messages pratiques, mais c’est là que les gens découvrent ton prénom.</li>
 <li><strong>Les livraisons, le parking, la supérette de l’immeuble :</strong> de petits moments qui se répètent.</li>
 </ul>
-<p>Choisis-en un ou deux et sois-y régulièrement. Venir à la même heure t’apportera plus qu’essayer chaque espace commun une seule fois. En dehors de l’immeuble, <a href="../benevolat-rencontrer-du-monde-dubai/">le bénévolat à Dubaï</a> fonctionne de la même façon : les mêmes personnes, à la même heure, autour d’une tâche commune.</p>`,
+<p>Choisis-en un ou deux et sois-y régulièrement. Venir à la même heure t’apportera plus qu’essayer chaque espace commun une seule fois. En dehors de l’immeuble, <a href="../benevolat-rencontrer-du-monde-dubai/">le bénévolat à Dubaï</a> fonctionne de la même façon : les mêmes personnes, à la même heure, autour d’une tâche commune. Si tu as un bébé, notre guide pour <a href="../jeunes-parents-se-faire-des-amis-dubai/">les jeunes parents à Dubaï</a> donne des idées pour rencontrer d’autres parents près de chez toi.</p>`,
       },
       {
         h2: 'Du bonjour à une première conversation',
@@ -3714,7 +3716,7 @@ export const POSTS = [
       },
       {
         h2: 'After the first meetup',
-        html: `<p>The first meetup only matters if there is a second. Before people leave, suggest the next date in person, while everyone is still in a good mood, then post it in the chat the same day with a short thank-you. If a smaller group clicked, start a separate chat for those few: a group of four that meets often is worth more than a group of two hundred that never does. Send individual messages to the people you got on well with; <a href="../follow-up-message-after-meeting-someone/">a simple follow-up message</a> shows how. Seeing the same faces regularly is what builds friendships, as our article on <a href="../how-often-see-someone-become-friend/">how often you need to see someone</a> explains.</p>`,
+        html: `<p>The first meetup only matters if there is a second. Before people leave, suggest the next date in person, while everyone is still in a good mood, then post it in the chat the same day with a short thank-you. If a smaller group clicked, start a separate chat for those few: a group of four that meets often is worth more than a group of two hundred that never does. Send individual messages to the people you got on well with; <a href="../follow-up-message-after-meeting-someone/">a simple follow-up message</a> shows how. Seeing the same faces regularly is what builds friendships, as our article on <a href="../how-often-see-someone-become-friend/">how often you need to see someone</a> explains. Once a few of you have met more than once, <a href="../host-first-dinner-new-friends-dubai/">hosting a first small dinner at home</a> is a natural next step.</p>`,
       },
       {
         h2: 'When the chat is too big or too quiet',
@@ -3774,7 +3776,7 @@ export const POSTS = [
       },
       {
         h2: 'Après la première sortie',
-        html: `<p>La première sortie ne compte que s’il y en a une deuxième. Avant que les gens partent, propose la prochaine date de vive voix, pendant que tout le monde est de bonne humeur, puis poste-la dans le groupe le jour même avec un petit merci. Si un petit groupe s’est bien entendu, crée une discussion à part pour ces quelques personnes : un groupe de quatre qui se voit souvent vaut plus qu’un groupe de deux cents qui ne se voit jamais. Envoie un message individuel aux personnes avec qui le courant est passé ; <a href="../message-apres-rencontre-relancer/">un message simple pour relancer</a> montre comment faire. C’est en revoyant les mêmes visages que les amitiés se construisent, comme l’explique notre article <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>.</p>`,
+        html: `<p>La première sortie ne compte que s’il y en a une deuxième. Avant que les gens partent, propose la prochaine date de vive voix, pendant que tout le monde est de bonne humeur, puis poste-la dans le groupe le jour même avec un petit merci. Si un petit groupe s’est bien entendu, crée une discussion à part pour ces quelques personnes : un groupe de quatre qui se voit souvent vaut plus qu’un groupe de deux cents qui ne se voit jamais. Envoie un message individuel aux personnes avec qui le courant est passé ; <a href="../message-apres-rencontre-relancer/">un message simple pour relancer</a> montre comment faire. C’est en revoyant les mêmes visages que les amitiés se construisent, comme l’explique notre article <a href="../combien-de-fois-se-voir-pour-devenir-amis/">combien de fois se voir avant de devenir amis</a>. Quand quelques-uns d’entre vous se sont vus plusieurs fois, <a href="../premier-diner-a-la-maison-nouveaux-amis-dubai/">organiser un premier petit dîner chez toi</a> est une suite naturelle.</p>`,
       },
       {
         h2: 'Quand le groupe est trop grand ou trop calme',
@@ -3818,7 +3820,7 @@ export const POSTS = [
       },
       {
         h2: 'Use the places your children already take you',
-        html: `<p>School gates, nurseries, children’s classes and weekend matches put you next to the same parents week after week. That repetition is exactly what turns a face into an acquaintance, as our article on <a href="../weekly-routine-see-same-people-again/">a routine that brings the same faces back</a> explains. Small moves are enough: stay ten minutes after drop-off, sit with another parent during a class rather than on your phone, and suggest a coffee to someone you keep chatting with. Parents of your children’s friends are an easy start, because a playdate gives you a reason to meet again. Not every friend has to be a parent, but this is the circle you see most often, so it is a good place to begin.</p>`,
+        html: `<p>School gates, nurseries, children’s classes and weekend matches put you next to the same parents week after week. That repetition is exactly what turns a face into an acquaintance, as our article on <a href="../weekly-routine-see-same-people-again/">a routine that brings the same faces back</a> explains. Small moves are enough: stay ten minutes after drop-off, sit with another parent during a class rather than on your phone, and suggest a coffee to someone you keep chatting with. Parents of your children’s friends are an easy start, because a playdate gives you a reason to meet again. Not every friend has to be a parent, but this is the circle you see most often, so it is a good place to begin. If your child is still a baby, our guide for <a href="../new-parents-make-friends-dubai/">new parents in Dubai</a> has more ideas for meeting parents at the same stage.</p>`,
       },
       {
         h2: 'Make the most of your hours without the children',
@@ -3875,7 +3877,7 @@ export const POSTS = [
       },
       {
         h2: 'Appuie-toi sur les lieux où tes enfants t’emmènent',
-        html: `<p>La sortie de l’école, la crèche, les activités des enfants et les matchs du week-end te mettent à côté des mêmes parents semaine après semaine. C’est cette répétition qui transforme un visage en connaissance, comme l’explique notre article sur <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui fait revoir les mêmes personnes</a>. De petits gestes suffisent : rester dix minutes après le dépôt, t’asseoir avec un autre parent pendant un cours plutôt que sur ton téléphone, proposer un café à quelqu’un avec qui tu discutes souvent. Les parents des copains de tes enfants sont un bon point de départ, parce que faire jouer les enfants ensemble donne une raison de se revoir. Tous tes amis n’ont pas à être parents, mais c’est le cercle que tu croises le plus, donc un bon endroit pour commencer.</p>`,
+        html: `<p>La sortie de l’école, la crèche, les activités des enfants et les matchs du week-end te mettent à côté des mêmes parents semaine après semaine. C’est cette répétition qui transforme un visage en connaissance, comme l’explique notre article sur <a href="../routine-hebdomadaire-revoir-les-memes-personnes/">une routine qui fait revoir les mêmes personnes</a>. De petits gestes suffisent : rester dix minutes après le dépôt, t’asseoir avec un autre parent pendant un cours plutôt que sur ton téléphone, proposer un café à quelqu’un avec qui tu discutes souvent. Les parents des copains de tes enfants sont un bon point de départ, parce que faire jouer les enfants ensemble donne une raison de se revoir. Tous tes amis n’ont pas à être parents, mais c’est le cercle que tu croises le plus, donc un bon endroit pour commencer. Si ton enfant est encore bébé, notre guide pour <a href="../jeunes-parents-se-faire-des-amis-dubai/">les jeunes parents à Dubaï</a> donne d’autres idées pour rencontrer des parents au même stade.</p>`,
       },
       {
         h2: 'Profite des heures sans les enfants',
