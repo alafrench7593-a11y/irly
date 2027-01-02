@@ -128,7 +128,7 @@ const Row = memo(function Row({
   onPress: () => void;
 }) {
   const m = c.messages[c.messages.length - 1];
-  const preview = m ? (c.lastIsPhoto ? tx("Photo") : m.text) : "";
+  const preview = m ? (c.lastIsVideo ? tx("Video") : c.lastIsPhoto ? tx("Photo") : m.text) : "";
   const who =
     m && m.from === "me"
       ? tx("You: ")

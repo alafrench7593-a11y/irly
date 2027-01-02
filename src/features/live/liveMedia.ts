@@ -104,7 +104,7 @@ export function prepareLiveMedia(media: LiveMedia): Promise<PreparedLive> {
  * from disk through a signed upload link (no copy in memory); the web uses
  * the regular upload.
  */
-export async function uploadLiveFile(path: string, uri: string, type: string, onProgress?: (p: number) => void, bucket: 'irl-media' | 'post-media' = 'irl-media'): Promise<void> {
+export async function uploadLiveFile(path: string, uri: string, type: string, onProgress?: (p: number) => void, bucket: 'irl-media' | 'post-media' | 'chat-media' = 'irl-media'): Promise<void> {
   if (!supabase) throw new Error('The IRLY server is not configured');
   if (Platform.OS === 'web') {
     const blob = await (await fetch(uri)).blob();

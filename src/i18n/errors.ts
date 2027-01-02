@@ -97,6 +97,7 @@ export const SERVER_ERRORS: Record<string, string> = {
   // Refusals added on 2026-11-03 and 2026-11-07, mapped when the communities overhaul was merged.
   'the quoted message is not in this chat': 'This message can\'t be quoted here',
   'a photo message needs its photo': 'Add the photo before sending',
+  'a video message needs its video': 'Add the video before sending',
   'you cannot lift your own sanction': 'You can\'t lift your own sanction',
   'you cannot lift this member\'s sanction': 'You can\'t lift this member\'s sanction',
   'to leave a community, use Leave': 'To leave a community, tap Leave',
@@ -241,6 +242,7 @@ export const SERVER_ERRORS: Record<string, string> = {
   'that is you': 'That is you',
   'the message no longer exists': 'This message no longer exists',
   'the photo must be one of your own uploads': 'Pick one of your own photos',
+  'the video preview must be one of your own uploads': 'Pick one of your own videos',
   'the photo must be one of your own uploads or an IRLY library photo': 'Pick one of your own photos or an IRLY library photo',
   'the photos changed since the selfie: decline and ask for a new one': 'The photos changed since the selfie: decline and ask for a new one',
   'these two members already have a private chat': 'These two members already have a private chat',

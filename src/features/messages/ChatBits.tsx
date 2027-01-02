@@ -35,8 +35,9 @@ export const RoleBadge = memo(function RoleBadge({ role }: { role: CommunityRole
 });
 
 /** What a quote shows of a message: its text, « Photo », or that it is gone. */
-export function quoteText(q: { text: string; photo: boolean; gone?: boolean }): string {
+export function quoteText(q: { text: string; photo: boolean; video?: boolean; gone?: boolean }): string {
   if (q.gone) return tx('Message unavailable');
+  if (q.video) return tx('🎥 Video');
   if (q.photo) return tx('📷 Photo');
   return q.text;
 }
