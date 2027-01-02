@@ -333,6 +333,8 @@ export type Conversation = {
   members?: number;
   /** The last message was a photo. */
   lastIsPhoto?: boolean;
+  /** The last message is a video (shown as « Video », not its placeholder text). */
+  lastIsVideo?: boolean;
   lastSenderName?: string;
   /** Server chats: archived by me (my list only). */
   archived?: boolean;

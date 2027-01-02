@@ -569,7 +569,7 @@ const Row = memo(function Row({ c, placeName, lit, selected, unread, picture, ap
   const person = !server && kind === 'private' ? findPerson(c.personIds[0]) : undefined;
   const community = !server && kind === 'communities' && c.refId ? findCommunity(c.refId) : undefined;
   const who = last ? (last.from === 'me' ? `${tx('You:')} ` : kind === 'private' ? '' : `${server ? (c.lastSenderName ?? tx('Member')) : senderName(last.from)}: `) : '';
-  const body = last ? (c.lastIsPhoto ? `📷 ${tx('Photo')}` : server ? last.text : tx(last.text)) : kind === 'private' ? tx('You are connected. Say hi 👋') : tx('Say hello to everyone');
+  const body = last ? (c.lastIsVideo ? `🎥 ${tx('Video')}` : c.lastIsPhoto ? `📷 ${tx('Photo')}` : server ? last.text : tx(last.text)) : kind === 'private' ? tx('You are connected. Say hi 👋') : tx('Say hello to everyone');
   return (
     <PressableScale
       onPress={() => onOpen(c)}

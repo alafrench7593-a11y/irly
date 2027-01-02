@@ -42,6 +42,8 @@ import { useAccount, useAuthStatus } from '@/features/auth/account';
 import { setChatPhoto, setCommunityCover, shrinkCover, useChatPhoto, usePhotoLink } from '@/features/server/covers';
 import { usePhotoSource } from '@/components/ui/PhotoSourceSheet';
 import { pickChatPhotos, takeChatPhoto, useSignedLinks } from '@/features/server/media';
+import { pickLiveMedia } from '@/features/live/liveMedia';
+import { LiveVideo } from '@/features/live/LiveVideo';
 import { TapPhoto } from '@/features/photo/TapPhoto';
 import { hueOf } from '@/lib/format';
 import { Image } from 'expo-image';
@@ -295,6 +297,28 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
       setPreparing(false);
     }
   };
+  // A video: picked (60 s and 25 MB at most, checked by the picker), then sent at once.
+  const chooseVideo = async () => {
+    if (choosing.current) return;
+    choosing.current = true;
+    setPreparing(true);
+    try {
+      const v = await pickLiveMedia('video');
+      if (v && choosing.current) {
+        setAttach(false);
+        stick.current = true;
+        haptic('tap');
+        thread.sendVideo({ uri: v.uri, type: v.type, poster: v.poster }).catch((e: unknown) => toast(e instanceof Error ? e.message : 'Video not sent', 'x', 'live'));
+      }
+    } catch (e) {
+      if (Platform.OS !== 'web') await new Promise((r) => setTimeout(r, 600));
+      setAttach(false);
+      toast(e instanceof Error ? e.message : 'Could not open your videos', 'x', 'live');
+    } finally {
+      choosing.current = false;
+      setPreparing(false);
+    }
+  };
   const closePhotos = () => {
     choosing.current = false;
     setAttach(false);
@@ -313,7 +337,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const [info, setInfo] = useState(false);
   const media = useSignedLinks(
     'chat-media',
-    visible.map((m) => m.media?.path),
+    visible.flatMap((m) => [m.media?.path, m.media?.video?.thumb]),
   );
   // Stable: the message list only re-renders when its messages change (not on each key typed).
   const threadRetry = thread.retry;
@@ -375,7 +399,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
   const quoteOf = useCallback(
     (replyTo: string): Quote | null => {
       const m = byId.get(replyTo);
-      if (m) return { id: m.id, name: m.from === 'me' ? tx('You') : (m.name ?? tx('Member')), text: quoteText({ text: m.text, photo: Boolean(m.media) }), loaded: true };
+      if (m) return { id: m.id, name: m.from === 'me' ? tx('You') : (m.name ?? tx('Member')), text: quoteText({ text: m.text, photo: Boolean(m.media), video: Boolean(m.media?.video) }), loaded: true };
       const q = outside[replyTo];
       if (!q) return null;
       const name = q.gone ? tx('Message') : q.senderId === me ? tx('You') : (q.senderId && members[q.senderId]?.name) || tx('Member');
@@ -617,7 +641,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
             </View>
           ) : null}
         </ScrollView>
-        {replyingTo ? <ReplyBar name={replyingTo.from === 'me' ? tx('You') : (replyingTo.name ?? tx('Member'))} text={quoteText({ text: replyingTo.text, photo: Boolean(replyingTo.media) })} onClose={() => setReplying(null)} /> : null}
+        {replyingTo ? <ReplyBar name={replyingTo.from === 'me' ? tx('You') : (replyingTo.name ?? tx('Member'))} text={quoteText({ text: replyingTo.text, photo: Boolean(replyingTo.media), video: Boolean(replyingTo.media?.video) })} onClose={() => setReplying(null)} /> : null}
         <View style={{ paddingHorizontal: space.gutter }}>
           <MentionSuggestions query={mention.query} suggestions={mention.suggestions} loading={mention.loading} onPick={mention.pick} />
         </View>
@@ -777,6 +801,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
           <View style={{ paddingHorizontal: space.gutter, gap: 10 }}>
             <Button label="Choose from my photos" icon="image" full disabled={preparing} onPress={() => choose('library')} />
             {Platform.OS !== 'web' ? <Button label="Take a photo" icon="camera" variant="secondary" full disabled={preparing} onPress={() => choose('camera')} /> : null}
+            <Button label="Choose a video" icon="video" variant="secondary" full disabled={preparing} onPress={() => void chooseVideo()} />
           </View>
         )}
       </Sheet>
@@ -809,7 +834,7 @@ function ServerThreadView({ id, draft }: { id: string; draft?: string }) {
           open?.();
         }}
         subtitle={menuMine ? tx('Your message') : msgMenu?.name}
-        preview={msgMenu ? quoteText({ text: msgMenu.text, photo: Boolean(msgMenu.media) }) : undefined}
+        preview={msgMenu ? quoteText({ text: msgMenu.text, photo: Boolean(msgMenu.media), video: Boolean(msgMenu.media?.video) }) : undefined}
         reactions={menuSettled}
         picked={msgMenu ? (reactions.byMessage[msgMenu.id] ?? []).filter((c) => c.mine).map((c) => c.emoji) : undefined}
         onReact={(emoji) => {
@@ -1091,7 +1116,27 @@ const ThreadMessages = memo(function ThreadMessages({
                 )
               ) : null}
               <ContextMenuArea onMenu={menu}>
-              {m.media ? (
+              {m.media?.video ? (
+                <PressableScale haptic={false} onLongPress={menu} delayLongPress={350} accessibilityHint={tx('Long press for reactions and more')}>
+                  {/* Its preview until tapped, then it plays here (the sender sees their own file while it uploads). */}
+                  {photoUri ? (
+                    <LiveVideo
+                      url={photoUri}
+                      poster={(m.media.video.thumb ? media[m.media.video.thumb] : null) ?? m.media.video.localPoster}
+                      style={[styles.photoBubble, { opacity: m.status === 'sending' ? 0.6 : 1 }]}
+                    />
+                  ) : (
+                    <View style={[styles.photoBubble, { backgroundColor: t.c.overlay, alignItems: 'center', justifyContent: 'center' }]}>
+                      <ActivityIndicator color={t.c.textSecondary} />
+                    </View>
+                  )}
+                  {m.status === 'sending' ? (
+                    <View style={styles.photoSending} pointerEvents="none">
+                      <ActivityIndicator color="#FFFFFF" />
+                    </View>
+                  ) : null}
+                </PressableScale>
+              ) : m.media ? (
                 <PressableScale haptic={false} onLongPress={menu} delayLongPress={350} accessibilityHint={tx('Long press for reactions and more')}>
                   {photoUri ? (
                     <TapPhoto photo={{ uri: photoUri }} style={[styles.photoBubble, { opacity: m.status === 'sending' ? 0.6 : 1 }]}>

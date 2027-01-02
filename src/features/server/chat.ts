@@ -13,7 +13,7 @@ import { friendlyError, liveChannel, supabase, whenListening } from '@/lib/supab
 import { allKnown, IN_FILTER_MAX, inFilters } from './live-filters';
 import { changed, echoGate, expectEcho, heardConversation, heardMessage, resetSyncEchoes, syncNow, useRefreshOn, useSyncVersion } from './sync';
 import { uuid } from '@/lib/uuid';
-import { uploadChatPhoto } from './media';
+import { uploadChatPhoto, uploadChatVideo } from './media';
 import { primeFaces } from './faces';
 import { askPushInContext } from '@/features/push/push';
 import { useBlocked } from '@/features/moderation/moderation';
@@ -380,6 +380,7 @@ export function useServerInbox(): { conversations: Conversation[]; refresh: () =
       photoPath: r.photo_path ?? undefined,
       members: r.members ?? undefined,
       lastIsPhoto: r.last_kind === 'photo',
+      lastIsVideo: r.last_kind === 'video',
       lastSenderName: r.last_sender_name ?? undefined,
       archived: Boolean(r.archived),
       universe: r.universe,
@@ -460,10 +461,10 @@ type ThreadSnapshot = {
 /** Chats opened since launch (memory only, the 30 most recent), to reopen them instantly. */
 const threadCache = new Map<string, ThreadSnapshot>();
 
-type MessageRow = { id: string; sender_id: string | null; kind: string; body: string; created_at: string; ref_type?: string | null; ref_id?: string | null; media_path?: string | null; reply_to?: string | null };
+type MessageRow = { id: string; sender_id: string | null; kind: string; body: string; created_at: string; ref_type?: string | null; ref_id?: string | null; media_path?: string | null; thumb_path?: string | null; reply_to?: string | null };
 
 const PAGE = 50;
-const COLS = 'id, sender_id, kind, body, created_at, ref_type, ref_id, media_path, reply_to';
+const COLS = 'id, sender_id, kind, body, created_at, ref_type, ref_id, media_path, thumb_path, reply_to';
 // Oldest first; equal times (one transaction) keep a stable order, the same as the server's pages (created_at, id).
 // Compared as times, not as text: the server drops trailing zeros ("…:36+00:00" for "…:36.000000"),
 // and as text that exact second sorted after "…:36.5+00:00".
@@ -494,7 +495,20 @@ function merge(list: MessageRow[], more: MessageRow[]): MessageRow[] {
  * sent twice, and the thread drops it as soon as the server shows it.
  * Forgotten with the account's chats (clearChatCache: sign-out, another account).
  */
-type Pending = Record<string, { body: string; at: string; failed: boolean; local?: string; media?: string | null; sent?: MessageRow; replyTo?: string }>;
+type Pending = Record<
+  string,
+  {
+    body: string;
+    at: string;
+    failed: boolean;
+    local?: string;
+    media?: string | null;
+    sent?: MessageRow;
+    replyTo?: string;
+    /** A video on its way: its file type, its preview (a local still, then its stored path). */
+    video?: { type: string; poster?: string; thumb?: string | null };
+  }
+>;
 type PendingByChat = Record<string, Pending>;
 const usePendingStore = create<PendingByChat>()(
   persist(() => ({}) as PendingByChat, {
@@ -569,8 +583,8 @@ export type ServerMessage = Message & {
   name?: string;
   senderId: string | null;
   share?: { type: string; id: string | null };
-  /** A photo message: its stored path in "chat-media", or a local file while it uploads. */
-  media?: { path: string | null; local: string | null };
+  /** A photo or video message: its stored path in "chat-media", or a local file while it uploads. */
+  media?: { path: string | null; local: string | null; video?: { thumb: string | null; localPoster: string | null } };
   /** Your own message on its way, or not delivered (offline, refused): never shown as sent when it is not. */
   status?: 'sending' | 'failed';
   /** The message this one answers (messages.reply_to), in the same chat. */
@@ -593,6 +607,8 @@ export type ServerThread = {
   activityId: string | null;
   /** Sends photos (each one message), shown at once and marked failed if the upload or send fails. */
   sendPhotos: (uris: string[]) => Promise<void>;
+  /** Sends a video (one message), shown at once with its preview and marked failed if the upload or send fails. */
+  sendVideo: (video: { uri: string; type?: string; poster?: string }) => Promise<void>;
   messages: ServerMessage[];
   /** True while older messages may exist above the first one shown. */
   hasEarlier: boolean;
@@ -1009,14 +1025,15 @@ export function useServerThread(conversationId: string): ServerThread {
 
   // The id is made here, so the realtime echo, the insert's answer and a retry are one message.
   const deliver = useCallback(
-    async (id: string, text: string, media?: string, replyTo?: string) => {
+    async (id: string, text: string, media?: string, replyTo?: string, video?: { thumb: string | null }) => {
       if (!supabase || !uid) {
         // Not left "sending" forever: the bubble shows Retry.
         setPending((p) => (p[id] ? { ...p, [id]: { ...p[id], failed: true } } : p));
         throw new Error('Sign in to send messages');
       }
       const row: Record<string, string> = { id, conversation_id: conversationId, sender_id: uid, body: text };
-      if (media) Object.assign(row, { kind: 'photo', media_path: media });
+      if (media) Object.assign(row, { kind: video ? 'video' : 'photo', media_path: media });
+      if (media && video?.thumb) row.thumb_path = video.thumb;
       if (replyTo) row.reply_to = replyTo;
       const { data, error: e } = await supabase.from('messages').insert(row).select(COLS).single();
       let sent = (data as MessageRow | null) ?? null;
@@ -1088,15 +1105,47 @@ export function useServerThread(conversationId: string): ServerThread {
     },
     [deliverPhoto, setPending],
   );
+  // A video: its preview first (a still, optional: the bubble shows a plain tile without it), then the
+  // file, both named after the message's id (a retry re-uses them), then the message.
+  const deliverVideo = useCallback(
+    async (id: string, local: string, v: { type: string; poster?: string; thumb?: string | null }) => {
+      let thumb = v.thumb ?? null;
+      let path: string;
+      try {
+        if (v.poster && !thumb) {
+          thumb = await uploadChatPhoto(v.poster, `${id}-poster`).catch(() => null);
+          const kept = thumb;
+          setPending((p) => (p[id]?.video ? { ...p, [id]: { ...p[id], video: { ...p[id].video!, thumb: kept } } } : p));
+        }
+        path = await uploadChatVideo(local, v.type, id);
+      } catch (e) {
+        setPending((p) => (p[id] ? { ...p, [id]: { ...p[id], failed: true } } : p));
+        throw e;
+      }
+      setPending((p) => (p[id] ? { ...p, [id]: { ...p[id], media: path } } : p));
+      await deliver(id, 'Video', path, undefined, { thumb });
+    },
+    [deliver, setPending],
+  );
+  const sendVideo = useCallback(
+    async (video: { uri: string; type?: string; poster?: string }) => {
+      const id = uuid();
+      const v = { type: video.type ?? 'video/mp4', poster: video.poster };
+      setPending((p) => ({ ...p, [id]: { body: 'Video', at: new Date().toISOString(), failed: false, local: video.uri, media: null, video: v } }));
+      await deliverVideo(id, video.uri, v);
+    },
+    [deliverVideo, setPending],
+  );
   const retry = useCallback(
     async (id: string) => {
       const m = pending[id];
       if (!m) return;
       setPending((p) => ({ ...p, [id]: { ...m, failed: false } }));
-      if (m.local && !m.media) await deliverPhoto(id, m.local);
-      else await deliver(id, m.body, m.media ?? undefined, m.replyTo);
+      if (m.video && m.local && !m.media) await deliverVideo(id, m.local, m.video);
+      else if (m.local && !m.media) await deliverPhoto(id, m.local);
+      else await deliver(id, m.body, m.media ?? undefined, m.replyTo, m.video ? { thumb: m.video.thumb ?? null } : undefined);
     },
-    [deliver, deliverPhoto, pending, setPending],
+    [deliver, deliverPhoto, deliverVideo, pending, setPending],
   );
 
   // A message that never reached the server (failed, shows Retry) is only on this phone: it goes from here.
@@ -1155,7 +1204,7 @@ export function useServerThread(conversationId: string): ServerThread {
         // Pending ones, until the server confirms them (then they are in rows with the same id).
         ...Object.entries(pending)
           .filter(([id, p]) => !p.sent && !rows.some((r) => r.id === id))
-          .map(([id, p]): MessageRow & { local?: string } => ({ id, sender_id: uid ?? null, kind: p.local ? 'photo' : 'text', body: p.body, created_at: p.at, media_path: p.media ?? null, local: p.local, reply_to: p.replyTo ?? null })),
+          .map(([id, p]): MessageRow & { local?: string } => ({ id, sender_id: uid ?? null, kind: p.video ? 'video' : p.local ? 'photo' : 'text', body: p.body, created_at: p.at, media_path: p.media ?? null, thumb_path: p.video?.thumb ?? null, local: p.local, reply_to: p.replyTo ?? null })),
       ].map(
         (r: MessageRow & { local?: string }): ServerMessage => ({
           id: r.id,
@@ -1167,7 +1216,14 @@ export function useServerThread(conversationId: string): ServerThread {
           at: Date.parse(r.created_at),
           // A share of something removed since (a deleted Live or post) says so and opens nothing.
           share: r.kind === 'share' && r.ref_type && r.body !== GONE_SHARE ? { type: r.ref_type, id: r.ref_id ?? null } : undefined,
-          media: r.kind === 'photo' && (r.media_path || r.local) ? { path: r.media_path ?? null, local: r.local ?? (r.id in pending ? (pending[r.id].local ?? null) : null) } : undefined,
+          media:
+            (r.kind === 'photo' || r.kind === 'video') && (r.media_path || r.local)
+              ? {
+                  path: r.media_path ?? null,
+                  local: r.local ?? (r.id in pending ? (pending[r.id].local ?? null) : null),
+                  video: r.kind === 'video' ? { thumb: r.thumb_path ?? null, localPoster: pending[r.id]?.video?.poster ?? null } : undefined,
+                }
+              : undefined,
           // Only while the server has not given it back: a row of the thread is a message sent.
           status: pending[r.id] && !pending[r.id].sent && !inRows.has(r.id) ? (pending[r.id].failed ? 'failed' : 'sending') : undefined,
           replyTo: r.reply_to ?? null,
@@ -1252,6 +1308,7 @@ export function useServerThread(conversationId: string): ServerThread {
     loadEarlier,
     send,
     sendPhotos,
+    sendVideo,
     retry,
     reload,
     remove,
